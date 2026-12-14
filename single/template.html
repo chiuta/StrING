@@ -19,6 +19,7 @@
 <body>
 <div id="live" class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
 <div id="bg" aria-hidden="true"></div>
+<canvas id="mf" aria-hidden="true"></canvas>
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
   
@@ -70,6 +71,7 @@ const fix = h => h
 /* ---------- teme ---------- */
 const THEMES = [
   ['auto', _('Automată'), _('Urmează setările dispozitivului (luminos/întunecat, contrast)')],
+  ['metamorfoza', _('Metamorfoză'), _('Tema StrING cea mai animată: un câmp de particule care își schimbă forma (piramidă, corzi, galaxie, ADN, infinit, litere, planetă) odată cu derularea, culori care se transformă, litere care se recompun')],
   ['rezonanta', _('Rezonanță'), _('Tema StrING: corzi care vibrează, roșu și chihlimbar pe negru, fundal în mișcare')],
   ['coarda', _('Coarda'), _('Tema StrING, calmă: negru de cerneală, alb de os, roșu de piramidă')],
   ['piramida', _('Piramida'), _('Tema StrING, luminoasă: pergament, negru și roșu')],
@@ -82,7 +84,7 @@ const THEMES = [
   ['custom', _('Personalizată'), _('Alegi tu culorile')]
 ];
 const PAL = {
-  rezonanta: ['#07060d', '#f4efe4', '#ff4a3d'], coarda: ['#0a0a10', '#f4efe4', '#ff4a3d'], piramida: ['#f4efe4', '#14110f', '#c4221b'],
+  metamorfoza: ['#05040a', '#f4efe4', '#ff4a3d'], rezonanta: ['#07060d', '#f4efe4', '#ff4a3d'], coarda: ['#0a0a10', '#f4efe4', '#ff4a3d'], piramida: ['#f4efe4', '#14110f', '#c4221b'],
   hartie: ['#f6f1e7', '#1d1a16', '#8c2f6b'], orbita: ['#06060f', '#e9e8f7', '#9be7ff'], eclipsa: ['#050505', '#f4ecd8', '#ffc857'],
   animata: ['#050816', '#eef0ff', '#7df9ff'], contrast: ['#000000', '#ffffff', '#ffe600'], contrast2: ['#ffffff', '#000000', '#0000cc']
 };
@@ -156,9 +158,10 @@ function applyPrefs() {
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.clar);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'piramida' : 'rezonanta'; // implicit: Rezonanță (Piramida dacă se cere mișcare redusă)
+const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'piramida' : 'metamorfoza'; // implicit: Metamorfoză (Piramida dacă se cere mișcare redusă)
 const chosen = () => { const t = LS('string-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
 const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'piramida' : 'coarda';
+let MFsync = () => { };
 const setTheme = (t, save = true) => {
   const d = document.documentElement, r = resolve(t);
   if (save) LS('string-tema', t);
@@ -167,6 +170,7 @@ const setTheme = (t, save = true) => {
   if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
   const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
   const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
+  MFsync();
 };
 applyPrefs(); setTheme(chosen(), false);
 for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) matchMedia(q).addEventListener('change', () => { if (chosen() === 'auto') { setTheme('auto', false); if (cvs) paletteChanged(); } });
@@ -174,7 +178,7 @@ for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) m
 function aspect() {
   let dlg = $('#aspect'); if (!dlg) { dlg = document.createElement('dialog'); dlg.id = 'aspect'; dlg.setAttribute('aria-labelledby', 'asp-t'); document.body.append(dlg); }
   const cur = chosen(), c = readCustom(), p = readPrefs();
-  const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.piramida[0], PAL.coarda[0], PAL.coarda[2]] : PAL[id]; return `<span class="sw${id === 'rezonanta' || id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
+  const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.piramida[0], PAL.coarda[0], PAL.coarda[2]] : PAL[id]; return `<span class="sw${id === 'metamorfoza' || id === 'rezonanta' || id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
   dlg.innerHTML = `<form method="dialog"><h2 id="asp-t">${_('Aspect și lizibilitate')}</h2>
   <fieldset class="opts"><legend>${_('Temă')}</legend>${THEMES.map(([id, n, d]) => `<label class="opt"><input type="radio" name="tema" value="${id}"${id === cur ? ' checked' : ''}>${sw(id)}<span><strong>${n}</strong><small>${d}</small></span></label>`).join('')}</fieldset>
   <fieldset id="cust" class="cust"${cur === 'custom' ? '' : ' hidden'}><legend>${_('Culori personalizate')}</legend>
@@ -702,6 +706,77 @@ function hero() {
   if (reduce) { t = 2.4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
   stop = () => { heroOff(); cancelAnimationFrame(raf); removeEventListener('resize', size); document.removeEventListener('visibilitychange', vis); };
 }
+
+/* ---------- Metamorfoză: un câmp de particule care își schimbă forma odată cu timpul și cu derularea paginii ---------- */
+(() => {
+  const cv = $('#mf'); if (!cv) return;
+  const ctx = cv.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const N = innerWidth < 700 ? 1100 : 2400, TAU = 6.2832, GOLD = 2.39996;
+  let W = 0, H = 0, D = 1, raf = 0, running = false, px = -999, py = -999, frameNo = 0, cAcc = '#ff4a3d', cAcc2 = '#ffc16a', cFg = '#f4efe4';
+  const P = Array.from({ length: N }, (_, i) => ({ u: i / N, v: Math.random(), r: Math.random(), g: Math.random() < .55 ? 0 : Math.random() < .7 ? 1 : 2, dx: 0, dy: 0 }));
+  const SX = new Float32Array(N), SY = new Float32Array(N), SS = new Float32Array(N);
+  // litere „StrING” eșantionate dintr-un canvas ascuns
+  let TXT = [];
+  (() => { const o = document.createElement('canvas'); o.width = 900; o.height = 260; const g = o.getContext('2d'); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = 'italic bold 210px Georgia,"Times New Roman",serif'; g.fillText('StrING', 450, 140);
+    const d = g.getImageData(0, 0, 900, 260).data; for (let y = 0; y < 260; y += 3) for (let x = 0; x < 900; x += 3) if (d[(y * 900 + x) * 4 + 3] > 128) TXT.push([(x - 450) / 300, (y - 130) / 300]);
+    for (let i = TXT.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [TXT[i], TXT[j]] = [TXT[j], TXT[i]]; } })();
+  const PE = [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [2, 3], [3, 4], [4, 1]], PV = [[0, -1.2, 0], [-1, .8, -1], [1, .8, -1], [1, .8, 1], [-1, .8, 1]];
+  // formele: fiecare întoarce [x, y, z] pentru particula p la momentul t
+  const SH = [
+    (p, t) => { const k = Math.min(7, p.u * 8 | 0), f = p.u * 8 - k, a = PV[PE[k][0]], b = PV[PE[k][1]]; return [a[0] + (b[0] - a[0]) * f + (p.v - .5) * .04, a[1] + (b[1] - a[1]) * f + (p.r - .5) * .04, a[2] + (b[2] - a[2]) * f]; },                 // piramida
+    (p, t) => { const k = Math.min(8, p.u * 9 | 0), f = p.u * 9 - k, x = f * 2 - 1; return [x * 1.5, (k - 4) * .24 + .2 * Math.sin((k + 1) * Math.PI * (x * .5 + .5)) * Math.sin(t * (1.4 + k * .35)), (p.v - .5) * .05]; },                   // corzi
+    (p, t) => { const arm = p.v < .5 ? 0 : Math.PI, r = Math.sqrt(p.u) * 1.55, a = r * 3.1 + arm + t * .25; return [r * Math.cos(a) + (p.r - .5) * .14, (p.r - .5) * .08 * (1.6 - r), r * Math.sin(a) + (p.v - .5) * .1]; },                     // galaxie
+    (p, t) => { const s = p.v < .5 ? 0 : Math.PI, a = p.u * 7 * TAU + s + t * .8; if (p.r > .93) { const b = p.u * 7 * TAU + t * .8; return [.55 * Math.cos(b) * (p.v * 2 - 1), (p.u * 2 - 1) * 1.35, .55 * Math.sin(b) * (p.v * 2 - 1)]; } return [.55 * Math.cos(a), (p.u * 2 - 1) * 1.35, .55 * Math.sin(a)]; }, // ADN
+    (p, t) => { const th = p.u * TAU + t * .35, d = 1 + Math.sin(th) ** 2; return [1.55 * Math.cos(th) / d, 1.55 * Math.sin(th) * Math.cos(th) / d * 1.3, .4 * Math.sin(2 * th) + (p.v - .5) * .14]; },                                          // infinit
+    (p, t) => { const q = TXT[(p.u * TXT.length) | 0] || [0, 0]; return [q[0] * 1.25, q[1] * 1.25, (p.v - .5) * .08]; },                                                                                                                                  // StrING
+    (p, t) => { if (p.v < .62) { const y = 1 - 2 * p.u, r = Math.sqrt(1 - y * y), a = p.u * N * GOLD + t * .3; return [.85 * r * Math.cos(a), .85 * y, .85 * r * Math.sin(a)]; } const a = p.u * TAU * 9 + t * .5, R = 1.25 + p.r * .4; return [R * Math.cos(a), (p.r - .5) * .04, R * Math.sin(a)]; } // planetă cu inele
+  ];
+  const sm = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+  const size = () => { D = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * D; cv.height = H * D; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(D, 0, 0, D, 0, 0); };
+  const colors = () => { const s = getComputedStyle(document.documentElement), g = k => s.getPropertyValue(k).trim(); cAcc = g('--acc') || cAcc; cAcc2 = g('--acc2') || cAcc2; cFg = g('--fg') || cFg; };
+  addEventListener('pointermove', e => { px = e.clientX; py = e.clientY; }, { passive: true }); addEventListener('pointerleave', () => { px = py = -999; });
+  addEventListener('resize', () => { if (running || cv.style.display !== 'none') { size(); if (!running) draw(2.4); } });
+  function draw(t) {
+    if (!(frameNo++ % 20)) colors();
+    const home = !location.hash || location.hash === '#/' || location.hash === '#', sc = Math.min(W, H) * (W > 900 ? .29 : .23), cx = W * (W > 900 ? (home ? .69 : .8) : .5), cy = H * (W > 900 ? .52 : .3);
+    const s = reduce ? 2.4 : t * .1 + scrollY / H * .55, i0 = Math.floor(s) % SH.length, i1 = (i0 + 1) % SH.length, m = sm((s % 1 - .5) / .5), ry = t * .24 + (px > 0 ? (px / W - .5) * .8 : 0), cyaw = Math.cos(ry), syaw = Math.sin(ry), tilt = .42, ct = Math.cos(tilt), st = Math.sin(tilt);
+    ctx.clearRect(0, 0, W, H);
+    for (let i = 0; i < N; i++) {
+      const p = P[i], A = SH[i0](p, t), B = SH[i1](p, t), b = sm(m * 1.7 - p.r * .7), sw = Math.sin(b * Math.PI) * .7;
+      let x = A[0] + (B[0] - A[0]) * b + (p.r - .5) * sw, y = A[1] + (B[1] - A[1]) * b + (p.v - .5) * sw, z = A[2] + (B[2] - A[2]) * b + Math.sin(p.u * 40 + t) * sw * .3;
+      const x1 = x * cyaw - z * syaw, z1 = x * syaw + z * cyaw, y2 = y * ct - z1 * st, z2 = y * st + z1 * ct, k = 2.8 / (2.8 - z2 * .7);
+      let sx = cx + x1 * sc * k, sy = cy + y2 * sc * k;
+      const ddx = sx - px, ddy = sy - py, dd = Math.hypot(ddx, ddy);
+      if (dd < 130) { const f = (130 - dd) / 130; p.dx += ddx / (dd + 1) * f * 5; p.dy += ddy / (dd + 1) * f * 5; }
+      p.dx *= .9; p.dy *= .9; SX[i] = sx + p.dx; SY[i] = sy + p.dy; SS[i] = (.9 + 1.7 * k * k) * (1 + sw * .6);
+    }
+    ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = home ? .62 : .34;
+    [cAcc, cAcc2, cFg].forEach((c, g) => { ctx.fillStyle = c; for (let i = 0; i < N; i++) if (P[i].g === g) ctx.fillRect(SX[i], SY[i], SS[i], SS[i]); });
+    ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
+  }
+  const loop = ms => { draw(ms / 1000); raf = requestAnimationFrame(loop); };
+  const stopLoop = () => { running = false; cancelAnimationFrame(raf); };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stopLoop(); else if (document.documentElement.dataset.theme === 'metamorfoza' && !reduce) { running = true; raf = requestAnimationFrame(loop); } });
+  MFsync = () => {
+    const on = document.documentElement.dataset.theme === 'metamorfoza';
+    cv.style.display = on ? 'block' : 'none'; stopLoop();
+    if (!on) return; size(); colors();
+    if (reduce) draw(2.4); else { running = true; raf = requestAnimationFrame(loop); }
+  };
+  MFsync();
+  // litere care se recompun: titlurile se „topesc” dintr-un alfabet de simboluri
+  const GL = '▲◆∿≈∑Ωψλ∞⌬◇§ƒ'; let scrId = 0;
+  const scramble = root => {
+    if (reduce || document.documentElement.dataset.theme !== 'metamorfoza') return;
+    const h = root.querySelector('h1'); if (!h) return; const nodes = []; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); while (w.nextNode()) nodes.push([w.currentNode, w.currentNode.textContent]);
+    const t0 = performance.now(), id = ++scrId, dur = 900;
+    const tick = () => { if (id !== scrId) return; const f = Math.min(1, (performance.now() - t0) / dur);
+      for (const [n, txt] of nodes) n.textContent = [...txt].map((c, i) => c === ' ' || f > (i + 1) / (txt.length + 1) * .9 + .1 ? c : GL[Math.random() * GL.length | 0]).join('');
+      if (f < 1) requestAnimationFrame(tick); else for (const [n, txt] of nodes) n.textContent = txt; };
+    tick();
+  };
+  new MutationObserver(() => scramble($('#app'))).observe($('#app'), { childList: true });
+})();
 /* ---------- bară permanentă: cronometru invers până la următorul eveniment ---------- */
 function cdBar() { return;
   if (Date.now() >= NEXT_EVENT) return; // închiderea ține doar până la reîncărcarea paginii (nu se salvează nimic)

@@ -330,3 +330,29 @@ html[data-theme=rezonanta]::before{content:"";position:fixed;inset:-25%;z-index:
 :is([data-theme=rezonanta],[data-theme=coarda],[data-theme=piramida]) .card{border-radius:4px 18px 4px 18px}
 :is([data-theme=rezonanta],[data-theme=coarda],[data-theme=piramida]) .btn:not(.ghost){background:var(--acc);color:var(--on)}
 @media(prefers-reduced-motion:reduce){[data-theme=rezonanta] *,html[data-theme=rezonanta]::before{animation:none!important}}
+
+/* ===== Metamorfoză: culori care se transformă, forme care curg, câmp de particule ===== */
+@property --acc{syntax:'<color>';inherits:true;initial-value:#ff4a3d}
+@property --acc2{syntax:'<color>';inherits:true;initial-value:#ffc16a}
+#mf{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;display:none}
+[data-theme=metamorfoza]{--bg:#05040a;--bg2:#100a16;--fg:#f4efe4;--mut:#c4bcb0;--acc:#ff4a3d;--acc2:#ffc16a;--line:#3a2030;--on:#12060a;--star:#ffb4a8;--cvl:62;--hue:4;--glow:#240a14;--head:rgba(5,4,10,.78)}
+html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
+@keyframes accmorph{0%,100%{--acc:#ff4a3d;--acc2:#ffc16a}20%{--acc:#ff8f3a;--acc2:#ffe39a}40%{--acc:#ff4fb0;--acc2:#c79bff}60%{--acc:#8b6bff;--acc2:#7df9ff}80%{--acc:#2fd3c9;--acc2:#b6ff9b}}
+[data-theme=metamorfoza] #orb,[data-theme=metamorfoza] .orb-snd{display:none!important}
+[data-theme=metamorfoza] #bg.on{opacity:.22;animation:drift 90s ease-in-out infinite alternate}
+[data-theme=metamorfoza] .band::before{opacity:.1;animation:drift 100s ease-in-out infinite alternate}
+[data-theme=metamorfoza] .hero{background:none}
+[data-theme=metamorfoza] .hero h1{background-image:linear-gradient(90deg,var(--fg),var(--acc),var(--acc2),var(--fg));background-size:240% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 10s linear infinite}
+[data-theme=metamorfoza] .hero-logo{animation:logomorph 11s ease-in-out infinite}
+@keyframes logomorph{0%,100%{border-radius:50%;transform:rotate(0)}25%{border-radius:18% 50% 30% 50%;transform:rotate(8deg) scale(1.06)}50%{border-radius:12%;transform:rotate(0) scale(.96)}75%{border-radius:50% 18% 50% 30%;transform:rotate(-8deg) scale(1.06)}}
+[data-theme=metamorfoza] .card,[data-theme=metamorfoza] .qr-card{animation:blob 16s ease-in-out infinite;transition:transform .4s,box-shadow .4s;backdrop-filter:blur(6px);background:color-mix(in srgb,var(--bg) 72%,transparent)}
+[data-theme=metamorfoza] .card:nth-child(2n){animation-delay:-5s;animation-duration:19s}[data-theme=metamorfoza] .card:nth-child(3n){animation-delay:-9s;animation-duration:23s}
+@keyframes blob{0%,100%{border-radius:6px 30px 6px 30px}25%{border-radius:30px 8px 24px 6px}50%{border-radius:14px 14px 4px 34px}75%{border-radius:4px 26px 30px 12px}}
+[data-theme=metamorfoza] .card:hover{transform:translateY(-8px) rotate(-.6deg) scale(1.02);box-shadow:0 18px 50px color-mix(in srgb,var(--acc) 40%,transparent)}
+[data-theme=metamorfoza] .chips a{transition:transform .3s,border-radius .3s,background .3s}[data-theme=metamorfoza] .chips a:hover{transform:scale(1.1) rotate(-2deg);border-radius:4px 16px;background:var(--acc);color:var(--on)}
+[data-theme=metamorfoza] .sect{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;border-bottom:1px solid var(--acc)}
+[data-theme=metamorfoza] .btn:not(.ghost){background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc));background-size:200% auto;color:var(--on);animation:shine 6s linear infinite}
+:is([data-theme=metamorfoza]) :is(h1,h2,.ct){font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+[data-theme=metamorfoza] .prose img{transition:border-radius .6s,transform .6s}[data-theme=metamorfoza] .prose img:hover{border-radius:40% 8% 40% 8%;transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){[data-theme=metamorfoza] *,html[data-theme=metamorfoza]{animation:none!important}}
+@media print{#mf{display:none!important}}
