@@ -1,0 +1,72 @@
+---
+title: STRING 35 de ani
+date: 2026-10-25
+tags: Literatura, Cărți, STRING 35 de ani, Volume
+summary: 
+cover: 
+source: https://centrulstring.ro/carti/string-35-de-ani/
+draft: false
+---
+[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2024/07/STRING-35-de-ani.pdf)
+
+CUPRINS  
+(Ordine alfabetică în fiecare capitol)
+
+CUVÂNT ÎNAINTE  
+ISTORIC / – Mihaela MURARU – MÂNDREA
+
+LITERATURĂ  
+George BRAGADIREANU / THEA  
+Marius BUCUR / SPECTACOLUL TREBUIE SĂ CONTINUE / LA MILA LUI K’278  
+Aurel CĂRĂȘEL / POVESTE DE IARNĂ  
+Nicolae COZMA / REVELAȚIA / NU ADUCE ANUL CE ADUCE CEASUL  
+Ștefan GHIDOVEANU / O COLECȚIE DE ARTĂ  
+Costi GURGU / COLECȚIONARUL DE TIMP  
+Adriana Mihaela MASCUT / INCONGRUENȚE  
+Bogdan MIHĂILESCU / AROMA FRUCTULUI DE PAROYA  
+Claudiu MURGAN / RESETAREA  
+Ana Maria NEGRILĂ / LUMEA DE NISIP  
+Constantin D. Pavel / SECRETUL SANDREI  
+Liviu SURUGIU / GRĂDINA DIN SICRIU, SICRIUL DIN CUȘCĂ
+
+ESEU  
+Emilia APOSTOL / EXO REPORTAJ (UFO)  
+Traian BĂDULESCU / PROVOCĂRILE VIITORULUI ÎN TURISM  
+Alexandru CHIUȚĂ / REALITATEA OMENIRII ÎNTR-O VIITOARE SOCIETATE FĂRĂ COMERȚ  
+Cătălin CIOBANU / POVESTE PENTRU AMEȚIT ADULȚII  
+Dan D.FARCAȘ / ÎNTRE SF ȘI EXTRATEREȘTRI — CONFESIUNI  
+Cristina GHIDOVEANU / JOC, EDUCAȚIE ȘI SUPERCIVILIZAȚII  
+Mihai GRĂMESCU / DESPRE EXISTENȚA DIVINITĂȚII, DUMNEZEUL-CARE-SE-REVELĂ-PE-SINE (El Roy), TESTE PSIHOLOGICE, CABALĂ ȘI ESTETICĂ  
+Emil STRĂINU / UN ALT FEL DE PREFAȚĂ Trecând MILENIUL cu Mircea Ciuhri Un Savant cât un munte ce înfruntă Necunoscutul
+
+ȘTIINȚĂ  
+Lucreția BREZEANU / SIMILITUDINI REZONANTE: BRĂȚĂRILE DACICE ÎN REZONANȚĂ CU PROTEINELE DIN CORPUL UMAN  
+Vlăduț DOBOȘ / NANOBOȚII PROMIT SĂ SCHIMBE VIITORUL TRATAMENTELOR MEDICALE  
+Alexandra SANDU / STUDIUL PRIVIND EFECTELE SOCIO-EMOȚIONALE ALE DECESULUI UNUI PĂRINTE ÎN VIAȚA TÂNĂRULUI
+
+DEBUT  
+Pregătim A CINCEA GENERAȚIE StrING
+
+LITERATURĂ  
+Mihaela BEGEAC / ALEGEREA  
+Badice-Anthony CHERMAK / SOLUMATES
+
+ESEU  
+Badice-Anthony CHERMAK / ECOLOGIE SAU INVESTIȚIE ÎN ROBOTICĂ? RELIGIE SAU INTELIGENȚĂ ARTIFICIALĂ? E MAI BINE SĂ FII NEO SAU PAUL ATREIDES?
+
+ARTĂ PLASTICĂ  
+Emma – Maria GHINEA (8 ani)  
+Gloria – Sofia GHINEA (10 ani)  
+Ștefan Ferșeta (12)  
+Andrei-Vlad IFTIMESCU (4 ani și 3 luni)  
+Alexandru POPESCU (20 ani)  
+Matia POPESCU (17 ani)  
+Andrei SOFONEA (14 ani)  
+Ingrid TODEA (15 ani)
+
+ARTA ȘI POEZIE  
+Mihai Cătălin RĂUȚĂ / XEX LIBRIS  
+Mihaela MURARU – MÂNDREA / DE MÂNĂ CU PERSEFONA  
+Mihai MANEA / Poezii  
+Maria Daniela ȚĂRMUREAN / Poeme  
+Mihaela MURARU – MÂNDREA / DESPRE PICTURĂ / De la IONICELI și Aurel MANOLE la Mihai CONSTANTIN

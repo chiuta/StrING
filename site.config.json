@@ -1,0 +1,27 @@
+{
+  "title": "Centrul StrING",
+  "tagline": "Științe · Prospectivă · Creativitate · Ficțiune — literatură SF, știință, arte, media și astronomie",
+  "description": "Centrul StrING (CSPCF): Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune — literatură științifico-fantastică, reviste, cărți, evenimente (Atlantykron, INFINIT), știință, arte, media și Clubul Astrelor. Fără cookie-uri.",
+  "url": "https://string.fediverse.ro",
+  "lang": "ro",
+  "author": "Alexio",
+  "email": "alexio@trom.tf",
+  "support": "",
+  "repo": "https://github.com/chiuta/string",
+  "postsOnHome": 6,
+  "nav": [],
+  "footerNav": [
+    {
+      "label": "Despre Centru",
+      "href": "/despre/"
+    },
+    {
+      "label": "Facebook",
+      "href": "/facebook/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ]
+}

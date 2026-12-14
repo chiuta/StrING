@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="ro" data-theme="animata">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="StrING">
+<meta name="format-detection" content="telephone=no">
+<title>Centrul StrING</title>
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#050816">
+<!--@META-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23f6f1e7'/%3E%3Cpath d='M32 10 L18 36 L32 42Z' fill='%23111'/%3E%3Cpath d='M32 10 L46 36 L32 42Z' fill='%23fff' stroke='%23999'/%3E%3Cpath d='M12 38 L32 30 L52 38 L32 48Z' fill='none' stroke='%23e00' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+/*@STYLE*/
+</style>
+</head>
+<body>
+<div id="live" class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="bg" aria-hidden="true"></div>
+<a class="skip" href="#app">Sari la conținut</a>
+<header class="top" role="banner">
+  
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
+  <nav id="menu" aria-label="Principal"></nav>
+  <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<!--@NOSCRIPT-->
+<footer class="foot" id="foot" role="contentinfo"></footer>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><select class="fx" aria-label="Efecte speciale"></select><select class="snd" aria-label="Sunet ambiental"></select><button class="vib" aria-pressed="false" hidden>≋</button><span class="lb-n" aria-live="polite"></span></div></div>
+
+<script>/*@QR*/</script>
+<script id="data" type="application/json">/*@DATA*/</script>
+<script>
+(() => {
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const OGS = new Set(D.OG || []);
+const { cfg, posts, pages, IM } = D;
+const T = D.T || {};
+const _ = (s, ...a) => (T[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? '');
+const FB = cfg.fallbackBase; const alt0 = l => IM[l] || FB + l; // copii la 1400px, în repo, dacă originalul nu se încarcă
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const NEXT_EVENT = Date.parse('2026-12-20T17:00:00+02:00'); // duminica viitoare, ora 17:00 (București)
+const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const pageSlugs = new Set(pages.map(p => p.s));
+const bySlug = new Map(posts.map(p => [p.s, p]));
+const tags = new Map();
+for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: t, p: [] }); tags.get(k).p.push(p); }
+
+/* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
+const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
+const img = (l, cls = '', alt = '') => `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(alt0(l))}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+addEventListener('error', e => {
+  const t = e.target;
+  if (t && t.tagName === 'IMG' && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
+}, true);
+const fix = h => h
+  .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
+  .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
+  .replace(/href="\/eticheta\/([^"\/]+)\/"/g, 'href="#/eticheta/$1"')
+  .replace(/href="\/([a-z0-9-]+)\/"/g, (m, s) => pageSlugs.has(s) ? `href="#/pagina/${s}"` : m);
+
+/* ---------- teme ---------- */
+const THEMES = [
+  ['auto', _('Automată'), _('Urmează setările dispozitivului (luminos/întunecat, contrast)')],
+  ['hartie', _('Luminoasă'), _('Fundal cald, text închis')],
+  ['orbita', _('Întunecată'), _('Albastru-noapte, accente cyan și violet')],
+  ['eclipsa', _('Eclipsă'), _('Negru cu accente aurii')],
+  ['animata', _('Animată'), _('Aurore în mișcare și fundaluri care plutesc')],
+  ['contrast', _('Contrast ridicat · galben pe negru'), _('Negru, alb și galben, linii groase')],
+  ['contrast2', _('Contrast ridicat · negru pe alb'), _('Alb curat, text negru, linii groase')],
+  ['custom', _('Personalizată'), _('Alegi tu culorile')]
+];
+const PAL = {
+  hartie: ['#f6f1e7', '#1d1a16', '#8c2f6b'], orbita: ['#06060f', '#e9e8f7', '#9be7ff'], eclipsa: ['#050505', '#f4ecd8', '#ffc857'],
+  animata: ['#050816', '#eef0ff', '#7df9ff'], contrast: ['#000000', '#ffffff', '#ffe600'], contrast2: ['#ffffff', '#000000', '#0000cc']
+};
+const DEFC = { bg: '#101820', fg: '#f2f2f2', acc: '#4fd1c5', acc2: '#f6ad55' };
+const FX = [['', 'Fără efect'], ['kenburns', 'Plimbare lentă (Ken Burns)'], ['respiratie', 'Respirație'], ['curcubeu', 'Curcubeu'], ['stralucire', 'Strălucire'], ['vis', 'Vis (neclar pulsatoriu)'], ['foc', 'Căldură (aur și roșu)'], ['gheata', 'Răcoare (albastru)']];
+const fxCur = () => document.documentElement.dataset.fx || '';
+const fxFill0 = root => $$('select.fx', root || document).forEach(s => { if (s.options.length) return; s.setAttribute('aria-label', _('Efecte speciale')); s.title = _('Efecte speciale'); FX.forEach(([v, l]) => s.add(new Option(_(l), v))); s.value = fxCur(); });
+const SND = [['', 'Fără sunet'], ['valuri', 'Valuri'], ['drone', 'Rezonanță caldă'], ['clopotei', 'Clopoței'], ['puls', 'Puls (inimă)']];
+let sndCtx = null, sndNodes = [], sndTimer = 0, sndMode = '', sndVib = LS0('string-vib') === '1', sndFrom = '';
+function LS0(k) { try { return localStorage.getItem(k); } catch { return null; } }
+const sndFill = root => {
+  $$('select.snd', root || document).forEach(s => { if (!s.options.length) { s.title = _('Sunet ambiental'); s.setAttribute('aria-label', _('Sunet ambiental')); SND.forEach(([v, l]) => s.add(new Option(_(l), v))); s.value = sndMode; } });
+  $$('button.vib', root || document).forEach(b => { if (!navigator.vibrate) return; b.hidden = false; b.title = _('Vibrații'); b.setAttribute('aria-label', _('Vibrații')); b.setAttribute('aria-pressed', sndVib); });
+};
+window.orbSnd = () => [sndMode, sndNodes.length, !!sndTimer, sndCtx && sndCtx.state].join('/');
+function sndStop() { sndNodes.forEach(n => { try { n.stop ? n.stop() : n.disconnect(); } catch { } }); sndNodes = []; clearInterval(sndTimer); sndTimer = 0; try { navigator.vibrate && navigator.vibrate(0); } catch { } }
+const vib = p => { if (sndVib) try { navigator.vibrate && navigator.vibrate(p); } catch { } };
+function bell() {
+  const c = sndCtx, f = [261.6, 293.7, 329.6, 392, 440, 523.3][Math.random() * 6 | 0], t0 = c.currentTime, g = c.createGain();
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.5, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 2.6); g.connect(c.destination);
+  [1, 2.01, 3.5].forEach((m, i) => { const o = c.createOscillator(); o.type = 'sine'; o.frequency.value = f * m; const h = c.createGain(); h.gain.value = [0.5, 0.2, 0.08][i]; o.connect(h); h.connect(g); o.start(t0); o.stop(t0 + 2.7); });
+}
+function sndStep() { vib(25); if (sndMode === 'clopotei' && sndCtx) bell(); }
+function sndSet(mode, from) {
+  sndStop(); sndMode = mode; sndFrom = from || sndFrom; $$('select.snd').forEach(s => s.value = mode); if (!mode) return;
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+  sndCtx = sndCtx || new AC(); const c = sndCtx; c.resume && c.resume();
+  const out = c.createGain(); out.gain.value = 0.2; out.connect(c.destination); sndNodes.push(out);
+  const osc = (type, fr, g) => { const o = c.createOscillator(), a = c.createGain(); o.type = type; o.frequency.value = fr; a.gain.value = g; o.connect(a); a.connect(out); o.start(); sndNodes.push(o, a); return o; };
+  if (mode === 'valuri') {
+    const len = c.sampleRate * 3, buf = c.createBuffer(1, len, c.sampleRate), d = buf.getChannelData(0); for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    const s = c.createBufferSource(); s.buffer = buf; s.loop = true; const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 500; const a = c.createGain(); a.gain.value = 0.5;
+    const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = 0.11; lg.gain.value = 0.4; l.connect(lg); lg.connect(a.gain); s.connect(lp); lp.connect(a); a.connect(out); s.start(); l.start(); sndNodes.push(s, l, lg, lp, a);
+  } else if (mode === 'drone') {
+    [[110, 0.5], [165, 0.35], [220.4, 0.3], [277.2, 0.15]].forEach(([fr, g]) => osc('sine', fr, g));
+    const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = 0.15; lg.gain.value = 0.12; l.connect(lg); lg.connect(out.gain); l.start(); sndNodes.push(l, lg);
+  } else if (mode === 'clopotei') { bell(); }
+  else if (mode === 'puls') {
+    const beat = () => { [0, 0.28].forEach((dt, i) => { const t0 = c.currentTime + dt, o = c.createOscillator(), g = c.createGain(); o.frequency.setValueAtTime(i ? 55 : 70, t0); o.frequency.exponentialRampToValueAtTime(38, t0 + 0.18); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(i ? 0.6 : 0.9, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.28); o.connect(g); g.connect(c.destination); o.start(t0); o.stop(t0 + 0.3); }); vib([40, 190, 30]); };
+    beat(); sndTimer = setInterval(beat, 1000);
+  }
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden && sndMode) sndSet('', ''); });
+const fxFill = root => { fxFill0(root); sndFill(root); };
+const LS = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { } return null; };
+const dec = s => { try { return decodeURIComponent(s); } catch { return s; } };
+const J = s => { try { return JSON.parse(s) || {}; } catch { return {}; } };
+const hx = h => { h = h.replace('#', ''); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
+const toHx = a => '#' + a.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+const mixC = (a, b, t) => { const A = hx(a), B = hx(b); return toHx(A.map((v, i) => v + (B[i] - v) * t)); };
+const lumi = h => { const [r, g, b] = hx(h).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+const ratio = (a, b) => { const x = lumi(a), y = lumi(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+const hueOf = h => { const [r, g, b] = hx(h).map(v => v / 255), M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m; if (!d) return 200; let H = M === r ? ((g - b) / d) % 6 : M === g ? (b - r) / d + 2 : (r - g) / d + 4; return Math.round((H * 60 + 360) % 360); };
+const CUSTOM_VARS = ['--bg', '--bg2', '--fg', '--mut', '--acc', '--acc2', '--line', '--on', '--star', '--cvl', '--hue', '--hero-a', '--glow', '--head'];
+const HEX = /^#[0-9a-fA-F]{6}$/;
+const readCustom = () => { const s = J(LS('string-custom')), o = { ...DEFC }; for (const k in DEFC) if (typeof s[k] === 'string' && HEX.test(s[k])) o[k] = s[k]; return o; };
+function applyCustom(c) {
+  const s = document.documentElement.style, light = lumi(c.bg) > .4;
+  const v = { '--bg': c.bg, '--bg2': mixC(c.bg, c.fg, .07), '--fg': c.fg, '--mut': mixC(c.bg, c.fg, .72), '--acc': c.acc, '--acc2': c.acc2, '--line': mixC(c.bg, c.fg, .24),
+    '--on': lumi(c.acc) > .4 ? '#000000' : '#ffffff', '--star': light ? c.acc : '#ffffff', '--cvl': light ? 38 : 75, '--hue': hueOf(c.acc), '--hero-a': light ? c.fg : '#ffffff', '--glow': mixC(c.bg, c.acc, .16), '--head': mixC(c.bg, c.bg, 0) + 'e0' };
+  for (const k in v) s.setProperty(k, v[k]);
+  document.documentElement.dataset.lum = light ? 'light' : 'dark';
+}
+function clearCustom() { const s = document.documentElement.style; CUSTOM_VARS.forEach(k => s.removeProperty(k)); }
+const clampN = (v, lo, hi, d) => { v = Number(v); return Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d; };
+document.documentElement.dataset.fx = (FX.find(x => x[0] === LS('string-fx')) || [''])[0];
+const readPrefs = () => { const s = J(LS('string-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'clar', calm: s.calm === true, nobg: s.nobg === true }; };
+const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,Geneva,"DejaVu Sans","Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
+function applyPrefs() {
+  const p = readPrefs(), d = document.documentElement, s = d.style;
+  s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.clar);
+  d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
+}
+const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'hartie' : 'animata'; // implicit: animată (luminoasă dacă se cere mișcare redusă)
+const chosen = () => { const t = LS('string-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
+const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita';
+const setTheme = (t, save = true) => {
+  const d = document.documentElement, r = resolve(t);
+  if (save) LS('string-tema', t);
+  clearCustom(); d.dataset.lum = '';
+  d.dataset.theme = r;
+  if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'contrast2') d.dataset.lum = 'light';
+  const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
+  const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
+};
+applyPrefs(); setTheme(chosen(), false);
+for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) matchMedia(q).addEventListener('change', () => { if (chosen() === 'auto') { setTheme('auto', false); if (cvs) paletteChanged(); } });
+
+function aspect() {
+  let dlg = $('#aspect'); if (!dlg) { dlg = document.createElement('dialog'); dlg.id = 'aspect'; dlg.setAttribute('aria-labelledby', 'asp-t'); document.body.append(dlg); }
+  const cur = chosen(), c = readCustom(), p = readPrefs();
+  const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.hartie[0], PAL.orbita[0], PAL.orbita[2]] : PAL[id]; return `<span class="sw${id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
+  dlg.innerHTML = `<form method="dialog"><h2 id="asp-t">${_('Aspect și lizibilitate')}</h2>
+  <fieldset class="opts"><legend>${_('Temă')}</legend>${THEMES.map(([id, n, d]) => `<label class="opt"><input type="radio" name="tema" value="${id}"${id === cur ? ' checked' : ''}>${sw(id)}<span><strong>${n}</strong><small>${d}</small></span></label>`).join('')}</fieldset>
+  <fieldset id="cust" class="cust"${cur === 'custom' ? '' : ' hidden'}><legend>${_('Culori personalizate')}</legend>
+    <label>${_('Fundal')} <input type="color" data-c="bg" value="${c.bg}"></label><label>${_('Text')} <input type="color" data-c="fg" value="${c.fg}"></label>
+    <label>${_('Accent')} <input type="color" data-c="acc" value="${c.acc}"></label><label>${_('Accent secundar')} <input type="color" data-c="acc2" value="${c.acc2}"></label>
+    <p id="cr" role="status" aria-live="polite"></p><button type="button" id="cr0">${_('Revino la culorile implicite')}</button></fieldset>
+  <fieldset class="read"><legend>${_('Citire')}</legend>
+    <label>${_('Mărimea textului:')} <output id="o-fs">${p.fs}%</output><input type="range" id="p-fs" min="85" max="170" step="5" value="${p.fs}"></label>
+    <label>${_('Spațiul dintre rânduri:')} <output id="o-lh">${(p.lh / 100).toFixed(2)}</output><input type="range" id="p-lh" min="130" max="220" step="5" value="${p.lh}"></label>
+    <label>${_('Font')} <select id="p-ff"><option value="sys">${_('Fontul sistemului')}</option><option value="serif">${_('Cu serife')}</option><option value="clar">${_('Foarte clar (Verdana, implicit)')}</option><option value="mono">${_('Monospațiat')}</option></select></label>
+    <label class="chk"><input type="checkbox" id="p-calm"${p.calm ? ' checked' : ''}> ${_('Fără animații și mișcare')}</label>
+    <label class="chk"><input type="checkbox" id="p-nobg"${p.nobg ? ' checked' : ''}> ${_('Fără imagini de fundal (fractali)')}</label></fieldset>
+  <div class="acts"><button type="button" id="asp-reset">${_('Resetează tot')}</button><button value="ok" class="btn">${_('Gata')}</button></div></form>`;
+  $('#p-ff', dlg).value = p.ff;
+  const cr = () => { const k = readCustom(), r1 = ratio(k.bg, k.fg), r2 = ratio(k.bg, k.acc), f = r => r >= 7 ? 'AAA ✓' : r >= 4.5 ? 'AA ✓' : _('sub 4,5 — greu de citit ✗'); $('#cr', dlg).textContent = _('Text/fundal {0}:1 ({1}) · accent/fundal {2}:1 ({3})', r1.toFixed(1), f(r1), r2.toFixed(1), f(r2)); };
+  const live = () => { if (chosen() === 'custom') applyCustom(readCustom()); cr(); if (cvs) paletteChanged(); };
+  dlg.onchange = e => {
+    const t = e.target;
+    if (t.name === 'tema') { setTheme(t.value); $('#cust', dlg).hidden = t.value !== 'custom'; cr(); chrome(location.hash || '#/'); if (cvs) paletteChanged(); }
+  };
+  dlg.oninput = e => {
+    const t = e.target, pr = readPrefs();
+    if (t.dataset.c) { LS('string-custom', JSON.stringify({ ...readCustom(), [t.dataset.c]: t.value })); live(); }
+    else if (t.id === 'p-fs') { pr.fs = +t.value; $('#o-fs', dlg).textContent = pr.fs + '%'; LS('string-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-lh') { pr.lh = +t.value; $('#o-lh', dlg).textContent = (pr.lh / 100).toFixed(2); LS('string-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-ff') { pr.ff = t.value; LS('string-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-calm') { pr.calm = t.checked; LS('string-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-nobg') { pr.nobg = t.checked; LS('string-lectura', JSON.stringify(pr)); applyPrefs(); }
+  };
+  dlg.onclick = e => {
+    if (e.target.id === 'cr0') { LS('string-custom', null); dlg.querySelectorAll('[data-c]').forEach(i => i.value = DEFC[i.dataset.c]); live(); }
+    if (e.target.id === 'asp-reset') { LS('string-custom', null); LS('string-lectura', null); LS('string-tema', null); applyPrefs(); setTheme(DEF(), false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
+    if (e.target === dlg) dlg.close();
+  };
+  dlg.onclose = () => { chrome(location.hash || '#/'); $('#tema')?.focus(); };
+  cr(); dlg.showModal();
+}
+
+/* ---------- QR ---------- */
+function qrMake(text) {
+  for (const lvl of ['M', 'L']) { try { const q = qrcode(0, lvl); q.addData(text); q.make(); return q; } catch { } }
+  return null;
+}
+const qrSvg = (text, cell = 8, margin = 3) => { const q = qrMake(text); return q ? q.createSvgTag({ cellSize: cell, margin, scalable: true, alt: { text: _('Cod QR pentru {0}', text), id: 'qa' + (qrSvg.n = (qrSvg.n || 0) + 1) } }) : `<p class="muted">${_('Adresa e prea lungă pentru un cod QR.')}</p>`; };
+function qrCanvas(text, px = 1024) {
+  const q = qrMake(text); if (!q) return null;
+  const n = q.getModuleCount(), m = 3, c = document.createElement('canvas'), s = Math.floor(px / (n + 2 * m));
+  c.width = c.height = s * (n + 2 * m);
+  const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.fillStyle = '#000';
+  for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (q.isDark(r, k)) x.fillRect((k + m) * s, (r + m) * s, s, s);
+  return c;
+}
+const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
+  <h2 class="qt">${esc(title)}</h2><div class="qr-img">${qrSvg(url)}</div>
+  <p class="muted url">${esc(url)}</p>
+  <p class="acts"><button data-qr="png">PNG</button><button data-qr="svg">SVG</button><button data-copy="${esc(url)}">${_('Copiază linkul')}</button></p></div>`;
+function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+
+/* ---------- componente ---------- */
+const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
+const dated = p => p.g.some(g => slugify(g) === 'stiri');
+const card = p => `<article class="card">
+  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
+  <div class="card-body"><p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
+  <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
+const TESTI_UNUSED = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
+const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
+const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
+function share(title, url) {
+  const u = encodeURIComponent(url), t = encodeURIComponent(title);
+  const L = [['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', `https://twitter.com/intent/tweet?url=${u}&text=${t}`], ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+    ['WhatsApp', `https://wa.me/?text=${t}%20${u}`], ['Telegram', `https://t.me/share/url?url=${u}&text=${t}`], ['Bluesky', `https://bsky.app/intent/compose?text=${t}%20${u}`], ['Reddit', `https://www.reddit.com/submit?url=${u}&title=${t}`]];
+  return `<div class="share" role="group" aria-label="${esc(_('Distribuie articolul'))}">
+  ${navigator.share ? `<button type="button" data-native="${esc(url)}" data-title="${esc(title)}">${_('Distribuie…')}</button>` : ''}
+  ${L.map(([n, h]) => `<a rel="noopener" target="_blank" href="${h}" aria-label="${esc(_('Distribuie pe {0} (se deschide într-o filă nouă)', n))}">${n}</a>`).join('')}
+  <a href="mailto:?subject=${t}&body=${u}" aria-label="${esc(_('Trimite prin e-mail'))}">${_('E-mail')}</a>
+  <button type="button" data-copy="${esc(url)}">${_('Copiază linkul')}</button></div>`;
+}
+const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</section>`;
+
+/* ---------- vizualizări ---------- */
+const views = {
+  home() {
+    const evAll = tags.get(cfg.eventTag || 'eveniment')?.p || [], evSet = new Set(evAll.map(p => p.s));
+    const latest = (tags.get('stiri')?.p || posts).filter(p => !evSet.has(p.s)).slice(0, cfg.postsOnHome), vols = (tags.get('volume')?.p || []).slice(0, 6); // evenimentele nu se repetă la articole
+    const ev = evAll.slice(0, 3);
+    const posters = posts.filter(p => p.c && !p.c.startsWith('/media/cards/')).slice(0, 16);
+    const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 18);
+    return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
+      <img class="hero-logo" src="data:image/webp;base64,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" width="110" height="110" alt="StrING">
+      <p class="eyebrow">${_('Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune')}</p><h1>Centrul <em>StrING</em></h1><p class="lead">${esc(cfg.tagline)}</p>
+      <p><a class="btn" href="#/eticheta/stiri">${_('Ultimele știri')}</a> <a class="btn ghost" href="#/eticheta/despre">${_('Despre Centru')}</a> <a class="btn ghost" href="#/pagina/facebook">${_('Facebook')}</a></p>
+      <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
+      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>
+    ${band('media', `<h2 class="sect">${_('Secțiunile Centrului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
+    ${vols.length ? band('afise', `<h2 class="sect">${_('Volumele Centrului')}</h2><div class="grid">${vols.map(card).join('')}</div><p class="more"><a href="#/eticheta/volume">${_('Toate volumele →')}</a></p>`) : ''}
+    ${ev.length ? band('media', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('Toate evenimentele →')}</a></p>`) : ''}
+    ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
+    ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
+    ${band('etichete', `<h2 class="sect">${_('Explorează după temă')}</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`)}
+    ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('string.fediverse.ro', cfg.url)}${qrCard('centrulstring.ro', cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
+  },
+  articole() {
+    return wrap(`<h1>${_('Articole')}</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
+      <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
+  },
+  etichete() {
+    return wrap(`<h1>${_('Etichete')}</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, cfg.lang || 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
+  },
+  eticheta(s) {
+    const t = tags.get(s); if (!t) return notFound();
+    return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p><h1>${s === (cfg.eventTag || 'eveniment') ? _('Evenimente') : '#' + esc(t.n)}</h1><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
+  },
+  articol(s) {
+    const p = bySlug.get(s); if (!p) return notFound();
+    const i = posts.indexOf(p), prev = posts[i + 1], next = posts[i - 1];
+    const toc = [...p.h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
+    document.title = `${p.t} · StrING`;
+    return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · ${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min de citit', p.m)}</p>
+      <h1>${esc(p.t)}</h1>
+      ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
+      ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
+      <div class="prose">${fix(p.h)}</div>${chips(p.g)}
+      ${share(p.t, postUrl(p))}
+      <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
+      <nav class="pn" aria-label="${esc(_('Articole vecine'))}">${prev ? `<a href="#/articol/${prev.s}"><small>${_('Mai vechi')}</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>${_('Mai nou')}</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;
+  },
+  pagina(s) {
+    const p = pages.find(x => x.s === s); if (!p) return notFound();
+    document.title = `${p.t} · StrING`;
+    if (s === 'rezervari') {
+      let h = fix(p.h), poster = ''; h = h.replace(/<p>\s*(<img[^>]*>)\s*<\/p>/, (m, im) => { poster = im; return ''; });
+      const map = mapBox();
+      return `<article class="wrap post rez"><h1>${esc(p.t)}</h1><div class="rez-grid"><div class="rez-l"><div class="prose">${h}</div>${map}</div><div class="rez-r">${poster}</div></div></article>`;
+    }
+    return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div></article>`;
+  },
+  afise() {
+    const items = posts.filter(p => p.c && !p.c.startsWith('/media/cards/'));
+    return wrap(`<h1>${_('Afișe și imagini')}</h1><p class="muted">${_('{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.', items.length)}</p>
+      <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
+      <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
+  },
+  qr() {
+    return wrap(`<h1>${_('Coduri QR')}</h1><div class="qr-row">${qrCard('string.fediverse.ro', cfg.url)}${qrCard('centrulstring.ro', cfg.blog)}</div>
+      <h2 class="sect">${_('Generează alt cod')}</h2><p><label for="qu" class="sr">${_('Adresa')}</label><input id="qu" type="url" placeholder="https://…" value="${esc(cfg.url)}"></p><div id="qout"></div>`);
+  },
+  afis(s) {
+    const p = bySlug.get(s); if (!p) return notFound();
+    document.title = `${_('Afiș')} — ${p.t}`;
+    return `<section class="wrap"><p class="noprint"><a href="#/articol/${p.s}">${_('← Articolul')}</a> · <button class="btn" id="print">${_('Tipărește / salvează PDF')}</button></p>
+      <div class="poster-sheet"><p class="eyebrow">Centrul StrING</p><h1>${esc(p.t)}</h1><p class="meta">${fmt(p.d)}</p>
+      ${p.c ? img(p.c, 'poster-img') : ''}<p class="poster-sum">${esc(p.u)}</p>
+      <div class="poster-qr">${qrSvg(postUrl(p), 10, 2)}<p>${esc(postUrl(p))}</p></div></div></section>`;
+  }
+};
+const mapBox = () => `<section class="mapbox" aria-label="${esc(_('Harta stației Voyager I'))}"><div class="map" id="map"><button type="button" class="btn" data-map="1">${_('Încarcă harta')}</button><p class="muted">${_('Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.')}</p></div><p><a href="https://maps.app.goo.gl/LP9DrL561wJSvMaz6" rel="noopener" target="_blank">${_('Deschide în Google Maps')}</a> · <a href="https://www.openstreetmap.org/?mlat=44.450867&mlon=26.0899579#map=17/44.450867/26.0899579" rel="noopener" target="_blank">${_('Deschide în OpenStreetMap')}</a></p></section>`;
+const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')} <a href="#/">${_('Înapoi acasă')}</a>.</p>`);
+
+/* ---------- navigare ---------- */
+const SECTIONS = [['stiri', _('Știri')], ['eveniment', _('Evenimente')], ['literatura', _('Literatura')], ['stiinta', _('Știință')], ['arte', _('Arte')], ['media', _('Media')], ['clubul-astrelor', _('Clubul Astrelor')], ['despre', _('Despre')]];
+const NAV = [['#/', _('Acasă')], ...SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => ['#/eticheta/' + sl, nm]), ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]];
+function chrome(cur) {
+  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
+    (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
+  const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
+}
+$('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
+  <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
+  <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} ${cfg.support ? ` · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a>` : ''} · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
+(() => {
+  document.documentElement.lang = cfg.lang || 'ro';
+  $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
+  $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
+  fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
+})();
+const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
+const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
+function setBg(name, b) {
+  const k = name === 'pagina' ? (BGP[dec(b)] || 'laborator') : (BG[name] || 'home'), el = $('#bg');
+  if (el.dataset.k === k) return; el.dataset.k = k; el.classList.remove('on');
+  setTimeout(() => { el.className = 'bgi-' + k; requestAnimationFrame(() => el.classList.add('on')); }, el.dataset.init ? 180 : 0); el.dataset.init = 1;
+}
+let stop = null, cvs = null, paletteChanged = () => { };
+function setMeta(title, desc, path, image) {
+  const full = title === _('Centrul StrING') ? title : `${title} · StrING`, url = cfg.url + (cfg.base || '') + path, img = image || cfg.url + '/og-default.jpg';
+  document.title = full; $('#live').textContent = full;
+  const set = (sel, v) => { const e = $(sel); if (e) e.setAttribute(sel.includes('link') ? 'href' : 'content', v); };
+  set('meta[name=description]', desc); set('link[rel=canonical]', url);
+  set('meta[property="og:title"]', title); set('meta[property="og:description"]', desc); set('meta[property="og:url"]', url); set('meta[property="og:image"]', img);
+  set('meta[name="twitter:title"]', title); set('meta[name="twitter:description"]', desc); set('meta[name="twitter:image"]', img);
+}
+function route() {
+  const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
+  const name = a || 'home', app = $('#app');
+  if (stop) { stop(); stop = null; cvs = null; }
+  const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
+  setBg(name, b);
+  chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || name === 'eticheta') ? '/' + b : ''));
+  $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
+  if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : '')); }
+  else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — Centrul StrING', `/pagina/${p.s}/`); }
+  else setMeta(({ home: _('Centrul StrING'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
+  scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
+  if (name === 'home') hero();
+  if (name === 'articole') list();
+  if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
+  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
+  if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
+  if (name === 'qr') qrPage();
+  if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
+}
+/* ---------- lectură audio (Web Speech API; vocile vin de la browser/sistem) ---------- */
+let ttsStop = () => { };
+function ttsScore(v, lang) {
+  const n = v.name + ' ' + v.voiceURI, lg = (v.lang || '').replace('_', '-').toLowerCase(); if (!lg.startsWith(lang)) return -1;
+  let s = 0; if (/natural|neural|multilingual/i.test(n)) s += 60; if (/premium|enhanced|siri|compact/i.test(n)) s += /compact/i.test(n) ? -5 : 45; if (/google/i.test(n)) s += 25; if (/microsoft/i.test(n)) s += 20;
+  if (/\b(ioana|alina|emil|andrei|samantha|serena|daniel|aria|jenny|guy|sonia|ryan|denise|henri|eloise|vivienne|remy|amelie|amélie|thomas|audrey|marie|nicolas|lea|léa)\b/i.test(n)) s += 12;
+  if (['ro-ro', 'en-gb', 'en-us', 'fr-fr'].includes(lg)) s += 8; if (v.localService) s += 3; if (v.default) s += 1; if (/espeak|robot|festival/i.test(n)) s -= 30; return s;
+}
+const TTS_FB = { ro: ['ro', 'mo', 'it', 'es', 'ca', 'fr', 'pt', 'en'], fr: ['fr', 'ca', 'it', 'es', 'pt', 'en'], en: ['en', 'nl', 'de', 'fr', 'es', 'it'] };
+function ttsInit(prose) {
+  ttsStop(); if (!prose || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+  const lang = cfg.lang || 'ro', syn = speechSynthesis, h1 = prose.closest('article, section')?.querySelector('h1');
+  const skip = el => el.matches('figure,.ss,.pt,.pt-tabs,.rez-grid,.mapbox,nav,iframe,script,style,.qr-row,.share') || !el.textContent.trim();
+  const blocks = [...(h1 ? [h1] : []), ...[...prose.children].filter(el => !skip(el))];
+  if (!blocks.length) return;
+  const wrap = document.createElement('div'); wrap.className = 'tts noprint'; wrap.setAttribute('role', 'group'); wrap.setAttribute('aria-label', _('Lectură audio'));
+  wrap.innerHTML = `<button type="button" class="tts-play" aria-pressed="false">▶ <span>${_('Ascultă')}</span></button><button type="button" class="tts-prev" aria-label="${esc(_('Paragraful anterior'))}">⏮</button><button type="button" class="tts-next" aria-label="${esc(_('Paragraful următor'))}">⏭</button><button type="button" class="tts-stop" aria-label="${esc(_('Oprește lectura'))}">⏹</button>
+    <label><span class="sr">${_('Voce')}</span><select class="tts-voice"></select></label><label><span class="sr">${_('Viteză')}</span><select class="tts-rate">${[.8, .9, 1, 1.1, 1.25, 1.5].map(r => `<option value="${r}"${r === 1 ? ' selected' : ''}>${r}×</option>`).join('')}</select></label><p class="tts-st muted" aria-live="polite"></p>`;
+  prose.before(wrap);
+  const $w = s => $(s, wrap), vsel = $w('.tts-voice'), rsel = $w('.tts-rate'), st = $w('.tts-st'), play = $w('.tts-play');
+  let pref = {}; try { pref = JSON.parse(LS('string-tts') || '{}'); } catch { }
+  const save = () => LS('string-tts', JSON.stringify(pref)); if (pref.rate) rsel.value = pref.rate;
+  let used = lang, fbMsg = '', voices = [], bi = 0, ci = 0, playing = false, token = 0, chunks = [];
+  const loadVoices = () => {
+    const all = syn.getVoices(); used = lang; voices = [];
+    for (const lg of (TTS_FB[lang] || [lang])) { const l2 = all.map(v => [v, ttsScore(v, lg)]).filter(x => x[1] >= 0).sort((a, b) => b[1] - a[1]).map(x => x[0]); if (l2.length) { voices = l2; used = lg; break; } }
+    const dn = c2 => { try { return new Intl.DisplayNames([lang], { type: 'language' }).of(c2); } catch { return c2; } };
+    const keep = vsel.value; vsel.innerHTML = voices.map((v, i) => `<option value="${esc(v.voiceURI)}">${i === 0 ? '★ ' : ''}${esc(v.name)}${used !== lang ? ' (' + esc(v.lang) + ')' : ''}${v.localService ? '' : ' ☁'}</option>`).join('');
+    fbMsg = voices.length && used !== lang ? _('Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.', dn(lang), dn(used)) : '';
+    const want = keep || pref[lang]; if (want && voices.some(v => v.voiceURI === want)) vsel.value = want;
+    const none = !voices.length; wrap.classList.toggle('none', none); vsel.hidden = none; play.disabled = none;
+    note();
+    if (none) st.textContent = _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', (new Intl.DisplayNames([lang], { type: 'language' }).of(lang)));
+  };
+  const cur = () => voices.find(v => v.voiceURI === vsel.value) || voices[0];
+  const note = () => { const v = cur(); if (v && !playing) st.textContent = [fbMsg, v.localService ? '' : _('Voce online (☁): textul poate fi trimis furnizorului vocii.')].filter(Boolean).join(' '); };
+  const split = txt => { const out = []; (txt.replace(/\s+/g, ' ').match(/[^.!?…;]+[.!?…;]*\s*/g) || [txt]).forEach(s => { s = s.trim(); while (s.length > 220) { let k = s.lastIndexOf(',', 220); if (k < 60) k = s.lastIndexOf(' ', 220); if (k < 20) k = 220; out.push(s.slice(0, k + 1).trim()); s = s.slice(k + 1).trim(); } if (s) out.push(s); }); return out; };
+  const textOf = el => el.matches('ul,ol') ? [...el.querySelectorAll('li')].map(li => li.textContent.trim().replace(/[.;:]*$/, '') + '.').join(' ') : el.textContent;
+  const mark = () => { prose.parentElement.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now')); if (playing && blocks[bi]) { const el = blocks[bi]; el.classList.add('tts-now'); const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 90) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } };
+  const ui = () => { play.setAttribute('aria-pressed', playing); play.innerHTML = playing ? `⏸ <span>${_('Pauză')}</span>` : `▶ <span>${_('Ascultă')}</span>`; mark(); };
+  const halt = () => { token++; try { syn.cancel(); } catch { } };
+  const say = () => {
+    if (!playing) return; if (bi >= blocks.length) { playing = false; bi = 0; ci = 0; ui(); return; }
+    if (!ci) chunks = split(textOf(blocks[bi])); if (ci >= chunks.length) { bi++; ci = 0; mark(); return say(); }
+    const my = ++token, u = new SpeechSynthesisUtterance(chunks[ci]), v = cur(); u.lang = v ? v.lang : lang; if (v) try { u.voice = v; } catch { } u.rate = +rsel.value || 1;
+    u.onend = () => { if (my === token && playing) { ci++; say(); } };
+    u.onerror = e => { if (my === token && e.error !== 'canceled' && e.error !== 'interrupted') { playing = false; ui(); st.textContent = _('Lectura nu a putut porni. Încearcă altă voce.'); } };
+    try { syn.speak(u); } catch { playing = false; ui(); }
+  };
+  const go = d => { const was = playing; halt(); bi = Math.max(0, Math.min(blocks.length - 1, bi + d)); ci = 0; if (was) { mark(); setTimeout(say, 60); } else { playing = true; ui(); setTimeout(say, 60); } };
+  play.onclick = () => { if (playing) { playing = false; halt(); ui(); } else { playing = true; st.textContent = ''; ui(); try { syn.resume(); } catch { } halt(); setTimeout(say, 60); } };
+  $w('.tts-prev').onclick = () => go(-1); $w('.tts-next').onclick = () => go(1);
+  $w('.tts-stop').onclick = () => { playing = false; halt(); bi = 0; ci = 0; ui(); note(); };
+  vsel.onchange = () => { pref[lang] = vsel.value; save(); note(); if (playing) { halt(); setTimeout(say, 60); } };
+  rsel.onchange = () => { pref.rate = rsel.value; save(); if (playing) { halt(); setTimeout(say, 60); } };
+  loadVoices(); if (syn.addEventListener) syn.addEventListener('voiceschanged', loadVoices); else syn.onvoiceschanged = loadVoices; setTimeout(loadVoices, 600);
+  ttsStop = () => { playing = false; halt(); if (syn.removeEventListener) syn.removeEventListener('voiceschanged', loadVoices); prose.parentElement?.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now')); };
+}
+addEventListener('pagehide', () => ttsStop());
+const vidCard = (kind, id, cap, url) => {
+  const embed = kind === 'yt' ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0` : `https://videos.trom.tf/videos/embed/${encodeURIComponent(id)}?autoplay=1&title=0&warningTitle=0`,
+    host = kind === 'yt' ? 'youtube.com' : 'videos.trom.tf', poster = '';
+  return `<button type="button" class="pt-play" data-embed="${esc(embed)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${kind === 'yt' ? 'https://i.ytimg.com/vi/' + encodeURIComponent(id) + '/hqdefault.jpg' : (cfg.localBase ? cfg.localBase + '/media' : '/media') + '/' + poster}" alt="" width="480" height="360" loading="lazy"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(url)}" rel="noopener" target="_blank">${_('Deschide pe {0}', host)}</a><br><small class="muted">${_('Videoclipul se încarcă de pe {0} doar la click.', host)}</small></p>`;
+};
+function ptEmbeds(root) {
+  if (!root) return;
+  const isPt = p => p && p.tagName === 'P' && p.children.length === 1 && p.children[0].matches('a[href^="https://videos.trom.tf/w/"],a[href*="youtube.com/watch?v="]') && p.textContent.trim() === p.children[0].textContent.trim();
+  const mk = a => { const yt = /youtube\.com\/watch\?v=([\w-]+)/.exec(a.href), pt = /\/w\/([\w-]+)/.exec(a.href), cap = a.textContent.replace(/^▶\s*/, ''), fig = document.createElement('div'); fig.className = 'pt';
+    fig.innerHTML = yt ? vidCard('yt', yt[1], cap, a.href) : vidCard('pt', pt[1], cap, a.href); fig._h = fig.innerHTML; return fig; };
+  [...root.children].forEach(p => {
+    if (!p.isConnected || !isPt(p)) return;
+    const grp = [p]; let n = p.nextElementSibling; while (isPt(n)) { grp.push(n); n = n.nextElementSibling; }
+    if (grp.length === 1) { p.replaceWith(mk(p.children[0])); return; }
+    const w = document.createElement('div'); w.className = 'pt-tabs'; const tl = document.createElement('div'); tl.className = 'pt-tl'; tl.setAttribute('role', 'tablist'); tl.setAttribute('aria-label', _('Versiunea videoclipului')); w.append(tl);
+    grp.forEach((g, i) => {
+      const a = g.children[0], lab = (a.textContent.match(/\((\dD)/) || [, 'Video'])[1], uid = 'pt' + Math.random().toString(36).slice(2, 7), fig = mk(a);
+      const tb = document.createElement('button'); tb.type = 'button'; tb.setAttribute('role', 'tab'); tb.id = uid + 't'; tb.setAttribute('aria-controls', uid + 'p'); tb.setAttribute('aria-selected', i === 0); tb.tabIndex = i === 0 ? 0 : -1; tb.textContent = lab; tl.append(tb);
+      fig.id = uid + 'p'; fig.setAttribute('role', 'tabpanel'); fig.setAttribute('aria-labelledby', uid + 't'); fig.hidden = i !== 0; w.append(fig);
+    });
+    const tabs = [...tl.children], panes = [...w.querySelectorAll('.pt')];
+    const sel = i => { tabs.forEach((b, k) => { b.setAttribute('aria-selected', k === i); b.tabIndex = k === i ? 0 : -1; }); panes.forEach((f, k) => { f.hidden = k !== i; if (k !== i && f.querySelector('iframe')) f.innerHTML = f._h; }); tabs[i].focus(); };
+    tabs.forEach((b, i) => { b.onclick = () => sel(i); b.onkeydown = e => { const k = e.key; if (k === 'ArrowRight') sel((i + 1) % tabs.length); else if (k === 'ArrowLeft') sel((i - 1 + tabs.length) % tabs.length); else if (k === 'Home') sel(0); else if (k === 'End') sel(tabs.length - 1); else return; e.preventDefault(); }; });
+    grp.slice(1).forEach(g => g.remove()); p.replaceWith(w);
+  });
+}
+function proseLb(root) {
+  if (!root) return;
+  [...root.querySelectorAll('img')].forEach(im => {
+    if (im.closest('.ss,.video,.pt,[data-lb]')) return;
+    const a = im.closest('a'), href = a && a.getAttribute('href'), src = (href && /\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(href)) ? a.href : (im.currentSrc || im.src);
+    im.dataset.lb = src; im.dataset.cap = im.alt || document.title.replace(/ · StrING$/, ''); im.tabIndex = 0; im.setAttribute('role', 'button'); im.setAttribute('aria-label', _('Mărește imaginea: {0}', im.alt || im.dataset.cap)); im.classList.add('zoomable');
+  });
+}
+function slideshows(root) {
+  if (!root) return;
+  const kids = [...root.children], isImg = el => el.tagName === 'P' && el.querySelector('img') && !el.textContent.trim();
+  for (let i = 0; i < kids.length;) {
+    if (!isImg(kids[i])) { i++; continue; }
+    let j = i; while (j < kids.length && isImg(kids[j])) j++;
+    const run = kids.slice(i, j), prev = kids[i - 1], cap = prev && prev.tagName === 'P' && !prev.querySelector('img') ? prev.textContent.trim() : '';
+    if (run.length > 1) {
+      const imgs = run.map(r => r.querySelector('img')), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const fig = document.createElement('figure'); fig.className = 'ss'; fig.setAttribute('role', 'group'); fig.setAttribute('aria-roledescription', 'carousel'); fig.setAttribute('aria-label', cap || _('Imagini'));
+      fig.innerHTML = `<div class="ss-stage">${imgs.map((im, k) => `<button type="button" class="ss-slide" data-lb="${esc(im.currentSrc || im.src)}" data-fb="${esc(im.dataset.fb || '')}" data-cap="${esc(cap || im.alt || '')}" aria-label="${esc(_('Mărește imaginea: {0}', cap || String(k + 1)))}"${k ? ' hidden' : ''}><img src="${esc(im.src)}" data-fb="${esc(im.dataset.fb || '')}" alt="${esc(im.alt || cap)}" loading="${k ? 'lazy' : 'eager'}" decoding="async"></button>`).join('')}</div>
+        <div class="ss-bar"><button type="button" class="ss-prev" aria-label="${esc(_('Imaginea anterioară'))}">‹</button><button type="button" class="ss-play" aria-pressed="false" aria-label="${esc(_('Pornește prezentarea automată'))}">▶</button><button type="button" class="ss-next" aria-label="${esc(_('Imaginea următoare'))}">›</button><select class="fx" aria-label="${esc(_('Efecte speciale'))}"></select><select class="snd" aria-label="${esc(_('Sunet ambiental'))}"></select><button type="button" class="vib" aria-pressed="false" hidden>≋</button><span class="ss-n"></span></div>`; fxFill(fig);
+      run[0].replaceWith(fig); run.slice(1).forEach(r => r.remove());
+      let k = 0, timer = 0; const sl = $$('.ss-slide', fig), n = $('.ss-n', fig), play = $('.ss-play', fig);
+      const show = d => { sl[k].hidden = true; k = (k + d + sl.length) % sl.length; sl[k].hidden = false; n.textContent = _('{0} din {1}', k + 1, sl.length); sndStep(); const nx = sl[(k + 1) % sl.length].querySelector('img'); if (nx) nx.loading = 'eager'; };
+      const go = on => { clearInterval(timer); timer = 0; play.setAttribute('aria-pressed', on); play.textContent = on ? '❚❚' : '▶'; play.setAttribute('aria-label', on ? _('Oprește prezentarea automată') : _('Pornește prezentarea automată')); if (on) timer = setInterval(() => { if (!document.body.contains(fig)) { clearInterval(timer); return; } show(1); }, 4500); };
+      $('.ss-prev', fig).onclick = () => show(-1); $('.ss-next', fig).onclick = () => show(1); play.onclick = () => go(!timer);
+      fig.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(1); if (e.key === 'ArrowLeft') show(-1); });
+      let x0 = null; fig.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true }); fig.addEventListener('touchend', e => { if (x0 == null) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 50) show(d < 0 ? 1 : -1); }, { passive: true });
+      n.textContent = _('{0} din {1}', 1, sl.length); if (!reduce) go(true);
+      fig.addEventListener('mouseenter', () => { if (timer) { go(false); fig.dataset.resume = 1; } }); fig.addEventListener('mouseleave', () => { if (fig.dataset.resume) { delete fig.dataset.resume; go(true); } });
+    }
+    i = j;
+  }
+}
+let infObs = null;
+function infinite(out, more, items, step = 12) {
+  let n = step; const draw = () => { out.innerHTML = items.slice(0, n).map(card).join(''); more.hidden = n >= items.length; };
+  more.onclick = () => { n += step; draw(); if (infObs && !more.hidden) { infObs.unobserve(more); infObs.observe(more); } };
+  infObs?.disconnect(); infObs = null;
+  if ('IntersectionObserver' in window) { infObs = new IntersectionObserver(es => { if (es[0].isIntersecting && !more.hidden) more.onclick(); }, { rootMargin: '600px 0px' }); infObs.observe(more); }
+  draw(); return { reset(list) { items = list; n = step; draw(); } };
+}
+function tagList(items) { const out = $('#lista'), more = $('#mai'); if (out && more) infinite(out, more, items); }
+function list() {
+  const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); const evSet = new Set((tags.get(cfg.eventTag || 'eveniment')?.p || []).map(p => p.s)); const base = posts.filter(p => !evSet.has(p.s));
+  const L = infinite(out, more, base);
+  q.oninput = () => { const v = norm(q.value.trim()); const cur = v ? posts.filter(p => p.x.includes(v)) : base; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; L.reset(cur); };
+}
+function qrPage() {
+  const u = $('#qu'), o = $('#qout'); const run = () => { o.innerHTML = u.value.trim() ? `<div class="qr-row one">${qrCard(_('Codul tău'), u.value.trim())}</div>` : ''; };
+  u.oninput = run; run();
+}
+
+/* ---------- evenimente globale ---------- */
+document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select.snd')) { sndSet(e.target.value, e.target.closest('#lb') ? 'lb' : 'ss'); return; } const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('string-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
+document.addEventListener('click', async e => {
+  if ($('#menu').classList.contains('open') && !e.target.closest('#menu,.burger')) { $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
+  const pi = e.target.closest && e.target.closest('img[data-lb]');
+  if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
+  const t = e.target.closest('button,a'); if (!t) return;
+  if (t.matches('#menu a')) { $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
+  if (t.dataset.embed) { const f = t.closest('.pt'); f.querySelector('.pt-play').outerHTML = `<div class="pt-frame"><iframe src="${esc(t.dataset.embed)}" title="${esc(f.querySelector('.pt-cap').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`; return; }
+  if (t.classList.contains('vib')) { sndVib = !sndVib; try { localStorage.setItem('string-vib', sndVib ? '1' : '0'); } catch { } $$('button.vib').forEach(b => b.setAttribute('aria-pressed', sndVib)); if (sndVib) vib(60); return; }
+  if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
+  if (t.dataset.qr) {
+    const url = t.closest('.qr-card').dataset.url, slug = slugify(url.replace(/^https?:\/\//, '')).slice(0, 40) || 'qr';
+    if (t.dataset.qr === 'svg') download(`qr-${slug}.svg`, new Blob([qrSvg(url, 10, 3)], { type: 'image/svg+xml' }));
+    else qrCanvas(url).toBlob(b => download(`qr-${slug}.png`, b));
+  }
+  if (t.dataset.goto) { e.preventDefault(); document.getElementById(t.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); }
+  if (t.dataset.lb) { lbFrom = t; lbShow(t); $('#lb').hidden = false; $('.lb-x').focus(); }
+  if (t.classList.contains('lb-prev')) lbGo(-1);
+  if (t.classList.contains('lb-next')) lbGo(1);
+  if (t.classList.contains('lb-play')) lbPlay(!lbTimer);
+  if (t.classList.contains('lb-x')) closeLb();
+  if (t.dataset.native) { try { await navigator.share({ title: t.dataset.title, url: t.dataset.native }); } catch { } }
+  if (t.dataset.map) { $('#map').innerHTML = `<iframe title="${esc(_('Harta stației Voyager I'))}" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=26.0859%2C44.4485%2C26.0939%2C44.4532&layer=mapnik&marker=44.450867%2C26.0899579"></iframe>`; }
+  const yt = e.target.closest('.video[data-yt] a');
+  if (yt) { e.preventDefault(); const v = yt.parentElement; v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="${_('Videoclip')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
+  if (t.classList.contains('burger')) { document.documentElement.style.setProperty('--hh', Math.round($('.top').getBoundingClientRect().bottom) + 'px'); const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
+});
+let lbFrom = null;
+let lbTimer = 0, lbIdx = -1, lbList = [];
+function lbShow(t) {
+  const lb = $('#lb'), im = $('img', lb); lbList = [...document.querySelectorAll('[data-lb]')]; lbIdx = lbList.indexOf(t);
+  sndStep(); if (typeof zReset === 'function') zReset(); im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap;
+  $('.lb-n', lb).textContent = lbList.length > 1 ? _('{0} din {1}', lbIdx + 1, lbList.length) : '';
+  lb.classList.toggle('single', lbList.length < 2); lbFrom = t;
+  const nx = lbList[(lbIdx + 1) % lbList.length]; if (nx && nx !== t) new Image().src = nx.dataset.lb;
+}
+function lbGo(d) { if (lbList.length < 2) return; lbShow(lbList[(lbIdx + d + lbList.length) % lbList.length]); }
+function lbPlay(on) {
+  clearInterval(lbTimer); lbTimer = 0; const b = $('.lb-play'); b.setAttribute('aria-pressed', on); b.textContent = on ? '❚❚' : '▶';
+  b.setAttribute('aria-label', on ? _('Oprește prezentarea automată') : _('Pornește prezentarea automată'));
+  if (on) lbTimer = setInterval(() => lbGo(1), 4000);
+}
+
+/* zoom în fereastra cu imaginea: butoane, rotiță, dublu-clic, pinch, tragere */
+const Z = { s: 1, x: 0, y: 0 }, zimg = () => $('#lb img');
+function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s !== 1); const zr = $('.lb-zreset'); if (zr) zr.textContent = Math.round(Z.s * 100) + '%'; }
+function zReset() { Z.s = 1; Z.x = Z.y = 0; zApply(); }
+function zBy(f, cx, cy) {
+  const im = zimg(), r = im.getBoundingClientRect(); let ns = Math.min(3, Math.max(0.1, Z.s * f)); if (Math.abs(ns - 1) < 0.02) ns = 1; if (f > 1 && Z.s < 1 && ns > 1) ns = 1; if (ns === Z.s) return;
+  const ox = (cx ?? r.left + r.width / 2) - (r.left + r.width / 2), oy = (cy ?? r.top + r.height / 2) - (r.top + r.height / 2), k = ns / Z.s;
+  Z.x -= ox * (k - 1) / Z.s * 1; Z.y -= oy * (k - 1) / Z.s * 1; Z.s = ns; if (ns === 1) { Z.x = Z.y = 0; } zApply();
+}
+(() => {
+  const lb = $('#lb'), im = zimg(), P = new Map(); let d0 = 0, mv = null;
+  $('.lb-zin').onclick = () => zBy(1.5); $('.lb-zout').onclick = () => zBy(1 / 1.5); $('.lb-zreset').onclick = zReset;
+  lb.addEventListener('wheel', e => { if (lb.hidden) return; e.preventDefault(); zBy(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY); }, { passive: false });
+  im.addEventListener('dblclick', e => { Z.s !== 1 ? zReset() : zBy(2.5, e.clientX, e.clientY); });
+  im.addEventListener('pointerdown', e => { P.set(e.pointerId, e); im.setPointerCapture(e.pointerId); mv = { x: e.clientX - Z.x, y: e.clientY - Z.y }; if (P.size === 2) { const [a, b] = [...P.values()]; d0 = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); } });
+  im.addEventListener('pointermove', e => {
+    if (!P.has(e.pointerId)) return; P.set(e.pointerId, e);
+    if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); if (d0) { zBy(d / d0, (a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2); d0 = d; } }
+    else if (Z.s !== 1 && mv) { Z.x = e.clientX - mv.x; Z.y = e.clientY - mv.y; zApply(); }
+  });
+  const up = e => { P.delete(e.pointerId); d0 = 0; mv = null; }; im.addEventListener('pointerup', up); im.addEventListener('pointercancel', up);
+  addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === '+' || e.key === '=') zBy(1.5); if (e.key === '-') zBy(1 / 1.5); if (e.key === '0') zReset(); });
+})();
+let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0].clientX; }, { passive: true });
+$('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Z.s === 1 && e.changedTouches.length === 1 && e.touches.length === 0 && Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
+function closeLb() { const lb = $('#lb'); if (lb.hidden) return; if (sndFrom === 'lb') sndSet('', ''); lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
+$('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && $('#menu').classList.contains('open')) { $('#menu').classList.remove('open'); const bgn = $('.burger'); bgn.setAttribute('aria-expanded', 'false'); bgn.focus(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
+addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); route(); });
+
+/* ---------- hero: orbite animate ---------- */
+/* Sunet cosmic: reproduce caracterul coloanei sonore a documentarului Voyager (analizată spectral):
+   mono, energie aproape exclusiv între 76 Hz și ~1,2 kHz, partiale fixe pe sol–la–do–re–mi–fa, acorduri diatonice de 20 s într-o buclă de 14 acorduri (280 s),
+   unde de volum foarte lente (~14 s și ~7 s), note moi răzlețe (~20 pe minut) și reverb discret. */
+const VCH = [[110, 164.81, 220, 261.63], [130.81, 174.61, 196, 220], [98, 146.83, 196, 246.94], [110, 164.81, 174.61, 261.63], [98, 130.81, 174.61, 220], [98, 146.83, 164.81, 220], [87.31, 130.81, 164.81, 220], [98, 130.81, 146.83, 174.61], [98, 110, 146.83, 164.81], [87.31, 130.81, 164.81, 220], [98, 130.81, 146.83, 246.94], [110, 146.83, 164.81, 196], [87.31, 130.81, 196, 220], [98, 146.83, 196, 246.94]];
+function heroAudio(c, o = {}) {
+  const T = () => c.currentTime, nodes = [], keep = n => (nodes.push(n), n), t0 = T(), STEP = 20, gain = o.gain ?? .09;
+  const master = keep(c.createGain()); master.gain.value = 0.0001; master.gain.setTargetAtTime(gain, T(), 3);
+  const comp = keep(c.createDynamicsCompressor ? c.createDynamicsCompressor() : c.createGain()); master.connect(comp); comp.connect(c.destination);
+  const dry = keep(c.createGain()); dry.gain.value = .85; dry.connect(master);
+  let wet = null;
+  if (c.createConvolver) {
+    const len = c.sampleRate * 3.2, ir = c.createBuffer(1, len, c.sampleRate), d = ir.getChannelData(0); let lp = 0;
+    for (let i = 0; i < len; i++) { lp += (Math.random() * 2 - 1 - lp) * .2; d[i] = lp * Math.pow(1 - i / len, 2.8); }
+    const cv = keep(c.createConvolver()); cv.buffer = ir; wet = keep(c.createGain()); wet.gain.value = .3; wet.connect(cv); cv.connect(master);
+  }
+  const send = (n, w) => { n.connect(dry); if (wet) { const s = c.createGain(); s.gain.value = w; n.connect(s); s.connect(wet); keep(s); } };
+  const lp1 = keep(c.createBiquadFilter()), lp2 = keep(c.createBiquadFilter()), hp = keep(c.createBiquadFilter());
+  lp1.type = lp2.type = 'lowpass'; lp1.frequency.value = lp2.frequency.value = 1250; lp1.Q.value = lp2.Q.value = .5; hp.type = 'highpass'; hp.frequency.value = 70; hp.Q.value = .7;
+  lp1.connect(lp2); lp2.connect(hp); send(hp, .9);
+  const swell = keep(c.createGain()); swell.gain.value = .8; swell.connect(lp1);
+  [[.072, .2], [.141, .1]].forEach(([fr, dp]) => { const l = keep(c.createOscillator()), g = keep(c.createGain()); l.frequency.value = fr; g.gain.value = dp; l.connect(g); g.connect(swell.gain); l.start(); });
+  const voices = [0, 1, 2, 3].map(v => {
+    const g = keep(c.createGain()); g.gain.value = .22; g.connect(swell);
+    return [[-5, 'sine', .5], [4, 'sawtooth', .17], [0, 'sine', .5]].map(([cents, type, lv]) => { const os = keep(c.createOscillator()); os.type = type; os.frequency.value = VCH[0][v]; os.detune.value = cents; const og = keep(c.createGain()); og.gain.value = lv; os.connect(og); og.connect(g); os.start(); return os; });
+  });
+  [[87.31, .14], [392, .16], [659.26, .05]].forEach(([fr, gv]) => { const os = keep(c.createOscillator()), g = keep(c.createGain()); os.frequency.value = fr; g.gain.value = gv; os.connect(g); g.connect(swell); os.start(); });
+  let planned = 0;
+  const plan = upTo => { while (planned * STEP <= upTo - t0 + 1e-6) { const k = planned++, ch = VCH[k % VCH.length], at = Math.max(T(), t0 + k * STEP - 1); voices.forEach((os, v) => os.forEach(o2 => o2.frequency.setTargetAtTime(ch[v], at, 2.6))); } };
+  plan(t0 + 90); const timer = o.offline ? 0 : setInterval(() => plan(T() + 90), 10000);
+  const chord = () => VCH[Math.floor((T() - t0) / STEP) % VCH.length];
+  return {
+    plan,
+    note(i) {
+      const ch = chord(), pool = [...ch.map(x => x * 2), 392, 392, ...ch.map(x => x * 4 > 1000 ? 659.26 : x * 4)], f = pool[(i | 0) % pool.length], t1 = T(), os = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(), f1 = c.createBiquadFilter(), og = c.createGain();
+      os.type = 'sine'; os.frequency.value = f; o2.type = 'triangle'; o2.frequency.value = f; o2.detune.value = 6; og.gain.value = .25; o2.connect(og); og.connect(g); os.connect(g);
+      f1.type = 'lowpass'; f1.frequency.value = 1000; g.connect(f1);
+      g.gain.setValueAtTime(.0001, t1); g.gain.exponentialRampToValueAtTime(.32, t1 + .12); g.gain.exponentialRampToValueAtTime(.0001, t1 + 4);
+      send(f1, .9); os.start(t1); o2.start(t1); os.stop(t1 + 4.1); o2.stop(t1 + 4.1);
+    },
+    stop() { clearInterval(timer); master.gain.cancelScheduledValues(T()); master.gain.setTargetAtTime(.0001, T(), .3); setTimeout(() => nodes.forEach(n => { try { n.stop && n.stop(); } catch { } try { n.disconnect(); } catch { } }), 1800); }
+  };
+}
+window.heroAudio = heroAudio;
+function hero() {
+  const c = cvs = $('#orb'); if (!c) return;
+  const ctx = c.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, t = 0, raf, star, light;
+  paletteChanged = () => { const s = getComputedStyle(document.documentElement); star = s.getPropertyValue('--star').trim() || '#fff'; light = +s.getPropertyValue('--cvl') || 75; };
+  paletteChanged();
+  const rings = Array.from({ length: 9 }, (_, i) => ({ r: .18 + i * .085, tilt: .35 + (i % 4) * .12, rot: (i * .7) % 6.28, speed: (.18 + i * .03) * (i % 2 ? 1 : -1), n: 3 + (i % 4), hue: +(getComputedStyle(document.documentElement).getPropertyValue('--hue')) + i * 14 }));
+  const stars = Array.from({ length: 120 }, () => ({ x: Math.random(), y: Math.random(), s: Math.random() * 1.4 + .3, p: Math.random() * 6.28 }));
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = c.clientWidth; H = c.clientHeight; c.width = W * d; c.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  sndFill($('.hero-fx')); let heroSnd = false; const sb = $('.orb-snd');
+  const NOTE = [523.25, 440, 392, 329.63, 293.66, 261.63, 220, 196, 196];
+  let ha = null, lastP = 0;
+  const heroOff = () => { heroSnd = false; if (sb) sb.setAttribute('aria-pressed', 'false'); if (ha) { ha.stop(); ha = null; } };
+  const pluck = (i, pan) => { const now = performance.now(); if (!ha || now - lastP < 1500 || Math.random() < .3) return; lastP = now; ha.note(i); if (i < 2) vib(18); };
+  if (sb && !reduce) {
+    sb.hidden = false; sb.onclick = () => {
+      if (heroSnd) { heroOff(); return; }
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; sndCtx = sndCtx || new AC(); sndCtx.resume && sndCtx.resume();
+      sndSet('', ''); heroSnd = true; ha = heroAudio(sndCtx); sb.setAttribute('aria-pressed', 'true'); vib(30);
+    };
+  }
+  function frame() {
+    ctx.clearRect(0, 0, W, H);
+    for (const s of stars) { ctx.globalAlpha = .3 + .3 * Math.sin(t * .8 + s.p); ctx.fillStyle = star; ctx.fillRect(s.x * W, s.y * H, s.s, s.s); }
+    ctx.globalAlpha = 1;
+    const cx = W * (W > 800 ? .72 : .5), cy = H * (W > 800 ? .5 : .28), R = Math.min(W, H) * (W > 800 ? .8 : .55);
+    const hue0 = rings[0].hue, g = ctx.createRadialGradient(cx, cy, 2, cx, cy, R * .09);
+    g.addColorStop(0, light > 60 ? '#fff' : `hsl(${hue0},70%,30%)`); g.addColorStop(.4, `hsl(${hue0},90%,${light}%)`); g.addColorStop(1, `hsla(${hue0 + 80},90%,${light}%,0)`);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * .09, 0, 6.283); ctx.fill();
+    for (const o of rings) {
+      const a = R * o.r, b = a * o.tilt;
+      ctx.save(); ctx.translate(cx, cy); ctx.rotate(o.rot + t * .05);
+      ctx.strokeStyle = `hsla(${o.hue},80%,${light - 5}%,.28)`; ctx.lineWidth = 1; ctx.beginPath(); ctx.ellipse(0, 0, a, b, 0, 0, 6.283); ctx.stroke();
+      for (let k = 0; k < o.n; k++) {
+        const p = t * o.speed + k * 6.283 / o.n;
+        if (heroSnd) { const cyc = Math.floor(p / 6.283); if (o.lc && o.lc[k] !== undefined && o.lc[k] !== cyc) pluck(rings.indexOf(o), Math.cos(p + o.rot) * a / (R * .8)); (o.lc = o.lc || [])[k] = cyc; }
+        for (let j = 1; j < 14; j++) { const pp = p - j * .035 * Math.sign(o.speed); ctx.fillStyle = `hsla(${o.hue},90%,${light}%,${.5 * (1 - j / 14)})`; ctx.beginPath(); ctx.arc(Math.cos(pp) * a, Math.sin(pp) * b, 3.2 * (1 - j / 16), 0, 6.283); ctx.fill(); }
+        ctx.fillStyle = `hsl(${o.hue},90%,${Math.min(light + 8, 90)}%)`; ctx.beginPath(); ctx.arc(Math.cos(p) * a, Math.sin(p) * b, 3.4, 0, 6.283); ctx.fill();
+      }
+      ctx.restore();
+    }
+  }
+  const loop = ms => { t = ms / 1000; frame(); raf = requestAnimationFrame(loop); };
+  const vis = () => { if (document.hidden) { heroOff(); cancelAnimationFrame(raf); } else raf = requestAnimationFrame(loop); };
+  size(); addEventListener('resize', size);
+  if (reduce) { t = 4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
+  stop = () => { heroOff(); cancelAnimationFrame(raf); removeEventListener('resize', size); document.removeEventListener('visibilitychange', vis); };
+}
+/* ---------- bară permanentă: cronometru invers până la următorul eveniment ---------- */
+function cdBar() { return;
+  if (Date.now() >= NEXT_EVENT) return; // închiderea ține doar până la reîncărcarea paginii (nu se salvează nimic)
+  const bar = document.createElement('div'); bar.id = 'cdbar'; bar.className = 'cdbar noprint'; bar.setAttribute('role', 'timer'); bar.setAttribute('aria-label', _('Timp rămas până la următorul eveniment'));
+  const when = new Date(NEXT_EVENT).toLocaleString(cfg.loc || 'ro-RO', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' });
+  bar.innerHTML = `<p class="cdb-t">${_('Următorul eveniment')} · <a href="#/pagina/rezervari">${esc(when)}</a></p><p class="cdb-n"><span><b data-u="d">0</b> ${_('zile')}</span><span><b data-u="h">0</b> ${_('ore')}</span><span><b data-u="m">0</b> ${_('minute')}</span><span><b data-u="s">0</b> ${_('secunde')}</span></p><button type="button" class="cdb-x" aria-label="${esc(_('Închide cronometrul'))}">×</button>`;
+  document.body.append(bar); document.body.classList.add('has-cd');
+  let iv = 0; const off = () => { clearInterval(iv); bar.remove(); document.body.classList.remove('has-cd'); };
+  const tick = () => { const s = Math.max(0, Math.floor((NEXT_EVENT - Date.now()) / 1000)), v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
+    for (const k in v) { const b = $(`[data-u=${k}]`, bar); if (b) b.textContent = k === 'd' ? v[k] : String(v[k]).padStart(2, '0'); } if (!s) off(); };
+  tick(); iv = setInterval(tick, 1000);
+  $('.cdb-x', bar).onclick = () => { off(); (document.querySelector('main a, h1') || document.body).focus?.(); };
+}
+cdBar();
+route();
+})();
+</script>
+</body>
+</html>
