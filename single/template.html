@@ -70,6 +70,9 @@ const fix = h => h
 /* ---------- teme ---------- */
 const THEMES = [
   ['auto', _('Automată'), _('Urmează setările dispozitivului (luminos/întunecat, contrast)')],
+  ['rezonanta', _('Rezonanță'), _('Tema StrING: corzi care vibrează, roșu și chihlimbar pe negru, fundal în mișcare')],
+  ['coarda', _('Coarda'), _('Tema StrING, calmă: negru de cerneală, alb de os, roșu de piramidă')],
+  ['piramida', _('Piramida'), _('Tema StrING, luminoasă: pergament, negru și roșu')],
   ['hartie', _('Luminoasă'), _('Fundal cald, text închis')],
   ['orbita', _('Întunecată'), _('Albastru-noapte, accente cyan și violet')],
   ['eclipsa', _('Eclipsă'), _('Negru cu accente aurii')],
@@ -79,6 +82,7 @@ const THEMES = [
   ['custom', _('Personalizată'), _('Alegi tu culorile')]
 ];
 const PAL = {
+  rezonanta: ['#07060d', '#f4efe4', '#ff4a3d'], coarda: ['#0a0a10', '#f4efe4', '#ff4a3d'], piramida: ['#f4efe4', '#14110f', '#c4221b'],
   hartie: ['#f6f1e7', '#1d1a16', '#8c2f6b'], orbita: ['#06060f', '#e9e8f7', '#9be7ff'], eclipsa: ['#050505', '#f4ecd8', '#ffc857'],
   animata: ['#050816', '#eef0ff', '#7df9ff'], contrast: ['#000000', '#ffffff', '#ffe600'], contrast2: ['#ffffff', '#000000', '#0000cc']
 };
@@ -152,15 +156,15 @@ function applyPrefs() {
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.clar);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'hartie' : 'animata'; // implicit: animată (luminoasă dacă se cere mișcare redusă)
+const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'piramida' : 'rezonanta'; // implicit: Rezonanță (Piramida dacă se cere mișcare redusă)
 const chosen = () => { const t = LS('string-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
-const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita';
+const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'piramida' : 'coarda';
 const setTheme = (t, save = true) => {
   const d = document.documentElement, r = resolve(t);
   if (save) LS('string-tema', t);
   clearCustom(); d.dataset.lum = '';
   d.dataset.theme = r;
-  if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'contrast2') d.dataset.lum = 'light';
+  if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
   const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
   const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
 };
@@ -170,7 +174,7 @@ for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) m
 function aspect() {
   let dlg = $('#aspect'); if (!dlg) { dlg = document.createElement('dialog'); dlg.id = 'aspect'; dlg.setAttribute('aria-labelledby', 'asp-t'); document.body.append(dlg); }
   const cur = chosen(), c = readCustom(), p = readPrefs();
-  const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.hartie[0], PAL.orbita[0], PAL.orbita[2]] : PAL[id]; return `<span class="sw${id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
+  const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.piramida[0], PAL.coarda[0], PAL.coarda[2]] : PAL[id]; return `<span class="sw${id === 'rezonanta' || id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
   dlg.innerHTML = `<form method="dialog"><h2 id="asp-t">${_('Aspect și lizibilitate')}</h2>
   <fieldset class="opts"><legend>${_('Temă')}</legend>${THEMES.map(([id, n, d]) => `<label class="opt"><input type="radio" name="tema" value="${id}"${id === cur ? ' checked' : ''}>${sw(id)}<span><strong>${n}</strong><small>${d}</small></span></label>`).join('')}</fieldset>
   <fieldset id="cust" class="cust"${cur === 'custom' ? '' : ' hidden'}><legend>${_('Culori personalizate')}</legend>
@@ -642,10 +646,16 @@ function hero() {
   const c = cvs = $('#orb'); if (!c) return;
   const ctx = c.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W, H, t = 0, raf, star, light;
-  paletteChanged = () => { const s = getComputedStyle(document.documentElement); star = s.getPropertyValue('--star').trim() || '#fff'; light = +s.getPropertyValue('--cvl') || 75; };
+  let cAcc = '#ff4a3d', cAcc2 = '#ffd2a1', cFg = '#f4efe4';
+  paletteChanged = () => { const s = getComputedStyle(document.documentElement), g = k => s.getPropertyValue(k).trim(); star = g('--star') || '#fff'; light = +g('--cvl') || 75; cAcc = g('--acc') || cAcc; cAcc2 = g('--acc2') || cAcc2; cFg = g('--fg') || cFg; };
   paletteChanged();
-  const rings = Array.from({ length: 9 }, (_, i) => ({ r: .18 + i * .085, tilt: .35 + (i % 4) * .12, rot: (i * .7) % 6.28, speed: (.18 + i * .03) * (i % 2 ? 1 : -1), n: 3 + (i % 4), hue: +(getComputedStyle(document.documentElement).getPropertyValue('--hue')) + i * 14 }));
-  const stars = Array.from({ length: 120 }, () => ({ x: Math.random(), y: Math.random(), s: Math.random() * 1.4 + .3, p: Math.random() * 6.28 }));
+  // Coarde: nouă corzi, fiecare vibrând pe armonica ei (n = 1…9); cursorul sau degetul le „ciupește”.
+  const NS = 9, strs = Array.from({ length: NS }, (_, i) => ({ n: i + 1, amp: 0, ph: Math.random() * 6.283, last: 1 }));
+  let px = -1, py = -1, ang = 0.6;
+  const heroEl = c.closest('.hero') || c.parentElement;
+  const mv = e => { const r = c.getBoundingClientRect(), p = e.touches ? e.touches[0] : e; px = p.clientX - r.left; py = p.clientY - r.top; };
+  const lv = () => { px = py = -1; };
+  heroEl.addEventListener('pointermove', mv); heroEl.addEventListener('pointerleave', lv); heroEl.addEventListener('touchmove', mv, { passive: true });
   const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = c.clientWidth; H = c.clientHeight; c.width = W * d; c.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
   sndFill($('.hero-fx')); let heroSnd = false; const sb = $('.orb-snd');
   const NOTE = [523.25, 440, 392, 329.63, 293.66, 261.63, 220, 196, 196];
@@ -661,29 +671,35 @@ function hero() {
   }
   function frame() {
     ctx.clearRect(0, 0, W, H);
-    for (const s of stars) { ctx.globalAlpha = .3 + .3 * Math.sin(t * .8 + s.p); ctx.fillStyle = star; ctx.fillRect(s.x * W, s.y * H, s.s, s.s); }
+    const top = H * .1, gap = (H * .8) / (NS - 1), x0 = W * .04, x1 = W * .96, L = x1 - x0;
+    // piramidă de sârmă (emblema Centrului), în dreapta, străbătută de corzi
+    const pcx = W * (W > 800 ? .74 : .5), pcy = H * (W > 800 ? .5 : .3), pr = Math.min(W, H) * (W > 800 ? .36 : .24); ang = .6 + t * .12;
+    const P = [[0, -1.1, 0], [-1, .7, -1], [1, .7, -1], [1, .7, 1], [-1, .7, 1]].map(([x, y, z]) => { const cx = Math.cos(ang), sx = Math.sin(ang), X = x * cx - z * sx, Z = x * sx + z * cx, k = 1 / (3 - Z * .5); return [pcx + X * pr * k * 2.2, pcy + (y + .08 * Math.sin(t * .7)) * pr * k * 2.2]; });
+    ctx.lineWidth = 1.4; ctx.strokeStyle = cAcc; ctx.globalAlpha = .5; ctx.beginPath();
+    for (const [a, b] of [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [2, 3], [3, 4], [4, 1]]) { ctx.moveTo(P[a][0], P[a][1]); ctx.lineTo(P[b][0], P[b][1]); } ctx.stroke();
+    ctx.fillStyle = cAcc; ctx.globalAlpha = .9; for (const p of P) { ctx.beginPath(); ctx.arc(p[0], p[1], 3, 0, 6.283); ctx.fill(); }
+    // corzile
+    strs.forEach((o, i) => {
+      const y0 = top + i * gap, w = o.n * Math.PI / L, om = 1.1 + o.n * .55;
+      if (py >= 0 && Math.abs(py - y0) < gap * .55 && px > x0 && px < x1) o.amp = Math.min(gap * .62, o.amp + gap * .05);
+      o.amp *= reduce ? 1 : .985; const A = Math.max(o.amp, reduce ? gap * .18 : gap * (.05 + .04 * Math.sin(t * .6 + i)));
+      const s = Math.sin(om * t + o.ph);
+      if (heroSnd && s > 0 && o.last <= 0 && o.amp > gap * .12) pluck(Math.min(NS - 1, i), 0);
+      o.last = s;
+      const g = ctx.createLinearGradient(x0, 0, x1, 0); g.addColorStop(0, cAcc); g.addColorStop(.5, i % 3 === 2 ? cAcc2 : cFg); g.addColorStop(1, cAcc);
+      ctx.strokeStyle = g; ctx.globalAlpha = .3 + .5 * Math.min(1, A / (gap * .4)); ctx.lineWidth = 1 + (NS - i) * .09; ctx.beginPath();
+      for (let x = 0; x <= L; x += 6) { const y = y0 + A * Math.sin(w * x) * s; x ? ctx.lineTo(x0 + x, y) : ctx.moveTo(x0 + x, y); }
+      ctx.stroke();
+      ctx.fillStyle = cAcc; ctx.globalAlpha = .85;
+      for (let k = 1; k <= o.n; k++) { const xx = (k - .5) * L / o.n; ctx.beginPath(); ctx.arc(x0 + xx, y0 + A * Math.sin(w * xx) * s, 2.2, 0, 6.283); ctx.fill(); }
+      ctx.beginPath(); ctx.arc(x0, y0, 3, 0, 6.283); ctx.arc(x1, y0, 3, 0, 6.283); ctx.fill();
+    });
     ctx.globalAlpha = 1;
-    const cx = W * (W > 800 ? .72 : .5), cy = H * (W > 800 ? .5 : .28), R = Math.min(W, H) * (W > 800 ? .8 : .55);
-    const hue0 = rings[0].hue, g = ctx.createRadialGradient(cx, cy, 2, cx, cy, R * .09);
-    g.addColorStop(0, light > 60 ? '#fff' : `hsl(${hue0},70%,30%)`); g.addColorStop(.4, `hsl(${hue0},90%,${light}%)`); g.addColorStop(1, `hsla(${hue0 + 80},90%,${light}%,0)`);
-    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * .09, 0, 6.283); ctx.fill();
-    for (const o of rings) {
-      const a = R * o.r, b = a * o.tilt;
-      ctx.save(); ctx.translate(cx, cy); ctx.rotate(o.rot + t * .05);
-      ctx.strokeStyle = `hsla(${o.hue},80%,${light - 5}%,.28)`; ctx.lineWidth = 1; ctx.beginPath(); ctx.ellipse(0, 0, a, b, 0, 0, 6.283); ctx.stroke();
-      for (let k = 0; k < o.n; k++) {
-        const p = t * o.speed + k * 6.283 / o.n;
-        if (heroSnd) { const cyc = Math.floor(p / 6.283); if (o.lc && o.lc[k] !== undefined && o.lc[k] !== cyc) pluck(rings.indexOf(o), Math.cos(p + o.rot) * a / (R * .8)); (o.lc = o.lc || [])[k] = cyc; }
-        for (let j = 1; j < 14; j++) { const pp = p - j * .035 * Math.sign(o.speed); ctx.fillStyle = `hsla(${o.hue},90%,${light}%,${.5 * (1 - j / 14)})`; ctx.beginPath(); ctx.arc(Math.cos(pp) * a, Math.sin(pp) * b, 3.2 * (1 - j / 16), 0, 6.283); ctx.fill(); }
-        ctx.fillStyle = `hsl(${o.hue},90%,${Math.min(light + 8, 90)}%)`; ctx.beginPath(); ctx.arc(Math.cos(p) * a, Math.sin(p) * b, 3.4, 0, 6.283); ctx.fill();
-      }
-      ctx.restore();
-    }
   }
   const loop = ms => { t = ms / 1000; frame(); raf = requestAnimationFrame(loop); };
   const vis = () => { if (document.hidden) { heroOff(); cancelAnimationFrame(raf); } else raf = requestAnimationFrame(loop); };
   size(); addEventListener('resize', size);
-  if (reduce) { t = 4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
+  if (reduce) { t = 2.4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
   stop = () => { heroOff(); cancelAnimationFrame(raf); removeEventListener('resize', size); document.removeEventListener('visibilitychange', vis); };
 }
 /* ---------- bară permanentă: cronometru invers până la următorul eveniment ---------- */

@@ -312,3 +312,21 @@ nav#menu .langs a{flex:0 1 5rem;justify-content:center;min-height:44px;padding:.
 nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#000);text-decoration:none;border-color:transparent}
 }
 @media(min-width:1101px) and (max-width:1300px){nav#menu{gap:.6rem}nav#menu a{font-size:.7rem;letter-spacing:.05em}.top .brand span{display:none}}
+
+/* ===== Teme originale StrING: Rezonanță (animată), Coarda (întunecată), Piramida (luminoasă) ===== */
+[data-theme=rezonanta]{--bg:#07060d;--bg2:#120a14;--fg:#f4efe4;--mut:#c2b8aa;--acc:#ff4a3d;--acc2:#ffc16a;--line:#3d1f27;--on:#12060a;--star:#ffb4a8;--cvl:62;--hue:4;--glow:#2a0d10;--head:rgba(7,6,13,.82)}
+[data-theme=coarda]{--bg:#0a0a10;--bg2:#14141d;--fg:#f4efe4;--mut:#bdb5a6;--acc:#ff4a3d;--acc2:#ffd2a1;--line:#3a2326;--on:#12060a;--star:#ffb4a8;--cvl:62;--hue:4;--glow:#1f0b0e;--head:rgba(10,10,16,.9)}
+[data-theme=piramida]{--bg:#f4efe4;--bg2:#fffaf0;--fg:#14110f;--mut:#5f564a;--acc:#c4221b;--acc2:#1b1b1b;--line:#d8cdb8;--on:#fff;--star:#c4221b;--cvl:40;--hue:4;--hero-a:#14110f;--glow:#ecdcc6;--head:rgba(244,239,228,.9)}
+html[data-theme=rezonanta]::before{content:"";position:fixed;inset:-25%;z-index:-2;pointer-events:none;background:conic-gradient(from 0deg at 30% 45%,#7a0f1c55,#ffb34733,#2a0a4a66,#ff4a3d30,#7a0f1c55);filter:blur(90px);animation:aur 60s linear infinite}
+[data-theme=rezonanta] #bg.on{animation:drift 80s ease-in-out infinite alternate}
+[data-theme=rezonanta] .band::before{animation:drift 100s ease-in-out infinite alternate}
+[data-theme=rezonanta] .hero h1{background-image:linear-gradient(90deg,#f4efe4,#ff4a3d,#ffc16a,#f4efe4);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 12s linear infinite}
+[data-theme=rezonanta] .card{transition:transform .35s,box-shadow .35s}[data-theme=rezonanta] .card:hover{transform:translateY(-6px);box-shadow:0 14px 40px #ff4a3d2e}
+[data-theme=coarda] .hero h1{background:linear-gradient(110deg,var(--fg),var(--acc) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-theme=piramida] .hero h1{background:linear-gradient(110deg,var(--fg) 30%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-theme=piramida] #bg.on,[data-theme=piramida] .band::before{opacity:.18;filter:invert(1) hue-rotate(180deg)}
+:is([data-theme=rezonanta],[data-theme=coarda],[data-theme=piramida]) :is(h1,h2,.ct,.sect){font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;letter-spacing:.005em}
+:is([data-theme=rezonanta],[data-theme=coarda],[data-theme=piramida]) .sect{border-bottom:1px solid var(--acc);padding-bottom:.35rem}
+:is([data-theme=rezonanta],[data-theme=coarda],[data-theme=piramida]) .card{border-radius:4px 18px 4px 18px}
+:is([data-theme=rezonanta],[data-theme=coarda],[data-theme=piramida]) .btn:not(.ghost){background:var(--acc);color:var(--on)}
+@media(prefers-reduced-motion:reduce){[data-theme=rezonanta] *,html[data-theme=rezonanta]::before{animation:none!important}}
