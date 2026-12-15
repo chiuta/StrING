@@ -3,7 +3,7 @@ title: sălașul avatarilor
 date: 2024-11-02
 tags: Literatura, Texte
 summary: 1. Primordială 2. Sălașul avatarilor 3. Rugăciunea avatarului 4. Însămânțarea pietrei 5. Sub suflul tău 6. Pelerin 7. Pământeni 8. Y(Pitagora) 9. Adaos 10. Apus 11. Neprimiți 12. P
-cover: 
+cover: /media/covers/salasul-avatarilor.svg
 source: https://centrulstring.ro/salasul-avatarilor/
 draft: false
 ---

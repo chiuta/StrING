@@ -3,7 +3,7 @@ title: Autorii volumului INFINIT
 date: 2025-05-10
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/2024/07/alexandruionutchiuta.jpg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

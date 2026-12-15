@@ -3,7 +3,7 @@ title: Adunarea Generală și Cenaclul din 9 decembrie 2022
 date: 2022-12-10
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-adunarea-generala-si-cenaclul-din-9-decembrie-2022.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

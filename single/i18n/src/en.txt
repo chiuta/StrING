@@ -1,0 +1,208 @@
+@meta
+name=English
+tagline=Science · Foresight · Creativity · Fiction — science fiction literature, science, arts, media and astronomy
+description=Centrul StrING (CSPCF): the Centre for Science, Foresight, Creativity and Fiction — science fiction literature, magazines, books, events (Atlantykron, INFINIT), science, arts, media and the Astral Club. No cookies.
+footer.despre=About
+footer.facebook=Facebook
+footer.contact=Contact
+stub.open=Open the site
+stub.foot=Centrul StrING — no cookies, no tracking.
+stub.noscript=The site works best with JavaScript enabled. Without it, you can read the articles directly:
+stub.pages=Pages
+stub.nf=Page not found
+stub.nfp=The page you are looking for does not exist.
+stub.back=Back to
+stub.cardfoot=Centrul StrING · science fiction · science · arts
+stub.locale=en_US
+stub.loc=en-GB
+stub.rss=Latest articles from Centrul StrING
+stub.date=en-GB
+@terms
+15|Arts
+16|Random article
+19|Previous article
+20|Next article
+22|Hide the bars
+26|The look of centrulstring.ro: grey background, header with the Earth seen from space, uppercase menu, article list with images
+29|Sidebar
+30|CENTRE FOR SCIENCE, FORESIGHT, CREATIVITY AND FICTION – CENTRUL STRING
+31|Search
+34|Search…
+35|Centrul STRING
+36|Centrul StrING
+37|Centre for Science, Foresight, Creativity and Fiction
+38|Read more
+40|The Astral Club
+41|The String
+55|Search
+60|About
+61|About the Centre
+64|Share the page
+74|Facebook
+93|To the end of the page
+94|To the top of the page
+98|Literature
+99|Literature
+105|Footer menu
+106|Metamorphosis
+112|Quick navigation
+117|Open Sans (as on centrulstring.ro, default)
+127|The Pyramid
+133|Resonance
+135|The Centre's sections
+136|Social
+139|Cosmic sound
+141|The most animated StrING theme: a particle field that changes shape (pyramid, strings, galaxy, DNA, infinity, letters, planet)
+142|The calm StrING theme: ink black, bone white, pyramid red
+143|The light StrING theme: parchment, black and red
+144|The StrING theme: vibrating strings, red and amber on black, moving background
+153|All volumes →
+154|Translation
+157|Latest news
+167|The Centre's volumes
+186|Science
+187|News
+188|‘Tags’
+193|Visual Arts
+194|Astronomy
+195|Audio
+196|Cosmonautics
+197|Books
+198|Leadership Team
+199|TV Shows
+200|Essays
+201|Film
+202|History
+203|Members
+204|Founding Members
+205|Music
+206|Astronomical Observatory
+207|Painting
+208|Poetry
+209|Prose
+210|Magazines
+211|Theatre
+212|Texts
+213|Critical Texts
+214|UFOlogy
+215|Video
+216|Anthology
+217|STRING Magazine {0}
+218|Event
+219|Fantastic
+220|Fantasy
+221|Volumes
+222|STRING Magazine
+223|The Next Generation
+224|Atlantykron Veterans
+225|Atlantykron Films
+226|About Centrul StrING
+227|The Cenacle and Centrul STRING
+@titles
+0|Facebook — pages and groups
+1|Centrul StrING's activities for Atlantykron 36
+2|Conclusions
+3|Exploring human becoming
+4|Exploring the development and evolution of life on Earth
+5|Exploring unusual phenomena
+6|Exploring the laws of nature
+7|Exploring the aquatic world
+8|Exploring the animal world
+9|Exploring the underground world
+10|Exploring the terrestrial world
+11|Exploring the mythology of ancient aliens
+12|Exploring plant organisms
+13|Exploring through technical creativity
+14|Exploring our roots
+15|Exploring space
+16|Exploring the universe through Artificial Intelligence
+17|Exploring the universe through mythology
+18|Exploring dreams and the subconscious
+19|Introduction
+20|A journey to the world beyond Complexity
+21|Infinite criteria for scientists
+22|Humanity's conquest of infinity
+23|Excursus on infinity and epistemology
+24|Does infinity exist?
+25|Quantum physics and a constructive mindset
+26|The infinity of creativity
+27|The biological infinitesimal
+28|Infinity: the point where the Finite breathes the Transcendent
+29|Infinity beyond Mathematics and… within Mathematics
+30|Infinity in Biology. Is life infinite?
+31|Infinity in Eminescu's work
+32|Infinity through the course of humanity
+33|Infinity through the eyes of hermeticism
+34|Infinity
+35|Created infinities
+36|Artificial Intelligence towards infinity
+37|The man who played with infinity
+38|The story of infinity: a concise overview
+39|Preface
+40|The reflection of infinity: the link between Art, Law and Spirituality
+41|The Rhombus
+42|Space-Time STRING '37
+43|STRING at 30
+44|STRING at 35
+45|Centrul StrING at Astrofest 2025
+46|Centrul STRING wishes you a Happy New Year!
+47|Atlantykron Science-Fiction Prose Contest 2024
+48|Atlantykron Science-Fiction Prose Contest 36
+49|Conference "Cultural exchanges between Romania and Korea"
+50|Community and Facebook group
+51|Instagram
+52|Phone and e-mail
+53|X
+54|YouTube channels
+55|Foreword
+56|Defining the extra dimensions
+57|35 years since the founding of Centrul String
+58|General Assembly of the StrING Cenacle
+59|General Assembly and Cenacle of 9 December 2022
+60|39 years have passed since the founding of Centrul StrING
+61|The authors of the INFINIT volume
+62|The Science & Imagination Caravan at the National Library
+63|The StrING Cenacle of 13 January
+64|Czech Centre: screening of the film "I killed Einstein, Gentlemen"
+65|Centrul StrING celebrated 35 years
+66|Centrul StrING at ASTROFEST 2023
+67|Centrul StrING resumed its activity after the holidays
+68|Conference to set young people's priorities for future elected officials
+69|"ECOUL STRINGURILOR": launch of the volumes CUANTIC STRING 38 and ECOUL STRINGURILOR
+70|Final Frontier #7 — SF&Fantasy Book Fair
+71|Meeting with ASFAN members: the proposal for the ARES alliance
+72|Monthly meeting of 19 January 2024
+73|"A FANTASTIC NIGHT FOR PEACE": signing of the ARES alliance
+74|Centrul StrING prize-winners at ATLANTYKRON 2022
+75|"Summer School for Young People" organised by FTMB
+76|SF short films made at ATLANTYKRON
+77|"SPACE – TIME STRING 37": project supported at the FTMB headquarters
+78|Opening of the exhibition "From Ionicel and Aurel Manole to Mihai Constantin", at ATLANTYKRON 2022
+79|The volume BEYOND THE HORIZON, in progress
+80|INVITATION: NEW STRING MEMBERS 2023
+81|Activities carried out by STRING members
+82|Deputy Director
+83|Director General
+84|President
+85|Secretary General
+86|Board of Directors
+87|Coordinators' Team
+88|Group of Experts
+89|Representation Group
+90|Founding members
+91|Members of Centrul StrING at FTMB's 35th anniversary
+92|Immortality – the impossible dream or humanity's next frontier?
+93|A fantastic night for explorers: "Beyond the Horizon"
+94|A fantastic night for INFINIT
+95|Among Intelligences — a different kind of evening, 8 May 2026
+96|Making the anniversary volume SPACE – TIME STRING 37
+97|The Magazine
+98|String Fanzine
+99|Space – Time STRING 37
+100|StrING: Creation, fiction and possible worlds
+@terms
+228|This article has not been translated; the original Romanian text is shown.
+229|Translate this article in your browser
+230|Translating…
+231|Local translation is not available for this language in your browser.
+232|Automatic translation, done locally in your browser (nothing is sent over the internet).

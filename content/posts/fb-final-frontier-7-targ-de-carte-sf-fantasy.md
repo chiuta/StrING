@@ -3,7 +3,7 @@ title: Final Frontier #7 — Târg de carte SF&Fantasy
 date: 2018-03-22
 tags: Facebook
 summary: 
-cover: 
+cover: /media/covers/fb-final-frontier-7-targ-de-carte-sf-fantasy.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

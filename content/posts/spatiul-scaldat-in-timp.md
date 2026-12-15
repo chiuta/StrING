@@ -3,7 +3,7 @@ title: Spațiul scăldat în timp
 date: 2025-07-02
 tags: Literatura, Texte, Arte, Pictură
 summary: SPATIUL-SCALDAT-IN-TIMP\ 2024\ Descarcă Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi Ficţiune denumit pe scurt Centrul STRING, este o asociaţie fă
-cover: 
+cover: /media/2025/08/01-img_20250706_082944-scaled.jpg
 source: https://centrulstring.ro/spatiul-scaldat-in-timp/
 draft: false
 ---

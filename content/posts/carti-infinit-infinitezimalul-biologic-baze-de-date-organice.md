@@ -3,7 +3,7 @@ title: Infinitezimalul biologic
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: INFINITEZIMALUL BIOLOGIC – BAZE DE DATE ORGANICE Dr.ing.chim. Ciprian-Gabriel CHISEGA-NEGRILĂ Motto: La început a fost simplitatea. E destul de dificil de explicat început
-cover: 
+cover: /media/2025/04/image.gif
 source: https://centrulstring.ro/carti/infinit/infinitezimalul-biologic-baze-de-date-organice/
 draft: false
 ---

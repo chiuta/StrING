@@ -3,7 +3,7 @@ title: Cenaclul și Centrul STRING
 date: 2024-08-06
 tags: Despre, Istoric
 summary: Centrul de Ştiință Prospectivă și Science-Fiction a fost înfiinţat ca organizaţie neguvernamentală în baza Legii 21 din 1924, în septembrie 1990, avându-şi rădăcinile şi istoria în
-cover: 
+cover: /media/covers/istoric.svg
 source: https://centrulstring.ro/istoric/
 draft: false
 ---

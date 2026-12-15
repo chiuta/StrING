@@ -3,7 +3,7 @@ title: Activităţi desfăşurate de membrii STRING
 date: 2024-07-25
 tags: Despre, Istoric
 summary: Activităţi specifice cenaclului şi cluburilor din cadrul centrului: 1. Organizarea manifestării SF naţionale ROMCON’ 90. 2. Publicarea de fanzine proprii STRING, SATELIT-STRING, QU
-cover: 
+cover: /media/covers/istoric-activitati-desfasurate-de-membrii-string.svg
 source: https://centrulstring.ro/istoric/activitati-desfasurate-de-membrii-string/
 draft: false
 ---

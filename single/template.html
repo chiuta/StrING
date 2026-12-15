@@ -55,7 +55,7 @@ const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'nume
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
 const tags = new Map();
-for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: t, p: [] }); tags.get(k).p.push(p); }
+for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: _(t), p: [] }); tags.get(k).p.push(p); }
 
 /* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
 const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
@@ -241,11 +241,11 @@ const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
 function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
 
 /* ---------- componente ---------- */
-const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
+const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(_(t))}</a></li>`).join('')}</ul>` : '';
 const dated = p => p.g.some(g => slugify(g) === 'stiri');
 const card = p => `<article class="card">
-  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}<span class="ro-cat">${esc(p.g[0] || '')}</span></a>` : ''}
-  <div class="card-body">${p.c || !p.g[0] ? '' : `<span class="ro-cat ro-in">${esc(p.g[0])}</span>`}<p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
+  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}<span class="ro-cat">${esc(_(p.g[0] || ''))}</span></a>` : ''}
+  <div class="card-body">${p.c || !p.g[0] ? '' : `<span class="ro-cat ro-in">${esc(_(p.g[0]))}</span>`}<p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
   <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}<a class="ro-more" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${_('Citește mai mult')}</a></div></article>`;
 const TESTI_UNUSED = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
@@ -267,7 +267,7 @@ const TAGCLOUD = ['Antologie', 'ARES', 'Astrofest', 'Atlantykron', 'Cenaclul Str
 const sideW = () => {
   const W = (t, i) => `<section class="ro-w2"><div class="ro-wl"><h2 class="ro-wt">${t}</h2></div>${i}</section>`, mt = mtree();
   const cl = TAGCLOUD.map(n => [slugify(n), n]).filter(([sl]) => tags.has(sl));
-  const secs = [[_('Centrul STRING'), [mt[0], mt[1]].filter(Boolean)], ...['Literatura', 'Știință', 'Arte', 'Media', 'Clubul Astrelor'].map(n => { const e = mt.find(x => x.n === n); return e ? [n === 'Literatura' ? _('Literatură') : n, e.kids] : null; }).filter(Boolean)];
+  const secs = [[_('Centrul STRING'), [mt[0], mt[1]].filter(Boolean)], ...['Literatura', 'Știință', 'Arte', 'Media', 'Clubul Astrelor'].map(n => { const e = mt.find(x => x.n === n); return e ? [_(n === 'Literatura' ? 'Literatură' : n), e.kids] : null; }).filter(Boolean)];
   return `<aside class="ro-side" aria-label="${esc(_('Bară laterală'))}">
   ${cfg.langs && cfg.langs.length > 1 ? W(_('Traducere'), `<p class="ro-lg">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''}>${esc(l.n)}</a>`).join('')}</p>`) : ''}
   <section class="ro-w2"><form class="ro-sf" role="search" action="#/articole" onsubmit="location.hash='#/articole';return false"><label class="sr" for="ro-q">${_('Caută')}</label><input id="ro-q" type="search" placeholder="${esc(_('Caută…'))}"><button type="submit">${_('Caută')}</button></form></section>
@@ -318,7 +318,7 @@ const views = {
       <h1>${esc(p.t)}</h1>
       ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
-      <div class="prose">${fix(p.h)}</div>${chips(p.g)}
+      ${trBox(p)}<div class="prose">${fix(p.h)}</div>${chips(p.g)}
       ${share(p.t, postUrl(p))}
       <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
       <nav class="pn" aria-label="${esc(_('Articole vecine'))}">${prev ? `<a href="#/articol/${prev.s}"><small>${_('Mai vechi')}</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>${_('Mai nou')}</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;
@@ -352,6 +352,26 @@ const views = {
       <div class="poster-qr">${qrSvg(postUrl(p), 10, 2)}<p>${esc(postUrl(p))}</p></div></div></section>`;
   }
 };
+/* ---------- traducere locală a textului articolului (API-ul Translator al browserului: se face pe dispozitiv, nu se trimite nimic pe internet) ---------- */
+const trBox = p => p.rl && cfg.lang && cfg.lang !== 'ro' ? `<p class="muted ro-trn" lang="${cfg.lang}">${esc(_('Articolul nu a fost tradus; se afișează textul original, în română.'))} <button type="button" class="btn ghost" id="trb">${esc(_('Tradu acest articol în browserul tău'))}</button> <span id="trs" role="status"></span></p>` : '';
+function trInit(prose) {
+  const b = $('#trb'), st = $('#trs'); if (!b || !prose) return;
+  const L = (cfg.lang === 'zh' ? 'zh' : cfg.lang);
+  b.onclick = async () => {
+    const no = () => { st.textContent = _('Traducerea locală nu este disponibilă pentru această limbă în browserul tău.'); b.disabled = true; };
+    try {
+      if (!('Translator' in self)) return no();
+      b.disabled = true; st.textContent = _('Se traduce…');
+      const av = await Promise.race([Translator.availability({ sourceLanguage: 'ro', targetLanguage: L }), new Promise(r => setTimeout(() => r('unavailable'), 15000))]);
+      if (av === 'unavailable') return no();
+      const tr = await Translator.create({ sourceLanguage: 'ro', targetLanguage: L });
+      const w = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT, { acceptNode: n => /\S/.test(n.nodeValue) && !n.parentElement.closest('script,style,code,pre,svg') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+      const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+      let i = 0; for (const n of nodes) { const s = n.nodeValue; try { const lead = s.match(/^\s*/)[0], tail = s.match(/\s*$/)[0]; n.nodeValue = lead + await tr.translate(s.trim()) + tail; } catch { } st.textContent = _('Se traduce…') + ' ' + Math.round(++i / nodes.length * 100) + '%'; }
+      prose.lang = cfg.lang; st.textContent = _('Traducere automată, făcută local în browserul tău (nu se trimite nimic pe internet).');
+    } catch { no(); }
+  };
+}
 const mapBox = () => `<section class="mapbox" aria-label="${esc(_('Harta stației Voyager I'))}"><div class="map" id="map"><button type="button" class="btn" data-map="1">${_('Încarcă harta')}</button><p class="muted">${_('Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.')}</p></div><p><a href="https://maps.app.goo.gl/LP9DrL561wJSvMaz6" rel="noopener" target="_blank">${_('Deschide în Google Maps')}</a> · <a href="https://www.openstreetmap.org/?mlat=44.450867&mlon=26.0899579#map=17/44.450867/26.0899579" rel="noopener" target="_blank">${_('Deschide în OpenStreetMap')}</a></p></section>`;
 const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')} <a href="#/">${_('Înapoi acasă')}</a>.</p>`);
 
@@ -368,16 +388,16 @@ const MENU = [MT('Știri', 'stiri'),
   MT('Clubul Astrelor', 'clubul-astrelor', [MT('Astronomie', 'astronomie'), MT('Cosmonautică', 'cosmonautica'), MT('UFO-logie', 'ufo-logie'), MT('Observator Astronomic', 'observator-astronomic')])];
 const mhref = x => x[0] === '#' ? x : x.startsWith('t:') ? (tags.has(x.slice(2)) ? '#/eticheta/' + x.slice(2) : '') : (bySlug.has(x.slice(2)) ? '#/articol/' + x.slice(2) : '');
 // arborele meniului, fără intrările care nu au conținut în site
-const mtree = (L = MENU) => L.map(([n, x, k]) => { const h = mhref(x), kids = k ? mtree(k) : []; return h || kids.length ? { n, h, kids } : null; }).filter(Boolean);
-const mlist = (L, c) => L.length ? `<ul class="${c}">${L.map(e => `<li>${e.h ? `<a href="${e.h}">${esc(e.n)}</a>` : `<span>${esc(e.n)}</span>`}${mlist(e.kids, 'sub')}</li>`).join('')}</ul>` : '';
-const NAV = [['#/', _('Acasă')], ...mtree().map(e => [e.h || '#/eticheta/' + slugify(e.n), e.n, e.kids]), [`#/eticheta/${cfg.eventTag || 'eveniment'}`, _('Evenimente')], ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]].filter(x => x[0] !== '#/eticheta/eveniment' || tags.has('eveniment'));
+const mtree = (L = MENU) => L.map(([n, x, k]) => { const h = mhref(x), kids = k ? mtree(k) : []; return h || kids.length ? { n, l: _(n), h, kids } : null; }).filter(Boolean);
+const mlist = (L, c) => L.length ? `<ul class="${c}">${L.map(e => `<li>${e.h ? `<a href="${e.h}">${esc(e.l ?? e.n)}</a>` : `<span>${esc(e.l ?? e.n)}</span>`}${mlist(e.kids, 'sub')}</li>`).join('')}</ul>` : '';
+const NAV = [['#/', _('Acasă')], ...mtree().map(e => [e.h || '#/eticheta/' + slugify(e.n), e.l, e.kids]), [`#/eticheta/${cfg.eventTag || 'eveniment'}`, _('Evenimente')], ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]].filter(x => x[0] !== '#/eticheta/eveniment' || tags.has('eveniment'));
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l, k]) => { const a = `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`; return k && k.length ? `<span class="nv">${a}${mlist(k, 'sub')}</span>` : a; }).join('') +
     (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
-  <nav class="ro-fm" aria-label="${esc(_('Meniul din subsol'))}">${mtree().map(e => `<div><h3>${e.h ? `<a href="${e.h}">${esc(e.n)}</a>` : esc(e.n)}</h3>${mlist(e.kids, 'ro-fl')}</div>`).join('')}</nav>
+  <nav class="ro-fm" aria-label="${esc(_('Meniul din subsol'))}">${mtree().map(e => `<div><h3>${e.h ? `<a href="${e.h}">${esc(e.l)}</a>` : esc(e.l)}</h3>${mlist(e.kids, 'ro-fl')}</div>`).join('')}</nav>
   <p class="ro-cp">© ${_('CENTRUL PENTRU ŞTIINŢE, PROSPECTIVĂ, CREATIVITATE ŞI FICŢIUNE – CENTRUL STRING')} 1987–${new Date().getFullYear()}</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} ${cfg.support ? ` · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a>` : ''} · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
@@ -419,7 +439,7 @@ function route() {
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
-  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
+  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); if (name === 'articol') trInit($('.prose')); }
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();

@@ -3,7 +3,7 @@ title: Vernisajul expoziției „De la Ionicel și Aurel Manole la Mihai Constan
 date: 2022-08-20
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/2026/07/despre-nemurire.webp
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

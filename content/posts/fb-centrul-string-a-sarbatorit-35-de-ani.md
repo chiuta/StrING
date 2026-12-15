@@ -3,7 +3,7 @@ title: Centrul StrING a sărbătorit 35 de ani
 date: 2022-10-09
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-centrul-string-a-sarbatorit-35-de-ani.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

@@ -3,7 +3,7 @@ title: Centrul Ceh: proiecția filmului „I killed Einstein, Gentlemen”
 date: 2018-03-20
 tags: Facebook
 summary: 
-cover: 
+cover: /media/covers/fb-centrul-ceh-proiectia-filmului-i-killed-einstein-gentlemen.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

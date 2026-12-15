@@ -3,7 +3,7 @@ title: Conferința pentru stabilirea priorităților tinerilor pentru viitorii a
 date: 2024-01-15
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-conferinta-pentru-stabilirea-prioritatilor-tinerilor-pentru-.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

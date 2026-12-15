@@ -3,7 +3,7 @@ title: Revista STRING 16
 date: 2024-08-04
 tags: Literatura, Reviste, Revista STRING
 summary: Lumina din ad\ncuri 1. Arv a ie[it din col]ul lui \ntunecos [i jilav pentru prima datq \n acea zi. Asta se \nt\mplase cu trei sqptqm\ni \nainte de sqrbqtoarea Zarni. Corpul nu‑l 
-cover: 
+cover: /media/covers/revista-string-16.svg
 source: https://centrulstring.ro/revista-string-16/
 draft: false
 ---

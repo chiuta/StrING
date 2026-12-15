@@ -384,7 +384,7 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 [data-theme=centrul] nav#menu a[href="#/articole"]{margin-left:auto;width:46px;padding:0;font-size:0;background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='6.5'/%3E%3Cpath d='M15 15l6 6'/%3E%3C/svg%3E") center/18px no-repeat;align-self:flex-start;height:52px;text-shadow:none}
 [data-theme=centrul] nav#menu a[href="#/articole"]:hover{background-color:#f44336}
 [data-theme=centrul] nav#menu .langs{position:absolute;top:-286px;right:calc(1rem + 110px);height:38px;display:flex;align-items:center;gap:0}[data-theme=centrul] nav#menu .langs a{padding:0 6px;font:700 14px 'Roboto Condensed',sans-serif;color:#fff;text-shadow:none;min-height:0;border:0;background:none}
-[data-theme=centrul] button.theme{position:absolute;top:-286px;right:calc(1rem + 230px);height:38px;min-height:0;background:none;border:0;color:#fff;font:700 15px "Roboto Condensed",sans-serif;border-radius:0;padding:0 .6rem;z-index:2}
+[data-theme=centrul] button.theme{position:absolute;top:-286px;right:calc(1rem + 500px);height:38px;min-height:0;background:none;border:0;color:#fff;font:700 15px "Roboto Condensed",sans-serif;border-radius:0;padding:0 .6rem;z-index:2}
 [data-theme=centrul] button.theme:hover{color:#f44336}
 [data-theme=centrul] .burger{display:none}
 /* listă de articole */
@@ -453,7 +453,7 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 /* ===== Centrul: submeniuri, bandă de titluri, bare plutitoare, subsol, titluri de pagină ===== */
 .nv>.sub,.ro-fl-share,.ro-fl-nav,.ro-fm,.ro-cp,.ro-h1t{all:unset}
 .nv{display:contents}.nv>.sub{display:none}.ro-fl-share,.ro-fl-nav{display:none}.ro-fm,.ro-cp{display:none}.ro-h1t{display:inline}
-[data-theme=centrul] .ro-tk{color:#fff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%;transition:opacity .3s,transform .3s}[data-theme=centrul] .ro-tk.out{opacity:0;transform:translateY(-8px)}[data-theme=centrul] .ro-tk:hover{color:#f44336}
+[data-theme=centrul] .ro-tk{color:#fff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;transition:opacity .3s,transform .3s}[data-theme=centrul] .ro-tk.out{opacity:0;transform:translateY(-8px)}[data-theme=centrul] .ro-tk:hover{color:#f44336}
 [data-theme=centrul] .nv{display:flex;position:relative}
 [data-theme=centrul] .nv>a::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 8px}
 [data-theme=centrul] .sub{all:unset}
@@ -494,3 +494,9 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 
 [data-theme=centrul] .share a,[data-theme=centrul] .share button,[data-theme=centrul] .acts button{border-radius:0;border:1px solid rgba(0,0,0,.18);background:none;color:#333}[data-theme=centrul] .share a:hover,[data-theme=centrul] .share button:hover{background:#000;color:#fff}
 [data-theme=centrul] .post-nav a,[data-theme=centrul] .pn a{color:#333}
+@media(max-width:900px){
+ [data-theme=centrul] .ro-tk,[data-theme=centrul] #rodate{display:none}
+ [data-theme=centrul] nav#menu .langs{right:auto;left:0;max-width:calc(100% - 84px);overflow-x:auto;scrollbar-width:none}
+ [data-theme=centrul] nav#menu .langs::-webkit-scrollbar{display:none}
+ [data-theme=centrul] button.theme{right:.4rem}
+}

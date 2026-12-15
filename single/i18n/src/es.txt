@@ -1,0 +1,327 @@
+@meta
+name=Español
+tagline=Ciencia · Prospectiva · Creatividad · Ficción — literatura de ciencia ficción, ciencia, artes, medios y astronomía
+description=Centrul StrING (CSPCF): Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción — literatura de ciencia ficción, revistas, libros, eventos (Atlantykron, INFINIT), ciencia, artes, medios y el Club de los Astros. Sin cookies.
+footer.despre=Acerca de
+footer.facebook=Facebook
+footer.contact=Contacto
+stub.open=Abrir el sitio
+stub.foot=Centrul StrING — sin cookies, sin rastreo.
+stub.noscript=El sitio funciona mejor con JavaScript activado. Sin él, puedes leer los artículos directamente:
+stub.pages=Páginas
+stub.nf=Página no encontrada
+stub.nfp=La página que buscas no existe.
+stub.back=Volver a
+stub.cardfoot=Centrul StrING · ciencia ficción · ciencia · artes
+stub.locale=es_ES
+stub.loc=es-ES
+stub.rss=Últimos artículos del Centrul StrING
+stub.date=es-ES
+@terms
+0|1 resultado
+1|Inicio
+2|Acento
+3|Acento secundario
+4|Dirección
+7|Cartel
+8|Cartel con código QR (para imprimir)
+9|Carteles e imágenes
+12|Tú eliges los colores
+13|Animada
+14|Mostrar más
+15|Artes
+16|Artículo al azar
+17|Artículos
+18|Artículos vecinos
+19|Artículo anterior
+20|Artículo siguiente
+21|Escuchar
+22|Ocultar las barras
+23|Aspecto
+24|Aspecto y legibilidad
+25|Aspecto y legibilidad: tema, colores, tamaño del texto (ahora: {0})
+28|Automática
+29|Barra lateral
+30|CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – CENTRUL STRING
+31|Buscar
+32|Buscar en los artículos
+33|Buscar en los artículos…
+34|Buscar…
+35|Centrul STRING
+36|Centrul StrING
+37|Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción
+38|Leer más
+39|Lectura
+40|El Club de los Astros
+41|La Cuerda
+42|Código QR
+43|Código QR del artículo
+44|Código QR para {0}
+45|Tu código
+46|Códigos QR
+47|Contacto
+50|Copiado ✓
+51|Copiar el enlace
+52|Con serifas
+53|Colores personalizados
+54|Índice
+55|Búsqueda
+56|Abrir en {0}
+57|Abrir o cerrar el menú principal
+58|Abrir en Google Maps
+59|Abrir en OpenStreetMap
+60|Acerca de
+61|Acerca del Centro
+62|Tamaño inicial
+63|Compartir el artículo
+64|Compartir la página
+65|Compartir en {0} (se abre en una pestaña nueva)
+66|Compartir…
+67|Correo electrónico
+68|Eclipse
+69|Efectos especiales
+70|Etiquetas
+71|Etiqueta
+72|Eventos
+73|Explorar por tema
+74|Facebook
+75|Muy clara (Verdana)
+76|Fuente
+77|Fuente del sistema
+78|Fondo
+83|Listo
+84|Generar otro código
+85|Generar otro código QR →
+87|Mapa de la sonda Voyager 1
+88|Imagen ampliada
+89|Imagen anterior
+91|Imagen siguiente
+92|Imágenes
+93|Al final de la página
+94|Al principio de la página
+95|No se pudo iniciar la lectura. Prueba con otra voz.
+96|Lectura en voz alta
+97|Idioma
+98|Literatura
+99|Literatura
+100|Clara
+101|Más reciente
+102|Más antiguo
+103|Medios
+104|Menú
+105|Menú del pie de página
+106|Metamorfosis
+107|Reducir
+108|Monoespaciada
+109|Ampliar
+110|Ampliar la imagen: {0}
+111|Tamaño del texto:
+112|Navegación rápida
+117|Open Sans (como en centrulstring.ro, por defecto)
+118|Detener la lectura
+119|Detener la presentación automática
+120|Original ↗
+121|La página que buscas no existe.
+122|Página no encontrada
+123|Párrafo anterior
+124|Párrafo siguiente
+125|Pausa
+126|Personalizada
+127|La Pirámide
+128|Iniciar la presentación automática
+129|Principal
+130|Reproducir el vídeo: {0}
+131|Restablecer todo
+132|Volver a los colores predeterminados
+133|Resonancia
+134|Saltar al contenido
+135|Las secciones del Centro
+136|Redes sociales
+137|Espaciado entre líneas:
+138|Sonido ambiental
+139|Sonido cósmico
+140|Apoya el sitio
+145|Tema
+146|Texto
+149|Imprimir / guardar como PDF
+150|Todos los carteles →
+151|Todos los artículos →
+152|Todos los eventos →
+153|Todos los volúmenes →
+154|Traducción
+155|Enviar por correo electrónico
+156|Últimos artículos
+157|Últimas noticias
+159|Próximo evento
+160|Versión del vídeo
+161|Vibraciones
+162|Vídeo
+164|Velocidad
+165|Voz
+167|Los volúmenes del Centro
+168|artículos
+169|cookies
+170|etiquetas
+171|minutos
+172|horas
+173|segundos
+175|días
+176|{0} de {1}
+178|{0} min
+179|{0} min de lectura
+180|{0} resultados
+181|Volver al inicio
+182|Cargar el mapa
+183|Cerrar el cronómetro
+184|Cerrar la imagen
+185|Oscura
+186|Ciencia
+187|Noticias
+188|«Etiquetas»
+189|← Artículos
+190|← El artículo
+191|← Etiquetas
+192|← Eventos
+193|Artes visuales
+194|Astronomía
+195|Audio
+196|Cosmonáutica
+197|Libros
+198|Equipo directivo
+199|Programas de TV
+200|Ensayos
+201|Cine
+202|Historia
+203|Miembros
+204|Miembros fundadores
+205|Música
+206|Observatorio astronómico
+207|Pintura
+208|Poesía
+209|Prosa
+210|Revistas
+211|Teatro
+212|Textos
+213|Textos críticos
+214|Ufología
+215|Vídeo
+216|Antología
+217|Revista STRING {0}
+218|Evento
+219|Fantástico
+220|Fantasía
+221|Volúmenes
+222|Revista STRING
+223|La próxima generación
+224|Veteranos de Atlantykron
+225|Películas de Atlantykron
+226|Acerca del Centrul StrING
+227|El Cenáculo y el Centrul STRING
+@titles
+0|Facebook — páginas y grupos
+1|Actividades del Centrul StrING para Atlantykron 36
+2|Conclusiones
+3|Explorar el devenir humano
+4|Explorar el desarrollo y la evolución de la vida en la Tierra
+5|Explorar los fenómenos inusuales
+6|Explorar las leyes de la naturaleza
+7|Explorar el mundo acuático
+8|Explorar el mundo animal
+9|Explorar el mundo subterráneo
+10|Explorar el mundo terrestre
+11|Explorar la mitología de los extraterrestres antiguos
+12|Explorar los organismos vegetales
+13|Explorar mediante la creatividad técnica
+14|Explorar nuestras raíces
+15|Explorar el espacio
+16|Explorar el universo mediante la Inteligencia Artificial
+17|Explorar el universo mediante la mitología
+18|Explorar los sueños y el subconsciente
+19|Introducción
+20|Un viaje hacia el mundo más allá de la Complejidad
+21|Criterios infinitos para los científicos
+22|La conquista del infinito por el ser humano
+23|Excurso sobre el infinito y la gnoseología
+24|¿Existe el infinito?
+25|La física cuántica y una mentalidad constructiva
+26|La infinitud de la creatividad
+27|El infinitesimal biológico
+28|El infinito: el punto en que lo Finito respira lo Trascendente
+29|El infinito más allá de la Matemática y… dentro de la Matemática
+30|El infinito en la Biología. ¿Es infinita la vida?
+31|El infinito en la obra de Eminescu
+32|El infinito a lo largo de la historia de la humanidad
+33|El infinito a través de los ojos del hermetismo
+34|El infinito
+35|Infinitos creados
+36|La Inteligencia Artificial hacia el infinito
+37|El hombre que jugó con el infinito
+38|La historia del infinito: una breve perspectiva de conjunto
+39|Prefacio
+40|El reflejo del infinito: el vínculo entre el Arte, el Derecho y la Espiritualidad
+41|El Rombo
+42|Espacio-Tiempo STRING ’37
+43|STRING cumple 30 años
+44|STRING cumple 35 años
+45|El Centrul StrING en Astrofest 2025
+46|¡El Centrul STRING les desea un feliz Año Nuevo!
+47|Concurso de prosa de ciencia ficción Atlantykron 2024
+48|Concurso de prosa de ciencia ficción Atlantykron 36
+49|Conferencia «Los intercambios culturales entre Rumanía y Corea»
+50|Comunidad y grupo de Facebook
+51|Instagram
+52|Teléfono y correo electrónico
+53|X
+54|Canales de YouTube
+55|Palabras previas
+56|Definir las dimensiones adicionales
+57|35 años desde la fundación del Centrul String
+58|Asamblea General del Cenáculo StrING
+59|Asamblea General y Cenáculo del 9 de diciembre de 2022
+60|Han pasado 39 años desde la fundación del Centrul StrING
+61|Los autores del volumen INFINIT
+62|La Caravana de la Ciencia y la Imaginación en la Biblioteca Nacional
+63|El Cenáculo StrING del 13 de enero
+64|Centro Checo: proyección de la película «I killed Einstein, Gentlemen»
+65|El Centrul StrING celebró 35 años
+66|El Centrul StrING en ASTROFEST 2023
+67|El Centrul StrING reanudó su actividad tras las vacaciones
+68|Conferencia para establecer las prioridades de los jóvenes ante los futuros electos
+69|«ECOUL STRINGURILOR»: presentación de los volúmenes CUANTIC STRING 38 y ECOUL STRINGURILOR
+70|Final Frontier #7 — Feria del libro de SF y fantasía
+71|Encuentro con los miembros de ASFAN: la propuesta de la alianza ARES
+72|Reunión mensual del 19 de enero de 2024
+73|«UNA NOCHE FANTÁSTICA POR LA PAZ»: firma de la alianza ARES
+74|Los premiados del Centrul StrING en ATLANTYKRON 2022
+75|«Escuela de verano para jóvenes» organizada por la FTMB
+76|Cortometrajes de ciencia ficción realizados en ATLANTYKRON
+77|«ESPACIO – TIEMPO STRING 37»: proyecto respaldado en la sede de la FTMB
+78|Inauguración de la exposición «De Ionicel y Aurel Manole a Mihai Constantin», en ATLANTYKRON 2022
+79|El volumen MÁS ALLÁ DEL HORIZONTE, en preparación
+80|INVITACIÓN: NUEVOS MIEMBROS STRING 2023
+81|Actividades realizadas por los miembros de STRING
+82|Director adjunto
+83|Director general
+84|Presidente
+85|Secretario general
+86|Consejo directivo
+87|Equipo de coordinadores
+88|Grupo de expertos
+89|Grupo de representación
+90|Miembros fundadores
+91|Los miembros del Centrul StrING en el 35.º aniversario de la FTMB
+92|La inmortalidad: ¿sueño imposible o próxima frontera de la humanidad?
+93|Una noche fantástica para los exploradores: «Más allá del horizonte»
+94|Una noche fantástica para INFINIT
+95|Entre inteligencias — una velada diferente, el 8 de mayo de 2026
+96|La realización del volumen aniversario ESPACIO – TIEMPO STRING 37
+97|La Revista
+98|String Fanzine
+99|Espacio – Tiempo STRING 37
+100|StrING: creación, ficción y mundos posibles
+@terms
+228|Este artículo no se ha traducido; se muestra el texto original en rumano.
+229|Traducir este artículo en tu navegador
+230|Traduciendo…
+231|La traducción local no está disponible para este idioma en tu navegador.
+232|Traducción automática, realizada localmente en tu navegador (no se envía nada por internet).

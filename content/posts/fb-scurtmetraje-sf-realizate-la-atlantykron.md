@@ -3,7 +3,7 @@ title: Scurtmetraje SF realizate la ATLANTYKRON
 date: 2018-01-01
 tags: Facebook
 summary: 
-cover: 
+cover: /media/2026/07/despre-nemurire.webp
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

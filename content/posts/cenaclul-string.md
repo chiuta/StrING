@@ -3,7 +3,7 @@ title: Cenaclul StrING
 date: 2024-08-04
 tags: Media, Video, Cenaclul StrING
 summary: Înregistrari din anul 1990 cu membrii Cenaclului StrING Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi Ficţiune denumit pe scurt Centrul STRING, est
-cover: 
+cover: /media/covers/cenaclul-string.svg
 source: https://centrulstring.ro/cenaclul-string/
 draft: false
 ---

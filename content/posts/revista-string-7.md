@@ -3,7 +3,7 @@ title: Revista STRING 7
 date: 2024-08-10
 tags: Literatura, Reviste, Revista STRING
 summary: RELIGIE ȘI S.F. – O BLASFEMIE? Discutând cu un prieten despre intenția de a realiza un număr al revistei STRING dedicat religiei și relației acesteia cu S.F., am provocat o reacț
-cover: 
+cover: /media/covers/revista-string-7.svg
 source: https://centrulstring.ro/revista-string-7/
 draft: false
 ---

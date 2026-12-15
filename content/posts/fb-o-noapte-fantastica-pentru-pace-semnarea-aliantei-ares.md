@@ -3,7 +3,7 @@ title: „O NOAPTE FANTASTICĂ PENTRU PACE”: semnarea alianței ARES
 date: 2023-05-06
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-o-noapte-fantastica-pentru-pace-semnarea-aliantei-ares.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

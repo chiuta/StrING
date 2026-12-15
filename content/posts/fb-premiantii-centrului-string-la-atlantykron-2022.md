@@ -3,7 +3,7 @@ title: Premianții Centrului StrING la ATLANTYKRON 2022
 date: 2022-08-18
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/2026/07/despre-nemurire.webp
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

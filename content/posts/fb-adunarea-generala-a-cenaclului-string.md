@@ -3,7 +3,7 @@ title: Adunarea Generală a Cenaclului StrING
 date: 2026-02-06
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-adunarea-generala-a-cenaclului-string.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

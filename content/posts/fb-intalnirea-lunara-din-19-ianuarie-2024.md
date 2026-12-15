@@ -3,7 +3,7 @@ title: Întâlnirea lunară din 19 ianuarie 2024
 date: 2024-01-20
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/2024/07/introducere.jpg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

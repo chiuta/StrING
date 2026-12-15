@@ -3,7 +3,7 @@ title: Întâlnirea cu membrii ASFAN: propunerea alianței ARES
 date: 2023-01-11
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-intalnirea-cu-membrii-asfan-propunerea-aliantei-ares.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

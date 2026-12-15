@@ -3,7 +3,7 @@ title: TEORIA COARDELOR
 date: 2024-08-06
 tags: Știință, Articole, TEORIA COARDELOR
 summary: este cea mai revoluționară idee apărută în fizică după teoria relativității și teoria cuantelor. Dar este ea oare veridică? Articol de Prof . Eduard WITTEN (1987) De la I
-cover: 
+cover: /media/covers/teoria-coardelor.svg
 source: https://centrulstring.ro/teoria-coardelor/
 draft: false
 ---

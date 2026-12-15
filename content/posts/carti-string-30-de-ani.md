@@ -3,7 +3,7 @@ title: STRING 30 de ani
 date: 2026-10-25
 tags: Literatura, Cărți, STRING 30 de ani, Volume
 summary: 
-cover: 
+cover: /media/2024/07/introducere.jpg
 source: https://centrulstring.ro/carti/string-30-de-ani/
 draft: false
 ---

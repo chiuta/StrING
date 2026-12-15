@@ -1,0 +1,327 @@
+@meta
+name=Esperanto
+tagline=Scienco · Prospektivo · Kreemo · Fikcio — sciencfikcia literaturo, scienco, artoj, amaskomunikiloj kaj astronomio
+description=Centrul StrING (CSPCF): Centro por Scienco, Prospektivo, Kreemo kaj Fikcio — sciencfikcia literaturo, revuoj, libroj, eventoj (Atlantykron, INFINIT), scienco, artoj, amaskomunikiloj kaj la Klubo de la Astroj. Sen kuketoj.
+footer.despre=Pri ni
+footer.facebook=Facebook
+footer.contact=Kontakto
+stub.open=Malfermi la retejon
+stub.foot=Centrul StrING — sen kuketoj, sen spurado.
+stub.noscript=La retejo funkcias plej bone kun ebligita JavaScript. Sen ĝi vi povas legi la artikolojn rekte:
+stub.pages=Paĝoj
+stub.nf=Paĝo ne trovita
+stub.nfp=La serĉata paĝo ne ekzistas.
+stub.back=Reen al
+stub.cardfoot=Centrul StrING · sciencfikcio · scienco · artoj
+stub.locale=eo
+stub.loc=eo
+stub.rss=Plej novaj artikoloj de Centrul StrING
+stub.date=eo
+@terms
+0|1 rezulto
+1|Hejmo
+2|Emfazo
+3|Dua emfazo
+4|Adreso
+7|Afiŝo
+8|Afiŝo kun QR-kodo (por presi)
+9|Afiŝoj kaj bildoj
+12|Vi mem elektas la kolorojn
+13|Animita
+14|Montri pli
+15|Artoj
+16|Hazarda artikolo
+17|Artikoloj
+18|Najbaraj artikoloj
+19|Antaŭa artikolo
+20|Sekva artikolo
+21|Aŭskulti
+22|Kaŝi la breton
+23|Aspekto
+24|Aspekto kaj legebleco
+25|Aspekto kaj legebleco: etoso, koloroj, grando de la teksto (nun: {0})
+28|Aŭtomata
+29|Flanka breto
+30|CENTRO POR SCIENCO, PROSPEKTIVO, KREEMO KAJ FIKCIO – CENTRUL STRING
+31|Serĉi
+32|Serĉi en la artikoloj
+33|Serĉi en la artikoloj…
+34|Serĉi…
+35|Centrul STRING
+36|Centrul StrING
+37|Centro por Scienco, Prospektivo, Kreemo kaj Fikcio
+38|Legi plu
+39|Legado
+40|La Klubo de la Astroj
+41|La Kordo
+42|QR-kodo
+43|QR-kodo de la artikolo
+44|QR-kodo por {0}
+45|Via kodo
+46|QR-kodoj
+47|Kontakto
+50|Kopiite ✓
+51|Kopii la ligilon
+52|Kun serifoj
+53|Propraj koloroj
+54|Enhavo
+55|Serĉo
+56|Malfermi en {0}
+57|Malfermi aŭ fermi la ĉefan menuon
+58|Malfermi en Google Maps
+59|Malfermi en OpenStreetMap
+60|Pri ni
+61|Pri la Centro
+62|Komenca grando
+63|Kunhavigi la artikolon
+64|Kunhavigi la paĝon
+65|Kunhavigi en {0} (malfermiĝas en nova langeto)
+66|Kunhavigi…
+67|Retpoŝto
+68|Eklipso
+69|Specialaj efektoj
+70|Etikedoj
+71|Etikedo
+72|Eventoj
+73|Esplori laŭ temo
+74|Facebook
+75|Tre klara (Verdana)
+76|Tiparo
+77|Sistema tiparo
+78|Fono
+83|Preta
+84|Krei alian kodon
+85|Krei alian QR-kodon →
+87|Mapo de la sondilo Voyager 1
+88|Pligrandigita bildo
+89|Antaŭa bildo
+91|Sekva bildo
+92|Bildoj
+93|Al la fino de la paĝo
+94|Al la komenco de la paĝo
+95|La legado ne povis komenciĝi. Provu alian voĉon.
+96|Voĉlegado
+97|Lingvo
+98|Literaturo
+99|Literaturo
+100|Hela
+101|Pli novaj
+102|Pli malnovaj
+103|Amaskomunikiloj
+104|Menuo
+105|Malsupra menuo
+106|Metamorfozo
+107|Malgrandigi
+108|Egallarĝa
+109|Pligrandigi
+110|Pligrandigi la bildon: {0}
+111|Grando de la teksto:
+112|Rapida navigado
+117|Open Sans (kiel en centrulstring.ro, apriora)
+118|Halti la legadon
+119|Halti la aŭtomatan prezenton
+120|Originalo ↗
+121|La serĉata paĝo ne ekzistas.
+122|Paĝo ne trovita
+123|Antaŭa alineo
+124|Sekva alineo
+125|Paŭzo
+126|Propra
+127|La Piramido
+128|Komenci la aŭtomatan prezenton
+129|Ĉefa
+130|Ludi la filmeton: {0}
+131|Remeti ĉion
+132|Reiri al la aprioraj koloroj
+133|Resonanco
+134|Salti al la enhavo
+135|La sekcioj de la Centro
+136|Sociaj retoj
+137|Interlinia spaco:
+138|Ĉirkaŭa sono
+139|Kosma sono
+140|Subteni la retejon
+145|Etoso
+146|Teksto
+149|Presi / konservi kiel PDF
+150|Ĉiuj afiŝoj →
+151|Ĉiuj artikoloj →
+152|Ĉiuj eventoj →
+153|Ĉiuj volumoj →
+154|Traduko
+155|Sendi per retpoŝto
+156|Plej novaj artikoloj
+157|Plej novaj novaĵoj
+159|Sekva evento
+160|Versio de la filmeto
+161|Vibroj
+162|Filmeto
+164|Rapideco
+165|Voĉo
+167|La volumoj de la Centro
+168|artikoloj
+169|kuketoj
+170|etikedoj
+171|minutoj
+172|horoj
+173|sekundoj
+175|tagoj
+176|{0} el {1}
+178|{0} min.
+179|{0} min. por legi
+180|{0} rezultoj
+181|Reen al la hejmo
+182|Ŝargi la mapon
+183|Fermi la kronometron
+184|Fermi la bildon
+185|Malhela
+186|Scienco
+187|Novaĵoj
+188|«Etikedoj»
+189|← Artikoloj
+190|← La artikolo
+191|← Etikedoj
+192|← Eventoj
+193|Bildartoj
+194|Astronomio
+195|Aŭdio
+196|Kosmonaŭtiko
+197|Libroj
+198|Gvida teamo
+199|Televidaj programoj
+200|Eseoj
+201|Filmo
+202|Historio
+203|Membroj
+204|Fondaj membroj
+205|Muziko
+206|Astronomia observatorio
+207|Pentrarto
+208|Poezio
+209|Prozo
+210|Revuoj
+211|Teatro
+212|Tekstoj
+213|Kritikaj tekstoj
+214|Ufologio
+215|Filmeto
+216|Antologio
+217|Revuo STRING {0}
+218|Evento
+219|Fantazia
+220|Fantazio
+221|Volumoj
+222|Revuo STRING
+223|La venonta generacio
+224|Veteranoj de Atlantykron
+225|Filmoj de Atlantykron
+226|Pri Centrul StrING
+227|La Cenaklo kaj Centrul STRING
+@titles
+0|Facebook — paĝoj kaj grupoj
+1|Agadoj de Centrul StrING por Atlantykron 36
+2|Konkludoj
+3|Esplori la homan farigon
+4|Esplori la evoluon de la vivo sur la Tero
+5|Esplori nekutimajn fenomenojn
+6|Esplori la naturleĝojn
+7|Esplori la akvan mondon
+8|Esplori la bestan mondon
+9|Esplori la subteran mondon
+10|Esplori la teran mondon
+11|Esplori la mitologion de la antikvaj eksterteruloj
+12|Esplori la plantajn organismojn
+13|Esplori per teknika kreemo
+14|Esplori niajn radikojn
+15|Esplori la kosmon
+16|Esplori la universon per artefarita inteligento
+17|Esplori la universon per mitologio
+18|Esplori la sonĝojn kaj la subkonscion
+19|Enkonduko
+20|Vojaĝo al la mondo preter la Komplekseco
+21|Senfinaj kriterioj por sciencistoj
+22|La konkero de la senfineco fare de la homo
+23|Ekskurso pri la senfineco kaj la gnoseologio
+24|Ĉu la senfineco ekzistas?
+25|Kvantuma fiziko kaj konstrua pensmaniero
+26|La senfineco de la kreemo
+27|La biologia infinitezimalo
+28|La senfineco: la punkto, kie la Finia spiras la Transcendan
+29|La senfineco preter la Matematiko kaj… en la Matematiko
+30|La senfineco en la Biologio. Ĉu la vivo estas senfina?
+31|La senfineco en la verkaro de Eminescu
+32|La senfineco tra la historio de la homaro
+33|La senfineco tra la okuloj de la hermetismo
+34|La senfineco
+35|Kreitaj senfinecoj
+36|Artefarita inteligento al la senfineco
+37|La homo, kiu ludis kun la senfineco
+38|La historio de la senfineco: koncize superrigardo
+39|Antaŭparolo
+40|La reflekto de la senfineco: la ligo inter Arto, Juro kaj Spiriteco
+41|La Rombo
+42|Spaco-Tempo STRING ’37
+43|STRING fariĝas 30-jara
+44|STRING fariĝas 35-jara
+45|Centrul StrING en Astrofest 2025
+46|Centrul STRING deziras al vi feliĉan Novjaron!
+47|Konkurso de sciencfikcia prozo Atlantykron 2024
+48|Konkurso de sciencfikcia prozo Atlantykron 36
+49|Konferenco «La kulturaj interŝanĝoj inter Rumanio kaj Koreio»
+50|Komunumo kaj Facebook-grupo
+51|Instagram
+52|Telefono kaj retpoŝto
+53|X
+54|YouTube-kanaloj
+55|Antaŭvorto
+56|Difini la aldonajn dimensiojn
+57|35 jaroj de la fondiĝo de Centrul String
+58|Ĝenerala Asembleo de la Cenaklo StrING
+59|Ĝenerala Asembleo kaj Cenaklo de la 9-a de decembro 2022
+60|Pasis 39 jaroj de la fondiĝo de Centrul StrING
+61|La aŭtoroj de la volumo INFINIT
+62|La Karavano de Scienco kaj Imagado en la Nacia Biblioteko
+63|La Cenaklo StrING de la 13-a de januaro
+64|Ĉeĥa Centro: projekciado de la filmo «I killed Einstein, Gentlemen»
+65|Centrul StrING festis 35 jarojn
+66|Centrul StrING en ASTROFEST 2023
+67|Centrul StrING rekomencis sian agadon post la ferioj
+68|Konferenco por difini la prioritatojn de la junuloj antaŭ la estontaj elektitoj
+69|«ECOUL STRINGURILOR»: lanĉo de la volumoj CUANTIC STRING 38 kaj ECOUL STRINGURILOR
+70|Final Frontier #7 — Foiro de SF- kaj fantaziaj libroj
+71|Renkontiĝo kun membroj de ASFAN: la propono de la alianco ARES
+72|Monata kunsido de la 19-a de januaro 2024
+73|«FANTAZIA NOKTO POR PACO»: subskribo de la alianco ARES
+74|La premiitoj de Centrul StrING ĉe ATLANTYKRON 2022
+75|«Somera lernejo por junuloj» organizita de FTMB
+76|SF-mallongfilmoj faritaj ĉe ATLANTYKRON
+77|«SPACO – TEMPO STRING 37»: projekto subtenata ĉe la sidejo de FTMB
+78|Inaŭguro de la ekspozicio «De Ionicel kaj Aurel Manole ĝis Mihai Constantin», ĉe ATLANTYKRON 2022
+79|La volumo PRETER LA HORIZONTO, en preparo
+80|INVITO: NOVAJ MEMBROJ DE STRING 2023
+81|Agadoj de la membroj de STRING
+82|Vicdirektoro
+83|Ĝenerala direktoro
+84|Prezidanto
+85|Ĝenerala sekretario
+86|Estraro
+87|Teamo de kunordigantoj
+88|Grupo de spertuloj
+89|Reprezenta grupo
+90|Fondaj membroj
+91|Membroj de Centrul StrING ĉe la 35-a datreveno de FTMB
+92|Senmorteco — neebla revo aŭ la venonta limo de la homaro?
+93|Fantazia nokto por esploristoj: «Preter la horizonto»
+94|Fantazia nokto por INFINIT
+95|Inter inteligentoj — alia vespero, la 8-an de majo 2026
+96|La realigo de la datreva volumo SPACO – TEMPO STRING 37
+97|La Revuo
+98|String Fanzino
+99|Spaco – Tempo STRING 37
+100|StrING: kreado, fikcio kaj eblaj mondoj
+@terms
+228|Ĉi tiu artikolo ne estis tradukita; la originala teksto en la rumana estas montrata.
+229|Traduki ĉi tiun artikolon en via retumilo
+230|Tradukado…
+231|Loka traduko ne disponeblas por ĉi tiu lingvo en via retumilo.
+232|Aŭtomata traduko, farita loke en via retumilo (nenio estas sendata tra la interreto).

@@ -3,7 +3,7 @@ title: X
 date: 2024-07-24
 tags: Despre, Contact
 summary: <https://x.com/centrulstring Tweets by CentrulString
-cover: 
+cover: /media/covers/contact-x.svg
 source: https://centrulstring.ro/contact/x/
 draft: false
 ---

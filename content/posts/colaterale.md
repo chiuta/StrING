@@ -3,7 +3,7 @@ title: COLATERALE
 date: 2026-10-24
 tags: Literatura, Cărți, Printre inteligențe
 summary: CuDragaVoie.ro Oamenii au scris, în 2026, un volum academic numit Printre Inteligențe . Scurt după, din diverse puncte ale timpului — unele mai timpurii decât nașterea tipăritur
-cover: 
+cover: /media/2026/01/qr-code-1.png
 source: https://centrulstring.ro/colaterale/
 draft: false
 ---

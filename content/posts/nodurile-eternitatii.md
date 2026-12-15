@@ -3,7 +3,7 @@ title: Nodurile Eternității
 date: 2024-11-02
 tags: Literatura, Texte
 summary: Ecoul Stringurilor: 1. Timpul Destrămat – MaRa 2. Spațiul Învolburat 3. Umbrele Multiversului 4. Multiversuri Imaginare 5. Noul Fundament – CosTelor 6. Genera
-cover: 
+cover: /media/covers/nodurile-eternitatii.svg
 source: https://centrulstring.ro/nodurile-eternitatii/
 draft: false
 ---

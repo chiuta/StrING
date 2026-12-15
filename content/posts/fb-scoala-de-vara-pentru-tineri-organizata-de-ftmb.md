@@ -3,7 +3,7 @@ title: „Școala de vară pentru tineri” organizată de FTMB
 date: 2022-08-25
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-scoala-de-vara-pentru-tineri-organizata-de-ftmb.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

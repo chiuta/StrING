@@ -3,7 +3,7 @@ title: Echipa de coordonatori
 date: 2024-07-24
 tags: Despre, Istoric, Membrii
 summary: Compartiment literatură: Cenaclul ştiinţific-literar „STRING”, redacţia revistei STRING. Compartiment ART’SF : teatru, artă plastic, design, vestimentaţia viitorului, alte forme 
-cover: 
+cover: /media/covers/istoric-membrii-echipa-de-coordonatori.svg
 source: https://centrulstring.ro/istoric/membrii/echipa-de-coordonatori/
 draft: false
 ---

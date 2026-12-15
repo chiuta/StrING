@@ -3,7 +3,7 @@ title: Centrul StrING și-a reînceput activitatea după vacanță
 date: 2025-09-05
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-centrul-string-si-a-reinceput-activitatea-dupa-vacanta.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

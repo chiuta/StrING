@@ -3,7 +3,7 @@ title: Volumul DINCOLO DE ORIZONT, în lucru
 date: 2024-03-28
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/2024/07/introducere.jpg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

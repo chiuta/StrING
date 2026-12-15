@@ -3,7 +3,7 @@ title: Membrii
 date: 2024-07-24
 tags: Despre, Istoric, Membrii
 summary: Consiliul director Grupul de reprezentare Grupul de experți Echipa de coordonatori Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi F
-cover: 
+cover: /media/covers/istoric-membrii.svg
 source: https://centrulstring.ro/istoric/membrii/
 draft: false
 ---

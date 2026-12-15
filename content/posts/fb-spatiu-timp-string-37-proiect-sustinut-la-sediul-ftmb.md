@@ -3,7 +3,7 @@ title: „SPAȚIU – TIMP STRING 37”: proiect susținut la sediul FTMB
 date: 2024-10-05
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-spatiu-timp-string-37-proiect-sustinut-la-sediul-ftmb.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

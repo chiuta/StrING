@@ -3,7 +3,7 @@ title: Cărți
 date: 2024-11-04
 tags: Literatura, Cărți
 summary: Centenarium StrING (2017) STRING 30 de ani (2017) STRING 35 de ani (2022) Dincolo de orizont (2024) Spațiu-Timp, STRING ’37 (2024) Autor - Centrul STRING Centrul pentru Ştiinţe,
-cover: 
+cover: /media/covers/carti.svg
 source: https://centrulstring.ro/carti/
 draft: false
 ---

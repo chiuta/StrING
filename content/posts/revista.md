@@ -3,7 +3,7 @@ title: Revista
 date: 2026-02-07
 tags: Literatura, Reviste, Revista STRING
 summary: Revista STRING Satelit-STRING String Fanzin Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi Ficţiune denumit pe scurt Centrul STRING, este o asociaţi
-cover: 
+cover: /media/covers/revista.svg
 source: https://centrulstring.com/revista/
 draft: false
 ---

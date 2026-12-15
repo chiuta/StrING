@@ -27,11 +27,12 @@ async function load_unused(dir) {
   return out;
 }
 
-const LANGS = ['ro', 'en', 'fr'];
-const LNAME = { ro: 'Română', en: 'English', fr: 'Français' };
+// Limbile de pe centrulstring.ro (Transposh): română, engleză, franceză, germană, spaniolă, italiană, portugheză, japoneză, coreeană, chineză, latină, esperanto
+const LANGS = ['ro', 'en', 'fr', 'de', 'es', 'it', 'pt', 'ja', 'ko', 'zh', 'la', 'eo'];
 const I18N = { ro: null };
 for (const l of LANGS.slice(1)) I18N[l] = JSON.parse(await readFile(join(ROOT, `single/i18n/${l}.json`), 'utf8'));
-const BASE = { ro: '', en: '/en', fr: '/fr' };
+const LNAME = { ro: 'Română', ...Object.fromEntries(LANGS.slice(1).map(l => [l, I18N[l].name])) };
+const BASE = Object.fromEntries(LANGS.map(l => [l, l === 'ro' ? '' : '/' + l]));
 const slugifyL = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const now = new Date();
 
@@ -43,11 +44,15 @@ async function loadAll(dir, lang) {
     let rl = false;
     if (lang !== 'ro') {
       const tf = join(ROOT, 'content/i18n', lang, dir.split('/').pop(), slug + '.md');
+      const L = I18N[lang];
       if (existsSync(tf)) {
         const t = parseFront(await readFile(tf, 'utf8'));
         meta = { ...meta, title: t.meta.title || meta.title, summary: t.meta.summary ?? meta.summary }; body = t.body;
-        meta.tags = (meta.tags || []).map(g => I18N[lang].tags[g] || g);
-      } else rl = true;
+      } else {
+        rl = true; // corpul rămâne în română; titlul se traduce din tabelul de titluri
+        const tt = String(meta.title || ''), rv = tt.match(/^Revista STRING (\d+)$/);
+        meta = { ...meta, title: rv ? (L.ui['Revista STRING {0}'] || tt).replace('{0}', rv[1]) : (L.titles[tt] || tt) };
+      }
     }
     out.push({ meta, body, slug, rl });
   }
@@ -89,7 +94,7 @@ for (const lang of LANGS) {
   for (const p of [...posts, ...pages]) for (const m of (p.h + ' ' + (p.c || '')).matchAll(/\/media\/[A-Za-z0-9._\/-]+/g)) used.add(m[0]);
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
   const ogOk = p => existsSync(join(ROOT, 'content/og', ogDir(lang), p.s + '.jpg'));
-  const evTag = I ? (I.tags['eveniment'] || 'eveniment') : 'eveniment';
+  const evTag = 'eveniment'; // etichetele rămân în română (slug stabil); doar afișarea se traduce
   const data = {
     cfg: {
       title: site.title, tagline: I ? I.tagline : site.tagline, description: I ? I.description : site.description, url: URL_, blog: 'https://centrulstring.ro',
@@ -196,4 +201,4 @@ try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/medi
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'CNAME'), join(SITE_DIR, 'CNAME')); } catch { }
 try { await cp(join(ROOT, '.well-known'), join(SITE_DIR, '.well-known'), { recursive: true }); await writeFile(join(SITE_DIR, '.nojekyll'), ''); } catch { }
-console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (3 limbi), sitemap.xml, rss.xml ×3, robots.txt, 404.html`);
+console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (${LANGS.length} limbi), sitemap.xml, rss.xml ×3, robots.txt, 404.html`);

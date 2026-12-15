@@ -3,7 +3,7 @@ title: Cenaclul StrING din 13 ianuarie
 date: 2023-01-14
 tags: Facebook, Știri
 summary: 
-cover: 
+cover: /media/covers/fb-cenaclul-string-din-13-ianuarie.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

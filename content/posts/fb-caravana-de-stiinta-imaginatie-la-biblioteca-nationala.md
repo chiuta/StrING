@@ -3,7 +3,7 @@ title: Caravana de Știință&Imaginație, la Biblioteca Națională
 date: 2022-09-10
 tags: Facebook
 summary: 
-cover: 
+cover: /media/covers/fb-caravana-de-stiinta-imaginatie-la-biblioteca-nationala.svg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

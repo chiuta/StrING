@@ -3,7 +3,7 @@ title: Grupul de experți
 date: 2024-11-11
 tags: Despre, Istoric, Membrii
 summary: Membrii centrului nostru au fost apreciaţi pentru realizările lor în domeniile literar, ştiinţific, artă și film dovadă fiind nenumăratele premii obţinute de aceştia la manifestări
-cover: 
+cover: /media/covers/istoric-membrii-grupul-de-experti.svg
 source: https://centrulstring.ro/istoric/membrii/grupul-de-experti/
 draft: false
 ---

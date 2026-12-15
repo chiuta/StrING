@@ -1,0 +1,327 @@
+@meta
+name=Latina
+tagline=Scientia · Prospectus · Creativitas · Fictio — litterae scientiae fictae, scientia, artes, instrumenta communicationis et astronomia
+description=Centrul StrING (CSPCF): Centrum Scientiae, Prospectus, Creativitatis et Fictionis — litterae scientiae fictae, ephemerides, libri, eventus (Atlantykron, INFINIT), scientia, artes, instrumenta communicationis et Sodalicium Astrorum. Sine crustulis.
+footer.despre=De nobis
+footer.facebook=Facebook
+footer.contact=Contactus
+stub.open=Situm aperire
+stub.foot=Centrul StrING — sine crustulis, sine vestigiis.
+stub.noscript=Situs melius operatur cum JavaScript activato. Sine eo, articulos directe legere potes:
+stub.pages=Paginae
+stub.nf=Pagina non inventa
+stub.nfp=Pagina quam quaeris non exstat.
+stub.back=Redire ad
+stub.cardfoot=Centrul StrING · scientia ficta · scientia · artes
+stub.locale=la
+stub.loc=it-IT
+stub.rss=Novissimi articuli Centrul StrING
+stub.date=it-IT
+@terms
+0|1 eventus
+1|Domus
+2|Accentus
+3|Accentus secundus
+4|Inscriptio
+7|Tabula nuntiaria
+8|Tabula nuntiaria cum codice QR (ad imprimendum)
+9|Tabulae et imagines
+12|Tu colores eligis
+13|Animata
+14|Plura ostende
+15|Artes
+16|Articulus fortuitus
+17|Articuli
+18|Articuli vicini
+19|Articulus prior
+20|Articulus sequens
+21|Audi
+22|Vectes occulta
+23|Species
+24|Species et legibilitas
+25|Species et legibilitas: thema, colores, magnitudo litterarum (nunc: {0})
+28|Automatica
+29|Latus lateris
+30|CENTRUM SCIENTIAE, PROSPECTUS, CREATIVITATIS ET FICTIONIS – CENTRUL STRING
+31|Quaere
+32|In articulis quaere
+33|In articulis quaere…
+34|Quaere…
+35|Centrul STRING
+36|Centrul StrING
+37|Centrum Scientiae, Prospectus, Creativitatis et Fictionis
+38|Plura lege
+39|Lectio
+40|Sodalicium Astrorum
+41|Chorda
+42|Codex QR
+43|Codex QR articuli
+44|Codex QR pro {0}
+45|Codex tuus
+46|Codices QR
+47|Contactus
+50|Exscriptum ✓
+51|Nexum exscribe
+52|Cum serifis
+53|Colores proprii
+54|Index
+55|Quaestio
+56|Aperi in {0}
+57|Menu principale aperi vel claude
+58|Aperi in Google Maps
+59|Aperi in OpenStreetMap
+60|De nobis
+61|De Centro
+62|Magnitudo initialis
+63|Articulum communica
+64|Paginam communica
+65|Communica in {0} (in nova tabella aperitur)
+66|Communica…
+67|Epistula electronica
+68|Defectio
+69|Effectus speciales
+70|Tituli
+71|Titulus
+72|Eventus
+73|Per themata explora
+74|Facebook
+75|Perspicua (Verdana)
+76|Typus litterarum
+77|Typus systematis
+78|Fundum
+83|Factum
+84|Alium codicem gignere
+85|Alium codicem QR gignere →
+87|Tabula sondae Voyager 1
+88|Imago aucta
+89|Imago prior
+91|Imago sequens
+92|Imagines
+93|Ad finem paginae
+94|Ad initium paginae
+95|Lectio incipere non potuit. Aliam vocem tempta.
+96|Lectio sonora
+97|Lingua
+98|Litterae
+99|Litterae
+100|Clara
+101|Recentiora
+102|Antiquiora
+103|Instrumenta communicationis
+104|Menu
+105|Menu imae paginae
+106|Metamorphosis
+107|Minue
+108|Aequalis latitudinis
+109|Auge
+110|Imaginem auge: {0}
+111|Magnitudo textus:
+112|Navigatio celeris
+117|Open Sans (ut in centrulstring.ro, praedefinita)
+118|Lectionem sistere
+119|Praesentationem automaticam sistere
+120|Originale ↗
+121|Pagina quam quaeris non exstat.
+122|Pagina non inventa
+123|Paragraphus prior
+124|Paragraphus sequens
+125|Pausa
+126|Propria
+127|Pyramis
+128|Praesentationem automaticam incipere
+129|Principale
+130|Pelliculam age: {0}
+131|Omnia restitue
+132|Ad colores praedefinitos redire
+133|Resonantia
+134|Ad contentum transili
+135|Sectiones Centri
+136|Retia socialia
+137|Spatium inter versus:
+138|Sonus ambiens
+139|Sonus cosmicus
+140|Situm adiuva
+145|Thema
+146|Textus
+149|Imprime / serva ut PDF
+150|Omnes tabulae →
+151|Omnes articuli →
+152|Omnes eventus →
+153|Omnia volumina →
+154|Translatio
+155|Per epistulam mitte
+156|Novissimi articuli
+157|Novissima nuntia
+159|Eventus proximus
+160|Versio pelliculae
+161|Vibrationes
+162|Pellicula
+164|Celeritas
+165|Vox
+167|Volumina Centri
+168|articuli
+169|crustula
+170|tituli
+171|minuta
+172|horae
+173|secunda
+175|dies
+176|{0} ex {1}
+178|{0} min.
+179|{0} min. legendi
+180|{0} eventus
+181|Domum redire
+182|Tabulam onera
+183|Horologium claude
+184|Imaginem claude
+185|Obscura
+186|Scientia
+187|Nuntia
+188|«Tituli»
+189|← Articuli
+190|← Articulus
+191|← Tituli
+192|← Eventus
+193|Artes visuales
+194|Astronomia
+195|Sonus
+196|Cosmonautica
+197|Libri
+198|Moderatores
+199|Spectacula televisifica
+200|Essaya
+201|Pellicula
+202|Historia
+203|Sodales
+204|Sodales fundatores
+205|Musica
+206|Specula astronomica
+207|Pictura
+208|Poesis
+209|Prosa
+210|Ephemerides
+211|Theatrum
+212|Textus
+213|Textus critici
+214|Ufologia
+215|Pellicula
+216|Anthologia
+217|Ephemeris STRING {0}
+218|Eventus
+219|Phantasticum
+220|Phantasia
+221|Volumina
+222|Ephemeris STRING
+223|Generatio proxima
+224|Veterani Atlantykron
+225|Pelliculae Atlantykron
+226|De Centrul StrING
+227|Cenaculum et Centrul STRING
+@titles
+0|Facebook — paginae et greges
+1|Actiones Centrul StrING pro Atlantykron 36
+2|Conclusiones
+3|Exploratio fieri humani
+4|Exploratio evolutionis vitae in Terra
+5|Exploratio phaenomenorum insolitorum
+6|Exploratio legum naturae
+7|Exploratio mundi aquatici
+8|Exploratio mundi animalium
+9|Exploratio mundi subterranei
+10|Exploratio mundi terrestris
+11|Exploratio mythologiae extraterrestrium antiquorum
+12|Exploratio organismorum vegetabilium
+13|Exploratio per creativitatem technicam
+14|Exploratio radicum nostrarum
+15|Exploratio spatii
+16|Exploratio universi per Intellegentiam Artificialem
+17|Exploratio universi per mythologiam
+18|Exploratio somniorum et subconscientiae
+19|Introductio
+20|Iter ad mundum ultra Complexitatem
+21|Criteria infinita pro scientiae peritis
+22|Infiniti ab homine expugnatio
+23|Excursus de infinito et gnoseologia
+24|Estne infinitum?
+25|Physica quantica et mens constructiva
+26|Infinitas creativitatis
+27|Infinitesimum biologicum
+28|Infinitum: punctum ubi Finitum Transcendens spirat
+29|Infinitum ultra Mathematicam et… in Mathematica
+30|Infinitum in Biologia. Estne vita infinita?
+31|Infinitum in opere Eminescu
+32|Infinitum per cursum humanitatis
+33|Infinitum oculis hermetismi
+34|Infinitum
+35|Infinita creata
+36|Intellegentia Artificialis ad infinitum
+37|Homo qui cum infinito lusit
+38|Fabula infiniti: summaria conspectus
+39|Praefatio
+40|Reflexio infiniti: nexus inter Artem, Ius et Spiritalitatem
+41|Rhombus
+42|Spatium-Tempus STRING ’37
+43|STRING triginta annos natum
+44|STRING triginta quinque annos natum
+45|Centrul StrING in Astrofest 2025
+46|Centrul STRING vobis felicem novum annum precatur!
+47|Certamen prosae scientiae fictae Atlantykron 2024
+48|Certamen prosae scientiae fictae Atlantykron 36
+49|Conventus «Commercia culturalia inter Romaniam et Coream»
+50|Communitas et grex Facebook
+51|Instagram
+52|Telephonum et epistula electronica
+53|X
+54|Canales YouTube
+55|Praefatio
+56|Definitio dimensionum additarum
+57|XXXV anni a condito Centrul String
+58|Conventus generalis Cenaculi StrING
+59|Conventus generalis et Cenaculum die 9 Decembris 2022
+60|XXXIX anni a condito Centrul StrING praeterierunt
+61|Auctores voluminis INFINIT
+62|Caravana Scientiae et Imaginationis in Bibliotheca Nationali
+63|Cenaculum StrING die 13 Ianuarii
+64|Centrum Bohemicum: pellicula «I killed Einstein, Gentlemen» proiecta
+65|Centrul StrING triginta quinque annos celebravit
+66|Centrul StrING in ASTROFEST 2023
+67|Centrul StrING post ferias actionem reiniit
+68|Conventus ad prioritates iuvenum apud futuros electos statuendas
+69|«ECOUL STRINGURILOR»: volumina CUANTIC STRING 38 et ECOUL STRINGURILOR edita
+70|Final Frontier #7 — Nundinae librorum SF et phantasiae
+71|Congressus cum sodalibus ASFAN: propositum foederis ARES
+72|Conventus menstruus die 19 Ianuarii 2024
+73|«NOX PHANTASTICA PRO PACE»: foedus ARES subscriptum
+74|Praemiati Centrul StrING in ATLANTYKRON 2022
+75|«Schola aestiva iuvenum» a FTMB ordinata
+76|Pelliculae breves SF in ATLANTYKRON factae
+77|«SPATIUM – TEMPUS STRING 37»: propositum in sede FTMB sustentum
+78|Inauguratio expositionis «Ab Ionicel et Aurel Manole ad Mihai Constantin», in ATLANTYKRON 2022
+79|Volumen ULTRA HORIZONTEM, in opere
+80|INVITATIO: NOVI SODALES STRING 2023
+81|Actiones a sodalibus STRING gestae
+82|Vicedirector
+83|Director generalis
+84|Praeses
+85|Secretarius generalis
+86|Consilium directorum
+87|Turma coordinatorum
+88|Coetus peritorum
+89|Coetus repraesentationis
+90|Sodales fundatores
+91|Sodales Centrul StrING in XXXV anniversario FTMB
+92|Immortalitas — somnium impossibile an proximus limes humanitatis?
+93|Nox phantastica pro exploratoribus: «Ultra horizontem»
+94|Nox phantastica pro INFINIT
+95|Inter intellegentias — vespera dissimilis, die 8 Maii 2026
+96|Confectio voluminis anniversarii SPATIUM – TEMPUS STRING 37
+97|Ephemeris
+98|String Fanzine
+99|Spatium – Tempus STRING 37
+100|StrING: creatio, fictio et mundi possibiles
+@terms
+228|Hic articulus translatus non est; textus originalis Romanice ostenditur.
+229|Hunc articulum in navigatro tuo transfer
+230|Transfertur…
+231|Translatio localis pro hac lingua in navigatro tuo non praesto est.
+232|Translatio automatica, in navigatro tuo localiter facta (nihil per interrete mittitur).
