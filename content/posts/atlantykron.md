@@ -1,7 +1,7 @@
 ---
 title: Atlantykron
 date: 2024-09-01
-tags: Știri, Video, Atlantykron, Eveniment
+tags: Știri, Video, Atlantykron, Eveniment, Media
 summary: Academia Atlantykron reprezintă o şcoală de vară, organizată în natură şi dedicată cunoaşterii. Pentru zece zile pe an, pe un ostrov sălbatic în mijlocul Dunării, de mărimea unui s
 cover: /media/2024/09/insula_atlantykron.jpg
 source: https://centrulstring.ro/atlantykron/

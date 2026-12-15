@@ -1,7 +1,7 @@
 ---
 title: Explorarea prin creativitate tehnică
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Istoric : primele instrumente, focul, revoluția neolitică, irigațiile, navigația, inventarea scrisului, fierul, praful de pușcă, moara de vânt, busola, ceasul mecanic, desene și 
 cover: /media/2024/07/alexandruionutchiuta.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-prin-creativitate-tehnica/

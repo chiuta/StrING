@@ -1,7 +1,7 @@
 ---
 title: Cruciada lui Moreaugarin
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic
+tags: Știri, Generația STRING, Antologie, Fantastic, Cărți
 summary: Ibhib, tunarul din Longville, m-a stârnit din bârlog. Vreme de-o săptămână încheiată s-a foit prin catacombele din Beauburg. A-ntrebat de mine în stânga și-n dreapta. S-a dat în st
 cover: /media/2023/10/breastplate.jpg
 source: https://centrulstring.ro/cruciada-lui-moreaugarin/

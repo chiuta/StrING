@@ -1,7 +1,7 @@
 ---
 title: Explorarea lumii acvatice
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Istoria succintă a domeniului de explorare, din zorii omenirii până în prezent : Oceanografia, Biologia marină, Geologia subacvatică, Arheologia subacvatică, Cartografierea subac
 cover: /media/2024/07/pierry.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-lumii-acvatice/

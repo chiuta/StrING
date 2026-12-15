@@ -1,7 +1,7 @@
 ---
 title: Eu, cel din oglindă
 date: 2023-10-24
-tags: Știri, Generația următoare, Antologie, Fantastic
+tags: Știri, Generația următoare, Antologie, Fantastic, Cărți
 summary: Un om care a trăit toată viața în decădere și ignoranță, purtat mereu ca o frunză în bătaia vântului, se va agăța de orice iluzie, își va face tot felul de scenarii nerealiste că v
 cover: /media/2023/10/cel-din-oglinda.jpg
 source: https://centrulstring.ro/eu-cel-din-oglinda/

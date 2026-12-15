@@ -1,7 +1,7 @@
 ---
 title: Multiversuri Imaginare
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa privea în gol, obosită și totodată copleșită de magnitudinea a ceea ce tocmai experimentase. După ce stabilizase nodul multiversal, liniștea revenise, dar numai la suprafață. 
 cover: /media/2024/10/0c774017-4dea-430f-8afa-323ffaacb007.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/multiversuri-imaginare/

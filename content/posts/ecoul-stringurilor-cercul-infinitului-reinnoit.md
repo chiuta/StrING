@@ -1,7 +1,7 @@
 ---
 title: Cercul Infinitului Reînnoit
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După integrarea paradoxurilor și contradicțiilor în Mozaicul Existenței Multidimensionale , MaRa și CosTelor simțeau că au atins un nou apogeu al înțelegerii. Realitatea devenise 
 cover: /media/2024/10/ac1d2099-ede5-4eb4-b6e5-768efad4d8fc.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/cercul-infinitului-reinnoit/

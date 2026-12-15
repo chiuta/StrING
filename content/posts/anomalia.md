@@ -1,7 +1,7 @@
 ---
 title: Anomalia
 date: 2023-10-24
-tags: Știri, Generația următoare, Antologie, Literatura, SF
+tags: Știri, Generația următoare, Antologie, Literatura, SF, Cărți, sci-fi, Science Fiction
 summary: N-am făcut rău nimănui până acum. Și nici nu știu dacă sunt în stare. O să aflu. Totul a început de la un copil. Cine mai face copii azi? Bani de consultații, ecografii, bani pentr
 cover: /media/2023/10/robot-scaled-1.jpg
 source: https://centrulstring.ro/anomalia/

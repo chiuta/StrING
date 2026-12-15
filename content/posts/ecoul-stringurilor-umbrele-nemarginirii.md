@@ -1,7 +1,7 @@
 ---
 title: Umbrele Nemărginirii
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Fractura Eternității nu se oprise. MaRa și CosTelor porniseră într-o călătorie fără precedent, traversând barierele dintre dimensiuni, căutând să restabilească echilibrul în Multiv
 cover: /media/2024/10/3a0959e5-3336-480c-8ace-384f0c80bd5c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrele-nemarginirii/

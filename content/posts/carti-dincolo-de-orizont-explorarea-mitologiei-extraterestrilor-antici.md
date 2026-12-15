@@ -1,7 +1,7 @@
 ---
 title: Explorarea mitologiei extratereștrilor antici
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Asia : Împăratul Galben, Dragoni, Pietrele Dropa, Vimana, Brahmastra, Templul Kailasa, Arkhaim, Sculptura Shigir, Anunnaki, Ziguratul, Tăblițele Mul Apin, Bateria din Bagdad, Car
 cover: /media/2024/07/andreialexandru.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-mitologiei-extraterestrilor-antici/

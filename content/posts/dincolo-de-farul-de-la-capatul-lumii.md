@@ -1,7 +1,7 @@
 ---
 title: Dincolo de Farul de la Capătul Lumii
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, Literatura
+tags: Știri, Generația STRING, Antologie, Fantastic, Literatura, Cărți
 summary: Vasul de Sânge al autiștilor aluneca neauzit prin ceața vâscoasă. Alexandru Vromihene încerca să-și mențină postura verticală pe punte, alături de comandantul trupei de mercenari. 
 cover: /media/2023/10/lighthouse-end-of-world.jpg
 source: https://centrulstring.ro/dincolo-de-farul-de-la-capatul-lumii/

@@ -1,7 +1,7 @@
 ---
 title: Director general
 date: 2024-07-23
-tags: Despre, Istoric, Membrii
+tags: Despre, Istoric, Membrii, Echipa de Conducere
 summary: Responsabil cu managementul asociaţiei şi activităţile legate de relațiile interne și externe. În lipsa președintelui preia și activitățile acestuia. Autor - Andrei Alexandru St
 cover: /media/2024/07/andreialexandru.jpg
 source: https://centrulstring.ro/istoric/membrii/consiliul-director/director-general/

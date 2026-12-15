@@ -1,7 +1,7 @@
 ---
 title: Timpul destrămat
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Partea I Soarele se ridica ușor pe cer de la apus, sfidând orice lege cunoscută a cerului. Oamenii priveau uimiți acest fenomen imposibil, în timp ce cerul se învârtea haotic d
 cover: /media/2024/10/4e7eace9-994b-45af-b77d-7392c29bad2c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/timpul-destramat/

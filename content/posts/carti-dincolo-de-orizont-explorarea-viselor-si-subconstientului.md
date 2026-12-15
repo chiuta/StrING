@@ -1,7 +1,7 @@
 ---
 title: Explorarea viselor și subconștientului
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Scurt istoric : Comunitatea indo‑europeană, Persani cu profesioniști instruiți numiți magus , Mesopotamienii, Egiptul Antic, Grecia Antică, India, perioada Evului Mediu, apariți
 cover: /media/2024/07/cristinanegreanu.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-viselor-si-subconstientului/

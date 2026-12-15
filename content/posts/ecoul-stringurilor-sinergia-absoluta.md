@@ -1,7 +1,7 @@
 ---
 title: Sinergia Absolută
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După ce MaRa și CosTelor au acceptat rolul de Gardieni Cosmici, s-au trezit într-o nouă dimensiune a existenței, una în care conștiința lor se extindea dincolo de limitele oricărui
 cover: /media/2024/10/af44eca9-618c-4c54-93d8-2f60ffb40243.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/sinergia-absoluta/

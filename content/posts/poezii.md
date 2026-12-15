@@ -1,7 +1,7 @@
 ---
 title: Poezii
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Literatura, Poezie
+tags: Știri, Generația STRING, Antologie, Literatura, Poezie, Cărți
 summary: PRIMORDIALĂ Curge dintr-un ochi gigantic, lacrima de început, Universul fantomatic zace stins în transparență, cade forma globulară printr-un spațiu conceput de gândirea infernal
 cover: /media/2023/10/2014-09-21-14.50.42.jpg
 source: https://centrulstring.ro/poezii/

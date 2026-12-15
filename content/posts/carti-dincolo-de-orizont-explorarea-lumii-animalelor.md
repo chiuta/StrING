@@ -1,7 +1,7 @@
 ---
 title: Explorarea lumii animalelor
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: O istorie succintă : Biologia Inteligența animalelor — explorarea prin imaginar/ficțiune speculativă : studiul inteligenței animalelor Realizări notabile : Gimn
 cover: /media/2024/07/eleodorbistriceanu.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-lumii-animalelor/

@@ -1,7 +1,7 @@
 ---
 title: Artefactul
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Literatura, SF
+tags: Știri, Generația STRING, Antologie, Literatura, SF, Cărți, sci-fi, Science Fiction
 summary: Era o lume foarte veche. Făcea parte dintre sistemele clasificate ca retrograde. Evenimentele la care ai participat acolo, sau legate de acțiunile tale, au fost consemnate într-o î
 cover: /media/2023/10/alien-world.jpg
 source: https://centrulstring.ro/artefactul/

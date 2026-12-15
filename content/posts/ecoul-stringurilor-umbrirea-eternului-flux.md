@@ -1,7 +1,7 @@
 ---
 title: Umbrirea Eternului Flux
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: În vastitatea Multiversului, MaRa și CosTelor ajunseseră să stăpânească arta Creației Dinamice. Sub îndrumarea Cântecului Singuralităților, ei supravegheau nașterea și destrămarea 
 cover: /media/2024/10/2e3bd6d4-84f5-4fc9-a29c-a7e1b594c9fd.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrirea-eternului-flux/

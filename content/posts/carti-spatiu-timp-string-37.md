@@ -1,7 +1,7 @@
 ---
 title: Spațiu-Timp STRING ’37
 date: 2026-10-25
-tags: Literatura, Cărți, Spațiu-Timp STRING 37, Volume
+tags: Literatura, Cărți, Spațiu-Timp STRING 37, Volume, Spațiu-Timp
 summary: 
 cover: 
 source: https://centrulstring.ro/carti/spatiu-timp-string-37/

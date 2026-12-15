@@ -1,7 +1,7 @@
 ---
 title: IOSIF
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, Literatura
+tags: Știri, Generația STRING, Antologie, Fantastic, Literatura, Cărți
 summary: Privesc frânghia şi trupul mic cade, bufneşte înfiorător, o strâng în braţe, rămânem culcaţi amândoi, plouă peste noi, plouă. Încet, foarte încet, răpăitul devine mai slab, zgomotu
 cover: /media/2023/10/star-dust-magic.jpg
 source: https://centrulstring.ro/iosif/

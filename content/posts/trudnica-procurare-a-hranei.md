@@ -1,7 +1,7 @@
 ---
 title: Trudnică procurare a hranei…
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic
+tags: Știri, Generația STRING, Antologie, Fantastic, Cărți
 summary: Călăreţii se opriseră pe culme, privind viermele lung al caravanei ce se târa greoi prin praf. Apoi unul dintre oşteni scoase un strigăt ascuţit, pătrunzător. Aydin întoarse capul 
 cover: /media/2023/10/rose.jpg
 source: https://centrulstring.ro/trudnica-procurare-a-hranei/

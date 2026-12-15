@@ -1,7 +1,7 @@
 ---
 title: Vârfurile Conștiinței Colective
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: În urma creării Nodului Libertății Infinitului, MaRa și CosTelor trăiau acum într-o realitate mai vastă și mai complexă decât oricând. Realitățile, odată constrânse de limitele Nod
 cover: /media/2024/10/3cd52857-9749-4760-b3f1-356861c93d8c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/varfurile-constiintei-colective/

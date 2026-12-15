@@ -1,7 +1,7 @@
 ---
 title: Apexul Tăcerii
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor trăiau în umbra unei fragilități cosmice care nu mai putea fi ignorată. Deși reușiseră să amâne Focul Regenerării, prezența lui, latentă și neîndurătoare, rămânea 
 cover: /media/2024/10/ac20e4b2-32f7-4b87-9ebd-ccfccbee3d92.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/apexul-tacerii/

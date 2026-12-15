@@ -23,7 +23,7 @@
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
   
-  <div class="ro-bar"><div class="ro-w"><span>StrING: Creație, ficțiune și lumi posibile</span><time id="rodate"></time></div></div>
+  <div class="ro-bar"><div class="ro-w"><a class="ro-tk" id="rotk" href="#/">StrING: Creație, ficțiune și lumi posibile</a><time id="rodate"></time></div></div>
   <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="Centrul StrING — acasă"></a><div class="ro-r"><p>Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune</p><div class="ro-big" role="img" aria-label="StrING"></div></div></div></div>
   <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
@@ -262,13 +262,18 @@ function share(title, url) {
 }
 const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</section>`;
 
+const SOC = [['Facebook', 'https://www.facebook.com/centrulstring', 'f', '#1877f2'], ['Grupul Facebook', 'https://www.facebook.com/groups/centrul.string/', 'g', '#0a5bc4'], ['X', 'https://x.com/centrulstring', 'X', '#000'], ['Instagram', 'https://www.instagram.com/centrulstring/', 'In', '#d6249f'], ['Pinterest', 'https://ro.pinterest.com/centrulstring/', 'P', '#e60023'], ['Flickr', 'https://www.flickr.com/photos/centrulstring/', '••', '#ff0084'], ['Foursquare', 'https://foursquare.com/centrulstring', '4', '#f94877'], ['Tumblr', 'https://centrulstring.tumblr.com/', 't', '#35465c'], ['YouTube', 'https://www.youtube.com/@centrulstring8795', '▶', '#f00'], ['RSS', 'https://centrulstring.ro/feed/', '≋', '#f7931e']];
+const TAGCLOUD = ['Antologie', 'ARES', 'Astrofest', 'Atlantykron', 'Cenaclul StrING', 'Dincolo de orizont', 'Ecoul Stringurilor', 'fantastic', 'fantasy', 'FTMB', 'INFINIT', 'literatura', 'Nemurirea', 'poezie', 'Revista STRING', 'sci-fi', 'Science Fiction', 'SF', 'Spațiu-Timp', 'Știință'];
 const sideW = () => {
-  const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 30);
-  const W = (t, i) => `<section class="ro-w2"><div class="ro-wl"><h2 class="ro-wt">${t}</h2></div>${i}</section>`;
+  const W = (t, i) => `<section class="ro-w2"><div class="ro-wl"><h2 class="ro-wt">${t}</h2></div>${i}</section>`, mt = mtree();
+  const cl = TAGCLOUD.map(n => [slugify(n), n]).filter(([sl]) => tags.has(sl));
+  const secs = [[_('Centrul STRING'), [mt[0], mt[1]].filter(Boolean)], ...['Literatura', 'Știință', 'Arte', 'Media', 'Clubul Astrelor'].map(n => { const e = mt.find(x => x.n === n); return e ? [n === 'Literatura' ? _('Literatură') : n, e.kids] : null; }).filter(Boolean)];
   return `<aside class="ro-side" aria-label="${esc(_('Bară laterală'))}">
   ${cfg.langs && cfg.langs.length > 1 ? W(_('Traducere'), `<p class="ro-lg">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''}>${esc(l.n)}</a>`).join('')}</p>`) : ''}
-  ${W(_('Social'), `<p class="ro-soc"><a class="fb" href="https://www.facebook.com/centrulstring" rel="noopener" aria-label="Facebook">f</a><a class="fg" href="https://www.facebook.com/groups/centrul.string/" rel="noopener" aria-label="${esc(_('Grupul Facebook'))}">g</a><a class="yt" href="https://www.youtube.com/@centrulstring8795" rel="noopener" aria-label="YouTube">▶</a><a class="ml" href="mailto:${esc(cfg.email)}" aria-label="E-mail">@</a></p>`)}
-  ${W(_('Etichete'), `<ul class="ro-tags">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">${esc(t.n)}</a></li>`).join('')}</ul>`)}</aside>`;
+  <section class="ro-w2"><form class="ro-sf" role="search" action="#/articole" onsubmit="location.hash='#/articole';return false"><label class="sr" for="ro-q">${_('Caută')}</label><input id="ro-q" type="search" placeholder="${esc(_('Caută…'))}"><button type="submit">${_('Caută')}</button></form></section>
+  ${W(_('Social'), `<p class="ro-soc">${SOC.map(([n, u, g, c]) => `<a href="${u}" rel="noopener" aria-label="${esc(n)}" style="background:${c}">${g}</a>`).join('')}</p>`)}
+  ${W(_('’Etichete’'), `<ul class="ro-tags">${cl.map(([sl, n]) => `<li><a href="#/eticheta/${sl}">${esc(tags.get(sl).n || n)}</a></li>`).join('')}</ul>`)}
+  ${secs.map(([t, L]) => W(esc(t), mlist(L.map(e => e.h ? e : { ...e, h: '' }), 'ro-ml'))).join('')}</aside>`;
 };
 
 /* ---------- vizualizări ---------- */
@@ -352,13 +357,28 @@ const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')}
 
 /* ---------- navigare ---------- */
 const SECTIONS = [['stiri', _('Știri')], ['despre', _('Despre')], ['literatura', _('Literatura')], ['stiinta', _('Știință')], ['arte', _('Arte')], ['media', _('Media')], ['clubul-astrelor', _('Clubul Astrelor')], ['eveniment', _('Evenimente')]];
-const NAV = [['#/', _('Acasă')], ...SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => ['#/eticheta/' + sl, nm]), ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]];
+const MT = (n, x, k) => [n, 't:' + x, k], MP = (n, x) => [n, 'p:' + x], MH = (n, x) => [n, x];
+const MENU = [MT('Știri', 'stiri'),
+  MT('Despre', 'despre', [MT('Istoric', 'istoric'), MT('Membrii', 'membrii'), MT('Membrii Fondatori', 'membrii-fondatori'), MT('Echipa de Conducere', 'echipa-de-conducere'), MH('Contact', '#/pagina/contact')]),
+  MT('Literatura', 'literatura', [MT('Cărți', 'carti', [MP('NEMURIREA – STRING 39', 'nemurirea-string-39'), MP('PRINTRE INTELIGENȚE', 'printre-inteligente'), MP('ECOUL STRINGURILOR', 'ecoul-stringurilor-cartea'), MP('CUANTIC – STRING 38', 'cuantic-string-38'), MP('INFINIT', 'carti-infinit'), MP('Spațiu-Timp STRING ’37', 'carti-spatiu-timp-string-37'), MP('Dincolo de orizont', 'carti-dincolo-de-orizont'), MP('STRING 35 de ani', 'carti-string-35-de-ani'), MP('Centenarium StrING', 'centenarium-string'), MP('STRING 30 de ani', 'carti-string-30-de-ani')]),
+    MT('Reviste', 'reviste', [MP('Revista STRING', 'reviste-revista-string'), MP('String Fanzin', 'reviste-string-fanzin')]), MT('Texte', 'texte', [MT('Texte Critice', 'texte-critice'), MT('Proză', 'proza'), MT('Poezie', 'poezie')])]),
+  MT('Știință', 'stiinta', [MT('Reviste', 'reviste-stiinta'), MT('Eseuri', 'eseuri'), MT('Articole', 'articole', [MP('TEORIA COARDELOR', 'teoria-coardelor')])]),
+  MT('Arte', 'arte', [MT('Arte Vizuale', 'arte-vizuale'), MT('Pictură', 'pictura'), MT('Film', 'film'), MT('Teatru', 'teatru'), MT('Muzică', 'muzica')]),
+  MT('Media', 'media', [MT('Emisiuni TV', 'emisiuni-tv'), MT('Audio', 'audio'), MT('Video', 'video', [MP('Veteranii Atlantykron', 'veteranii-atlantykron'), MP('Filme Atlantykron', 'filme-atlantykron'), MP('Centrul STRING la Atlantykron', 'centrul-string-la-atlantykron'), MP('Cenaclul StrING', 'cenaclul-string')])]),
+  MT('Clubul Astrelor', 'clubul-astrelor', [MT('Astronomie', 'astronomie'), MT('Cosmonautică', 'cosmonautica'), MT('UFO-logie', 'ufo-logie'), MT('Observator Astronomic', 'observator-astronomic')])];
+const mhref = x => x[0] === '#' ? x : x.startsWith('t:') ? (tags.has(x.slice(2)) ? '#/eticheta/' + x.slice(2) : '') : (bySlug.has(x.slice(2)) ? '#/articol/' + x.slice(2) : '');
+// arborele meniului, fără intrările care nu au conținut în site
+const mtree = (L = MENU) => L.map(([n, x, k]) => { const h = mhref(x), kids = k ? mtree(k) : []; return h || kids.length ? { n, h, kids } : null; }).filter(Boolean);
+const mlist = (L, c) => L.length ? `<ul class="${c}">${L.map(e => `<li>${e.h ? `<a href="${e.h}">${esc(e.n)}</a>` : `<span>${esc(e.n)}</span>`}${mlist(e.kids, 'sub')}</li>`).join('')}</ul>` : '';
+const NAV = [['#/', _('Acasă')], ...mtree().map(e => [e.h || '#/eticheta/' + slugify(e.n), e.n, e.kids]), [`#/eticheta/${cfg.eventTag || 'eveniment'}`, _('Evenimente')], ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]].filter(x => x[0] !== '#/eticheta/eveniment' || tags.has('eveniment'));
 function chrome(cur) {
-  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
+  $('#menu').innerHTML = NAV.map(([h, l, k]) => { const a = `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`; return k && k.length ? `<span class="nv">${a}${mlist(k, 'sub')}</span>` : a; }).join('') +
     (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
+  <nav class="ro-fm" aria-label="${esc(_('Meniul din subsol'))}">${mtree().map(e => `<div><h3>${e.h ? `<a href="${e.h}">${esc(e.n)}</a>` : esc(e.n)}</h3>${mlist(e.kids, 'ro-fl')}</div>`).join('')}</nav>
+  <p class="ro-cp">© ${_('CENTRUL PENTRU ŞTIINŢE, PROSPECTIVĂ, CREATIVITATE ŞI FICŢIUNE – CENTRUL STRING')} 1987–${new Date().getFullYear()}</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} ${cfg.support ? ` · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a>` : ''} · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
 (() => {
@@ -387,7 +407,8 @@ function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
   const name = a || 'home', app = $('#app');
   if (stop) { stop(); stop = null; cvs = null; }
-  const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
+  const v = views[name], inner = v ? v(dec(b)) : notFound(); app.innerHTML = ['articol', 'pagina', 'eticheta', 'etichete', 'articole'].includes(name) ? `<div class="ro-cols"><div class="ro-main">${inner}</div>${sideW()}</div>` : inner;
+  $$('h1', app).forEach(h => { if (!h.querySelector('.ro-h1t')) h.innerHTML = `<span class="ro-h1t">${h.innerHTML}</span>`; });
   setBg(name, b);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || name === 'eticheta') ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
@@ -829,6 +850,21 @@ function cdBar() { return;
   $('.cdb-x', bar).onclick = () => { off(); (document.querySelector('main a, h1') || document.body).focus?.(); };
 }
 cdBar();
+{ // bare plutitoare (ca pe centrulstring.ro): distribuire în stânga, navigare în dreapta; banda cu titluri din bara neagră
+  const L = document.createElement('div'); L.className = 'ro-fl-share noprint'; L.setAttribute('role', 'group'); L.setAttribute('aria-label', _('Distribuie pagina'));
+  const sh = [['Facebook', 'f', '#1877f2', u => `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', 'X', '#000', (u, t) => `https://twitter.com/intent/tweet?url=${u}&text=${t}`], ['WhatsApp', 'W', '#25d366', (u, t) => `https://wa.me/?text=${t}%20${u}`], ['Telegram', 'T', '#2aabee', (u, t) => `https://t.me/share/url?url=${u}&text=${t}`], ['LinkedIn', 'in', '#0a66c2', u => `https://www.linkedin.com/sharing/share-offsite/?url=${u}`], ['Reddit', 'R', '#ff4500', (u, t) => `https://www.reddit.com/submit?url=${u}&title=${t}`], ['E-mail', '@', '#555', (u, t) => `mailto:?subject=${t}&body=${u}`]];
+  L.innerHTML = sh.map(([n, g, c]) => `<a data-sh="${n}" style="background:${c}" target="_blank" rel="noopener" aria-label="${esc(_('Distribuie pe {0} (se deschide într-o filă nouă)', n))}">${g}</a>`).join('');
+  L.addEventListener('click', e => { const a = e.target.closest('a[data-sh]'); if (!a) return; const x = sh.find(z => z[0] === a.dataset.sh), u = encodeURIComponent(location.href.replace(/#.*/, '') + location.hash), t = encodeURIComponent(document.title); a.href = x[3](u, t); });
+  const Rb = document.createElement('div'); Rb.className = 'ro-fl-nav noprint'; Rb.setAttribute('role', 'group'); Rb.setAttribute('aria-label', _('Navigare rapidă'));
+  const cur = () => { const m = location.hash.match(/^#\/articol\/([^\/]+)/); return m ? posts.findIndex(p => p.s === dec(m[1])) : -1; };
+  const go = i => { if (posts[i]) location.hash = '#/articol/' + posts[i].s; };
+  const acts = { next: () => go(cur() < 0 ? 0 : cur() - 1), prev: () => go(cur() < 0 ? 0 : cur() + 1), rnd: () => go(Math.random() * posts.length | 0), up: () => scrollTo({ top: 0, behavior: 'smooth' }), down: () => scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }), home: () => { location.hash = '#/'; }, x: () => { L.remove(); Rb.remove(); } };
+  Rb.innerHTML = [['next', '→', _('Articolul următor')], ['prev', '←', _('Articolul anterior')], ['rnd', '⤮', _('Articol la întâmplare')], ['up', '↑', _('La începutul paginii')], ['down', '↓', _('La sfârșitul paginii')], ['home', '⌂', _('Acasă')], ['x', '✕', _('Ascunde barele')]].map(([k, g, t]) => `<button type="button" data-a="${k}" aria-label="${esc(t)}" title="${esc(t)}">${g}</button>`).join('');
+  Rb.addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (b) acts[b.dataset.a](); });
+  document.body.append(L, Rb);
+  const tk = $('#rotk'), hl = (tags.get('stiri')?.p || posts).slice(0, 6); let ti = 0;
+  if (tk && hl.length) { const show = () => { tk.textContent = hl[ti].t; tk.href = '#/articol/' + hl[ti].s; }; show(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => { if (document.hidden) return; ti = (ti + 1) % hl.length; tk.classList.add('out'); setTimeout(() => { show(); tk.classList.remove('out'); }, 300); }, 4500); }
+}
 route();
 })();
 </script>

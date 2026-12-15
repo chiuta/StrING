@@ -1,7 +1,7 @@
 ---
 title: Generații în Rezonanță
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Noul Univers creat de MaRa era o vastitate fluidă, în continuă schimbare, un ocean de materie și energie care pulsa în ritmul rezonanței stringurilor. Totul se simțea diferit aici 
 cover: /media/2024/10/1adbe1ad-de5a-4266-a219-26413c353fa8.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/generatii-in-rezonanta/

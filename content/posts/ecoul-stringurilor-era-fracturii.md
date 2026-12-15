@@ -1,7 +1,7 @@
 ---
 title: Era Fracturii
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: În urma confruntării dintre Focul Regenerării și Apexul Tăcerii, Multiversul se stabilizase, dar nu fără a suferi transformări profunde. MaRa și CosTelor, acum veghetori ai unei re
 cover: /media/2024/10/1af6da42-f8a4-46f7-987a-72dbfd239e9e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/era-fracturii/

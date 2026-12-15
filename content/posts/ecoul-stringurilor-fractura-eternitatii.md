@@ -1,7 +1,7 @@
 ---
 title: Fractura Eternității
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Universul creat de MaRa plutea într-o stare de rezonanță fluidă, un dans continuu între materie și gânduri, între formă și voință. Generațiile noi, născute din vibrațiile stringuri
 cover: /media/2024/10/c9028b86-733f-4ce6-8035-336413165303.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/fractura-eternitatii/

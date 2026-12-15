@@ -1,7 +1,7 @@
 ---
 title: Ființele nopții din urmă
 date: 2023-10-24
-tags: Știri, Generația următoare, Antologie, Literatura, SF
+tags: Știri, Generația următoare, Antologie, Literatura, SF, Cărți, sci-fi, Science Fiction
 summary: Noaptea… Noaptea îl bântuise pe Andrei Iorga ca o iubită neliniștită, ruinată de gelozie, o amantă ce te trage în ghearele ei și-ar vrea să nu-ți mai dea drumul vreodată, sugrumând
 cover: /media/2023/10/cave-1.jpg
 source: https://centrulstring.ro/fiintele-noptii-din-urma/

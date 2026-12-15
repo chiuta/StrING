@@ -1,7 +1,7 @@
 ---
 title: Revista STRING
 date: 2025-12-05
-tags: Literatura, Reviste, Revista STRING
+tags: Literatura, Reviste, Revista STRING, fantastic, poezie, sci-fi, Science Fiction, SF
 summary: String a fost revistă de ştiinţă şi science-fiction editată în România. Primele două numere au fost editate de Editura Baricada, următoarele de Editura Tornada în colaborare cu E
 cover: /media/2024/07/revista-string-01.png
 source: https://centrulstring.ro/reviste/revista-string/

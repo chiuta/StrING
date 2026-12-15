@@ -1,7 +1,7 @@
 ---
 title: Cântecul Libelungilor
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, SF
+tags: Știri, Generația STRING, Antologie, Fantastic, SF, Literatura, Cărți, sci-fi, Science Fiction
 summary: 1. — Ce vară secetoasă! oftă băiatul privind către cerul roşu, senin ca o cupolă de sticlă. — Da, aprobă şi bătrânul. Este îngrozitor de cald. Stăteau la marginea câmpiei crăpate d
 cover: /media/2023/10/yves-alarie-ai-pf_v6klg-unsplash.jpg
 source: https://centrulstring.ro/cantecul-libelungilor/

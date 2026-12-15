@@ -1,7 +1,7 @@
 ---
 title: Cronicile Rezonanței Inversate
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Nodul Paradoxurilor părea să fi atins un echilibru fragil, dar în adâncurile sale se adunau forțe pe care nici MaRa, nici CosTelor nu le anticipaseră. După ce stabilizaseră realită
 cover: /media/2024/10/63cd162f-9379-4427-8e0f-2084a2fe9cdb.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/cronicile-rezonantei-inversate/

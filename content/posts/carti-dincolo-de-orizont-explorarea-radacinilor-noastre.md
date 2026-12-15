@@ -1,7 +1,7 @@
 ---
 title: Explorarea rădăcinilor noastre
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Intenții și metodă : Structura genetică a populației României : Paleoliticul : „Vechea Europă” : Venirea indo‑europenilor : Epoca fieru
 cover: /media/2024/07/dandfarcas.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-radacinilor-noastre/

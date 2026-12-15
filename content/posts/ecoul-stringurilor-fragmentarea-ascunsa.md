@@ -1,7 +1,7 @@
 ---
 title: Fragmentarea Ascunsă
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Multiversul fusese stabilizat, iar rezonanțele inversate fuseseră echilibrate într-o simfonie armonioasă între dimensiunile cunoscute și cele reflectate. MaRa și CosTelor reușiseră
 cover: /media/2024/10/7dc158b3-e675-45c7-bf81-9a88146e040e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/fragmentarea-ascunsa/

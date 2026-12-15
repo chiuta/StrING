@@ -1,7 +1,7 @@
 ---
 title: Umbra Scânteii Reînviate
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Multiversul părea liniștit după ce MaRa și CosTelor au înfruntat și canalizat Focul Nemuritorilor într-o singularitate. Timpul curgea din nou într-o armonie fragilă, iar Cântecul S
 cover: /media/2024/10/9f99aed5-89ad-42f9-8fb9-742990dcfd10.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbra-scanteii-reinviate/

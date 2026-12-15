@@ -1,7 +1,7 @@
 ---
 title: Furtuna Destinelor Sincrone
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După ce stabilizaseră Confluxul Destinelor Multiple, MaRa și CosTelor simțeau cum o liniște nesigură se instalase în Multivers. Destinele fuseseră aliniate într-o manieră armonioas
 cover: /media/2024/10/37d1ab60-422b-4d01-bad2-be474651e2f1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/furtuna-destinelor-sincrone/

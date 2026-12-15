@@ -1,7 +1,7 @@
 ---
 title: Zorii Infinitului Multiplu
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După înfruntarea cu Umbra Adevărului Fractal, MaRa și CosTelor vegheau asupra Multiversului cu o conștientizare profundă a fragilității sale. Nodurile fractale pe care le stabiliza
 cover: /media/2024/10/904d3569-737d-4398-b10d-e36396cd2bff.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/zorii-infinitului-multiplu/

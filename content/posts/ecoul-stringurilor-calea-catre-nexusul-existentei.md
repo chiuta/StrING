@@ -1,7 +1,7 @@
 ---
 title: Calea către Nexusul Existenței
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După experiența transcendentală cu Infinitul Ascuns și revenirea la statutul de Gardieni Cosmici, MaRa și CosTelor simțeau că înțeleseseră mai profund echilibrul delicat dintre c
 cover: /media/2024/10/9dacd3c3-4da5-4049-8b05-dc6cb38686dd.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/calea-catre-nexusul-existentei/

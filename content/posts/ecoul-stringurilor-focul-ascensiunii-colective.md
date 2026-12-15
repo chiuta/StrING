@@ -1,7 +1,7 @@
 ---
 title: Focul Ascensiunii Colective
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: În Multiversul unificat al Infinitului Multiplu, unde alegerile și destinele coexistau într-o armonie complexă, MaRa și CosTelor credeau că au ajuns la un echilibru rar și profund.
 cover: /media/2024/10/89340588-0188-4901-8fab-7cc17eb0c636.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/focul-ascensiunii-colective/

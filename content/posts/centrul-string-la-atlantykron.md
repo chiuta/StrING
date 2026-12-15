@@ -1,7 +1,7 @@
 ---
 title: Centrul STRING la Atlantykron
 date: 2024-08-04
-tags: Media, Video, Centrul STRING la Atlantykron
+tags: Media, Video, Centrul STRING la Atlantykron, Atlantykron
 summary: 2011 2012 2013 Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi Ficţiune denumit pe scurt Centrul STRING, este o asociaţie fără scop patrimo
 cover: 
 source: https://centrulstring.ro/centrul-string-la-atlantykron/

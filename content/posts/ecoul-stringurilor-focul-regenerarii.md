@@ -1,7 +1,7 @@
 ---
 title: Focul Regenerării
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Nodul Zeilor supraviețuise. MaRa și CosTelor reușiseră să îl învingă pe Căzut, însă victoria lor lăsase cicatrici adânci în structura Multiversului. Realitățile fuseseră destabiliz
 cover: /media/2024/10/1ce0a9d4-3d9c-45cf-bd29-f2591fd0958b.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/focul-regenerarii/

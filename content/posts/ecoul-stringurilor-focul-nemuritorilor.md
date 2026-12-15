@@ -1,7 +1,7 @@
 ---
 title: Focul Nemuritorilor
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După înfrângerea temporară a Umbrei Eternului Flux, MaRa și CosTelor vegheau din nou asupra echilibrului dinamic al Multiversului, conștienți de fragilitatea fiecărei realități și 
 cover: /media/2024/10/9676a494-597b-4eee-88d7-d6ba9ecfa4ea.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/focul-nemuritorilor/

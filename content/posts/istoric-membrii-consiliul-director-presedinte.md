@@ -1,7 +1,7 @@
 ---
 title: Președinte
 date: 2024-07-23
-tags: Despre, Istoric, Membrii
+tags: Despre, Istoric, Membrii, Membrii Fondatori, Echipa de Conducere
 summary: Membru fondator responsabil cu reprezentarea asociației în relațiile cu instituțiile statului și ale societății civile. Autor - Mihaela Muraru-Mândrea De profesie jurist și proi
 cover: /media/2024/07/mihaelamurarumandrea.jpg
 source: https://centrulstring.ro/istoric/membrii/consiliul-director/presedinte/

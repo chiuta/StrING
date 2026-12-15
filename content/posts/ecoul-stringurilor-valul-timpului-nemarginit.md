@@ -1,7 +1,7 @@
 ---
 title: Vălul Timpului Nemărginit
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După echilibrarea realității și a potențialelor nemanifestate în Tărâmul Potențialelor Infinite, MaRa și CosTelor au simțit pentru prima dată un val de liniște în structura Multive
 cover: /media/2024/10/468864e6-ef2f-429a-94ed-86d6ff4fc54f.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/valul-timpului-nemarginit/

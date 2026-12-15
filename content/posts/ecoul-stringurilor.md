@@ -1,7 +1,7 @@
 ---
 title: Ecoul Stringurilor
 date: 2025-10-05
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte, Arte, Arte Vizuale, Film, Muzică
 summary: Dragi cititori \ , ascultători \ \ și spectatori \ \ \ , Ecoul Stringurilor este o incursiune fascinantă în vastitatea Multiversului, unde timpul, spațiul și destinul sunt țes
 cover: /media/2025/08/50-img_20250708_215053.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/

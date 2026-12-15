@@ -1,7 +1,7 @@
 ---
 title: Explorarea lumii subterane
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Istoric : explorarea și folosirea spațiilor subterane Structura Pământului : nucleul, mantaua, scoarța terestră Realizări notabile : mineritul de sare, exploata
 cover: /media/2024/07/adrianurzica.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-lumii-subterane/

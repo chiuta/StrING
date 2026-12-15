@@ -1,7 +1,7 @@
 ---
 title: Turnurile Gemene
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Literatura, SF
+tags: Știri, Generația STRING, Antologie, Literatura, SF, Cărți, sci-fi, Science Fiction
 summary: Oamenilor le place misterul. Le place să intre în jocuri pe care nu le înțeleg. În desfășurări de întâmplări din care pot câștiga ceva sau pot ieși cu satisfacția că binele învinge
 cover: /media/2023/10/twin-towers.jpg
 source: https://centrulstring.ro/turnurile-gemene/

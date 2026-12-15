@@ -1,7 +1,7 @@
 ---
 title: Fractura Realității Comune
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După ce MaRa și CosTelor au izolat Născuții din Paradox într-un nod izolat, unde toate posibilitățile coexistau fără a destabiliza Multiversul, liniștea părea să fie reinstaurată. 
 cover: /media/2024/10/2f8d7f20-eb3a-4b6f-acd7-2e8604cbb1d1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/fractura-realitatii-comune/

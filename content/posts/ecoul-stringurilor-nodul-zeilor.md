@@ -1,7 +1,7 @@
 ---
 title: Nodul Zeilor
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor pluteau prin vastitatea noului Univers, departe de orice frontiere cunoscute. După ce restabiliseră echilibrul în Vortexul Infinitului și reîmpăcaseră haosul cu or
 cover: /media/2024/10/a1ace138-810a-4890-974d-2a45f34d19ec.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nodul-zeilor/

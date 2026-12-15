@@ -1,7 +1,7 @@
 ---
 title: Freamătul Esenței Cosmice
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După stabilirea Vălului Timpului Nemărginit , MaRa și CosTelor au simțit că Multiversul a atins un nivel de echilibru fără precedent. Timpul, spațiul și conștiința coexistau într-
 cover: /media/2024/10/6b259d8e-a600-4e9f-85ad-863c51449f71.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/freamatul-esentei-cosmice/

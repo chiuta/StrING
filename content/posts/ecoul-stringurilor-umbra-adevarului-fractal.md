@@ -1,7 +1,7 @@
 ---
 title: Umbra Adevărului Fractal
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Multiversul părea să respire din nou în liniște după ce MaRa și CosTelor au dispersat Furtuna Destinelor Sincrone și au înfrânt voința Arhitectului Sincronicității. Destinele au fo
 cover: /media/2024/10/47cacdb7-ae40-4cf7-9a8b-d52541cbb4ef.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbra-adevarului-fractal/

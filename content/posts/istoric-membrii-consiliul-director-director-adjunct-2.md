@@ -1,7 +1,7 @@
 ---
 title: Director adjunct
 date: 2024-07-23
-tags: Despre, Istoric, Membrii
+tags: Despre, Istoric, Membrii, Echipa de Conducere
 summary: Responsabil cu educaţia formală şi nonformală, cursuri și conferințe, promovarea programelor și proiectelor. Autor - Eugen Dan Cadaru Licențiat în științe juridice (Facultatea d
 cover: /media/2024/07/eugendancadaru.jpg
 source: https://centrulstring.ro/istoric/membrii/consiliul-director/director-adjunct-2/

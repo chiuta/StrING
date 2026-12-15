@@ -1,7 +1,7 @@
 ---
 title: Aguirre, mânia zeilor…
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, SF
+tags: Știri, Generația STRING, Antologie, Fantastic, SF, Cărți, sci-fi, Science Fiction
 summary: Plescăitul furios al apelor aproape că acoperea zgomotele pădurii tropicale. Și, totuși, urechilor speriate ale lui Lopes de Guatemuz li se păru că surprind, dincolo de frunzele lu
 cover: /media/2023/10/god.jpg
 source: https://centrulstring.ro/aguirre-mania-zeilor/

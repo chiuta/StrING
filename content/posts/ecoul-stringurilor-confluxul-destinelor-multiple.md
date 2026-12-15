@@ -1,7 +1,7 @@
 ---
 title: Confluxul Destinelor Multiple
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După stabilizarea Fracturii Realității Comune, MaRa și CosTelor credeau că au adus din nou Multiversul într-o stare de armonie delicată. Însă, ei știau că fiecare acțiune creează r
 cover: /media/2024/10/2fd7f99e-0401-4474-8316-0f23968a7c7e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/confluxul-destinelor-multiple/

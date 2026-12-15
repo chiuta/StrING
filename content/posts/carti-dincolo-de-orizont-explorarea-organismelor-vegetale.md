@@ -1,7 +1,7 @@
 ---
 title: Explorarea organismelor vegetale
 date: 2024-07-25
-tags: Literatura, Cărți, Dincolo de orizont
+tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Plante, botanică, agronomie, istoric : regnul plantelor, studiul plantelor, floră, botanica, agronomia, scopuri economice și utilitare, plantele exotice Adaptarea primară 
 cover: /media/2024/07/lucretiaeugeniabrezeanu.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-organismelor-vegetale/

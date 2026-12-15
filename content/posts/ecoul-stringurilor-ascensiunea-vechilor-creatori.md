@@ -1,7 +1,7 @@
 ---
 title: Ascensiunea Vechilor Creatori
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor deveniseră noii gardieni ai Nodului Zeilor, păzitori ai echilibrului fragil dintre haos și ordine. Conștiințele lor erau acum integrate cu stringurile care legau t
 cover: /media/2024/10/e6807bb5-1e34-40cd-a39a-af06fef879ec.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/ascensiunea-vechilor-creatori/

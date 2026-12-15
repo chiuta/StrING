@@ -1,7 +1,7 @@
 ---
 title: Esența Unității Trecătoare
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: Multiversul fusese transformat. După ce MaRa și CosTelor au fost martorii convergenței care a dat naștere Infinitului Multiplu, o nouă eră de existență se deschidea în fața lor. Al
 cover: /media/2024/10/17b174f7-7f6b-4227-a3d5-c8fb99593e7a.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/esenta-unitatii-trecatoare/

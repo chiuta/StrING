@@ -1,7 +1,7 @@
 ---
 title: Umbrele Multiversului
 date: 2025-10-05
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa ședea singură în fața hărții holografice a Universului, epuizată după ce salvase din nou realitatea de la colaps. Însă știa că liniștea era înșelătoare. Salvase spațiul de la 
 cover: /media/2024/10/62e005c0-8ccb-4c8c-ab94-b21ec9dd2ad4-1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrele-multiversului/

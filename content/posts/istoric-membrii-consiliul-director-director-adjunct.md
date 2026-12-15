@@ -1,7 +1,7 @@
 ---
 title: Director adjunct
 date: 2024-07-23
-tags: Despre, Istoric, Membrii
+tags: Despre, Istoric, Membrii, Echipa de Conducere
 summary: Responsabil cu problemele ştiinţifice, tehnice, IT, interdisciplinaritate, terapii, etc. Autor - Costin-Marian Iftimescu View all posts
 cover: /media/2024/07/costinmarianiftimescu.jpg
 source: https://centrulstring.ro/istoric/membrii/consiliul-director/director-adjunct/

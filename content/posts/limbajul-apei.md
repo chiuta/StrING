@@ -1,7 +1,7 @@
 ---
 title: Limbajul Apei
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, Literatura
+tags: Știri, Generația STRING, Antologie, Fantastic, Literatura, Cărți
 summary: — Vivek, cum se desfășoară activitatea neuronală a lui Bart? întrebă omul grăsuț ce purta ochelari și avea o barbă subțire în jurul gurii, dând impresia de murdărie creată de mâini
 cover: /media/2023/10/soul.jpg
 source: https://centrulstring.ro/limbajul-apei/

@@ -1,7 +1,7 @@
 ---
 title: Umbrele Viitorului Fracturat
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor reușiseră să stabilizeze Nodul Paradoxurilor, restabilind o fragilă ordine în Multivers. Fracturile temporale și spațiale se liniștiseră pentru moment, iar realită
 cover: /media/2024/10/426dacfd-29c4-41fa-ab80-050ea872e41b.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrele-viitorului-fracturat/

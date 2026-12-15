@@ -1,7 +1,7 @@
 ---
 title: Cântecul Singularităților
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor reușiseră să restabilească echilibrul în Multivers după confruntarea cu Furtuna Liberă, forța haosului care încercase să destabilizeze totul. Însă, pe măsură ce No
 cover: /media/2024/10/b75be850-931b-43fa-8cca-fe28c0b79c3d.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/cantecul-singularitatilor/

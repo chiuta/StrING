@@ -1,7 +1,7 @@
 ---
 title: Expoziție cu picturi de MIHAI Constantin
 date: 2025-10-30
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte, Arte, Pictură
 summary: <https://centrulstring.ro/wp-content/uploads/2025/10/Nodurile-Eternitatii-1080p.mp4 01 Timpul Destrămat - MaRa 4D = Spațiu-timp → Continuul spațiu-timp (Număr hipercomplex, Cua
 cover: /media/2025/08/01-img_20250706_082944-scaled.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/picturi-de-mihai-constantin/

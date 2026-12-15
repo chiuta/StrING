@@ -1,7 +1,7 @@
 ---
 title: Pulsul Eternității
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: În urma ascensiunii Vârfurilor Conștiinței Colective, MaRa și CosTelor au devenit gardienii unui Multivers transformat. Realitățile, deși libere și autonome, coexistau într-un echi
 cover: /media/2024/10/1b9ece74-8847-4a0f-ac67-b6b8b70fa224.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/pulsul-eternitatii/

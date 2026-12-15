@@ -1,7 +1,7 @@
 ---
 title: Cutremurare
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, Literatura
+tags: Știri, Generația STRING, Antologie, Fantastic, Literatura, Cărți
 summary: Onesa râdea din toată inima, în timp ce unchiul Sile povestea, râzând el însuși, cum îi propusese unei țigănci să-i ghicească el în ghioc, iar aceasta declanșase o viitură de înjur
 cover: /media/2023/10/after_earthquake.jpg
 source: https://centrulstring.ro/cutremurare/

@@ -1,7 +1,7 @@
 ---
 title: Armonia Furtunii Cosmice
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor reușiseră să negocieze cu Pulsul Eternității, mecanismul cosmic care menținea echilibrul primordial în Multivers. Acum, conștienți de forța care reglementa ordinea
 cover: /media/2024/10/8cfce539-9437-4900-ae3b-9d931ce143e3.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/armonia-furtunii-cosmice/

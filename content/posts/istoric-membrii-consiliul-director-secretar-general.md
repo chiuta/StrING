@@ -1,7 +1,7 @@
 ---
 title: Secretar general
 date: 2024-07-23
-tags: Despre, Istoric, Membrii
+tags: Despre, Istoric, Membrii, Echipa de Conducere
 summary: Responsabil cu managementul relaţiilor cu instituţiile statului, societatea civilă şi relaţii interne ale asociației. Autor - Alexandru-Ionuț Chiuță Născut în ziua de 31 ianuari
 cover: /media/2024/07/alexandruionutchiuta.jpg
 source: https://centrulstring.ro/istoric/membrii/consiliul-director/secretar-general/

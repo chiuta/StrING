@@ -1,7 +1,7 @@
 ---
 title: Definirea dimensiunilor suplimentare
 date: 2025-10-09
-tags: Literatura, Texte
+tags: Literatura, Texte, Proză, Ecoul Stringurilor
 summary: Dacă privim țesătura spațiu-timp ca manifestare 3D a unui fenomen 5D, unde timpul și gravitația sunt dimensiuni adăugate celor trei spațiale, putem continua analogia și defini al
 cover: /media/2024/07/alexandruionutchiuta.jpg
 source: https://centrulstring.ro/definirea-dimensiunilor-suplimentare/

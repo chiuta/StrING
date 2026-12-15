@@ -1,7 +1,7 @@
 ---
 title: Gardienii Creației Dinamice
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor se întorseseră din Nodul Singuralităților cu o înțelegere profundă și schimbătoare asupra Multiversului. Cântecul pe care îl auziseră în inima singularității nu fu
 cover: /media/2024/10/63f6293b-3b6c-46e4-bec1-e58ee433de73.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/gardienii-creatiei-dinamice/

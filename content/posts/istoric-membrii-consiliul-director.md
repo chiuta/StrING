@@ -1,7 +1,7 @@
 ---
 title: Consiliul director
 date: 2024-07-24
-tags: Despre, Istoric, Membrii
+tags: Despre, Istoric, Membrii, Echipa de Conducere
 summary: 1. Președinte 2. Director general 3. Director adjunct 4. Director adjunct 5. Director adjunct 6. Secretar general Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Cre
 cover: 
 source: https://centrulstring.ro/istoric/membrii/consiliul-director/

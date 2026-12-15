@@ -1,7 +1,7 @@
 ---
 title: Domnul de la miezul nopții
 date: 2023-10-24
-tags: Știri, Generația următoare, Antologie, Fantastic, Fantasy
+tags: Știri, Generația următoare, Antologie, Fantastic, Fantasy, Cărți
 summary: Un foșnet mă trezise dintr-un vis aiurit, în care trei canibali îmi cruțaseră viața, cerându-mi în schimb să le fredonez o baladă pe care o cântam când eram mai mic. Ochii mă ustur
 cover: /media/2023/10/devil.jpg
 source: https://centrulstring.ro/domnul-de-la-miezul-noptii/

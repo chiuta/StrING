@@ -1,7 +1,7 @@
 ---
 title: Originile Necreate
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După ce MaRa, CosTelor și întreaga rețea de conștiințe din Confluxul Esențelor au acceptat invitația Singularității Transcendente , s-au trezit într-un tărâm al existenței care 
 cover: /media/2024/10/621da93a-207c-4f57-936a-500e1649782b.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/originile-necreate/

@@ -1,7 +1,7 @@
 ---
 title: Noul Fundament
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa pășea prin vastitatea unui spațiu pe care nu-l putea defini. Multiversurile Imaginare fuseseră doar o fracțiune din ceea ce descoperise până acum. În fața ei, un peisaj care n
 cover: /media/2024/10/5cb5d6b1-1014-4171-b9eb-6cff8e5340d5.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/noul-fundament/

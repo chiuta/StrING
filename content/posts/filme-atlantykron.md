@@ -1,7 +1,7 @@
 ---
 title: Filme Atlantykron
 date: 2024-08-04
-tags: Media, Video, Filme Atlantykron
+tags: Media, Video, Filme Atlantykron, Atlantykron
 summary: Scurte filme SF realizate de membrii Centrului STRING în cadrul Atlantykron Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi Ficţiune denumit pe scurt
 cover: 
 source: https://centrulstring.ro/filme-atlantykron/

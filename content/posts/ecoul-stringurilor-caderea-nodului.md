@@ -1,7 +1,7 @@
 ---
 title: Căderea Nodului
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor trăiau acum într-o stare de simbioză cu Nodul Zeilor, veghetori ai Multiversului și ai tuturor realităților care se intersectau în acel punct de convergență. După 
 cover: /media/2024/10/f3a2db88-492d-45e8-b903-cfd9b69e3159.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/caderea-nodului/

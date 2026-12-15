@@ -1,7 +1,7 @@
 ---
 title: Vortexul Infinitului
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: MaRa și CosTelor pluteau prin vastitatea unui spațiu fracturat, fiecare pas pe care îl făceau reverberând prin nodurile Multiversului. Umbrele Nemărginirii le bântuiau nu doar conș
 cover: /media/2024/10/22c9c280-1e2e-4461-b929-34b7885a4ded.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/vortexul-infinitului/

@@ -1,7 +1,7 @@
 ---
 title: Născuți din Paradox
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După absorbția Umbrei Scânteii Reînviate în cele două singularități, liniștea care se așternuse în Multivers părea iluzorie. MaRa și CosTelor vegheau cu atenție, conștienți că înce
 cover: /media/2024/10/5e509045-7832-4e71-b3a7-45c79dcb49bd.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nascuti-din-paradox/

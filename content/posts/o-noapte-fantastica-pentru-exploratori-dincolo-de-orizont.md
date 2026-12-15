@@ -1,7 +1,7 @@
 ---
 title: O noapte fantastică pentru exploratori: „Dincolo de orizont“
 date: 2024-05-12
-tags: Știri, Cărți, Știință, Dincolo de orizont, Eveniment
+tags: Știri, Cărți, Știință, Dincolo de orizont, Eveniment, Literatura
 summary: Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune, pe scurt Centrul StrING, organizație membră în cadrul Adunării Generale a Fundației pentru Tineret a Municipiului Buc
 cover: /media/2024/05/441165310_827983506030073_1969542859197537848_n.jpg
 source: https://centrulstring.ro/o-noapte-fantastica-pentru-exploratori-dincolo-de-orizont/

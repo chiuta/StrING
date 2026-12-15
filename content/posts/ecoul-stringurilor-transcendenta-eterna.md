@@ -1,7 +1,7 @@
 ---
 title: Transcendența Eternă
 date: 2025-09-23
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După ce au reușit să echilibreze forțele haosului și ordinii alături de Vortexia, MaRa și CosTelor au observat că universul intra într-o nouă eră de armonie și creativitate. Galaxi
 cover: /media/2024/10/0a60018e-73b7-49fb-8d00-94a88986bd61.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/transcendenta-eterna/

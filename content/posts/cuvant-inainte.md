@@ -1,7 +1,7 @@
 ---
 title: Cuvânt Înainte
 date: 2023-10-24
-tags: Știri, Generația STRING
+tags: Știri, Generația STRING, Literatura, Cărți
 summary: Lumile fantastice nu sunt o creaţie a literaturii moderne; dimpotrivă, ele fac parte dintre primele plăsmuiri ale omului, atunci când a început să prindă gustul povestirii şi al mi
 cover: /media/2023/10/fantastic_nature.jpg
 source: https://centrulstring.ro/cuvant-inainte/

@@ -1,7 +1,7 @@
 ---
 title: INFINIT
 date: 2026-10-25
-tags: Literatura, Cărți, INFINIT, Volume
+tags: Literatura, Cărți, INFINIT, Volume, Știință, Eseuri
 summary: 
 cover: 
 source: https://centrulstring.ro/carti/infinit/

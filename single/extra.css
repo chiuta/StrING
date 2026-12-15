@@ -449,3 +449,48 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 [data-theme=centrul] .ro-more,[data-theme=centrul] a.btn{color:#fff!important}
 [data-theme=centrul] .sect,[data-theme=centrul] h2,[data-theme=centrul] h1{text-shadow:none}[data-theme=centrul] .sect,[data-theme=centrul] .ro-wt{color:#fff}
 @media(max-width:900px){[data-theme=centrul] nav#menu .langs{top:-158px}[data-theme=centrul] nav#menu a[href="#/"],[data-theme=centrul] nav#menu a[href="#/pagina/facebook"],[data-theme=centrul] nav#menu a[href="#/pagina/contact"]{display:flex}}
+
+/* ===== Centrul: submeniuri, bandă de titluri, bare plutitoare, subsol, titluri de pagină ===== */
+.nv>.sub,.ro-fl-share,.ro-fl-nav,.ro-fm,.ro-cp,.ro-h1t{all:unset}
+.nv{display:contents}.nv>.sub{display:none}.ro-fl-share,.ro-fl-nav{display:none}.ro-fm,.ro-cp{display:none}.ro-h1t{display:inline}
+[data-theme=centrul] .ro-tk{color:#fff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%;transition:opacity .3s,transform .3s}[data-theme=centrul] .ro-tk.out{opacity:0;transform:translateY(-8px)}[data-theme=centrul] .ro-tk:hover{color:#f44336}
+[data-theme=centrul] .nv{display:flex;position:relative}
+[data-theme=centrul] .nv>a::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 8px}
+[data-theme=centrul] .sub{all:unset}
+[data-theme=centrul] .nv>.sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.3);z-index:60;list-style:none;margin:0;padding:0}
+[data-theme=centrul] .nv:hover>.sub,[data-theme=centrul] .nv:focus-within>.sub{display:block}
+[data-theme=centrul] nav#menu .sub li{display:block;position:relative;list-style:none}
+[data-theme=centrul] nav#menu .sub a{display:flex!important;justify-content:space-between;padding:10px 18px!important;font:400 15px "Open Sans",sans-serif!important;text-transform:none!important;color:#333!important;text-shadow:none!important;border-bottom:1px solid #eee;white-space:normal!important;height:auto!important;min-height:0}
+[data-theme=centrul] nav#menu .sub a:hover{background:#000!important;color:#fff!important}
+[data-theme=centrul] nav#menu .sub .sub{display:none;position:absolute;left:100%;top:0;min-width:260px;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.3);margin:0;padding:0}
+[data-theme=centrul] nav#menu .sub li:hover>.sub,[data-theme=centrul] nav#menu .sub li:focus-within>.sub{display:block}
+[data-theme=centrul] nav#menu .sub li:has(>.sub)>a::after{content:"›";margin-left:10px}
+[data-theme=centrul] .ro-h1t{display:inline-block;background:#000;color:#fff;font:700 24px/36px "Roboto Condensed","Arial Narrow",Arial,sans-serif;text-transform:uppercase;padding:0 20px;position:relative;margin-bottom:-3px}
+[data-theme=centrul] .ro-h1t::before{content:"";position:absolute;left:-5px;top:0;bottom:0;width:5px;background:#f44336}
+[data-theme=centrul] .ro-main h1{display:block;border-bottom:3px solid #333;margin:0 0 1.4rem;font-size:24px;line-height:36px}
+[data-theme=centrul] .ro-main .meta:first-child{margin-bottom:.8rem}
+[data-theme=centrul] .ro-sf{display:flex}[data-theme=centrul] .ro-sf input{flex:1;padding:8px 12px;border:1px solid #bbb;height:40px}[data-theme=centrul] .ro-sf button{background:#fff;border:1px solid #bbb;border-left:0;padding:0 14px;cursor:pointer;color:#333}[data-theme=centrul] .ro-sf button:hover{background:#000;color:#fff}
+[data-theme=centrul] .ro-ml{list-style:none;margin:0;padding:0}[data-theme=centrul] .ro-ml li{border-bottom:1px solid rgba(0,0,0,.12);padding:8px 0}[data-theme=centrul] .ro-ml a,[data-theme=centrul] .ro-ml span{text-decoration:none;color:#333}[data-theme=centrul] .ro-ml a:hover{color:#b3261e}[data-theme=centrul] .ro-ml .sub{all:unset;display:block;margin:.4rem 0 0 1rem;font-size:.92em}[data-theme=centrul] .ro-ml .sub li{border:0;padding:3px 0;display:block}
+[data-theme=centrul] .ro-soc a{font-size:15px}
+[data-theme=centrul] .ro-fl-share{display:flex;flex-direction:column;position:fixed;left:0;top:0;z-index:40}
+[data-theme=centrul] .ro-fl-share a{width:40px;height:40px;display:grid;place-items:center;color:#fff;text-decoration:none;font:700 17px Arial,sans-serif;cursor:pointer}[data-theme=centrul] .ro-fl-share a:hover{filter:brightness(1.15);color:#fff}
+[data-theme=centrul] .ro-fl-nav{display:flex;flex-direction:column;position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:40;box-shadow:0 0 12px rgba(0,0,0,.45)}
+[data-theme=centrul] .ro-fl-nav button{width:41px;height:35px;background:#fff;border:1px solid #000;border-right:0;margin:0 0 -1px;font-size:17px;color:#000;cursor:pointer;padding:0}[data-theme=centrul] .ro-fl-nav button:hover{background:#000;color:#fff}
+@media(max-width:1500px){[data-theme=centrul] .ro-fl-share{display:none}}
+@media(max-width:900px){[data-theme=centrul] .ro-fl-nav{display:none}}
+[data-theme=centrul] .foot{padding:0}
+[data-theme=centrul] .ro-fm{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.6rem;max-width:1140px;margin:0 auto;padding:2.4rem 1rem 1rem;text-align:left}
+[data-theme=centrul] .ro-fm h3{font:700 18px "Roboto Condensed",sans-serif;text-transform:uppercase;color:#fff;margin:0 0 .6rem;border-bottom:2px solid #f44336;padding-bottom:.3rem}[data-theme=centrul] .ro-fm h3 a{color:#fff;text-decoration:none}
+[data-theme=centrul] .ro-fl{list-style:none;margin:0;padding:0}[data-theme=centrul] .ro-fl li{padding:3px 0;font-size:14px}[data-theme=centrul] .ro-fl .sub{all:unset;display:block;margin:.2rem 0 .2rem 1rem;font-size:13px;opacity:.85}[data-theme=centrul] .ro-fl .sub li{display:block}
+[data-theme=centrul] .ro-fl a{color:#ddd;text-decoration:none}[data-theme=centrul] .ro-fl a:hover{color:#f44336}
+[data-theme=centrul] .ro-cp{display:block;text-align:center;font:700 14px "Roboto Condensed",sans-serif;text-transform:uppercase;padding:1rem;border-top:1px solid #333;margin:0 auto;max-width:1140px}
+[data-theme=centrul] .foot>p:not(.ro-cp){padding:0 1rem}
+@media(max-width:900px){
+ [data-theme=centrul] .nv{display:block}[data-theme=centrul] .nv>a::after{display:none}
+ [data-theme=centrul] .nv>.sub,[data-theme=centrul] nav#menu .sub .sub{display:block;position:static;box-shadow:none;min-width:0;background:#f4f4f4}
+ [data-theme=centrul] nav#menu .sub a{padding:8px 20px 8px 36px!important}[data-theme=centrul] .sub .sub a{padding-left:52px!important}
+ [data-theme=centrul] .ro-tk{max-width:62%}
+}
+
+[data-theme=centrul] .share a,[data-theme=centrul] .share button,[data-theme=centrul] .acts button{border-radius:0;border:1px solid rgba(0,0,0,.18);background:none;color:#333}[data-theme=centrul] .share a:hover,[data-theme=centrul] .share button:hover{background:#000;color:#fff}
+[data-theme=centrul] .post-nav a,[data-theme=centrul] .pn a{color:#333}

@@ -1,7 +1,7 @@
 ---
 title: Centenarium StrING
 date: 2023-10-24
-tags: Știri, Centenarium StrING, Antologie, SF, Volume
+tags: Știri, Centenarium StrING, Antologie, SF, Volume, Literatura, Cărți, sci-fi, Science Fiction
 summary: Antologia String cuprinde texte diverse, de la fantastic la SF, datorate unor scriitori la fel de diverși. Este un mesaj ce se trece din generație în generație, de la cei care au s
 cover: /media/2023/10/covergeneratiastring20.jpg
 source: https://centrulstring.ro/centenarium-string/

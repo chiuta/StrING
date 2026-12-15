@@ -1,7 +1,7 @@
 ---
 title: INVITAȚIE MEMBRI NOI STRING 2023
 date: 2023-10-26
-tags: Știri, Fantastic, Fantasy, Literatura, Poezie, SF, Eveniment
+tags: Știri, Fantastic, Fantasy, Literatura, Poezie, SF, Eveniment, sci-fi, Science Fiction
 summary: CENTRUL STRING – 1987 CENTRUL PENTRU ŞTIINŢE, PROSPECTIVĂ, CREATIVITATE ŞI FICŢIUNE s-a înființat pe 3 octombrie 1987 în UNIVERSITATEA POLITEHNICA BUCUREȘTI, la Facultatea de ENERG
 cover: /media/2023/10/cropped-logo_string_white_small.png
 source: https://centrulstring.ro/invitatie-membri-noi-string-2023/

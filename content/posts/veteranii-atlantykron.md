@@ -1,7 +1,7 @@
 ---
 title: Veteranii Atlantykron
 date: 2024-08-04
-tags: Media, Video, Veteranii Atlantykron
+tags: Media, Video, Veteranii Atlantykron, Atlantykron
 summary: 2008 Autor - Centrul STRING Centrul pentru Ştiinţe, Prospectivă, Creativitate şi Ficţiune denumit pe scurt Centrul STRING, este o asociaţie fără scop patrimonial, a cercetător
 cover: 
 source: https://centrulstring.ro/veteranii-atlantykron/

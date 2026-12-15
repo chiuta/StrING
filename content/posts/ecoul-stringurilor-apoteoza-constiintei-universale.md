@@ -1,7 +1,7 @@
 ---
 title: Apoteoza Conștiinței Universale
 date: 2025-09-21
-tags: Literatura, Proză, Ecoul Stringurilor
+tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: După ce au acceptat că nu pot controla inevitabilul și că rolul lor este să navigheze cu înțelepciune prin fluxul evenimentelor, MaRa și CosTelor s-au concentrat pe vindecarea și e
 cover: /media/2024/10/ef8a529f-2079-4aa6-915b-8a29c8e29fa2.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/apoteoza-constiintei-universale/

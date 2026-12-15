@@ -1,7 +1,7 @@
 ---
 title: Calea Ispitei
 date: 2023-10-24
-tags: Știri, Generația STRING, Antologie, Fantastic, Literatura
+tags: Știri, Generația STRING, Antologie, Fantastic, Literatura, Cărți
 summary: Metroul era plin de corporatiști cu căști în urechi care priveau în gol, încercând să se ignore între ei. După două stații se eliberă un loc, pe care Ruxandra îl ocupă imediat, pot
 cover: /media/2023/10/girl-metro.jpg
 source: https://centrulstring.ro/calea-ispitei/
