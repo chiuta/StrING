@@ -23,9 +23,11 @@
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
   
-  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
+  <div class="ro-bar"><div class="ro-w"><span>StrING: Creație, ficțiune și lumi posibile</span><time id="rodate"></time></div></div>
+  <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="Centrul StrING — acasă"></a><div class="ro-r"><p>Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune</p><div class="ro-big" role="img" aria-label="StrING"></div></div></div></div>
+  <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
-  <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button>
+  <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div>
 </header>
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
@@ -71,6 +73,7 @@ const fix = h => h
 /* ---------- teme ---------- */
 const THEMES = [
   ['auto', _('Automată'), _('Urmează setările dispozitivului (luminos/întunecat, contrast)')],
+  ['centrul', _('Centrul StrING'), _('Aspectul site-ului centrulstring.ro: fundal gri, antet cu Pământul văzut din spațiu, meniu cu majuscule, listă de articole cu imagine în stânga și bară laterală')],
   ['metamorfoza', _('Metamorfoză'), _('Tema StrING cea mai animată: un câmp de particule care își schimbă forma (piramidă, corzi, galaxie, ADN, infinit, litere, planetă) odată cu derularea, plus forme proprii fiecărei secțiuni (carte, atom, floare, egalizor, constelație, rețea, artificii), culori care se transformă, litere care se recompun')],
   ['rezonanta', _('Rezonanță'), _('Tema StrING: corzi care vibrează, roșu și chihlimbar pe negru, fundal în mișcare')],
   ['coarda', _('Coarda'), _('Tema StrING, calmă: negru de cerneală, alb de os, roșu de piramidă')],
@@ -84,7 +87,7 @@ const THEMES = [
   ['custom', _('Personalizată'), _('Alegi tu culorile')]
 ];
 const PAL = {
-  metamorfoza: ['#05040a', '#f4efe4', '#ff4a3d'], rezonanta: ['#07060d', '#f4efe4', '#ff4a3d'], coarda: ['#0a0a10', '#f4efe4', '#ff4a3d'], piramida: ['#f4efe4', '#14110f', '#c4221b'],
+  centrul: ['#dbdbdb', '#333333', '#f44336'], metamorfoza: ['#05040a', '#f4efe4', '#ff4a3d'], rezonanta: ['#07060d', '#f4efe4', '#ff4a3d'], coarda: ['#0a0a10', '#f4efe4', '#ff4a3d'], piramida: ['#f4efe4', '#14110f', '#c4221b'],
   hartie: ['#f6f1e7', '#1d1a16', '#8c2f6b'], orbita: ['#06060f', '#e9e8f7', '#9be7ff'], eclipsa: ['#050505', '#f4ecd8', '#ffc857'],
   animata: ['#050816', '#eef0ff', '#7df9ff'], contrast: ['#000000', '#ffffff', '#ffe600'], contrast2: ['#ffffff', '#000000', '#0000cc']
 };
@@ -151,28 +154,28 @@ function applyCustom(c) {
 function clearCustom() { const s = document.documentElement.style; CUSTOM_VARS.forEach(k => s.removeProperty(k)); }
 const clampN = (v, lo, hi, d) => { v = Number(v); return Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d; };
 document.documentElement.dataset.fx = (FX.find(x => x[0] === LS('string-fx')) || [''])[0];
-const readPrefs = () => { const s = J(LS('string-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'clar', calm: s.calm === true, nobg: s.nobg === true }; };
-const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,Geneva,"DejaVu Sans","Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
+const readPrefs = () => { const s = J(LS('string-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['ro', 'sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'ro', calm: s.calm === true, nobg: s.nobg === true }; };
+const FONTS = { ro: '"Open Sans","Segoe UI",system-ui,sans-serif', sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,Geneva,"DejaVu Sans","Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
 function applyPrefs() {
   const p = readPrefs(), d = document.documentElement, s = d.style;
-  s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.clar);
+  s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.ro);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'piramida' : 'metamorfoza'; // implicit: Metamorfoză (Piramida dacă se cere mișcare redusă)
+const DEF = () => 'centrul'; // implicit: Metamorfoză (Piramida dacă se cere mișcare redusă)
 const chosen = () => { const t = LS('string-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
-const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'piramida' : 'coarda';
+const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'centrul' : 'coarda';
 let MFsync = () => { };
 const setTheme = (t, save = true) => {
   const d = document.documentElement, r = resolve(t);
   if (save) LS('string-tema', t);
   clearCustom(); d.dataset.lum = '';
   d.dataset.theme = r;
-  if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
+  if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'centrul' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
   const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
   const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
   MFsync();
 };
-applyPrefs(); setTheme(chosen(), false);
+applyPrefs(); setTheme(chosen(), false); { const d = new Date(), z = n => String(n).padStart(2, '0'); const e = $('#rodate'); if (e) e.textContent = `${z(d.getDate())}/${z(d.getMonth() + 1)}/${d.getFullYear()}`; }
 for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) matchMedia(q).addEventListener('change', () => { if (chosen() === 'auto') { setTheme('auto', false); if (cvs) paletteChanged(); } });
 
 function aspect() {
@@ -188,7 +191,7 @@ function aspect() {
   <fieldset class="read"><legend>${_('Citire')}</legend>
     <label>${_('Mărimea textului:')} <output id="o-fs">${p.fs}%</output><input type="range" id="p-fs" min="85" max="170" step="5" value="${p.fs}"></label>
     <label>${_('Spațiul dintre rânduri:')} <output id="o-lh">${(p.lh / 100).toFixed(2)}</output><input type="range" id="p-lh" min="130" max="220" step="5" value="${p.lh}"></label>
-    <label>${_('Font')} <select id="p-ff"><option value="sys">${_('Fontul sistemului')}</option><option value="serif">${_('Cu serife')}</option><option value="clar">${_('Foarte clar (Verdana, implicit)')}</option><option value="mono">${_('Monospațiat')}</option></select></label>
+    <label>${_('Font')} <select id="p-ff"><option value="ro">${_('Open Sans (ca pe centrulstring.ro, implicit)')}</option><option value="sys">${_('Fontul sistemului')}</option><option value="serif">${_('Cu serife')}</option><option value="clar">${_('Foarte clar (Verdana)')}</option><option value="mono">${_('Monospațiat')}</option></select></label>
     <label class="chk"><input type="checkbox" id="p-calm"${p.calm ? ' checked' : ''}> ${_('Fără animații și mișcare')}</label>
     <label class="chk"><input type="checkbox" id="p-nobg"${p.nobg ? ' checked' : ''}> ${_('Fără imagini de fundal (fractali)')}</label></fieldset>
   <div class="acts"><button type="button" id="asp-reset">${_('Resetează tot')}</button><button value="ok" class="btn">${_('Gata')}</button></div></form>`;
@@ -241,9 +244,9 @@ function download(name, blob) { const a = document.createElement('a'); a.href = 
 const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
 const dated = p => p.g.some(g => slugify(g) === 'stiri');
 const card = p => `<article class="card">
-  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
-  <div class="card-body"><p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
-  <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
+  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}<span class="ro-cat">${esc(p.g[0] || '')}</span></a>` : ''}
+  <div class="card-body">${p.c || !p.g[0] ? '' : `<span class="ro-cat ro-in">${esc(p.g[0])}</span>`}<p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
+  <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}<a class="ro-more" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${_('Citește mai mult')}</a></div></article>`;
 const TESTI_UNUSED = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
@@ -259,6 +262,15 @@ function share(title, url) {
 }
 const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</section>`;
 
+const sideW = () => {
+  const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 30);
+  const W = (t, i) => `<section class="ro-w2"><div class="ro-wl"><h2 class="ro-wt">${t}</h2></div>${i}</section>`;
+  return `<aside class="ro-side" aria-label="${esc(_('Bară laterală'))}">
+  ${cfg.langs && cfg.langs.length > 1 ? W(_('Traducere'), `<p class="ro-lg">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''}>${esc(l.n)}</a>`).join('')}</p>`) : ''}
+  ${W(_('Social'), `<p class="ro-soc"><a class="fb" href="https://www.facebook.com/centrulstring" rel="noopener" aria-label="Facebook">f</a><a class="fg" href="https://www.facebook.com/groups/centrul.string/" rel="noopener" aria-label="${esc(_('Grupul Facebook'))}">g</a><a class="yt" href="https://www.youtube.com/@centrulstring8795" rel="noopener" aria-label="YouTube">▶</a><a class="ml" href="mailto:${esc(cfg.email)}" aria-label="E-mail">@</a></p>`)}
+  ${W(_('Etichete'), `<ul class="ro-tags">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">${esc(t.n)}</a></li>`).join('')}</ul>`)}</aside>`;
+};
+
 /* ---------- vizualizări ---------- */
 const views = {
   home() {
@@ -272,14 +284,14 @@ const views = {
       <p class="eyebrow">${_('Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune')}</p><h1>Centrul <em>StrING</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/eticheta/stiri">${_('Ultimele știri')}</a> <a class="btn ghost" href="#/eticheta/despre">${_('Despre Centru')}</a> <a class="btn ghost" href="#/pagina/facebook">${_('Facebook')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
-      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>
+      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section><div class="ro-cols"><div class="ro-main">
     ${band('media', `<h2 class="sect">${_('Secțiunile Centrului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
     ${vols.length ? band('afise', `<h2 class="sect">${_('Volumele Centrului')}</h2><div class="grid">${vols.map(card).join('')}</div><p class="more"><a href="#/eticheta/volume">${_('Toate volumele →')}</a></p>`) : ''}
     ${ev.length ? band('media', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('Toate evenimentele →')}</a></p>`) : ''}
     ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
     ${band('etichete', `<h2 class="sect">${_('Explorează după temă')}</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`)}
-    ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('string.fediverse.ro', cfg.url)}${qrCard('centrulstring.ro', cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
+    ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('string.fediverse.ro', cfg.url)}${qrCard('centrulstring.ro', cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}</div>${sideW()}</div>`;
   },
   articole() {
     return wrap(`<h1>${_('Articole')}</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
@@ -339,7 +351,7 @@ const mapBox = () => `<section class="mapbox" aria-label="${esc(_('Harta stație
 const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')} <a href="#/">${_('Înapoi acasă')}</a>.</p>`);
 
 /* ---------- navigare ---------- */
-const SECTIONS = [['stiri', _('Știri')], ['eveniment', _('Evenimente')], ['literatura', _('Literatura')], ['stiinta', _('Știință')], ['arte', _('Arte')], ['media', _('Media')], ['clubul-astrelor', _('Clubul Astrelor')], ['despre', _('Despre')]];
+const SECTIONS = [['stiri', _('Știri')], ['despre', _('Despre')], ['literatura', _('Literatura')], ['stiinta', _('Știință')], ['arte', _('Arte')], ['media', _('Media')], ['clubul-astrelor', _('Clubul Astrelor')], ['eveniment', _('Evenimente')]];
 const NAV = [['#/', _('Acasă')], ...SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => ['#/eticheta/' + sl, nm]), ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]];
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
