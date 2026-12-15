@@ -3,7 +3,7 @@ title: Revista STRING 10
 date: 2024-08-04
 tags: Literatura, Reviste, Revista STRING
 summary: ! cît de mult urãsc orașul cît urãsc acest oraș, temnițat ca viețașul ies din el numai golaș, temnițat ca viețașul ies din el numai golaș ! ! pentru noi mol
-cover: /media/covers/revista-string-10.svg
+cover: /media/2024/08/Revista-STRING-10.png
 source: https://centrulstring.ro/revista-string-10/
 draft: false
 ---

@@ -3,7 +3,7 @@ title: Revista STRING 14
 date: 2024-08-14
 tags: Literatura, Reviste, Revista STRING
 summary: Psihiatru de noapte – Da, povestea s-a declanșat, probabil, în perioada alăptatului. Mama mea nu avea suficient lapte și, până să-și dea seama de acest lucru și să angajeze o
-cover: /media/2024/07/liviu-radu.png
+cover: /media/2024/08/Revista-STRING-14.png
 source: https://centrulstring.ro/revista-string-14/
 draft: false
 ---

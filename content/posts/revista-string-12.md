@@ -3,7 +3,7 @@ title: Revista STRING 12
 date: 2024-08-14
 tags: Literatura, Reviste, Revista STRING
 summary: CEAȚA DIN 14 NOIEMBRIE Oamenii mării au venit să ne salveze. Ne-au adus câte un combinezon ignifug și câte un trident. Barulles a zis că n-o să fie nici un război și că oamenii
-cover: /media/2024/07/ovidiu-bufnila.png
+cover: /media/2024/08/Revista-STRING-12.png
 source: https://centrulstring.ro/revista-string-12/
 draft: false
 ---

@@ -3,7 +3,7 @@ title: Revista STRING 13
 date: 2024-08-12
 tags: Literatura, Reviste, Revista STRING
 summary: Între îngeri și efemeride Îngerul m-a sărutat pe obraz Și am simțit căldura iubirii, Pam, pam, pam, pam… Stăteam pe malul lacului, pe-o bancă, la umbră. Pri
-cover: /media/2024/07/liviu-radu.png
+cover: /media/2024/08/Revista-STRING-13.png
 source: https://centrulstring.ro/revista-string-13/
 draft: false
 ---

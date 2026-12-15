@@ -3,7 +3,7 @@ title: Revista STRING 9
 date: 2024-08-10
 tags: Literatura, Reviste, Revista STRING
 summary: RELAȚII CULTURALE “D-le ambasador, nava este la două minute de orbită. Comandatul vă așteaptă pe punte.” Ofițerul se retrage politicos și-mi face semn spre ușă. Ies, grăbit
-cover: /media/2024/07/costi-gurgu-1.png
+cover: /media/2024/07/Revista-STRING-09.png
 source: https://centrulstring.ro/revista-string-9/
 draft: false
 ---

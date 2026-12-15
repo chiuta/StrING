@@ -3,7 +3,7 @@ title: Revista STRING 11
 date: 2024-08-04
 tags: Literatura, Reviste, Revista STRING
 summary: Mircea Băduţ SĂ NU NE PIERDEM TIMPUL (distopie) Călătoria în timp – sau translaţia temporală – se dovedeşte a inspira idei curajoase poate şi pentru că scriitorului i se cere deseo
-cover: /media/covers/revista-string-11.svg
+cover: /media/2024/08/Revista-STRING-11.png
 source: https://centrulstring.ro/revista-string-11/
 draft: false
 ---
