@@ -7,6 +7,8 @@ cover: /media/2024/10/3a0959e5-3336-480c-8ace-384f0c80bd5c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrele-nemarginirii/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Shadows-of-Infinity.mp3"></audio>
+
 > Fractura Eternității nu se oprise. MaRa și CosTelor porniseră într-o călătorie fără precedent, traversând barierele dintre dimensiuni, căutând să restabilească echilibrul în Multivers. Însă, pe măsură ce avansau dincolo de frontierele Universului lor, conștientizau că fiecare realitate, fiecare univers care vibra în rețeaua stringurilor, ascundea propriile umbre și disonanțe. Odată cu fiecare nod dimensional traversat, o nouă amenințare începea să se dezvăluie: umbrele unei forțe necunoscute, mai vechi decât orice Univers pe care îl exploraseră până acum.
 >
 > Universul pe care tocmai îl părăsiseră se stabilizase, dar ecourile fracturii se propagaseră mai departe decât își imaginaseră. Stringurile din alte dimensiuni începuseră să vibreze haotic, ca niște fire sub tensiune, și cu fiecare trecere printr-un nod dimensional, MaRa simțea că era urmărită de o prezență invizibilă. Acele umbre ale Nemărginirii, așa cum începuse să le numească, erau manifestări ale unei entități sau conștiințe care nu părea să aparțină niciunui Univers cunoscut.

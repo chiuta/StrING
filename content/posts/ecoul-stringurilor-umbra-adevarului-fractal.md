@@ -7,6 +7,8 @@ cover: /media/2024/10/47cacdb7-ae40-4cf7-9a8b-d52541cbb4ef.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbra-adevarului-fractal/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Shadow-of-Fractal-Truth.mp3"></audio>
+
 > Multiversul părea să respire din nou în liniște după ce MaRa și CosTelor au dispersat Furtuna Destinelor Sincrone și au înfrânt voința Arhitectului Sincronicității. Destinele au fost eliberate, iar alegerile individuale au revenit la fluxul natural, permițând Multiversului să continue să evolueze și să se schimbe. Însă, liniștea era întotdeauna iluzorie în această vastitate infinită, iar cei doi Gardieni știau că amenințările ascunse nu dispăruseră complet.
 >
 > În săptămânile care au urmat, MaRa simți o altă schimbare. Nu era o perturbare temporală sau o anomalie dimensională — era mai subtilă, mai profundă. Stringurile păreau să vibreze cu o frecvență invizibilă, ca și cum o realitate ascunsă încerca să iasă la suprafață.

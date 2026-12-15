@@ -7,6 +7,8 @@ cover: /media/2024/10/c9028b86-733f-4ce6-8035-336413165303.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/fractura-eternitatii/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Fracture-of-Eternity.mp3"></audio>
+
 > Universul creat de MaRa plutea într-o stare de rezonanță fluidă, un dans continuu între materie și gânduri, între formă și voință. Generațiile noi, născute din vibrațiile stringurilor, își modelau realitatea la fel de ușor cum respirația lor forma valuri în spațiul înconjurător. Lumea pe care MaRa o proiectase devenise un loc viu, mereu în mișcare, unde niciun moment nu era identic cu altul.
 >
 > MaRa plutea deasupra acestui peisaj cosmic, privindu-l cu o combinație de fascinație și îngrijorare. Simțea puterea latentă a noilor generații crescând în fiecare zi. Tinerii, care acum își atinseseră potențialul maxim, se jucau cu structurile Universului așa cum copiii se joacă cu nisipul. Întregul spațiu pulsa într-o armonie haotică, unde totul putea fi creat și distrus într-o clipită.

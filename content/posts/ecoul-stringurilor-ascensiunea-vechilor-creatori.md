@@ -7,6 +7,8 @@ cover: /media/2024/10/e6807bb5-1e34-40cd-a39a-af06fef879ec.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/ascensiunea-vechilor-creatori/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Ascension-of-the-Old-Creators.mp3"></audio>
+
 > MaRa și CosTelor deveniseră noii gardieni ai Nodului Zeilor, păzitori ai echilibrului fragil dintre haos și ordine. Conștiințele lor erau acum integrate cu stringurile care legau toate realitățile, iar percepția lor se extinsese dincolo de timp și spațiu. Însă în această nouă stare de existență, ceva adânc și periculos începea să se miște.
 >
 > Odată cu devenirea lor ca veghetori, simțiră o schimbare subtilă, ca o undă de energie care traversa Multiversul. Fuseseră înghițiți de o tăcere aparentă, o liniște apăsătoare în vastitatea acestui nou univers pe care îl controlau, dar această liniște ascundea un adevăr terifiant.

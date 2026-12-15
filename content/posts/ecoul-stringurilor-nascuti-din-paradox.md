@@ -7,6 +7,8 @@ cover: /media/2024/10/5e509045-7832-4e71-b3a7-45c79dcb49bd.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nascuti-din-paradox/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Born-of-Paradox.mp3"></audio>
+
 > După absorbția Umbrei Scânteii Reînviate în cele două singularități, liniștea care se așternuse în Multivers părea iluzorie. MaRa și CosTelor vegheau cu atenție, conștienți că încercările de a controla forțele primordiale ale existenței nu erau niciodată complet definitive. Focul și umbra fuseseră despărțite, dar în adâncurile Multiversului un alt tip de energie începea să ia formă, o energie care nu respecta nici legile cunoscute, nici echilibrul creat.
 >
 > Era o dimineață liniștită, când MaRa simți pentru prima oară vibrațiile. Acestea nu erau puternice, dar aveau ceva straniu — o disonanță subtilă, care părea să sfideze toate legile pe care le cunoșteau despre ordinea cosmică.

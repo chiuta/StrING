@@ -7,6 +7,8 @@ cover: /media/2024/10/1ce0a9d4-3d9c-45cf-bd29-f2591fd0958b.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/focul-regenerarii/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Fire-of-Regeneration.mp3"></audio>
+
 > Nodul Zeilor supraviețuise. MaRa și CosTelor reușiseră să îl învingă pe Căzut, însă victoria lor lăsase cicatrici adânci în structura Multiversului. Realitățile fuseseră destabilizate, iar stringurile, acele fire invizibile care țeseau ordinea și haosul, vibrau acum cu o frecvență diferită. Universurile paralele, odinioară armonizate, erau acum împrăștiate, în derivă, ca niște insule pierdute pe un ocean infinit de necunoscut.
 >
 > MaRa privea spre întinderea cosmică din jurul Nodului, care se întorcea lent la o formă de echilibru. Dar ceva nu era la locul lui. O neliniște subtilă, o tensiune care nu dispăruse odată cu înfrângerea Căzutului. În adâncul ei, simțea că lupta nu se terminase. Nodul nu era complet stabil, iar stringurile care formau Multiversul începeau să dezvăluie fisuri mult mai adânci decât își imaginase.

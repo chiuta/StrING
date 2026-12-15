@@ -7,6 +7,8 @@ cover: /media/2024/10/f3a2db88-492d-45e8-b903-cfd9b69e3159.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/caderea-nodului/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Fall-of-the-Knot.mp3"></audio>
+
 > MaRa și CosTelor trăiau acum într-o stare de simbioză cu Nodul Zeilor, veghetori ai Multiversului și ai tuturor realităților care se intersectau în acel punct de convergență. După ce opriseră ascensiunea Vechilor Creatori și își consolidaseră puterea asupra stringurilor, părea că echilibrul fusese restaurat. Dar liniștea era doar o fațadă, o mască pentru forțele adânc înrădăcinate în haosul primordial, care încă așteptau momentul potrivit pentru a lovi.
 >
 > MaRa se afla în mijlocul rețelei de stringuri, conectată la realitățile infinite pe care Nodul le susținea. Fiecare dimensiune, fiecare linie temporală, vibra într-o armonie fragilă. Dar acum, o nouă disonanță începea să se manifeste. O frecvență necunoscută perturbă echilibrul perfect, o undă de energie care venea dincolo de limitele percepției lor.

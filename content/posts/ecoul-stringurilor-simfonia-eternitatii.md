@@ -7,6 +7,8 @@ cover: /media/2024/10/1d5a5749-6d48-441a-b1af-74cdabca060e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/simfonia-eternitatii/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Symphony-of-Eternity.mp3"></audio>
+
 > După ce s-au retras în *Planul Contemplării*, MaRa și CosTelor au petrecut un timp indefinit integrând experiențele și cunoașterea acumulată în călătoria lor prin straturile existenței. Fuseseră Gardieni, Inițiatori și exploratori ai potențialelor necreate. Acum, în liniștea profundă a contemplației, simțeau că o nouă chemare începea să se formeze în adâncul conștiințelor lor.
 >
 > Într-o tăcere încărcată de așteptare, o vibrație subtilă începu să se manifeste în țesătura realității. Nu era o perturbare sau o amenințare, ci mai degrabă un ecou al unei melodii cosmice care reverbera prin toate nivelurile existenței. MaRa deschise ochii și îl privi pe CosTelor.

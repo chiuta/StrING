@@ -50,6 +50,7 @@ export function md(src, lang = 'ro') {
       while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]);
       i++; out.push(`<pre><code>${esc(buf.join('\n'))}</code></pre>`); continue;
     }
+    if ((m = l.trim().match(/^<audio[^>]*\ssrc="(\/media\/[^"<>]+\.(?:mp3|ogg|wav|m4a))"[^>]*><\/audio>$/))) { out.push(`<audio controls preload="none" src="${esc(m[1])}"></audio>`); i++; continue; }
     if ((m = l.match(/^(#{1,4})\s+(.*)$/))) {
       const n = Math.max(2, m[1].length); // # și ## => h2 (h1 e titlul paginii)
       out.push(`<h${n} id="${slugify(m[2])}">${inline(m[2])}</h${n}>`); i++; continue;

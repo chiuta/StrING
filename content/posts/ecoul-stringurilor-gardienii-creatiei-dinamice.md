@@ -7,6 +7,8 @@ cover: /media/2024/10/63f6293b-3b6c-46e4-bec1-e58ee433de73.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/gardienii-creatiei-dinamice/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Guardians-of-Dynamic-Creation.mp3"></audio>
+
 > MaRa și CosTelor se întorseseră din Nodul Singuralităților cu o înțelegere profundă și schimbătoare asupra Multiversului. Cântecul pe care îl auziseră în inima singularității nu fusese doar o chemare; era un mesaj fundamental despre natura existenței: realitatea, ordinea și haosul nu erau decât faze trecătoare ale unui ciclu infinit de colaps și creație. Această realizare îi transformase profund, iar rolul lor de arhitecți ai Nodului Libertății Infinitului se schimbase într-unul mult mai mare: să devină gardienii unei Creații Dinamice.
 >
 > Când se întoarseră la Nod, realitățile pe care le guvernaseră până atunci păreau mai fluide, mai instabile. Însă, în loc să vadă această instabilitate ca pe o amenințare, MaRa și CosTelor înțelegeau acum că fiecare fluctuație era parte a unui proces mai mare. Era o trecere, un moment de tranziție între ceea ce fusese și ceea ce urma să fie.

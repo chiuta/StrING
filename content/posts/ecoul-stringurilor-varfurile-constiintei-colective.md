@@ -7,6 +7,8 @@ cover: /media/2024/10/3cd52857-9749-4760-b3f1-356861c93d8c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/varfurile-constiintei-colective/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Peaks-of-Collective-Consciousness.mp3"></audio>
+
 > În urma creării Nodului Libertății Infinitului, MaRa și CosTelor trăiau acum într-o realitate mai vastă și mai complexă decât oricând. Realitățile, odată constrânse de limitele Nodului Paradoxurilor, erau acum libere să exploreze toate posibilitățile. Cu toate acestea, acea libertate era guvernată de o subtilă rețea de conexiuni ce lega în continuare Multiversul într-o structură coerentă.
 >
 > Timpul trecuse în moduri pe care niciunul dintre ei nu le putea percepe cu exactitate, căci fiecare clipă era diferită în funcție de dimensiunea și spațiul în care se aflau. Realitățile evoluau rapid, iar Fractalii Infinitului păreau să fie tot mai încrezători în propria lor autonomie. Dar cu cât își întăreau legăturile cu aceste lumi, cu atât se apropiau de un nou prag de înțelegere — un vârf al conștiinței colective care părea să îi cheme din toate colțurile Multiversului.

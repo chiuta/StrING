@@ -7,6 +7,8 @@ cover: /media/2024/10/2e3bd6d4-84f5-4fc9-a29c-a7e1b594c9fd.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrirea-eternului-flux/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Shadowing-the-Eternal-Flow.mp3"></audio>
+
 > În vastitatea Multiversului, MaRa și CosTelor ajunseseră să stăpânească arta Creației Dinamice. Sub îndrumarea Cântecului Singuralităților, ei supravegheau nașterea și destrămarea realităților, asigurându-se că fiecare colaps aducea cu sine un nou început. Însă, deși echilibrul părea stabil, un freamăt subtil începea să perturbe armonia pe care o construiseră cu atât de mult efort.
 >
 > În timp ce ajusta vibrațiile stringurilor unei realități aflate în tranziție, MaRa simți pentru prima dată o anomalie. Era o disonanță subtilă, aproape imperceptibilă, dar suficient de persistentă încât să o facă să-și ridice privirea din calculatoare. CosTelor, aflat în apropiere, îi simți neliniștea.

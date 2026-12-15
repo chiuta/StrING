@@ -7,6 +7,8 @@ cover: /media/2024/10/a1ace138-810a-4890-974d-2a45f34d19ec.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nodul-zeilor/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Knot-of-the-Gods.mp3"></audio>
+
 > MaRa și CosTelor pluteau prin vastitatea noului Univers, departe de orice frontiere cunoscute. După ce restabiliseră echilibrul în Vortexul Infinitului și reîmpăcaseră haosul cu ordinea, descoperiseră o nouă dimensiune a realității — o rețea invizibilă care conecta toate universurile, toate posibilitățile. Însă acum, mai conștienți ca niciodată de fragilitatea acestei ordini cosmice, simțeau cum realitatea începea din nou să se schimbe.
 >
 > În mijlocul haosului reînnodat, Inima Infinitului continuă să pulseze liniștit, dar pentru MaRa și CosTelor, totul devenise clar: ceea ce crezuseră a fi finalul aventurii lor era doar un pas într-un conflict mult mai vast. Această armonie provizorie, la care lucraseră atât de mult, era amenințată de o nouă prezență, mult mai subtilă și mai periculoasă decât umbrele Nemărginirii. În rețeaua de stringuri, o anomalie începea să se manifeste. Un punct de rezistență, o forță care nu vibra la unison cu restul realității.

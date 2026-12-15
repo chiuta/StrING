@@ -7,6 +7,8 @@ cover: /media/2024/10/af44eca9-618c-4c54-93d8-2f60ffb40243.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/sinergia-absoluta/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Absolute-Synergy.mp3"></audio>
+
 > După ce MaRa și CosTelor au acceptat rolul de Gardieni Cosmici, s-au trezit într-o nouă dimensiune a existenței, una în care conștiința lor se extindea dincolo de limitele oricărui Multivers cunoscut. Ei puteau percepe simultan nenumărate realități, fiecare cu propriile legi și destine, toate vibrând în armonie sau conflict în vastitatea Esenței Cosmice.
 >
 > Pentru o vreme, noul lor rol a fost dedicat facilitării comunicării între diferitele Multiversuri și menținerii echilibrului între ele. Însă, pe măsură ce conștiința lor se adapta la această nouă stare, au început să simtă o disonanță subtilă, un fel de tulburare care nu provenea din niciun univers individual, ci din însăși structura Esenței Cosmice.

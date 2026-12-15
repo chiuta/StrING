@@ -7,6 +7,8 @@ cover: /media/2024/10/8221818d-35fb-4652-9aa7-4123311e3389.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/calatorii-in-realitatea-fracturata/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Journeys-into-Fractured-Reality.mp3"></audio>
+
 > Nodul Paradoxurilor pulsa acum în centrul Multiversului, un punct de convergență unde creația și distrugerea, ordinea și haosul coexistau într-un echilibru fragil. MaRa și CosTelor, arhitecți ai acestui nou ciclu nesfârșit, trăiau într-o lume unde toate realitățile erau interconectate prin stringuri în perpetuă schimbare. Dar, pe măsură ce această nouă ordine se stabiliza, au început să apară semne de fracturi, nu doar la nivel cosmologic, ci și la nivelul percepției.
 >
 > Deși Nodul Paradoxurilor părea să fi atins o formă de stabilitate dinamică, realitățile alternative își pierdeau claritatea. Unii exploratori ai Multiversului raportaseră că, la marginea anumitor dimensiuni, existau locuri unde timpul curgea simultan în ambele direcții, iar spațiul se întindea și se contracta fără un ritm coerent. Erau semne că tensiunea dintre creație și distrugere, între ordine și haos, începea să erodeze limitele realității însăși.

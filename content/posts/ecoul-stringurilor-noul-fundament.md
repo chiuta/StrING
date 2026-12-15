@@ -7,6 +7,8 @@ cover: /media/2024/10/5cb5d6b1-1014-4171-b9eb-6cff8e5340d5.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/noul-fundament/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-New-Foundament.mp3"></audio>
+
 > MaRa pășea prin vastitatea unui spațiu pe care nu-l putea defini. Multiversurile Imaginare fuseseră doar o fracțiune din ceea ce descoperise până acum. În fața ei, un peisaj care nu aparținea niciunei realități cunoscute se desfășura cu o frumusețe terifiantă – planete suprapuse în aceeași dimensiune, arhitecturi colosale formate din lumini și umbre, și coridoare care păreau să ducă spre infinit.
 >
 > În acest univers nou, nici spațiul și nici timpul nu aveau sensurile pe care le înțelesese până atunci. Vibrațiile stringurilor nu doar conturau structura realității, ci păreau să fie țesătura primordială a tot ce exista, o rețea de posibilități neexplorate.

@@ -7,6 +7,8 @@ cover: /media/2024/10/0ad7ae26-646f-475c-a7af-81acddd245c3.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/spatiul-involburat/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Tangled-Space.mp3"></audio>
+
 > După ce timpul fusese restabilit, MaRa și echipa ei credeau că cel mai mare pericol trecuse. Nodul temporal fusese stabilizat, iar realitatea părea să revină la normal. Dar liniștea nu dură mult. La scurt timp după ce frecvențele stringurilor fuseseră recalibrate, o nouă anomalie se manifestă – de data aceasta, nu în timp, ci în spațiu.
 >
 > Observațiile inițiale păreau simple fluctuații locale: mici distorsiuni în câmpurile gravitaționale, ciudate mișcări ale stelelor, zone în care spațiul părea să se „întindă” sau să se contracte. Dar pe măsură ce zilele treceau, aceste anomalii se amplificau, până când întreaga structură spațială începu să se contorsioneze.

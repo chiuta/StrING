@@ -7,6 +7,8 @@ cover: /media/2024/10/2fd7f99e-0401-4474-8316-0f23968a7c7e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/confluxul-destinelor-multiple/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Confluence-of-Multiple-Destinies.mp3"></audio>
+
 > După stabilizarea Fracturii Realității Comune, MaRa și CosTelor credeau că au adus din nou Multiversul într-o stare de armonie delicată. Însă, ei știau că fiecare acțiune creează reverberații, iar echilibrul pe care îl mențineau era fragil. Fiecare nod temporal, fiecare string reconfigurat aducea cu sine noi posibilități, iar cele mai mici ajustări în țesătura cosmică puteau avea consecințe nebănuite. Acum, noile vibrații pe care le simțeau nu mai erau doar simple ecouri. Erau chemări.
 >
 > Când MaRa simți pentru prima dată acea chemare, părea să vină din toate direcțiile. Era o forță invizibilă care nu doar că trăgea de stringurile Multiversului, dar părea să afecteze și ceva mult mai profund: țesătura destinelor.

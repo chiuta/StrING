@@ -7,6 +7,8 @@ cover: /media/2024/10/1eed67e0-d6e9-448b-94ed-78d4327dd482.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nodul-paradoxurilor/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Knot-of-Paradoxes.mp3"></audio>
+
 > Era Fracturii lăsase Multiversul într-o stare de fragilitate constantă, iar MaRa și CosTelor erau acum veghetorii unei realități care sfida orice regulă cunoscută. După înfrângerea Fracturii, o nouă rezonanță se născuse, una care îmbina haosul și tăcerea, creația și distrugerea, într-o simfonie complexă, dar nesigură. Multiversul fusese salvat, dar prețul fusese un echilibru atât de delicat încât părea să tremure la cea mai mică schimbare.
 >
 > Însă, în acest nou univers fluid, ceva straniu începea să se întâmple. Realitățile alternative, odată clare și distincte, se contopeau într-un mod inexplicabil. Universuri care nu ar fi trebuit să interacționeze începeau să se intersecteze. Timpul, odată curgând liniar sau circular în anumite dimensiuni, devenise un paradox însuși — realitățile coexistau și se respingeau simultan.

@@ -7,6 +7,8 @@ cover: /media/2024/10/feda6868-fa59-4a05-813a-a5d67e2e237c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/redescoperirea-infinita/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Rediscovering-the-Infinite.mp3"></audio>
+
 > În vastitatea noului univers născut din *Cercul Infinitului Reînnoit*, MaRa și CosTelor trăiau vieți aparent obișnuite, fără amintirea călătoriilor lor anterioare prin straturile existenței. MaRa era o astrofiziciană pasionată, dedicată explorării misterelor cosmosului, în timp ce CosTelor era un muzician talentat, ale cărui compoziții capturau esența universului în sunete nemaiîntâlnite.
 >
 > Într-o seară senină, MaRa privea cerul înstelat de pe terasa observatorului unde lucra. Simțea o atracție inexplicabilă către o anumită constelație, ca și cum ar fi ascuns un secret pe care trebuia să-l descopere. În același timp, într-un oraș îndepărtat, CosTelor compunea o nouă melodie, inspirată de o armonie care părea să vină din adâncurile cosmosului.

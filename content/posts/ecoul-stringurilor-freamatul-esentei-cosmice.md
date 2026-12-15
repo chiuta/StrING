@@ -7,6 +7,8 @@ cover: /media/2024/10/6b259d8e-a600-4e9f-85ad-863c51449f71.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/freamatul-esentei-cosmice/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Throbbing-of-the-Cosmic-Essence.mp3"></audio>
+
 > După stabilirea *Vălului Timpului Nemărginit*, MaRa și CosTelor au simțit că Multiversul a atins un nivel de echilibru fără precedent. Timpul, spațiul și conștiința coexistau într-o armonie delicată, fiecare destin curgând liber, dar protejat de fluxul etern al existenței. Cu toate acestea, în adâncul lor, Gardienii știau că evoluția nu se oprește niciodată și că fiecare nouă armonie deschide calea către alte mistere.
 >
 > Într-o seară liniștită, în timp ce MaRa contempla hărțile energetice ale Multiversului, simți o vibrație subtilă, aproape imperceptibilă, care părea să vină dincolo de limitele cunoscute ale realității. Era ca o chemare îndepărtată, un freamăt care pătrundea prin țesătura stringurilor și reverbera în însăși esența existenței.

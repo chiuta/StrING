@@ -7,6 +7,8 @@ cover: /media/2024/10/904d3569-737d-4398-b10d-e36396cd2bff.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/zorii-infinitului-multiplu/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Dawn-of-the-Multiple-Infinity.mp3"></audio>
+
 > După înfruntarea cu Umbra Adevărului Fractal, MaRa și CosTelor vegheau asupra Multiversului cu o conștientizare profundă a fragilității sale. Nodurile fractale pe care le stabilizaseră creaseră o rețea echilibrată, dar știau că expansiunea infinită a alegerilor și posibilităților ar continua să împingă structurile fundamentale ale realității la limită. Odată cu această înțelegere, venea și teama că orice dezechilibru viitor ar putea duce la o fragmentare mult mai profundă decât oricare alta de până acum.
 >
 > Într-o dimineață liniștită, MaRa simți un nou val de energie care pulsa prin stringurile temporale. Era diferit de tot ceea ce simțiseră înainte. Nu era o perturbare, nici o anomalie clară, ci mai degrabă o undă subtilă de schimbare — o prezență ascunsă, dar persistentă. Ca și cum însăși țesătura Multiversului începea să se modeleze într-o formă nouă, una care sfida orice logică cunoscută.

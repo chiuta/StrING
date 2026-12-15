@@ -7,6 +7,10 @@ cover: /media/2024/10/1adbe1ad-de5a-4266-a219-26413c353fa8.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/generatii-in-rezonanta/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Generations-in-Resonance.mp3"></audio>
+
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Generations-in-Resonance-2.mp3"></audio>
+
 > Noul Univers creat de MaRa era o vastitate fluidă, în continuă schimbare, un ocean de materie și energie care pulsa în ritmul rezonanței stringurilor. Totul se simțea diferit aici – legile fizicii nu mai erau constante, iar spațiul nu mai era rigid. Fiecare gând, fiecare intenție a celor care trăiau în acest Univers putea modifica realitatea însăși.
 >
 > MaRa, plutind în acest Univers maleabil, observa cum formele și culorile se schimbau în jurul ei, modelate de vibrațiile interioare ale conștiinței. Universul ei era un câmp infinit de posibilități, dar în mijlocul acestei flexibilități, noile generații se nășteau cu puteri pe care nici ea, nici cei din vechea lume nu le puteau controla complet.

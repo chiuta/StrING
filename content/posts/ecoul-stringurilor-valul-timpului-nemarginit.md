@@ -7,6 +7,8 @@ cover: /media/2024/10/468864e6-ef2f-429a-94ed-86d6ff4fc54f.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/valul-timpului-nemarginit/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Veil-of-Boundless-Time.mp3"></audio>
+
 > După echilibrarea realității și a potențialelor nemanifestate în Tărâmul Potențialelor Infinite, MaRa și CosTelor au simțit pentru prima dată un val de liniște în structura Multiversului. Însă această pace avea să fie de scurtă durată. La marginea infinită a Multiversului, o anomalie neașteptată începu să își facă simțită prezența: un curent de energie temporală care părea să vină de la granița Timpului însuși.
 >
 > Într-o dimineață, MaRa observă pe hărțile temporale o perturbare subtilă. Era ca și cum timpul însuși începea să se curbeze, iar stringurile vibraționale începeau să se alinieze într-un mod haotic, aparent fără nicio explicație. Când privi mai atent, își dădu seama că fenomenul provenea de la un punct fix de la marginea Multiversului, într-o zonă numită de vechii Gardieni „Limita Eternului”.

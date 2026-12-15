@@ -7,6 +7,8 @@ cover: /media/2024/10/b75be850-931b-43fa-8cca-fe28c0b79c3d.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/cantecul-singularitatilor/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Song-of-Singularities.mp3"></audio>
+
 > MaRa și CosTelor reușiseră să restabilească echilibrul în Multivers după confruntarea cu Furtuna Liberă, forța haosului care încercase să destabilizeze totul. Însă, pe măsură ce Nodul Libertății Infinitului continua să evolueze, devenea clar că o nouă eră se desfășura înaintea lor — una în care ordinea și haosul erau într-un dans delicat, dar niciodată complet predictibil.
 >
 > În zilele care urmară, stringurile din Multivers vibrau cu o armonie diferită, dar stabilă. Haosul fusese îmblânzit și integrat în structura cosmică, dar MaRa simțea că ceva mai profund începea să iasă la suprafață, ca un ecou îndepărtat care străbătea dimensiunile.

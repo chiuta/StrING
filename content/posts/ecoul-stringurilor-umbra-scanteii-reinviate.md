@@ -7,6 +7,8 @@ cover: /media/2024/10/9f99aed5-89ad-42f9-8fb9-742990dcfd10.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbra-scanteii-reinviate/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Shadow-of-the-Resurrected-Spark.mp3"></audio>
+
 > Multiversul părea liniștit după ce MaRa și CosTelor au înfruntat și canalizat Focul Nemuritorilor într-o singularitate. Timpul curgea din nou într-o armonie fragilă, iar Cântecul Singuralităților vibra în surdină, menținând echilibrul dintre ciclurile de creație și disoluție. Însă, în adâncurile unui colț îndepărtat al Multiversului, o scânteie abia perceptibilă, născută din focul primordial, continua să ardă. Și cu ea, o umbră nouă începea să se nască.
 >
 > MaRa simți prima perturbare în timpul unui vis straniu, unul în care flăcările pe care le crezuse închise se contopeau cu întunericul, formând un vortex de lumină și umbră care părea să se extindă spre infinit. Se trezi brusc, cu respirația sacadată, și îl găsi pe CosTelor lângă ea, deja alert.

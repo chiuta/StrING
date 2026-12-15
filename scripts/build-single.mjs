@@ -153,6 +153,7 @@ ${extra}`;
   const pageSlugs = new Set(pages.map(p => p.s));
   const fixHtml = h => h
     .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${e(p)}" onerror="this.onerror=null;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'"${r}>`)
+    .replace(/<audio controls preload="none" src="(\/media\/[^"]+)"><\/audio>/g, (m, p) => `<audio controls preload="none" src="${p}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'}"></audio>`)
     .replace(/href="\/articol\/([^"\/]+)\/"/g, `href="${URL_}${base}/articol/$1/"`)
     .replace(/href="\/eticheta\/([^"\/]+)\/"/g, `href="${URL_}${base}/#/eticheta/$1"`)
     .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${base}/pagina/${sl}/"` : m);

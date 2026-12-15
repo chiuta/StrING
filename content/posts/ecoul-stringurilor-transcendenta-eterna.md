@@ -7,6 +7,8 @@ cover: /media/2024/10/0a60018e-73b7-49fb-8d00-94a88986bd61.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/transcendenta-eterna/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Eternal-Transcendence.mp3"></audio>
+
 > După ce au reușit să echilibreze forțele haosului și ordinii alături de Vortexia, MaRa și CosTelor au observat că universul intra într-o nouă eră de armonie și creativitate. Galaxiile se formau într-un dans cosmic, iar conștiința colectivă a ființelor inteligente începea să atingă noi niveluri de înțelegere și empatie.
 >
 > Totuși, în ciuda acestei evoluții pozitive, cei doi Gardieni simțeau o chemare subtilă, ca o șoaptă din adâncurile existenței. Era o vibrație aproape imperceptibilă, dar persistentă, care părea să provină dincolo de granițele universului cunoscut.

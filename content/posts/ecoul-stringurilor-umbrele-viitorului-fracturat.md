@@ -7,6 +7,8 @@ cover: /media/2024/10/426dacfd-29c4-41fa-ab80-050ea872e41b.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrele-viitorului-fracturat/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Shadows-of-the-Fractured-Future.mp3"></audio>
+
 > MaRa și CosTelor reușiseră să stabilizeze Nodul Paradoxurilor, restabilind o fragilă ordine în Multivers. Fracturile temporale și spațiale se liniștiseră pentru moment, iar realitățile alternative nu mai colapsau într-un ciclu infinit de distrugere. Dar, pe măsură ce se retrăgeau din zona epicentrului, o nouă amenințare începea să se contureze la marginea percepției lor — ceva mai subtil, dar mult mai periculos.
 >
 > Umbrele realităților alternative, entitățile care fuseseră prinse în buclele temporale, nu dispăruseră complet. Deși bucla principală fusese întreruptă, MaRa simțea o prezență ciudată și amenințătoare, o forță latentă care se hrănea cu instabilitatea stringurilor. În adâncurile Nodului, timpul însuși părea să ascundă secrete, iar viitorul, odată clar delimitat, devenise un ocean de necunoscute.

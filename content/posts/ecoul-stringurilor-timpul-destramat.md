@@ -7,6 +7,8 @@ cover: /media/2024/10/4e7eace9-994b-45af-b77d-7392c29bad2c.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/timpul-destramat/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Broken-Time.mp3"></audio>
+
 > ## Partea I
 >
 > Soarele se ridica ușor pe cer de la apus, sfidând orice lege cunoscută a cerului. Oamenii priveau uimiți acest fenomen imposibil, în timp ce cerul se învârtea haotic deasupra lor. În laboratoarele subterane, savanții încercau disperat să găsească o explicație, dar calculatoarele lor dădeau erori tot mai bizare.

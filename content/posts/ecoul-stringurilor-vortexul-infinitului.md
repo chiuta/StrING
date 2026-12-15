@@ -7,6 +7,8 @@ cover: /media/2024/10/22c9c280-1e2e-4461-b929-34b7885a4ded.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/vortexul-infinitului/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Vortex-of-Infinity.mp3"></audio>
+
 > MaRa și CosTelor pluteau prin vastitatea unui spațiu fracturat, fiecare pas pe care îl făceau reverberând prin nodurile Multiversului. Umbrele Nemărginirii le bântuiau nu doar conștiințele, ci și fiecare dimensiune prin care treceau. Aceste ființe vechi, născute din haosul primordial de dinaintea stringurilor, nu erau doar spectre ale unui trecut uitat. Ele erau forțe de neoprit, atrase de ordinea pe care MaRa o crease.
 >
 > Pe măsură ce treceau dintr-un nod dimensional în altul, se apropiau de ceea ce părea să fie sursa umbrelor — un punct de convergență al tuturor fracturilor, o regiune în care spațiul și timpul nu mai aveau sens, un vortex masiv care înghițea tot ce atingea. În centrul acestui vortex se afla o enigmă: Inima Infinitului, o entitate cu o putere nemăsurată, care controla nu doar stringurile din realitatea lor, ci toate realitățile posibile.

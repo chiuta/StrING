@@ -7,6 +7,8 @@ cover: /media/2024/10/1daeeccb-6918-4aae-8d54-db2661f1b736.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nodul-libertatii-infinitului/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Infinity-Freedom-Knot.mp3"></audio>
+
 > MaRa și CosTelor se întorceau din Fragmentul Ascuns cu o înțelegere profundă a Multiversului pe care îl vegheau. Realitățile, odată unite sub stabilitatea Nodului Paradoxurilor, acum căutau libertatea în afara granițelor impuse. Fragmentul Ascuns nu era o anomalie, ci un răspuns natural la tensiunea dintre stabilitate și potențialul nelimitat al existenței. Dar provocarea lor abia începea.
 >
 > „Dacă realitățile continuă să se fragmenteze și să dispară în acest vid, riscăm să pierdem coerența Multiversului,” spuse CosTelor în timp ce navigau spre centrul Nodului Paradoxurilor. „Și dacă încercăm să le controlăm, le limităm posibilitățile. Este un cerc vicios.”

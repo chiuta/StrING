@@ -7,6 +7,8 @@ cover: /media/2024/10/89340588-0188-4901-8fab-7cc17eb0c636.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/focul-ascensiunii-colective/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Fire-of-Collective-Ascension.mp3"></audio>
+
 > În Multiversul unificat al Infinitului Multiplu, unde alegerile și destinele coexistau într-o armonie complexă, MaRa și CosTelor credeau că au ajuns la un echilibru rar și profund. După reintegrarea *Făuritorului de Ciclicități*, care a permis vechilor cicluri să se desfășoare în noua structură temporală, părea că stabilitatea era asigurată. Dar undeva, în adâncul Multiversului, o altă forță ascunsă începea să își facă simțită prezența.
 >
 > Într-o dimineață, MaRa simți o schimbare în vibrațiile stringurilor temporale — nu era o perturbare, ci o creștere neașteptată a energiei care pulsa prin dimensiuni. Fiecare nod temporal părea să radieze cu o intensitate copleșitoare, ca și cum întregul Multivers era pe cale să atingă o stare de expansiune rapidă.

@@ -7,6 +7,8 @@ cover: /media/2024/10/1af6da42-f8a4-46f7-987a-72dbfd239e9e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/era-fracturii/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Fracture-Era.mp3"></audio>
+
 > În urma confruntării dintre Focul Regenerării și Apexul Tăcerii, Multiversul se stabilizase, dar nu fără a suferi transformări profunde. MaRa și CosTelor, acum veghetori ai unei realități complet remodelate, simțeau că universurile pe care le protejau erau diferite de cele pe care le cunoscuseră cândva. Noile fluxuri de energie create de interacțiunea dintre Tăcere și Foc dăduseră naștere unei realități care pulsa între creație și anihilare. Ordinea, haosul și tăcerea se contopeau acum într-o simfonie de vibrații fine, aproape imposibil de controlat.
 >
 > MaRa contempla Nodul, care era acum mai fluid, mai complex. Stringurile fuseseră întinse până la limitele lor, iar echilibrul instabil pe care îl stabiliseră după fuziunea dintre cele două forțe fundamentale părea să se mențină, dar nu fără o tensiune constantă.

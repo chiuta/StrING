@@ -7,6 +7,8 @@ cover: /media/2024/10/0c774017-4dea-430f-8afa-323ffaacb007.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/multiversuri-imaginare/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Imaginary-Multiverses-.mp3"></audio>
+
 > MaRa privea în gol, obosită și totodată copleșită de magnitudinea a ceea ce tocmai experimentase. După ce stabilizase nodul multiversal, liniștea revenise, dar numai la suprafață. O neliniște subtilă continua să persiste în adâncurile spațiului și timpului, ca o vibrație îngropată în structura realității. Vibrația era acolo, constantă, imposibil de ignorat. Universul fusese salvat, dar ea simțea că undeva, în umbră, ceva era profund dezechilibrat.
 >
 > „Ai simțit asta?” întrebă unul dintre colegii ei, observând privirea ei fixă.

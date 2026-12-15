@@ -7,6 +7,8 @@ cover: /media/2024/10/ef8a529f-2079-4aa6-915b-8a29c8e29fa2.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/apoteoza-constiintei-universale/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Apotheosis-of-Universal-Consciousness.mp3"></audio>
+
 > După ce au acceptat că nu pot controla inevitabilul și că rolul lor este să navigheze cu înțelepciune prin fluxul evenimentelor, MaRa și CosTelor s-au concentrat pe vindecarea și evoluția Multiversurilor afectate de transformările orchestrate de *Ananke, Țesătoarea Inevitabilului*. Timpul părea să curgă într-o armonie nouă, în care schimbarea și stabilitatea coexistau într-un echilibru dinamic.
 >
 > Cu toate acestea, într-o zi, MaRa simți o perturbare profundă în țesătura Esenței Cosmice. Nu era o vibrație sau o fluctuație energetică obișnuită, ci o tăcere adâncă, ca o absență a existenței însăși. Ea își îndreptă atenția către sursa acestei tăceri și descoperi că o întreagă secțiune a Esenței Cosmice devenise inertă, lipsită de viață și energie.

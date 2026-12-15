@@ -7,6 +7,8 @@ cover: /media/2024/10/31609750-66e0-4c99-8cda-d2e4dbee2cd1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/ecoul-realitatii-primordiale/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Echo-of-Primordial-Reality.mp3"></audio>
+
 > După ascensiunea colectivă și stabilizarea Focului care transforma Multiversul, MaRa și CosTelor simțeau că ajunseseră la o armonie supremă, una care părea să unească libertatea fiecărei conștiințe cu fluxul cosmic al realității. Însă, în adâncul existenței, o nouă undă vibra subtil, asemenea unui ecou dintr-un timp uitat. Era o chemare dincolo de ascensiune, un sunet care părea să rezoneze cu originile Multiversului însuși.
 >
 > Într-o noapte, în mijlocul hărților vibraționale, MaRa simți acea vibrație profundă, ca o amintire venită dintr-un spațiu în care nimic din ce cunoșteau nu fusese încă format. Stringurile pulsau cu o energie de o claritate aproape dureroasă, iar realitatea părea să răspundă acestei chemări, distorsionându-se ușor în prezența sa.

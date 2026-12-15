@@ -7,6 +7,8 @@ cover: /media/2024/10/9676a494-597b-4eee-88d7-d6ba9ecfa4ea.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/focul-nemuritorilor/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Fire-of-the-Immortals.mp3"></audio>
+
 > După înfrângerea temporară a Umbrei Eternului Flux, MaRa și CosTelor vegheau din nou asupra echilibrului dinamic al Multiversului, conștienți de fragilitatea fiecărei realități și de pericolul constant al stagnării. Cântecul Singuralităților continua să răsune, ghidându-i pe cei doi Gardieni prin ciclurile nesfârșite de creație și disoluție. Dar undeva, adânc în țesătura cosmică, o nouă forță începea să se agite, o energie care, la fel ca Umbra, fusese ascunsă mult prea mult timp.
 >
 > Într-o noapte tăcută, în timp ce ajusta vibrațiile unei realități în tranziție, MaRa simți pentru prima oară o căldură neobișnuită. Nu era o vibrație haotică, nici o anomalie cunoscută. Această energie era diferită — era vie, pulsantă, ca un foc care ardea în adâncurile Multiversului, așteptând să fie eliberat.

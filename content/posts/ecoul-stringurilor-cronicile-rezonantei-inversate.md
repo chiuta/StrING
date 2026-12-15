@@ -7,6 +7,8 @@ cover: /media/2024/10/63cd162f-9379-4427-8e0f-2084a2fe9cdb.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/cronicile-rezonantei-inversate/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Chronicles-of-Inverted-Resonance.mp3"></audio>
+
 > Nodul Paradoxurilor părea să fi atins un echilibru fragil, dar în adâncurile sale se adunau forțe pe care nici MaRa, nici CosTelor nu le anticipaseră. După ce stabilizaseră realitățile fracturate și stopaseră fuziunea totală propusă de Ecoul Viitorului Fracturat, părea că Multiversul reîncepuse să respire, să vibreze într-o armonie relativă. Însă echilibrul era doar o iluzie temporară.
 >
 > Un nou fenomen începuse să își facă simțită prezența în Multivers: rezonanța inversată. În unele dimensiuni, stringurile care susțineau realitățile începeau să vibreze în moduri care păreau să inverseze fluxul timpului și al spațiului. În loc să urmeze un curs coerent, evenimentele din aceste realități inversate păreau să se deruleze înapoi, creând un ciclu continuu de cauzalitate ruptă, dar nu la fel de haotic precum fracturile temporale. În schimb, părea a fi o versiune inversată a însăși realității.

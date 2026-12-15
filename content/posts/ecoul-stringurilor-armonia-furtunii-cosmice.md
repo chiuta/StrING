@@ -7,6 +7,8 @@ cover: /media/2024/10/8cfce539-9437-4900-ae3b-9d931ce143e3.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/armonia-furtunii-cosmice/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Harmony-of-the-Cosmic-Storm.mp3"></audio>
+
 > MaRa și CosTelor reușiseră să negocieze cu Pulsul Eternității, mecanismul cosmic care menținea echilibrul primordial în Multivers. Acum, conștienți de forța care reglementa ordinea și schimbarea, erau pregătiți să ajusteze Nodul Libertății Infinitului, astfel încât realitățile emergente să fie integrate fără să destabilizeze curgerea cosmică. Dar, pe măsură ce încercau să implementeze aceste modificări subtile, o nouă amenințare începea să se manifeste la orizont.
 >
 > În mijlocul adaptărilor pe care le făceau, MaRa simți o nouă vibrație — una diferită de pulsațiile constante ale Pulsului Eternității. Această vibrație era haotică, furioasă, ca un vânt cosmic care străpungea liniștea fragilă a echilibrului pe care abia îl restabiliseră.

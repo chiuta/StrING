@@ -7,6 +7,8 @@ cover: /media/2024/10/37d1ab60-422b-4d01-bad2-be474651e2f1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/furtuna-destinelor-sincrone/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Storm-of-Synchronous-Destinies.mp3"></audio>
+
 > După ce stabilizaseră Confluxul Destinelor Multiple, MaRa și CosTelor simțeau cum o liniște nesigură se instalase în Multivers. Destinele fuseseră aliniate într-o manieră armonioasă, dar atât de delicată încât fiecare moment părea să fie la limita fragilității. Un mic dezechilibru putea rupe echilibrul pe care îl vegheau, aruncându-le eforturile într-o spirală a haosului.
 >
 > În săptămânile care au urmat, MaRa începu să observe schimbări subtile în structura destinelor, schimbări pe care nici ea, nici CosTelor nu le înțelegeau complet. La început, erau aproape imperceptibile: o mică deviere în fluxul unei alegeri, o ușoară disonanță în stringurile temporale care legau destinele. Însă, treptat, aceste fluctuații au devenit mai evidente.

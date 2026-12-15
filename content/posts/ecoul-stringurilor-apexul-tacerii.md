@@ -7,6 +7,8 @@ cover: /media/2024/10/ac20e4b2-32f7-4b87-9ebd-ccfccbee3d92.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/apexul-tacerii/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Apex-of-Silence.mp3"></audio>
+
 > MaRa și CosTelor trăiau în umbra unei fragilități cosmice care nu mai putea fi ignorată. Deși reușiseră să amâne Focul Regenerării, prezența lui, latentă și neîndurătoare, rămânea ca un ceas cosmic, ticăind la marginea realității. Stringurile care odinioară vibrau în armonie sub controlul lor erau acum încordate, ca niște fire prea întinse, gata să se rupă. Tensiunea era palpabilă în fiecare dimensiune, iar ordinea Multiversului părea să se destrame lent, din interior.
 >
 > În tăcerea vastității Nodului, MaRa se pierdea în hărțile realității, încercând să înțeleagă ce se întâmpla cu adevărat. Focul Regenerării nu fusese distrus, ci doar amânat, iar ecoul prezenței sale începea să devină tot mai intens. O energie tăcută, dar inexorabilă, se aduna la marginile percepției lor, ca o furtună cosmică pregătită să izbucnească.

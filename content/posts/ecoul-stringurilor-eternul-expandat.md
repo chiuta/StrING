@@ -7,6 +7,8 @@ cover: /media/2024/10/ca5def7c-8f2a-4249-804e-2fde0615a47e.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/eternul-expandat/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Expanded-Eternal.mp3"></audio>
+
 > Multiversul, reconectat la Nodul Primordial, pulsa acum cu o armonie profundă, în care unitatea și diversitatea coexistau într-o echilibrare delicată. MaRa și CosTelor simțeau că atinseseră o înțelegere mai profundă a existenței, că au ajuns la un nivel de conștiință unde fiecare ființă era în același timp individuală și parte dintr-un întreg mai mare. Însă, în tăcerea acestei armonii, un nou freamăt începea să se nască.
 >
 > Într-o noapte, MaRa simți o vibrație ciudată în stringurile temporale. Nu era o perturbare, ci mai degrabă o absență, ca și cum o parte a Multiversului ar fi devenit brusc tăcută. Își întoarse privirea spre CosTelor, care părea să fi observat și el aceeași anomalie.

@@ -7,6 +7,8 @@ cover: /media/2024/10/62e005c0-8ccb-4c8c-ab94-b21ec9dd2ad4-1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/umbrele-multiversului/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Shadows-of-the-Multiverse.mp3"></audio>
+
 > MaRa ședea singură în fața hărții holografice a Universului, epuizată după ce salvase din nou realitatea de la colaps. Însă știa că liniștea era înșelătoare. Salvase spațiul de la dezintegrare, dar ecoul stringurilor continua să vibreze, să trimită unde în profunzimea dimensiunilor, mai departe decât putea percepe orice instrument cunoscut.
 >
 > „Totul este conectat,” murmură ea, contemplând urmele invizibile ale stringurilor care țeseau Universul și toate realitățile paralele. O rețea vastă, complexă, ce depășea cu mult înțelegerea umană. Nodurile spațiale și temporale erau doar simptomele unei tulburări mult mai mari: Multiversul însuși era destabilizat.

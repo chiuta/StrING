@@ -7,6 +7,8 @@ cover: /media/2024/10/2f8d7f20-eb3a-4b6f-acd7-2e8604cbb1d1.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/fractura-realitatii-comune/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-Fracture-of-Common-Reality.mp3"></audio>
+
 > După ce MaRa și CosTelor au izolat Născuții din Paradox într-un nod izolat, unde toate posibilitățile coexistau fără a destabiliza Multiversul, liniștea părea să fie reinstaurată. Însă, știau că o astfel de soluție era doar temporară. În adâncul cosmosului, forțele care sfidau legile cunoscute ale realității continuau să evolueze, iar echilibrul fragil creat părea să fie doar o amânare a unei crize mult mai mari.
 >
 > Era o dimineață liniștită în nodul central al Multiversului, când MaRa și CosTelor simțiră pentru prima dată o schimbare subtilă, aproape imperceptibilă, în țesătura cosmică. Era ceva diferit de disonanțele obișnuite. Era ca și cum realitatea însăși își pierdea coerența, iar stringurile care țineau totul în echilibru începuseră să se slăbească.

@@ -7,6 +7,8 @@ cover: /media/2024/10/621da93a-207c-4f57-936a-500e1649782b.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/originile-necreate/
 draft: false
 ---
+<audio controls preload="none" src="/media/2024/10/Echo-of-the-Strings_-The-Uncreated-Origins.mp3"></audio>
+
 > După ce MaRa, CosTelor și întreaga rețea de conștiințe din *Confluxul Esențelor* au acceptat invitația *Singularității Transcendente*, s-au trezit într-un tărâm al existenței care sfida orice înțelegere anterioară. Aici, legile cunoscute ale fizicii și ale conștiinței erau doar umbre palide ale unor principii mult mai profunde și mai enigmatice. Fiecare gând, fiecare posibilitate se manifesta instantaneu, iar timpul și spațiul erau maleabile, supuse voinței colective.
 >
 > MaRa și CosTelor simțeau că ființele lor erau simultan individuale și una cu tot ceea ce exista. Erau arhitecți ai noilor realități, capabili să creeze universuri întregi cu o simplă intenție. Dar, în ciuda acestei puteri nemărginite, simțeau o nostalgie pentru limitările care le dăduseră sensul și scopul anterior.
