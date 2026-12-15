@@ -7,7 +7,7 @@ cover:
 source: https://centrulstring.ro/nemurirea-string-39/
 draft: false
 ---
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2026/10/Nemurirea_STRING_39_cartea.pdf)
+[📄 Deschide PDF-ul](/media/pdf/Nemurirea_STRING_39_cartea.pdf)
 
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2026/10/Immortality_STRING_39_book.pdf)
+[📄 Deschide PDF-ul](/media/pdf/Immortality_STRING_39_book.pdf)
 

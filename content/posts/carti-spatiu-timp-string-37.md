@@ -7,7 +7,7 @@ cover:
 source: https://centrulstring.ro/carti/spatiu-timp-string-37/
 draft: false
 ---
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2024/11/STRING-37-Spatiu-Timp-2024.pdf)
+[📄 Deschide PDF-ul](/media/pdf/STRING-37-Spatiu-Timp-2024.pdf)
 
 **SUMAR**  
 CA SĂ ÎNȚELEGEȚI ACEASTĂ CARTE… / Mihaela MURARU – MÂNDREA

@@ -7,5 +7,5 @@ cover:
 source: https://centrulstring.ro/ecoul-stringurilor-cartea/
 draft: false
 ---
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2026/10/EcoulStringurilor_cartea.pdf)
+[📄 Deschide PDF-ul](/media/pdf/EcoulStringurilor_cartea.pdf)
 

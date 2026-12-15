@@ -7,7 +7,7 @@ cover:
 source: https://centrulstring.ro/carti/infinit/
 draft: false
 ---
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2025/10/INFINIT.pdf)
+[📄 Deschide PDF-ul](/media/pdf/INFINIT.pdf)
 
 ##### [infinit.cudragavoie.ro](https://infinit.cudragavoie.ro/)
 

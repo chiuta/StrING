@@ -7,7 +7,7 @@ cover: /media/2024/07/introducere.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/
 draft: false
 ---
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2024/11/DINCOLO-DE-ORIZONT-2024.pdf)
+[📄 Deschide PDF-ul](/media/pdf/DINCOLO-DE-ORIZONT-2024.pdf)
 
 ## O incursiune în antropologia explorării umane
 

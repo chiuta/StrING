@@ -7,7 +7,7 @@ cover:
 source: https://centrulstring.ro/carti/string-30-de-ani/
 draft: false
 ---
-[📄 Deschide PDF-ul](https://centrulstring.ro/wp-content/uploads/2024/07/STRING30ani-FINAL.pdf)
+[📄 Deschide PDF-ul](/media/pdf/STRING30ani-FINAL.pdf)
 
 CUPRINS  
 Dr. Mihaela Muraru – Mândrea – Istoric  
