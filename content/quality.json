@@ -1,0 +1,14 @@
+{
+ "audit": {},
+ "security": [
+  "CSP cu hash SHA-256 pentru scripturi (fără script inline arbitrar)",
+  "Fără cookie-uri, fără urmărire, fără scripturi terțe",
+  "HTTPS obligatoriu (upgrade-insecure-requests)",
+  "base-uri și form-action blocate",
+  "Politică de referrer: strict-origin-when-cross-origin",
+  "Iframe-uri doar către gazde listate (YouTube fără cookie-uri, videos.trom.tf, OpenStreetMap)",
+  "Linkuri externe cu rel=noopener",
+  "Fără dependențe la rulare și fără dependențe de construire (doar Node.js)",
+  "security.txt la /.well-known/security.txt"
+ ]
+}

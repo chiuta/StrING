@@ -5,6 +5,12 @@ import { readdir, readFile, writeFile, mkdir, cp, stat } from 'node:fs/promises'
 import { existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
+const seal = h => { // CSP: scripturile inline sunt permise doar prin hash SHA-256 (fără 'unsafe-inline' pentru scripturi)
+  const hs = [...h.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].filter(m => !/type="application\/(ld\+)?json"/.test(m[0].slice(0, m[0].indexOf('>') + 1)) && m[1].trim()).map(m => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
+  return h.replace(/(Content-Security-Policy" content=")([^"]*)"/, (a, pre, v) => pre + v.replace("script-src 'self' 'unsafe-inline'", `script-src 'self' ${[...new Set(hs)].join(' ')}`).replace("base-uri 'self'", "base-uri 'none'").replace("form-action 'self'", "form-action 'none'") + '; upgrade-insecure-requests"');
+};
+
 import { parseFront, md, slugify } from '../lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -31,6 +37,9 @@ async function load_unused(dir) {
 const LANGS = ['ro', 'en', 'fr', 'de', 'es', 'it', 'pt', 'ja', 'ko', 'zh', 'la', 'eo'];
 const I18N = { ro: null };
 for (const l of LANGS.slice(1)) I18N[l] = JSON.parse(await readFile(join(ROOT, `single/i18n/${l}.json`), 'utf8'));
+// „Calitate și securitate”: texte suplimentare (en/fr + engleza ca rezervă) îmbinate în dicționarele existente
+const QX = JSON.parse(await readFile(join(ROOT, 'single/i18n/quality.json'), 'utf8').catch(() => '{}'));
+for (const l of LANGS.slice(1)) { const q = QX[l] || QX.en; if (q) { Object.assign(I18N[l].ui, q.ui || {}); Object.assign(I18N[l].footer, q.footer || {}); Object.assign(I18N[l].titles, q.titles || {}); } }
 const LNAME = { ro: 'Română', ...Object.fromEntries(LANGS.slice(1).map(l => [l, I18N[l].name])) };
 const BASE = Object.fromEntries(LANGS.map(l => [l, l === 'ro' ? '' : '/' + l]));
 const slugifyL = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -73,7 +82,7 @@ const DEFAULT_IMG = `${URL_}/og-default.jpg`;
 const ogDir = l => l === 'ro' ? '' : l + '/';
 const outFile = l => SITE_DIR ? join(SITE_DIR, l === 'ro' ? '' : l, 'index.html') : (l === 'ro' ? OUT0 : OUT0.replace(/\.html$/, `.${l}.html`));
 const langLinks = () => LANGS.map(c => ({ c, n: LNAME[c], u: SITE_DIR ? (BASE[c] || '') + '/' : (c === 'ro' ? 'index.html' : `index.${c}.html`) }));
-const put = async (rel, txt) => { const f = join(SITE_DIR, rel); await mkdir(dirname(f), { recursive: true }); await writeFile(f, txt); };
+const put = async (rel, txt) => { if (rel.endsWith('.html')) txt = seal(txt); const f = join(SITE_DIR, rel); await mkdir(dirname(f), { recursive: true }); await writeFile(f, txt); };
 const LOGO_B64 = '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';
 const STUB_CSS = `.logo{height:34px;width:auto;vertical-align:middle;margin-right:.5rem;border-radius:4px}:root{color-scheme:dark light}body{margin:0;font:18px/1.7 system-ui,sans-serif;background:#06060f;color:#e9e8f7}a{color:#9be7ff}main,header,footer{max-width:760px;margin:0 auto;padding:1rem 1.2rem}img{max-width:100%;height:auto;border-radius:10px}h1{line-height:1.2}.m{color:#b9b7d3;font-size:.9rem}blockquote{border-left:3px solid #c18bff;margin:1rem 0;padding:.1rem 1rem;color:#c9c7e0}.video a{display:inline-block}.video img{display:none}@media(prefers-color-scheme:light){body{background:#f6f1e7;color:#1d1a16}a{color:#8c2f6b}.m{color:#6b6256}}`;
 const STR_RO = { open: 'Deschide în aplicația StrING', foot: 'Centrul StrING — fără cookie-uri, fără urmărire.', noscript: 'Site-ul funcționează cel mai bine cu JavaScript activat. Fără el, poți citi articolele direct:', pages: 'Pagini', nf: 'Pagina nu a fost găsită', nfp: 'Pagina căutată nu există.', back: 'Înapoi la', locale: 'ro_RO', loc: 'ro-RO', rss: site.description };
@@ -102,6 +111,7 @@ for (const lang of LANGS) {
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
+      quality: { ...JSON.parse(await readFile(join(ROOT, 'content/quality.json'), 'utf8').catch(() => '{}')), built: new Date().toISOString().slice(0, 10), posts: posts.length, pages: pages.length },
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
     },
     T: I ? I.ui : {},
@@ -145,15 +155,15 @@ ${extra}`;
     .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
-  await writeFile(outFile(lang), html);
+  await writeFile(outFile(lang), seal(html));
   console.log(`${outFile(lang)}: ${(html.length / 1e6).toFixed(2)} MB · ${posts.length} articole, ${pages.length} pagini, ${Object.keys(im).length} imagini externe`);
   if (!SITE_DIR) continue;
 
   /* ---------- varianta de site: pagini-ghid pentru partajare (OG/Twitter), SEO și fără JavaScript ---------- */
   const pageSlugs = new Set(pages.map(p => p.s));
   const fixHtml = h => h
-    .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${e(p)}" onerror="this.onerror=null;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'"${r}>`)
-    .replace(/<audio controls preload="none" src="(\/media\/[^"]+)"><\/audio>/g, (m, p) => `<audio controls preload="none" src="${p}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'}"></audio>`)
+    .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${e(p)}" data-fb="${e(IM[p] || data.cfg.fallbackBase + p)}"${r}>`)
+    .replace(/<audio controls preload="none" src="(\/media\/[^"]+)"><\/audio>/g, (m, p) => `<audio controls preload="none" src="${p}" data-fb="${e(IM[p] || data.cfg.fallbackBase + p)}"></audio>`)
     .replace(/href="\/articol\/([^"\/]+)\/"/g, `href="${URL_}${base}/articol/$1/"`)
     .replace(/href="\/eticheta\/([^"\/]+)\/"/g, `href="${URL_}${base}/#/eticheta/$1"`)
     .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${base}/pagina/${sl}/"` : m);
@@ -169,9 +179,9 @@ ${extra}`;
     return `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · StrING</title>
-<link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
+<link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${root}manifest.webmanifest">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}
-<script>location.replace('../../#/${kind}/${slug}')</script>
+<script>addEventListener('error',function(v){var t=v.target;if(t&&(t.tagName==='IMG'||t.tagName==='AUDIO')&&t.dataset.fb&&!t.dataset.d){t.dataset.d=1;t.src=t.dataset.fb}},true);location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
 <header role="banner"><img class="logo" src="data:image/png;base64,${LOGO_B64}" width="34" height="34" alt=""><a href="../../">← ${e(SITE_NAME)}</a></header>
 <main><article><h1>${e(title)}</h1>${article ? `<p class="m"><time datetime="${date}">${dateL(date)}</time>${tags.length ? ' · ' + tags.map(t => '#' + e(t)).join(' ') : ''}</p>` : ''}
@@ -197,6 +207,8 @@ await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
 for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
+await cp(join(ROOT, 'single/icon-192.png'), join(SITE_DIR, 'icon-192.png'));
+await put('manifest.webmanifest', JSON.stringify({ name: site.title, short_name: 'StrING', description: site.description, lang: 'ro', dir: 'ltr', start_url: '/', scope: '/', id: '/', display: 'browser', background_color: '#06060f', theme_color: '#06060f', icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }

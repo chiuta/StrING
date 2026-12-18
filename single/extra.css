@@ -500,3 +500,11 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
  [data-theme=centrul] nav#menu .langs::-webkit-scrollbar{display:none}
  [data-theme=centrul] button.theme{right:.4rem}
 }
+
+.qms{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin:1rem 0}
+.qm{position:relative;display:grid;justify-items:center;gap:.3rem;padding:1rem .5rem;border:1px solid var(--line);border-radius:14px;background:var(--glass,var(--bg2));color:#1aa968}
+.qm svg{width:84px;height:84px}.qm b{position:absolute;top:2.2rem;font-size:1.5rem;color:var(--fg)}.qm span{color:var(--fg);font-size:.9rem;text-align:center;margin-top:.2rem}
+.qlist{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.4rem}
+.qi{display:flex;justify-content:space-between;gap:1rem;padding:.6rem .8rem;border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;background:var(--glass,var(--bg2))}
+.qi[data-s=ok]{border-left-color:#1aa968}.qi[data-s=bad]{border-left-color:#e0483d}.qi[data-s=info]{border-left-color:#4a8fe0}
+.qv{text-align:right;overflow-wrap:anywhere}

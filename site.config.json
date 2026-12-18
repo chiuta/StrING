@@ -22,6 +22,10 @@
     {
       "label": "Contact",
       "href": "/contact/"
+    },
+    {
+      "label": "Calitate",
+      "href": "/calitate/"
     }
   ]
 }
