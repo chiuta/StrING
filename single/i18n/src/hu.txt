@@ -272,6 +272,9 @@ md.playAria=A YouTube-videó lejátszása (kattintásra töltődik be)
 251|Meleg rezonancia
 252|Csengettyűk
 253|Pulzus (szívverés)
+254|A cikk szövegének betöltése…
+255|A cikk szövegét nem sikerült betölteni. Ellenőrizd az internetkapcsolatot.
+256|Próbáld újra
 @titles
 0|Facebook — oldalak és csoportok
 1|A Centrul StrING tevékenységei az Atlantykron 36-on

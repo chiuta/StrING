@@ -273,6 +273,9 @@ md.playAria=YouTube videosını oyna (basqanda yüklenir)
 251|Issı rezonans
 252|Kiçik çanlar
 253|Nabız (yürek)
+254|Maqale metni yüklene…
+255|Maqale metni yüklenmedi. İnternet bağlantıñıznı teşkeriñiz.
+256|Yañıdan sına
 @titles
 0|Facebook — sahifeler ve gruplar
 1|Centrul StrING'niñ Atlantykron 36'daki faaliyeti

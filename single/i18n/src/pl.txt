@@ -272,6 +272,9 @@ md.playAria=Odtwórz wideo z YouTube (ładuje się po kliknięciu)
 251|Ciepły rezonans
 252|Dzwoneczki
 253|Puls (serce)
+254|Ładowanie tekstu artykułu…
+255|Nie udało się załadować tekstu artykułu. Sprawdź połączenie z internetem.
+256|Spróbuj ponownie
 @titles
 0|Facebook — strony i grupy
 1|Działania Centrul StrING na Atlantykronie 36

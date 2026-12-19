@@ -406,13 +406,13 @@ const views = {
   articol(s) {
     const p = bySlug.get(s); if (!p) return notFound();
     const i = posts.indexOf(p), prev = posts[i + 1], next = posts[i - 1];
-    const toc = [...p.h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
+    const toc = p.o || []; // cuprinsul și „coperta e deja în text” vin calculate de la construire: pagina se desenează înainte să sosească corpul
     document.title = `${p.t} · StrING`;
     return `<article class="wrap post"><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · ${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min de citit', p.m)}</p>
       <h1>${esc(p.t)}</h1>
-      ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
-      ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
-      ${trBox(p)}<div class="prose"${roAttr(p)}>${fix(p.h)}</div>${chips(p.g)}
+      ${p.c && !p.nc ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
+      ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[0]}">${t[1]}</a></li>`).join('')}</ol></details>` : ''}
+      ${p.h == null ? '' : trBox(p)}<div class="prose"${roAttr(p)}${p.h == null ? ' aria-busy="true"' : ''}>${p.h == null ? `<p class="muted">${esc(_('Se încarcă textul articolului…'))}</p>` : fix(p.h)}</div>${chips(p.g)}
       ${share(p.t, postUrl(p))}
       <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
       <nav class="pn" aria-label="${esc(_('Articole vecine'))}">${prev ? `<a href="#/articol/${prev.s}"><small>${_('Mai vechi')}</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>${_('Mai nou')}</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;
@@ -535,7 +535,46 @@ function setMeta(title, desc, path, image, ro) {
   set('meta[property="og:title"]', title); set('meta[property="og:description"]', desc); set('meta[property="og:url"]', url); set('meta[property="og:image"]', img);
   set('meta[name="twitter:title"]', title); set('meta[name="twitter:description"]', desc); set('meta[name="twitter:image"]', img);
 }
+/* ---------- corpul articolelor la cerere (site multipagină): fișier JSON separat, comun limbilor când textul e în română; în fișierele single-file corpul e inclus în pagină ---------- */
+let routeTok = 0, pendingGoto = '';
+const LZB = new Map(); // slug -> Promise cu HTML-ul corpului (păstrat în pagină; la eșec se scoate, ca să se poată reîncerca)
+const bodyUrl = p => `${cfg.localBase || ''}/corp/${p.rl || !cfg.lang || cfg.lang === 'ro' ? '' : cfg.lang + '/'}${encodeURIComponent(p.s)}.json`;
+const mdFix = h => h.replace(/\{\{(ext|play|playAria)\}\}/g, (m, k) => (cfg.md || {})[k] ?? m); // textele din interiorul corpului, în limba interfeței
+function bodyFetch(p) {
+  if (!LZB.has(p.s)) LZB.set(p.s, fetch(bodyUrl(p), { credentials: 'omit' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(h => { if (typeof h !== 'string') throw new Error('format'); return mdFix(h); }).catch(e => { LZB.delete(p.s); throw e; }));
+  return LZB.get(p.s);
+}
+function bodyShow(p, tok, done) {
+  const prose = $('.prose'); if (!prose) return;
+  const load = retry => {
+    prose.setAttribute('aria-busy', 'true'); prose.innerHTML = `<p class="muted">${esc(_('Se încarcă textul articolului…'))}</p>`;
+    bodyFetch(p).then(h => {
+      if (tok !== routeTok) return;
+      prose.removeAttribute('aria-busy'); prose.innerHTML = fix(h);
+      prose.insertAdjacentHTML('beforebegin', trBox(p));
+      done();
+      if (retry) { prose.tabIndex = -1; prose.focus({ preventScroll: true }); }
+      const g = pendingGoto; pendingGoto = ''; if (g) document.getElementById(g)?.scrollIntoView({ behavior: 'smooth' });
+    }, () => {
+      if (tok !== routeTok) return;
+      prose.removeAttribute('aria-busy');
+      prose.innerHTML = `<p role="alert">${esc(_('Textul articolului nu s-a putut încărca. Verifică conexiunea la internet.'))}</p><p><button type="button" class="btn" id="brt">${esc(_('Încearcă din nou'))}</button>${p.src ? ` <a class="btn ghost" href="${esc(p.src)}" rel="noopener" target="_blank">${esc(_('Adresa originală'))}</a>` : ''}</p>`;
+      $('#brt').onclick = () => load(true);
+    });
+  };
+  load(false);
+}
+// textul de căutare (restul articolului, fără titlu/rezumat/etichete) se încarcă prima dată când cineva caută
+const XB = {}; let xbP = null;
+const xbLoad = () => !cfg.lazy ? Promise.resolve() : (xbP ||= Promise.all((cfg.xs || []).map(u => fetch((cfg.localBase || '') + u, { credentials: 'omit' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(a => { Object.assign(XB, ...a); }).catch(() => { xbP = null; }));
+const hay = p => p.x + (XB[p.s] || '');
+{ // la trecerea cu mouse-ul sau la focus pe un articol din listă, corpul se aduce din timp
+  let tm = 0;
+  const pf = e => { const a = cfg.lazy && e.target.closest && e.target.closest('a[href^="#/articol/"]'); if (!a) return; const p = bySlug.get(dec(a.getAttribute('href').slice(10))); if (p && p.h == null && !LZB.has(p.s)) { clearTimeout(tm); tm = setTimeout(() => bodyFetch(p).catch(() => { }), 120); } };
+  document.addEventListener('mouseover', pf); document.addEventListener('focusin', pf); document.addEventListener('mouseout', () => clearTimeout(tm));
+}
 function route() {
+  const tok = ++routeTok; pendingGoto = '';
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
   const name = a || 'home', app = $('#app');
   if (stop) { stop(); stop = null; cvs = null; }
@@ -552,7 +591,11 @@ function route() {
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
-  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); if (name === 'articol') trInit($('.prose')); }
+  if (name === 'pagina' || name === 'articol') {
+    const done = () => { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); if (name === 'articol') trInit($('.prose')); };
+    const bp = name === 'articol' && bySlug.get(dec(b));
+    if (bp && bp.h == null) bodyShow(bp, tok, done); else done();
+  }
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
@@ -687,7 +730,10 @@ function tagList(items) { const out = $('#lista'), more = $('#mai'); if (out && 
 function list() {
   const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); const evSet = new Set((tags.get(cfg.eventTag || 'eveniment')?.p || []).map(p => p.s)); const base = posts.filter(p => !evSet.has(p.s));
   const L = infinite(out, more, base);
-  q.oninput = () => { const v = norm(q.value.trim()); const cur = v ? posts.filter(p => p.x.includes(v)) : base; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; L.reset(cur); };
+  const run = () => { const v = norm(q.value.trim()); const cur = v ? posts.filter(p => hay(p).includes(v)) : base; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; L.reset(cur); };
+  const more2 = () => xbLoad().then(() => { if (q.isConnected && q.value.trim()) run(); }); // după sosirea indexului complet, căutarea se reia
+  q.oninput = () => { run(); more2(); };
+  q.addEventListener('focus', more2, { once: true });
 }
 function qrPage() {
   const u = $('#qu'), o = $('#qout'); const run = () => { o.innerHTML = u.value.trim() ? `<div class="qr-row one">${qrCard(_('Codul tău'), u.value.trim())}</div>` : ''; };
@@ -710,7 +756,7 @@ document.addEventListener('click', async e => {
     if (t.dataset.qr === 'svg') download(`qr-${slug}.svg`, new Blob([qrSvg(url, 10, 3)], { type: 'image/svg+xml' }));
     else qrCanvas(url).toBlob(b => download(`qr-${slug}.png`, b));
   }
-  if (t.dataset.goto) { e.preventDefault(); document.getElementById(t.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); }
+  if (t.dataset.goto) { e.preventDefault(); const g = document.getElementById(t.dataset.goto); if (g) g.scrollIntoView({ behavior: 'smooth' }); else pendingGoto = t.dataset.goto; } // corpul încă se încarcă: saltul se face când sosește
   if (t.dataset.lb) { lbFrom = t; lbShow(t); $('#lb').hidden = false; $('.lb-x').focus(); }
   if (t.classList.contains('lb-prev')) lbGo(-1);
   if (t.classList.contains('lb-next')) lbGo(1);

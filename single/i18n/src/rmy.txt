@@ -273,6 +273,9 @@ md.playAria=Kher o YouTube video (ikuvel pe pala klik)
 251|Ćidi rezonanca
 252|Zvonore
 253|Puls (jilo)
+254|Ikuvel pe o tekstos andar o artiklo…
+255|O tekstos andar o artiklo na ikuvdilo. Verificin i konekcia ko internet.
+256|Probin pale
 @titles
 0|Facebook — pagini thaj grupe
 1|E aktivitatja e Centrul StrING-eskere ando Atlantykron 36

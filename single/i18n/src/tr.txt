@@ -272,6 +272,9 @@ md.playAria=YouTube videosunu oynat (tıklayınca yüklenir)
 251|Sıcak rezonans
 252|Küçük çanlar
 253|Nabız (kalp)
+254|Makale metni yükleniyor…
+255|Makale metni yüklenemedi. İnternet bağlantınızı kontrol edin.
+256|Tekrar dene
 @titles
 0|Facebook — sayfalar ve gruplar
 1|Centrul StrING’in Atlantykron 36’daki etkinlikleri

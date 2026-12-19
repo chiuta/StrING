@@ -272,6 +272,9 @@ md.playAria=Pokreni videozapis s YouTubea (učitava se nakon klika)
 251|Topla rezonancija
 252|Zvončići
 253|Puls (srce)
+254|Učitavanje teksta članka…
+255|Tekst članka nije se mogao učitati. Provjerite internetsku vezu.
+256|Pokušajte ponovno
 @titles
 0|Facebook — stranice i grupe
 1|Aktivnosti Centrul StrING na Atlantykronu 36

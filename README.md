@@ -22,6 +22,18 @@ Sursa este româna (`ro`). Traduse: `en fr it es pt de hu uk ru bg sr mk pl cs s
 - Idișul (`yi`) este singura limbă scrisă de la dreapta la stânga (`dir="rtl"`).
 - **De revăzut de vorbitori nativi:** `crh`, `rmy`, `rue`, `yi`, `hy`.
 
+## Corpurile articolelor, încărcate la cerere
+
+Fișierele `index*.html` din rădăcină (`npm run build:single`) rămân **autonome**: ~5,8 MB fiecare, cu toate articolele înăuntru, pentru a fi deschise direct de pe disc, fără server. Site-ul publicat (`npm run build`, adică `--site dist`) are pagini mici, ~0,8 MB per limbă (de la ~4,6 MB), pentru că textul articolelor nu mai e în pagină:
+
+- `dist/corp/<slug>.json` — corpul HTML al articolului (un șir JSON). Există **o singură copie**, comună tuturor limbilor, câtă vreme articolul e în română; `dist/corp/<limbă>/<slug>.json` apare doar pentru articolele cu traducere proprie (`content/i18n/<limbă>/posts/`).
+- `dist/cautare/ro.json` (și `cautare/<limbă>.json`, doar când există articole traduse) — textul complet pentru căutare, `{slug: text}`. Se descarcă la prima apăsare în câmpul de căutare; până atunci căutarea merge pe titlu, rezumat și etichete, iar rezultatele se reiau automat când sosește indexul.
+- Pagina articolului apare imediat (titlu, cuprins, imagine, metadate); textul se aduce la deschidere, iar la trecerea cu mouse-ul sau cu tasta Tab peste un link spre articol se aduce dinainte. Dacă încărcarea eșuează, apare un mesaj cu butonul «Încearcă din nou» și adresa originală. Un salt din cuprins făcut cât timp textul se încarcă se execută după sosirea lui.
+- Șirurile dependente de limbă din corpuri (eticheta linkurilor externe, butonul de redare audio) sunt scrise în fișier ca `{{ext}}`, `{{play}}`, `{{playAria}}` și înlocuite în browser din `cfg.md`. Construcția verifică, pentru fiecare articol, că redarea cu marcaje, după înlocuire, e identică cu cea directă.
+- `robots.txt` interzice indexarea lui `/corp/` și `/cautare/` (sunt fragmente, nu pagini); paginile-ghid rămân indexabile. Politica CSP nu s-a schimbat (`connect-src 'self'` exista deja).
+- `scripts/verify-security.mjs` verifică și aceste fișiere, fiindcă ajung în pagină prin `innerHTML`: în corpuri sunt permise doar etichetele pe care le poate produce `md()`, fără handlere inline sau URL-uri `javascript:`, iar linkurile externe trebuie să aibă `rel=noopener`; în plus, fiecare corp și fiecare index cerut de o pagină trebuie să existe. Dacă ceva nu se potrivește, publicarea se oprește.
+- Textele noi de interfață (indicii 254–256 din `terms.json`: „Se încarcă textul articolului…”, mesajul de eroare și „Încearcă din nou”) sunt traduse în toate cele 29 de limbi.
+
 ## Comenzi
 
 ```bash

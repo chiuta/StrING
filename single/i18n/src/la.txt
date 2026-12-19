@@ -276,6 +276,9 @@ months=Ianuarii|Februarii|Martii|Aprilis|Maii|Iunii|Iulii|Augusti|Septembris|Oct
 251|Resonantia calida
 252|Tintinnabula
 253|Pulsus (cor)
+254|Textus articuli oneratur…
+255|Textus articuli onerari non potuit. Nexum interretis inspice.
+256|Iterum tempta
 @titles
 0|Facebook — paginae et greges
 1|Actiones Centrul StrING pro Atlantykron 36

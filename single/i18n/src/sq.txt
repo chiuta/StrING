@@ -273,6 +273,9 @@ months=janar|shkurt|mars|prill|maj|qershor|korrik|gusht|shtator|tetor|nëntor|dh
 251|Rezonancë e ngrohtë
 252|Kambanëza
 253|Puls (zemra)
+254|Po ngarkohet teksti i artikullit…
+255|Teksti i artikullit nuk u ngarkua dot. Kontrolloni lidhjen me internetin.
+256|Provoni përsëri
 @titles
 0|Facebook — faqe dhe grupe
 1|Aktivitetet e Centrul StrING në Atlantykron 36

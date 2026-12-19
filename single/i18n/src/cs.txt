@@ -272,6 +272,9 @@ md.playAria=Přehrát video z YouTube (načte se po kliknutí)
 251|Teplá rezonance
 252|Zvonečky
 253|Puls (srdce)
+254|Načítání textu článku…
+255|Text článku se nepodařilo načíst. Zkontrolujte připojení k internetu.
+256|Zkusit znovu
 @titles
 0|Facebook — stránky a skupiny
 1|Aktivity Centrul StrING na Atlantykronu 36

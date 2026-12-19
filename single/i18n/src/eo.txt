@@ -276,6 +276,9 @@ months=de januaro|de februaro|de marto|de aprilo|de majo|de junio|de julio|de a�
 251|Varma resono
 252|Sonoriletoj
 253|Pulso (koro)
+254|Ŝargado de la teksto de la artikolo…
+255|Ne eblis ŝargi la tekston de la artikolo. Kontrolu vian interretan konekton.
+256|Reprovi
 @titles
 0|Facebook — paĝoj kaj grupoj
 1|Agadoj de Centrul StrING por Atlantykron 36

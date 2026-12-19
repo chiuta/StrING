@@ -124,6 +124,9 @@ stub.date=en-GB
 251|Warm resonance
 252|Little bells
 253|Pulse (heartbeat)
+254|Loading the article text…
+255|The article text could not be loaded. Check your internet connection.
+256|Try again
 @titles
 0|Facebook — pages and groups
 1|Centrul StrING's activities for Atlantykron 36

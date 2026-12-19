@@ -275,6 +275,9 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 251|Warme Resonanz
 252|Glöckchen
 253|Puls (Herzschlag)
+254|Artikeltext wird geladen…
+255|Der Artikeltext konnte nicht geladen werden. Bitte die Internetverbindung prüfen.
+256|Erneut versuchen
 @titles
 0|Facebook — Seiten und Gruppen
 1|Aktivitäten des Centrul StrING für Atlantykron 36

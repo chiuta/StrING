@@ -275,6 +275,9 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 251|Resonancia cálida
 252|Campanillas
 253|Pulso (latido)
+254|Cargando el texto del artículo…
+255|No se ha podido cargar el texto del artículo. Comprueba tu conexión a internet.
+256|Reintentar
 @titles
 0|Facebook — páginas y grupos
 1|Actividades del Centrul StrING para Atlantykron 36

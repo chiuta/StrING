@@ -37,8 +37,10 @@ const MD_T = {
   fr: { ext: '(s’ouvre dans un nouvel onglet)', play: '▶ Lire la vidéo', playAria: 'Lire la vidéo YouTube (se charge au clic)' }
 };
 let LS = MD_T.ro;
+// textele din interiorul articolelor (sufixul linkurilor externe, butonul de redare video), în limba cerută; tr = secțiunea md din single/i18n/<limbă>.json
+export const mdStrings = (lang = 'ro', tr = null) => ({ ...MD_T.ro, ...(MD_T[lang] || {}), ...(tr || {}) });
 export function md(src, lang = 'ro', tr = null) {
-  LS = { ...MD_T.ro, ...(MD_T[lang] || {}), ...(tr || {}) }; // tr: textele din single/i18n/<limbă>.json (md)
+  LS = mdStrings(lang, tr);
   const lines = src.replace(/\r/g, '').split('\n');
   const out = []; let i = 0;
   while (i < lines.length) {
@@ -60,7 +62,7 @@ export function md(src, lang = 'ro', tr = null) {
     if (l.startsWith('>')) {
       const buf = [];
       while (i < lines.length && lines[i].startsWith('>')) buf.push(lines[i++].replace(/^>\s?/, ''));
-      out.push(`<blockquote>${md(buf.join('\n'))}</blockquote>`); continue;
+      out.push(`<blockquote>${md(buf.join('\n'), lang, tr)}</blockquote>`); continue; // limba și textele se păstrează și în citate (altfel LS revenea la română pentru restul articolului)
     }
     if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
       const ordered = /^\s*\d+\./.test(l); const buf = [];
