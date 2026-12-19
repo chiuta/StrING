@@ -17,6 +17,9 @@ stub.locale=de_DE
 stub.loc=de-DE
 stub.rss=Neueste Artikel des Centrul StrING
 stub.date=de-DE
+md.ext=(öffnet sich in einem neuen Tab)
+md.play=▶ Video abspielen
+md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 @terms
 0|1 Ergebnis
 1|Startseite
@@ -246,6 +249,32 @@ stub.date=de-DE
 225|Atlantykron-Filme
 226|Über das Centrul StrING
 227|Der Zirkel und das Centrul STRING
+228|Dieser Artikel wurde nicht übersetzt; es wird der rumänische Originaltext angezeigt.
+229|Diesen Artikel in Ihrem Browser übersetzen
+230|Wird übersetzt…
+231|Die lokale Übersetzung ist für diese Sprache in Ihrem Browser nicht verfügbar.
+232|Automatische Übersetzung, lokal in Ihrem Browser erstellt (es wird nichts ins Internet gesendet).
+233|Sprache wählen
+234|Sprache suchen…
+235|Keine Sprache gefunden
+236|Schließen
+237|Die Website in deiner Sprache ansehen
+238|Sprachen der Website
+239|Oberfläche, Menüs und Titel sind in alle Sprachen übersetzt; der Text der Artikel lässt sich lokal im Browser übersetzen.
+240|{0} Sprachen
+241|Kein Effekt
+242|Langsame Fahrt (Ken Burns)
+243|Atmen
+244|Regenbogen
+245|Leuchten
+246|Traum (pulsierende Unschärfe)
+247|Wärme (Gold und Rot)
+248|Kühle (Blau)
+249|Kein Ton
+250|Wellen
+251|Warme Resonanz
+252|Glöckchen
+253|Puls (Herzschlag)
 @titles
 0|Facebook — Seiten und Gruppen
 1|Aktivitäten des Centrul StrING für Atlantykron 36
@@ -348,9 +377,5 @@ stub.date=de-DE
 98|String-Fanzine
 99|Raum – Zeit STRING 37
 100|StrING: Schöpfung, Fiktion und mögliche Welten
-@terms
-228|Dieser Artikel wurde nicht übersetzt; es wird der rumänische Originaltext angezeigt.
-229|Diesen Artikel in Ihrem Browser übersetzen
-230|Wird übersetzt…
-231|Die lokale Übersetzung ist für diese Sprache in Ihrem Browser nicht verfügbar.
-232|Automatische Übersetzung, lokal in Ihrem Browser erstellt (es wird nichts ins Internet gesendet).
+101|Stringtheorie
+102|Centrul STRING bei Atlantykron

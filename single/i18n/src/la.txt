@@ -17,15 +17,23 @@ stub.locale=la
 stub.loc=it-IT
 stub.rss=Novissimi articuli Centrul StrING
 stub.date=it-IT
+md.ext=(in nova tabella aperitur)
+md.play=▶ Pelliculam age
+md.playAria=Pelliculam YouTube age (ad clicum oneratur)
+months=Ianuarii|Februarii|Martii|Aprilis|Maii|Iunii|Iulii|Augusti|Septembris|Octobris|Novembris|Decembris
 @terms
 0|1 eventus
 1|Domus
 2|Accentus
 3|Accentus secundus
 4|Inscriptio
+5|Inscriptio nimis longa est pro codice QR.
+6|Inscriptio originalis
 7|Tabula nuntiaria
 8|Tabula nuntiaria cum codice QR (ad imprimendum)
 9|Tabulae et imagines
+10|Album purum, textus niger, lineae crassae
+11|Caeruleum nocturnum cum accentibus cyanis et violaceis
 12|Tu colores eligis
 13|Animata
 14|Plura ostende
@@ -40,6 +48,8 @@ stub.date=it-IT
 23|Species
 24|Species et legibilitas
 25|Species et legibilitas: thema, colores, magnitudo litterarum (nunc: {0})
+26|Species paginae centrulstring.ro: fundus cinereus, caput cum Terra e spatio visa, tabula maiusculis litteris, index articulorum cum imagine a sinistra et tabula lateralis
+27|Aurorae moventes et fundi natantes
 28|Automatica
 29|Latus lateris
 30|CENTRUM SCIENTIAE, PROSPECTUS, CREATIVITATIS ET FICTIONIS – CENTRUL STRING
@@ -60,6 +70,8 @@ stub.date=it-IT
 45|Codex tuus
 46|Codices QR
 47|Contactus
+48|Contrastus altus · flavum in nigro
+49|Contrastus altus · nigrum in albo
 50|Exscriptum ✓
 51|Nexum exscribe
 52|Cum serifis
@@ -89,12 +101,18 @@ stub.date=it-IT
 76|Typus litterarum
 77|Typus systematis
 78|Fundum
+79|Fundus calidus, textus obscurus
+80|Sine animationibus et motu
+81|Sine crustulis, sine statisticis, sine vestigiis; electio thematis in navigatro tuo solo manet.
+82|Sine imaginibus fundi (fractalia)
 83|Factum
 84|Alium codicem gignere
 85|Alium codicem QR gignere →
+86|Tabula geographica ex openstreetmap.org solum ad clicum oneratur; ante id nihil mittitur.
 87|Tabula sondae Voyager 1
 88|Imago aucta
 89|Imago prior
+90|Imago originalis pro {0} (in nova tabella aperitur)
 91|Imago sequens
 92|Imagines
 93|Ad finem paginae
@@ -117,6 +135,10 @@ stub.date=it-IT
 110|Imaginem auge: {0}
 111|Magnitudo textus:
 112|Navigatio celeris
+113|Niger cum accentibus aureis
+114|Niger, albus et flavus, lineae crassae
+115|Vox pro lingua {0} in hoc instrumento non est. Eam in optionibus systematis instrue (e.g. voces «Natural», «Premium» vel «Enhanced»).
+116|Vox pro lingua {0} in hoc instrumento non est; vox proxima adhibetur: {1}.
 117|Open Sans (ut in centrulstring.ro, praedefinita)
 118|Lectionem sistere
 119|Praesentationem automaticam sistere
@@ -141,8 +163,14 @@ stub.date=it-IT
 138|Sonus ambiens
 139|Sonus cosmicus
 140|Situm adiuva
+141|Thema StrING maxime animatum: campus particularum qui formam mutat (pyramis, chordae, galaxia, DNA, infinitum, litterae, planeta) dum paginam volvis, praeterea formae propriae cuique sectioni (liber, atomus, flos, aequator sonorum, constellatio, rete, ignes artificiales), colores qui transformantur, litterae quae se recomponunt
+142|Thema StrING quietum: nigrum atramenti, album ossis, rubrum pyramidis
+143|Thema StrING lucidum: pergamenum, nigrum et rubrum
+144|Thema StrING: chordae vibrantes, rubrum et electrum in nigro, fundus mobilis
 145|Thema
 146|Textus
+147|Textus/fundus {0}:1 ({1}) · accentus/fundus {2}:1 ({3})
+148|Tempus reliquum ad proximum eventum
 149|Imprime / serva ut PDF
 150|Omnes tabulae →
 151|Omnes articuli →
@@ -152,12 +180,15 @@ stub.date=it-IT
 155|Per epistulam mitte
 156|Novissimi articuli
 157|Novissima nuntia
+158|Optiones instrumenti sequitur (clarum/obscurum, contrastus)
 159|Eventus proximus
 160|Versio pelliculae
 161|Vibrationes
 162|Pellicula
+163|Video solum ad clicum ex {0} oneratur.
 164|Celeritas
 165|Vox
+166|Vox in linea (☁): textus ad praebitorem vocis mitti potest.
 167|Volumina Centri
 168|articuli
 169|crustula
@@ -165,8 +196,10 @@ stub.date=it-IT
 171|minuta
 172|horae
 173|secunda
+174|infra 4,5 — difficile lectu ✗
 175|dies
 176|{0} ex {1}
+177|{0} imagines, in summa resolutione praesto. Clica ad augendum; «Originale» totum fasciculum aperit.
 178|{0} min.
 179|{0} min. legendi
 180|{0} eventus
@@ -217,6 +250,32 @@ stub.date=it-IT
 225|Pelliculae Atlantykron
 226|De Centrul StrING
 227|Cenaculum et Centrul STRING
+228|Hic articulus translatus non est; textus originalis Romanice ostenditur.
+229|Hunc articulum in navigatro tuo transfer
+230|Transfertur…
+231|Translatio localis pro hac lingua in navigatro tuo non praesto est.
+232|Translatio automatica, in navigatro tuo localiter facta (nihil per interrete mittitur).
+233|Linguam elige
+234|Linguam quaere…
+235|Nulla lingua inventa
+236|Claude
+237|Vide situm in lingua tua
+238|Linguae situs
+239|Interfacies, tabulae et tituli in omnes linguas translati sunt; textus articulorum localiter, in navigatro, verti potest.
+240|{0} linguae
+241|Sine effectu
+242|Lenta ambulatio (Ken Burns)
+243|Respiratio
+244|Arcus caelestis
+245|Fulgor
+246|Somnium (nebula pulsans)
+247|Calor (aurum et rubrum)
+248|Frigus (caeruleum)
+249|Sine sono
+250|Fluctus
+251|Resonantia calida
+252|Tintinnabula
+253|Pulsus (cor)
 @titles
 0|Facebook — paginae et greges
 1|Actiones Centrul StrING pro Atlantykron 36
@@ -319,9 +378,5 @@ stub.date=it-IT
 98|String Fanzine
 99|Spatium – Tempus STRING 37
 100|StrING: creatio, fictio et mundi possibiles
-@terms
-228|Hic articulus translatus non est; textus originalis Romanice ostenditur.
-229|Hunc articulum in navigatro tuo transfer
-230|Transfertur…
-231|Translatio localis pro hac lingua in navigatro tuo non praesto est.
-232|Translatio automatica, in navigatro tuo localiter facta (nihil per interrete mittitur).
+101|Theoria chordarum
+102|Centrul STRING apud Atlantykron

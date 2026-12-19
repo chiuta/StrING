@@ -98,6 +98,32 @@ stub.date=fr-FR
 225|Films Atlantykron
 226|À propos du Centrul StrING
 227|Le Cénacle et le Centrul STRING
+228|Cet article n’a pas été traduit ; le texte original, en roumain, est affiché.
+229|Traduire cet article dans votre navigateur
+230|Traduction en cours…
+231|La traduction locale n’est pas disponible pour cette langue dans votre navigateur.
+232|Traduction automatique, effectuée localement dans votre navigateur (rien n’est envoyé sur Internet).
+233|Choisir la langue
+234|Rechercher une langue…
+235|Aucune langue trouvée
+236|Fermer
+237|Voir le site dans votre langue
+238|Langues du site
+239|L’interface, les menus et les titres sont traduits dans toutes les langues ; le texte des articles peut être traduit localement, dans votre navigateur.
+240|{0} langues
+241|Aucun effet
+242|Dérive lente (Ken Burns)
+243|Respiration
+244|Arc-en-ciel
+245|Lueur
+246|Rêve (flou pulsé)
+247|Chaleur (or et rouge)
+248|Fraîcheur (bleu)
+249|Sans son
+250|Vagues
+251|Résonance chaude
+252|Clochettes
+253|Pouls (battement de cœur)
 @titles
 0|Facebook — pages et groupes
 1|Les activités du Centrul StrING pour Atlantykron 36
@@ -200,9 +226,5 @@ stub.date=fr-FR
 98|String Fanzine
 99|Espace – Temps STRING 37
 100|StrING : création, fiction et mondes possibles
-@terms
-228|Cet article n’a pas été traduit ; le texte original, en roumain, est affiché.
-229|Traduire cet article dans votre navigateur
-230|Traduction en cours…
-231|La traduction locale n’est pas disponible pour cette langue dans votre navigateur.
-232|Traduction automatique, effectuée localement dans votre navigateur (rien n’est envoyé sur Internet).
+101|Théorie des cordes
+102|Centrul STRING à Atlantykron

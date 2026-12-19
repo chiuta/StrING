@@ -1,0 +1,378 @@
+@meta
+name=Polski
+tagline=Nauka · Prognozowanie · Twórczość · Fikcja — literatura science fiction, nauka, sztuka, media i astronomia
+description=Centrul StrING (CSPCF): Centrum Nauki, Prognozowania, Twórczości i Fikcji — literatura science fiction, czasopisma, książki, wydarzenia (Atlantykron, INFINIT), nauka, sztuka, media i Klub Gwiazd. Bez plików cookie.
+footer.despre=O nas
+footer.facebook=Facebook
+footer.contact=Kontakt
+stub.open=Otwórz stronę
+stub.foot=Centrul StrING — bez plików cookie i bez śledzenia.
+stub.noscript=Strona działa najlepiej z włączonym JavaScriptem. Bez niego artykuły można czytać bezpośrednio:
+stub.pages=Strony
+stub.nf=Nie znaleziono strony
+stub.nfp=Strona, której szukasz, nie istnieje.
+stub.back=Wróć do
+stub.cardfoot=Centrul StrING · science fiction · nauka · sztuka
+stub.locale=pl_PL
+stub.loc=pl-PL
+stub.rss=Najnowsze artykuły Centrul StrING
+stub.date=pl-PL
+md.ext=(otwiera się w nowej karcie)
+md.play=▶ Odtwórz wideo
+md.playAria=Odtwórz wideo z YouTube (ładuje się po kliknięciu)
+@terms
+0|1 wynik
+1|Strona główna
+2|Akcent
+3|Drugi akcent
+4|Adres
+5|Adres jest za długi na kod QR.
+6|Adres źródłowy
+7|Plakat
+8|Plakat z kodem QR (do druku)
+9|Plakaty i obrazy
+10|Czysta biel, czarny tekst, grube linie
+11|Nocny granat z turkusowymi i fioletowymi akcentami
+12|Kolory wybierasz samodzielnie
+13|Animowany
+14|Pokaż więcej
+15|Sztuka
+16|Losowy artykuł
+17|Artykuły
+18|Sąsiednie artykuły
+19|Poprzedni artykuł
+20|Następny artykuł
+21|Słuchaj
+22|Ukryj paski
+23|Wygląd
+24|Wygląd i czytelność
+25|Wygląd i czytelność: motyw, kolory, rozmiar tekstu (teraz: {0})
+26|Wygląd strony centrulstring.ro: szare tło, nagłówek z Ziemią widzianą z kosmosu, menu wielkimi literami, lista artykułów z obrazem po lewej i panel boczny
+27|Ruchome zorze polarne i pływające tła
+28|Automatyczny
+29|Panel boczny
+30|CENTRUM NAUKI, PROGNOZOWANIA, TWÓRCZOŚCI I FIKCJI – CENTRUL STRING
+31|Szukaj
+32|Szukaj w artykułach
+33|Szukaj w artykułach…
+34|Szukaj…
+37|Centrum Nauki, Prognozowania, Twórczości i Fikcji
+38|Czytaj dalej
+39|Czytanie
+40|Klub Gwiazd
+41|Struna
+42|Kod QR
+43|Kod QR artykułu
+44|Kod QR dla {0}
+45|Twój kod
+46|Kody QR
+47|Kontakt
+48|Wysoki kontrast · żółty na czarnym
+49|Wysoki kontrast · czarny na białym
+50|Skopiowano ✓
+51|Kopiuj link
+52|Szeryfowy
+53|Własne kolory
+54|Spis treści
+55|Wyszukiwanie
+56|Otwórz w {0}
+57|Otwórz lub zamknij menu główne
+58|Otwórz w Mapach Google
+59|Otwórz w OpenStreetMap
+60|O nas
+61|O Centrum
+62|Rozmiar oryginalny
+63|Udostępnij artykuł
+64|Udostępnij stronę
+65|Udostępnij w {0} (otwiera się w nowej karcie)
+66|Udostępnij…
+67|E-mail
+68|Zaćmienie
+69|Efekty specjalne
+70|Tagi
+71|Tag
+72|Wydarzenia
+73|Przeglądaj według tematów
+75|Bardzo wyraźny (Verdana)
+76|Czcionka
+77|Czcionka systemowa
+78|Tło
+79|Ciepłe tło, ciemny tekst
+80|Bez animacji i ruchu
+81|Bez plików cookie, bez statystyk, bez śledzenia; wybór motywu zostaje tylko w Twojej przeglądarce.
+82|Bez obrazów w tle (fraktale)
+83|Gotowe
+84|Utwórz inny kod
+85|Utwórz inny kod QR →
+86|Mapa ładuje się z openstreetmap.org dopiero po kliknięciu; do tego czasu nic nie jest wysyłane.
+87|Mapa stacji „Voyager 1”
+88|Powiększony obraz
+89|Poprzedni obraz
+90|Obraz źródłowy dla {0} (otwiera się w nowej karcie)
+91|Następny obraz
+92|Obrazy
+93|Na koniec strony
+94|Na górę strony
+95|Nie udało się rozpocząć czytania. Spróbuj innego głosu.
+96|Czytanie na głos
+97|Język
+98|Literatura
+99|Literatura
+100|Jasny
+101|Nowsze
+102|Starsze
+103|Media
+104|Menu
+105|Menu na dole strony
+106|Metamorfoza
+107|Zmniejsz
+108|Czcionka stałej szerokości
+109|Powiększ
+110|Powiększ obraz: {0}
+111|Rozmiar tekstu:
+112|Szybka nawigacja
+113|Czarny ze złotymi akcentami
+114|Czarny, biały i żółty, grube linie
+115|Na tym urządzeniu nie ma głosu dla języka „{0}”. Zainstaluj go w ustawieniach systemu (np. głosy „Natural”, „Premium” lub „Enhanced”).
+116|Na tym urządzeniu nie ma głosu dla języka „{0}”; używany jest najbliższy: {1}.
+117|Open Sans (jak na centrulstring.ro, domyślnie)
+118|Zatrzymaj czytanie
+119|Zatrzymaj pokaz slajdów
+120|Oryginał ↗
+121|Strona, której szukasz, nie istnieje.
+122|Nie znaleziono strony
+123|Poprzedni akapit
+124|Następny akapit
+125|Pauza
+126|Własny
+127|Piramida
+128|Uruchom pokaz slajdów
+129|Najważniejsze
+130|Odtwórz wideo: {0}
+131|Zresetuj wszystko
+132|Przywróć domyślne kolory
+133|Rezonans
+134|Przejdź do treści
+135|Działy Centrum
+136|Sieci społecznościowe
+137|Odstęp między wierszami:
+138|Dźwięk w tle
+139|Dźwięk kosmosu
+140|Wesprzyj stronę
+141|Najbardziej animowany motyw StrING: pole cząstek, które zmienia kształt podczas przewijania (piramida, struny, galaktyka, DNA, nieskończoność, litery, planeta), a także własne kształty dla każdego działu (książka, atom, kwiat, korektor graficzny, gwiazdozbiór, sieć, fajerwerki), przelewające się kolory, litery układające się na nowo
+142|Spokojny motyw StrING: atramentowa czerń, kremowa biel, piramidowa czerwień
+143|Jasny motyw StrING: pergamin, czerń i czerwień
+144|Motyw StrING: wibrujące struny, czerwień i bursztyn na czerni, ruchome tło
+145|Motyw
+146|Tekst
+147|Tekst/tło {0}:1 ({1}) · akcent/tło {2}:1 ({3})
+148|Czas do następnego wydarzenia
+149|Drukuj / zapisz jako PDF
+150|Wszystkie plakaty →
+151|Wszystkie artykuły →
+152|Wszystkie wydarzenia →
+153|Wszystkie tomy →
+154|Tłumaczenie
+155|Wyślij e-mailem
+156|Najnowsze artykuły
+157|Najnowsze wiadomości
+158|Zgodnie z ustawieniami urządzenia (jasny/ciemny, kontrast)
+159|Następne wydarzenie
+160|Wersja wideo
+161|Wibracja
+162|Klip wideo
+163|Wideo ładuje się z {0} dopiero po kliknięciu.
+164|Szybkość
+165|Głos
+166|Głos online (☁): tekst może zostać wysłany do dostawcy głosu.
+167|Tomy Centrum
+168|artykułów
+169|plików cookie
+170|tagów
+171|min
+172|godz.
+173|s
+174|poniżej 4,5 — trudne do czytania ✗
+175|dni
+176|{0} z {1}
+177|{0} obrazów w najwyższej dostępnej rozdzielczości. Kliknij, aby powiększyć; „Oryginał” otwiera cały plik.
+178|{0} min
+179|{0} min czytania
+180|{0} wyników
+181|Wróć na stronę główną
+182|Załaduj mapę
+183|Zamknij licznik
+184|Zamknij obraz
+185|Ciemny
+186|Nauka
+187|Wiadomości
+188|‘Tagi’
+189|← Artykuły
+190|← Artykuł
+191|← Tagi
+192|← Wydarzenia
+193|Sztuki wizualne
+194|Astronomia
+195|Audio
+196|Kosmonautyka
+197|Książki
+198|Zespół kierowniczy
+199|Programy telewizyjne
+200|Eseje
+201|Film
+202|Historia
+203|Członkowie
+204|Członkowie założyciele
+205|Muzyka
+206|Obserwatorium astronomiczne
+207|Malarstwo
+208|Poezja
+209|Proza
+210|Czasopisma
+211|Teatr
+212|Teksty
+213|Teksty krytyczne
+214|Ufologia
+215|Wideo
+216|Antologia
+217|Czasopismo STRING {0}
+218|Wydarzenie
+219|Fantastyka
+220|Fantasy
+221|Tomy
+222|Czasopismo STRING
+223|Następne pokolenie
+224|Weterani Atlantykronu
+225|Filmy z Atlantykronu
+226|O Centrul StrING
+227|Koło literackie i Centrum STRING
+228|Artykuł nie został przetłumaczony; wyświetlany jest oryginalny tekst po rumuńsku.
+229|Przetłumacz ten artykuł w swojej przeglądarce
+230|Trwa tłumaczenie…
+231|Lokalne tłumaczenie na ten język nie jest dostępne w Twojej przeglądarce.
+232|Tłumaczenie automatyczne wykonane lokalnie w Twojej przeglądarce (nic nie jest wysyłane do internetu).
+233|Wybierz język
+234|Szukaj języka…
+235|Nie znaleziono języka
+236|Zamknij
+237|Zobacz stronę w swoim języku
+238|Języki strony
+239|Interfejs, menu i tytuły są przetłumaczone na wszystkie języki; tekst artykułów można przetłumaczyć lokalnie, w przeglądarce.
+240|{0} języków
+241|Bez efektu
+242|Powolny spacer (Ken Burns)
+243|Oddech
+244|Tęcza
+245|Blask
+246|Sen (pulsujące rozmycie)
+247|Ciepło (złoto i czerwień)
+248|Chłód (błękit)
+249|Bez dźwięku
+250|Fale
+251|Ciepły rezonans
+252|Dzwoneczki
+253|Puls (serce)
+@titles
+0|Facebook — strony i grupy
+1|Działania Centrul StrING na Atlantykronie 36
+2|Wnioski
+3|Badanie powstania człowieka
+4|Badanie rozwoju i ewolucji życia na Ziemi
+5|Badanie niezwykłych zjawisk
+6|Badanie praw natury
+7|Badanie świata wodnego
+8|Badanie świata zwierząt
+9|Badanie świata podziemnego
+10|Badanie świata lądowego
+11|Badanie mitologii starożytnych kosmitów
+12|Badanie organizmów roślinnych
+13|Badanie poprzez twórczość techniczną
+14|Badanie naszych korzeni
+15|Badanie kosmosu
+16|Badanie Wszechświata za pomocą sztucznej inteligencji
+17|Badanie Wszechświata poprzez mitologię
+18|Badanie snów i podświadomości
+19|Wprowadzenie
+20|Podróż do świata poza Złożonością
+21|Nieskończone kryteria dla naukowców
+22|Podbój nieskończoności przez człowieka
+23|Dygresja o nieskończoności i gnozeologii
+24|Czy nieskończoność istnieje?
+25|Fizyka kwantowa i myślenie konstruktywne
+26|Nieskończoność twórczości
+27|Biologiczna nieskończenie mała wielkość
+28|Nieskończoność: o punkcie, w którym Skończone oddycha Transcendentnym
+29|Nieskończoność poza Matematyką i… w Matematyce
+30|Nieskończoność w Biologii. Czy życie jest nieskończone?
+31|Nieskończoność w twórczości Eminescu
+32|Nieskończoność na przestrzeni dziejów ludzkości
+33|Nieskończoność oczami hermetyzmu
+34|Nieskończoność
+35|Stworzone nieskończoności
+36|Sztuczna inteligencja ku nieskończoności
+37|Człowiek, który bawił się nieskończonością
+38|Historia nieskończoności: krótki przegląd
+39|Przedmowa
+40|Odbicie nieskończoności: związek między Sztuką, Prawem i Duchowością
+41|Romb
+42|Przestrzeń-Czas STRING ’37
+43|STRING: 30 lat
+44|STRING: 35 lat
+45|Centrul StrING na Astrofest 2025
+46|Centrul STRING życzy Państwu Szczęśliwego Nowego Roku!
+47|Konkurs prozy science fiction Atlantykron 2024
+48|Konkurs prozy science fiction Atlantykron 36
+49|Konferencja „Wymiana kulturalna między Rumunią a Koreą”
+50|Społeczność i grupa na Facebooku
+51|Instagram
+52|Telefon i e-mail
+53|X
+54|Kanały YouTube
+55|Słowo wstępne
+56|Określanie dodatkowych wymiarów
+57|35 lat od założenia Centrul String
+58|Walne zgromadzenie koła literackiego StrING
+59|Walne zgromadzenie i posiedzenie koła 9 grudnia 2022 roku
+60|Minęło 39 lat od założenia Centrul StrING
+61|Autorzy tomu INFINIT
+62|Karawana „Nauka i Wyobraźnia” w Bibliotece Narodowej
+63|Posiedzenie koła StrING 13 stycznia
+64|Centrum Czeskie: projekcja filmu „I killed Einstein, Gentlemen”
+65|Centrul StrING świętowało 35 lat
+66|Centrul StrING na ASTROFEST 2023
+67|Centrul StrING wznowiło działalność po przerwie wakacyjnej
+68|Konferencja w sprawie określenia priorytetów młodzieży dla przyszłych wybranych przedstawicieli
+69|„ECOUL STRINGURILOR”: premiera tomów CUANTIC STRING 38 i ECOUL STRINGURILOR
+70|Final Frontier #7 — targi książki SF&Fantasy
+71|Spotkanie z członkami ASFAN: propozycja sojuszu ARES
+72|Spotkanie miesięczne 19 stycznia 2024 roku
+73|„FANTASTYCZNA NOC DLA POKOJU”: podpisanie sojuszu ARES
+74|Laureaci Centrul StrING na ATLANTYKRON 2022
+75|„Letnia szkoła dla młodzieży” zorganizowana przez FTMB
+76|Krótkometrażowe filmy science fiction nakręcone na ATLANTYKRON
+77|„PRZESTRZEŃ – CZAS STRING 37”: projekt wsparty w siedzibie FTMB
+78|Wernisaż wystawy „Od Ionicela i Aurela Manole do Mihaia Constantina” na ATLANTYKRON 2022
+79|Tom ZA HORYZONTEM w trakcie realizacji
+80|ZAPROSZENIE: NOWI CZŁONKOWIE STRING 2023
+81|Działania członków STRING
+82|Zastępca dyrektora
+83|Dyrektor generalny
+84|Prezes
+85|Sekretarz generalny
+86|Rada dyrektorów
+87|Zespół koordynatorów
+88|Grupa ekspertów
+89|Grupa reprezentacyjna
+90|Członkowie założyciele
+91|Członkowie Centrul StrING na 35-leciu FTMB
+92|Nieśmiertelność – nieosiągalne marzenie czy kolejna granica ludzkości?
+93|Fantastyczna noc dla badaczy: „Za horyzontem”
+94|Fantastyczna noc dla INFINIT
+95|Wśród inteligencji — wyjątkowy wieczór, 8 maja 2026 roku
+96|Powstawanie jubileuszowego tomu PRZESTRZEŃ – CZAS STRING 37
+97|Czasopismo
+98|Fanzin String
+99|Przestrzeń – Czas STRING 37
+100|StrING: Twórczość, fikcja i możliwe światy
+101|Teoria strun
+102|Centrul STRING na Atlantykronie

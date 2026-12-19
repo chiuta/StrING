@@ -10,10 +10,20 @@ Site static al **Centrului pentru Științe, Prospectivă, Creativitate și Fic�
 - `content/media/` — imaginile (max. 1600 px); `content/media-map.json` leagă fiecare imagine de originalul de pe centrulstring.ro, folosit la rezoluție maximă.
 - PDF-urile cărților și revistelor rămân pe `centrulstring.ro` (≈ 680 MB, prea mari pentru depozit).
 
+## Limbi (30)
+
+Sursa este româna (`ro`). Traduse: `en fr it es pt de hu uk ru bg sr mk pl cs sk hr sq el hy tr crh rmy rue yi eo la ja ko zh` (lista și ordinea sunt în `single/langs.json`).
+
+- Se traduc interfața, meniurile, etichetele, titlurile cunoscute și textele din antet, subsol, paginile-ghid și RSS. Corpul articolelor rămâne în română; pe pagină, butonul de traducere folosește API-ul *Translator* al browserului (local, pe dispozitiv; nu se trimite nimic pe internet). Un articol primește pagină-ghid proprie într-o limbă doar dacă există `content/i18n/<limbă>/posts/<slug>.md` (sau `pages/`).
+- Traducerile sunt în `single/i18n/src/<limbă>.txt` (secțiunile `@meta`, `@terms`, `@titles`; linii `index|text`, indicii trimit la `terms.json` și `titles_u.json`). `python3 single/i18n/check-src.py` verifică completitudinea, substituenții `{0}` și alfabetele amestecate; `python3 single/make-i18n-string.py` generează `single/i18n/<limbă>.json`.
+- Selectorul de limbă: buton cu glob în antet, panou pe desktop, foaie de jos pe telefon, rând în meniul mobil, listă în subsol. Nu există redirecționare automată, doar o bandă discretă „Vezi site-ul în limba ta”; alegerea se ține în `localStorage` (`string-lang`).
+- Idișul (`yi`) este singura limbă scrisă de la dreapta la stânga (`dir="rtl"`).
+- **De revăzut de vorbitori nativi:** `crh`, `rmy`, `rue`, `yi`, `hy`.
+
 ## Comenzi
 
 ```bash
-npm run build:single   # regenerează index.html (single-file)
+npm run build:single   # regenerează index.html și index.<limbă>.html (30 de fișiere single-file)
 npm run build          # site complet în dist/ (pagini-ghid, sitemap, RSS, 404)
 npm run admin          # panou local de administrare → http://127.0.0.1:4321
 ```

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Generează single/i18n/<lang>.json din single/i18n/src/<lang>.txt (traduceri pe linii «index|text»).
-Limbile sunt cele de pe centrulstring.ro (Transposh): ro en fr de es it pt ja ko zh la eo."""
-import json, re, glob, os
+Cele 30 de limbi sunt în single/langs.json: ro (sursa) + en fr it es pt de hu uk ru bg sr mk pl cs sk hr sq el hy tr crh rmy rue yi eo la ja ko zh.
+Secțiunea @meta: name, tagline, description, footer.*, stub.*, md.ext/md.play/md.playAria (texte din articole) și, opțional, months=lună1|lună2|… (12 nume)
+sau stub.datefmt=num (data numerică zz.ll.aaaa, pentru limbile fără date în ICU)."""
+import json, re, glob, os, sys
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'i18n')
 SRC = os.path.join(HERE, 'src')
 terms = json.load(open(os.path.join(SRC, 'terms.json'), encoding='utf-8'))
 titles = json.load(open(os.path.join(SRC, 'titles_u.json'), encoding='utf-8'))
 ROOT = os.path.dirname(os.path.dirname(HERE))
+LANGS = {x['c']: x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'langs.json'), encoding='utf-8'))}
 tags = set()
 for f in glob.glob(os.path.join(ROOT, 'content/posts/*.md')):
     h = open(f, encoding='utf-8').read().split('\n---\n', 1)[0]
@@ -36,7 +39,10 @@ def build(l):
         en_ui = build_cache['en']['ui']
         for k in terms:
             if k not in ui and k in en_ui: ui[k] = en_ui[k]
+    TS = set(terms); ui = {k: v for k, v in ui.items() if k in TS}  # fără chei rămase din alte șabloane
+    if l in LANGS and meta['name'] != LANGS[l]['n']: sys.exit('name != langs.json pentru ' + l + ': ' + meta['name'] + ' / ' + LANGS[l]['n'])
     stub = {k[5:]: v for k, v in meta.items() if k.startswith('stub.')}
+    mdt = {k[3:]: v for k, v in meta.items() if k.startswith('md.')}
     footer = {k[7:]: v for k, v in meta.items() if k.startswith('footer.')}
     tg = {t: ui[t] for t in tags if t in ui and ui[t] != t}
     if 'Revista STRING' in ui: tg['Revista STRING'] = ui['Revista STRING']
@@ -46,10 +52,17 @@ def build(l):
     for t in terms:
         if t in ui and t not in tt and t not in ('Revista STRING {0}',): tt[t] = ui[t]
     out = dict(name=meta['name'], tagline=meta['tagline'], description=meta['description'], footer=footer, tags=tg, stub=stub, ui=ui, titles=tt)
+    if mdt: out['md'] = mdt
+    if meta.get('months'):
+        mo = meta['months'].split('|')
+        if len(mo) != 12: sys.exit('months trebuie să aibă 12 nume (' + l + ')')
+        out['months'] = mo
     json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return out
 build_cache = {}
 for l in ['en', 'fr'] + [x for x in parsed if x not in ('en', 'fr')]:
     build_cache[l] = build(l)
     o = build_cache[l]
-    print(l, 'ui', len(o['ui']), 'tags', len(o['tags']), 'titles', len(o['titles']))
+    print(l, 'ui', len(o['ui']), 'tags', len(o['tags']), 'titles', len(o['titles']), 'md' if o.get('md') else '-', 'luni' if o.get('months') else '-')
+miss = [c for c in LANGS if c != 'ro' and c not in build_cache]
+if miss: print('LIPSESC fișiere src pentru:', ' '.join(miss))

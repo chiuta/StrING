@@ -1,0 +1,379 @@
+@meta
+name=Romani čhib
+tagline=Žanipe · Prognoza · Kreativitate · Fikcia — sci-fi literatura, žanipe, arta, media thaj astronomia
+description=Centrul StrING (CSPCF): o Centro anda Žanipe, Prognoza, Kreativitate thaj Fikcia — sci-fi literatura, revistre, lila, evenimenturi (Atlantykron, INFINIT), žanipe, arta, media thaj o Klubo e Čerhenengo. Cookie nane.
+footer.despre=Pal amen
+footer.facebook=Facebook
+footer.contact=Kontakto
+stub.open=Putr o sajto
+stub.foot=Centrul StrING — bi cookie thaj bi kontrolo.
+stub.noscript=O sajto kerel buti maj lačhes le JavaScript-esa. Bi leste, šaj genes o artikli direkt:
+stub.pages=Pagini
+stub.nf=I pagina na arakhli
+stub.nfp=I pagina so rodes nane.
+stub.back=Irin pe
+stub.cardfoot=Centrul StrING · sci-fi · žanipe · arta
+stub.locale=rmy_RO
+stub.loc=ro-RO
+stub.rss=Palutne artikli e Centrul StrING-eskere
+stub.date=ro-RO
+stub.datefmt=num
+md.ext=(putrel pe nevi tabela)
+md.play=▶ Kher o video
+md.playAria=Kher o YouTube video (ikuvel pe pala klik)
+@terms
+0|1 rezultato
+1|Kher
+2|Akcento
+3|Dojto akcento
+4|Adresa
+5|I adresa si but lungi vaš QR kodo.
+6|Adresa e sursaki
+7|Afišo
+8|Afišo QR kodoha (vaš tipărimos)
+9|Afišuri thaj fotografiji
+10|Parno čisto, kalo tekstos, zhutne linie
+11|Kaljarde nilaj-kalo, turkoazo thaj violetno akcentoha
+12|Tu alosares o ranga
+13|Animime
+14|Sikav maj but
+15|Arta
+16|Artiklo sar avel
+17|Artikli
+18|Artikli paše
+19|O angluno artiklo
+20|O aver artiklo
+21|Šun
+22|Garav o ledži
+23|Dikhipe
+24|Dikhipe thaj genipe
+25|Dikhipe thaj genipe: tema, ranga, baripe e tekstoskoro (akana: {0})
+26|O dikhipe e sajtoskoro centrulstring.ro: sivo fundalo, kapo e Phuvjaha dikhli anda kosmosa, meniu bare literenca, lista artiklenghi e fotografijaha ando čher thaj lateralo panelo
+27|Aurore polare so phirena thaj fundalura so plutinen
+28|Automatiko
+29|Lateralo panelo
+30|CENTRO ANDA ŽANIPE, PROGNOZA, KREATIVITATE THAJ FIKCIA – CENTRUL STRING
+31|Rodipe
+32|Rod ando artikli
+33|Rod ando artikli…
+34|Rod…
+37|Centro anda Žanipe, Prognoza, Kreativitate thaj Fikcia
+38|Gen maj but
+39|Genipe
+40|Klubo e Čerhenengo
+41|O Tel
+42|QR kodo
+43|O QR kodo e artikloskoro
+44|QR kodo vaš {0}
+45|Ćiro kodo
+46|QR kodura
+47|Kontakto
+48|Bari kontrasto · galbeno pe kalo
+49|Bari kontrasto · kalo pe parno
+50|Kopiaz ✓
+51|Kopiaz o linko
+52|Serifo
+53|Ranga ćire
+54|Cuprinso
+55|Rodipe
+56|Putr ando {0}
+57|Putr vaj phand o primo meniu
+58|Putr ando Google Maps
+59|Putr ando OpenStreetMap
+60|Pal amen
+61|Pal o Centro
+62|Baripe sar si
+63|Del pe o artiklo
+64|Del pe i pagina
+65|Del pe ando {0} (putrel pe nevi tabela)
+66|Del pe…
+67|E-poșta
+68|Eklipsa
+69|Efekte speciale
+70|Etikete
+71|Etiketa
+72|Evenimenturi
+73|Dikh pal o temi
+75|But sikado (Verdana)
+76|Fonto
+77|Fonto e sistemoskoro
+78|Fundalo
+79|Fundalo ćido, kalo tekstos
+80|Bi animacie thaj bi miškipe
+81|Cookie nane, statistika nane, kontrolo nane; i alegeripe e temakoro ačhel numa ando ćiro brauzero.
+82|Bi fotografiji ando fundalo (fraktali)
+83|Gata
+84|Kher aver kodo
+85|Kher aver QR kodo →
+86|I harta ikuvel pe anda openstreetmap.org numa pala klik; dži atunči či bičhavel pe ništo.
+87|I harta e stacijakiri Voyager 1
+88|Bari fotografija
+89|I angluni fotografija
+90|Fotografija sursaki vaš {0} (putrel pe nevi tabela)
+91|I aver fotografija
+92|Fotografiji
+93|Ke agor e paginakoro
+94|Ke ischidipe e paginakoro
+95|O genipe či šaj te ankalel pe. Zumav aver glaso.
+96|Genipe ar-o glaso
+97|Čhib
+98|Literatura
+99|Literatura
+100|Svetlo
+101|Maj neve
+102|Maj purane
+103|Media
+104|Meniu
+105|Meniu tele ando agor e paginakoro
+106|Metamorfoza
+107|Cinav
+108|Šíri fiksi
+109|Barvarav
+110|Barvarav i fotografija: {0}
+111|Baripe e tekstoskoro:
+112|Navigacija zurales
+113|Kalo zlatne akcentoha
+114|Kalo, parno thaj galbeno, zhutne linie
+115|Ando kado aparato nane glaso vaš i čhib „{0}”. Instalin les anda setarimata e sistemoskere (sar „Natural”, „Premium” vaj „Enhanced”).
+116|Ando kado aparato nane glaso vaš i čhib „{0}”; kerel pe buti le maj paše: {1}.
+117|Open Sans (sar ando centrulstring.ro, kerdi)
+118|Ačhav o genipe
+119|Ačhav o slajdšou
+120|Original ↗
+121|I pagina so rodes nane.
+122|I pagina na arakhli
+123|O angluno paragrafo
+124|O aver paragrafo
+125|Pauza
+126|Ćiro
+127|Piramida
+128|Starto e slajdšouskoro
+129|Angluno
+130|Kher o video: {0}
+131|Irin sa sar sas
+132|Irin o ranga kerde
+133|Rezonanca
+134|Dža ke cuprinso
+135|Sekciji e Centroskere
+136|Rețele sociale
+137|Spacio maškar e rindura:
+138|Glaso ando fundalo
+139|Glaso kosmiko
+140|Zhutin o sajto
+141|I maj animime tema e StrING-eskiri: ek polje partikulenghe so ruljol i forma kana ruljol i pagina (piramida, tela, galaktika, DNA, bi-agoripe, literi, planeta), thaj formi vaš sako sekcija (lil, atomo, luludi, ekvalaizeri, steluca, rețea, artificii), ranga so ruljon pe, literi so kidel pe palpale
+142|I shanti tema e StrING-eskiri: kalo sar tušo, parno sar kokalo, lolo sar piramida
+143|I svetlo tema e StrING-eskiri: pergamento, kalo thaj lolo
+144|I tema StrING: tela so čhingen, lolo thaj kehlibaro pe kalo, fundalo so phirel
+145|Tema
+146|Tekstos
+147|Tekstos/fundalo {0}:1 ({1}) · akcento/fundalo {2}:1 ({3})
+148|Vreme dži ko aver eveniment
+149|Tipărin / ikal sar PDF
+150|Sa e afišuri →
+151|Sa e artikli →
+152|Sa e evenimenturi →
+153|Sa e volumi →
+154|Traducipe
+155|Bičhal pe e-poșta
+156|Palutne artikli
+157|Palutne neve
+158|Phirel pala e setarimata e aparatoskere (svetlo/tunjariko, kontrasto)
+159|O aver eveniment
+160|Versiuna e videoskiri
+161|Vibracia
+162|Videoklip
+163|O video ikuvel pe anda {0} numa pala klik.
+164|Terzimos
+165|Glaso
+166|Glaso online (☁): o tekstos šaj te bičhalel pe ke o diskoris e glasoskoro.
+167|Volumi e Centroskere
+168|artikli
+169|cookie
+170|etikete
+171|min
+172|ore
+173|sek
+174|tele 4,5 — zor te genes ✗
+175|džives
+176|{0} anda {1}
+177|{0} fotografiji ando maj baro rezolucia. Klikin te barvares; „Original” putrel o sasto fișiero.
+178|{0} min
+179|{0} min genipe
+180|{0} rezultati
+181|Irin ke kher
+182|Ikuv i harta
+183|Phand o timero
+184|Phand i fotografija
+185|Tunjariko
+186|Žanipe
+187|Neve
+188|‘Etikete’
+189|← Artikli
+190|← Artiklo
+191|← Etikete
+192|← Evenimenturi
+193|Arte vizuale
+194|Astronomia
+195|Audio
+196|Kosmonautika
+197|Lila
+198|Echipa e liderenghi
+199|Emisiuni TV
+200|Esee
+201|Film
+202|Istoria
+203|Membrurja
+204|Membrurja fondatori
+205|Muzika
+206|Observatoro astronomiko
+207|Piktura
+208|Poezia
+209|Proza
+210|Revistre
+211|Teatro
+212|Teksturi
+213|Teksturi kritike
+214|Ufologia
+215|Video
+216|Antologia
+217|Revista STRING {0}
+218|Eveniment
+219|Fantastika
+220|Fantasy
+221|Volumi
+222|Revista STRING
+223|I aver generacia
+224|Veteranurja e Atlantykron-eskere
+225|Filmurja e Atlantykron-eskere
+226|Pal Centrul StrING
+227|O Kruzo literariko thaj o Centro STRING
+228|O artiklo na si traducime; dikhel pe o tekstos sursaki ando rumunikano.
+229|Traducin kado artiklo ando ćiro brauzero
+230|Traducil pe…
+231|O traducipe lokalo ke kadi čhib nane ando ćiro brauzero.
+232|Traducipe automatiko kerdo lokalo ando ćiro brauzero (ništo na bičhalel pe ko internet).
+233|Alosar i čhib
+234|Rod i čhib…
+235|I čhib na arakhli
+236|Phand
+237|Dikh o sajto ando ćiri čhib
+238|Čhiba e sajtoskere
+239|O interfejso, o meniurja thaj e titluri si traducime ande sa e čhiba; o tekstos e artiklenghoro šaj te traducil pe lokalo, ando brauzero.
+240|{0} čhiba
+241|Bi efekto
+242|Pomalo phirimos (Ken Burns)
+243|Respiripe
+244|Curcubeu
+245|Svetlipe
+246|Suno (pulsimo bi-clarimos)
+247|Ćidipe (zlatno thaj lolo)
+248|Šilalipe (albastro)
+249|Bi glaso
+250|Valurja
+251|Ćidi rezonanca
+252|Zvonore
+253|Puls (jilo)
+@titles
+0|Facebook — pagini thaj grupe
+1|E aktivitatja e Centrul StrING-eskere ando Atlantykron 36
+2|Concluzii
+3|Rodipe e manušeskoro ankalipe
+4|Rodipe e baripnaskoro thaj e evoluciaskoro e džipnaskoro pe phuv
+5|Rodipe e neobișnuime fenomenenghoro
+6|Rodipe e legurenghoro e natura
+7|Rodipe e paniskere lumjako
+8|Rodipe e džuvdenghere lumjako
+9|Rodipe e tele-phuvjako lumjako
+10|Rodipe e phuvjako lumjako
+11|Rodipe e mitologiako e purane avera-phuvjakere
+12|Rodipe e organismurengo e ruknenghoro
+13|Rodipe prekal i tehnika kreativitate
+14|Rodipe amare rădăcinenghoro
+15|Rodipe e kosmososkoro
+16|Rodipe e Univerzoskoro e inteligencia artificiala
+17|Rodipe e Univerzoskoro prekal i mitologia
+18|Rodipe e suvenghoro thaj e subkonšientoskoro
+19|Introdukcia
+20|Lungo drom ando lumja pale e Complexitate
+21|Bi-agorutne kriterie vaš e žanutne
+22|O manuš so lel o bi-agoripe
+23|Ekskurs pal o bi-agoripe thaj i gnoseologia
+24|Si bi-agoripe?
+25|I kvantiko fizika thaj o konstruktivo gindipe
+26|O bi-agoripe e kreativitatiko
+27|O biologiko bi-agoruno cino
+28|Bi-agoripe: pal o punkto kaj o agorutno phurdel ando transcendentno
+29|O bi-agoripe pale e Matematika thaj… ande i Matematika
+30|O bi-agoripe ande i Biologia. Si bi-agoruni i džipe?
+31|O bi-agoripe ando kreacia e Eminescu-skoro
+32|O bi-agoripe prekal i istoria e manušipnaskiri
+33|O bi-agoripe e hermetismoskere jakhenca
+34|O bi-agoripe
+35|Kerde bi-agoripa
+36|I inteligencia artificiala katar o bi-agoripe
+37|O manuš so khelelas le bi-agoripeha
+38|I istoria e bi-agoripnaskiri: ek cini dikhipe
+39|Anglunipe
+40|O dikhipe e bi-agoripnaskoro: o zhutipe maškar i Arta, o Drepto thaj i Spiritualitate
+41|O romb
+42|Spacio-Vreme STRING ’37
+43|STRING: 30 berš
+44|STRING: 35 berš
+45|Centrul StrING ando Astrofest 2025
+46|Centrul STRING mangel tumenge Baxtalo Nevo Bers!
+47|Concursoso e sci-fi prozakoro Atlantykron 2024
+48|Concursoso e sci-fi prozakoro Atlantykron 36
+49|Konferința „Schimburi kulturale maškar i Romănia thaj i Korea”
+50|Komuniteto thaj grupa ando Facebook
+51|Instagram
+52|Telefono thaj e-poșta
+53|X
+54|Kanalurja ando YouTube
+55|Kuvind anglutno
+56|Hotarimos e aver dimensienghoro
+57|35 berš katar o fondipe e Centrul String-eskoro
+58|I generala adunare e literariko kruzoskiri StrING
+59|I generala adunare thaj i ședința e kruzoskiri, 9 decembre 2022
+60|Gele 39 berš katar o fondipe e Centrul StrING-eskoro
+61|O autorurja e volumoskere INFINIT
+62|I karavana „Žanipe thaj Fantazia” ando Nacionalo Bibliotek
+63|I ședința e kruzoskiri StrING, 13 januar
+64|O Čehiko Centro: sikavipe e filmoskoro „I killed Einstein, Gentlemen”
+65|Centrul StrING gejlo 35 berš
+66|Centrul StrING ando ASTROFEST 2023
+67|Centrul StrING cidas palpale e aktivitate pala i vakanța
+68|Konferința vaš o hotarimos e priorietatenghoro e terne manušenghoro vaš e avutne alesarde
+69|„ECOUL STRINGURILOR”: o sikavipe e volumenghoro CUANTIC STRING 38 thaj ECOUL STRINGURILOR
+70|Final Frontier #7 — bazaro e lilengoro SF&Fantasy
+71|Phagirdipe e membrurenca e ASFAN-eskere: i propunere vaš i alianța ARES
+72|I fuňiko ćidipe 19 januar 2024
+73|„FANTASTIKO RAT VAŠ O MIRO”: o semnipe e alianța ARES-eskere
+74|O laureaturja e Centrul StrING-eskere ando ATLANTYKRON 2022
+75|„Verano škola vaš terne” kerdi katar o FTMB
+76|Cine filmurja sci-fi kerde ando ATLANTYKRON
+77|„SPACIO – VREME STRING 37”: projekto zhutime ando sediul e FTMB-eskoro
+78|Putripe e expozicia „Katar o Ionicel thaj o Aurel Manole dži ko Mihai Constantin” ando ATLANTYKRON 2022
+79|O volumo PALE O ORIZONTO si ando buti
+80|MANGIPE: NEVE MEMBRURJA STRING 2023
+81|Aktivitatja e membrurenghe e STRING-eskere
+82|Vice-direktoro
+83|Direktoro generalo
+84|Prezidento
+85|Sekretaro generalo
+86|Konsilio e direktorenghoro
+87|Echipa e koordonatorenghi
+88|Grupa e ekspertenghi
+89|Grupa reprezentativa
+90|Membrurja fondatori
+91|O membrurja e Centrul StrING-eskere ando 35 berš e FTMB-eskere
+92|Nemurija – ek vis so nane te kerel, vaj o aver hotaro e manušipnaskoro?
+93|Ek fantastiko rat vaš e rodutne: „Pale o orizonto”
+94|Ek fantastiko rat vaš INFINIT
+95|Maškar e inteligencie — ek aver sera, 8 mai 2026
+96|O kerdipe e jubilarno volumoskoro SPACIO – VREME STRING 37
+97|I Revista
+98|O fanzino String
+99|Spacio – Vreme STRING 37
+100|StrING: Kreativitate, fikcia thaj lumi so šaj te avel
+101|Teorija e tarenge
+102|O Centrul STRING ando Atlantykron

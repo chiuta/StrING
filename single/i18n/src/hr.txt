@@ -1,0 +1,378 @@
+@meta
+name=Hrvatski
+tagline=Znanost · Prognostika · Stvaralaštvo · Fikcija — znanstvena fantastika, znanost, umjetnost, mediji i astronomija
+description=Centrul StrING (CSPCF): Centar za znanost, prognostiku, stvaralaštvo i fikciju — znanstvena fantastika, časopisi, knjige, događaji (Atlantykron, INFINIT), znanost, umjetnost, mediji i Klub zvijezda. Bez kolačića.
+footer.despre=O nama
+footer.facebook=Facebook
+footer.contact=Kontakt
+stub.open=Otvori stranicu
+stub.foot=Centrul StrING — bez kolačića i bez praćenja.
+stub.noscript=Stranica najbolje radi s uključenim JavaScriptom. Bez njega članke možete čitati izravno:
+stub.pages=Stranice
+stub.nf=Stranica nije pronađena
+stub.nfp=Stranica koju tražite ne postoji.
+stub.back=Natrag na
+stub.cardfoot=Centrul StrING · znanstvena fantastika · znanost · umjetnost
+stub.locale=hr_HR
+stub.loc=hr-HR
+stub.rss=Najnoviji članci Centrul StrING
+stub.date=hr-HR
+md.ext=(otvara se u novoj kartici)
+md.play=▶ Pokreni videozapis
+md.playAria=Pokreni videozapis s YouTubea (učitava se nakon klika)
+@terms
+0|1 rezultat
+1|Početna
+2|Naglasak
+3|Drugi naglasak
+4|Adresa
+5|Adresa je predugačka za QR kod.
+6|Izvorna adresa
+7|Plakat
+8|Plakat s QR kodom (za ispis)
+9|Plakati i slike
+10|Čisto bijela, crni tekst, debele linije
+11|Noćno plava s tirkiznim i ljubičastim naglascima
+12|Boje birate sami
+13|Animirana
+14|Prikaži više
+15|Umjetnost
+16|Nasumični članak
+17|Članci
+18|Susjedni članci
+19|Prethodni članak
+20|Sljedeći članak
+21|Slušaj
+22|Sakrij trake
+23|Izgled
+24|Izgled i čitljivost
+25|Izgled i čitljivost: tema, boje, veličina teksta (trenutno: {0})
+26|Izgled stranice centrulstring.ro: siva pozadina, zaglavlje sa Zemljom viđenom iz svemira, izbornik velikim slovima, popis članaka sa slikom slijeva i bočna traka
+27|Pokretne polarne svjetlosti i lebdeće pozadine
+28|Automatska
+29|Bočna traka
+30|CENTAR ZA ZNANOST, PROGNOSTIKU, STVARALAŠTVO I FIKCIJU – CENTRUL STRING
+31|Pretraživanje
+32|Pretraži članke
+33|Pretraži članke…
+34|Pretraži…
+37|Centar za znanost, prognostiku, stvaralaštvo i fikciju
+38|Pročitaj više
+39|Čitanje
+40|Klub zvijezda
+41|Struna
+42|QR kod
+43|QR kod članka
+44|QR kod za {0}
+45|Vaš kod
+46|QR kodovi
+47|Kontakt
+48|Visoki kontrast · žuto na crnom
+49|Visoki kontrast · crno na bijelom
+50|Kopirano ✓
+51|Kopiraj poveznicu
+52|Serifno
+53|Prilagođene boje
+54|Sadržaj
+55|Pretraživanje
+56|Otvori u {0}
+57|Otvori ili zatvori glavni izbornik
+58|Otvori u Google kartama
+59|Otvori u OpenStreetMapu
+60|O nama
+61|O Centru
+62|Izvorna veličina
+63|Podijeli članak
+64|Podijeli stranicu
+65|Podijeli na {0} (otvara se u novoj kartici)
+66|Podijeli…
+67|E-pošta
+68|Pomrčina
+69|Posebni efekti
+70|Oznake
+71|Oznaka
+72|Događaji
+73|Pregledaj po temama
+75|Vrlo jasno (Verdana)
+76|Font
+77|Sistemski font
+78|Pozadina
+79|Topla pozadina, tamni tekst
+80|Bez animacija i kretanja
+81|Bez kolačića, bez statistike, bez praćenja; odabir teme ostaje samo u vašem pregledniku.
+82|Bez pozadinskih slika (fraktali)
+83|Gotovo
+84|Izradi drugi kod
+85|Izradi drugi QR kod →
+86|Karta se učitava s openstreetmap.org tek nakon klika; do tada se ništa ne šalje.
+87|Karta sonde Voyager 1
+88|Uvećana slika
+89|Prethodna slika
+90|Izvorna slika za {0} (otvara se u novoj kartici)
+91|Sljedeća slika
+92|Slike
+93|Na kraj stranice
+94|Na vrh stranice
+95|Čitanje nije moglo početi. Pokušajte s drugim glasom.
+96|Čitanje naglas
+97|Jezik
+98|Književnost
+99|Literatura
+100|Svijetla
+101|Novije
+102|Starije
+103|Mediji
+104|Izbornik
+105|Izbornik na dnu stranice
+106|Metamorfoza
+107|Smanji
+108|Jednake širine
+109|Povećaj
+110|Povećaj sliku: {0}
+111|Veličina teksta:
+112|Brza navigacija
+113|Crna sa zlatnim naglascima
+114|Crno, bijelo i žuto, debele linije
+115|Na ovom uređaju nema glasa za jezik „{0}“. Instalirajte ga u postavkama sustava (npr. glasove „Natural“, „Premium“ ili „Enhanced“).
+116|Na ovom uređaju nema glasa za jezik „{0}“; koristi se najbliži: {1}.
+117|Open Sans (kao na centrulstring.ro, zadano)
+118|Zaustavi čitanje
+119|Zaustavi prezentaciju slika
+120|Original ↗
+121|Stranica koju tražite ne postoji.
+122|Stranica nije pronađena
+123|Prethodni odlomak
+124|Sljedeći odlomak
+125|Pauza
+126|Prilagođena
+127|Piramida
+128|Pokreni prezentaciju slika
+129|Glavno
+130|Pokreni videozapis: {0}
+131|Poništi sve
+132|Vrati zadane boje
+133|Rezonancija
+134|Prijeđi na sadržaj
+135|Odjeljci Centra
+136|Društvene mreže
+137|Razmak između redaka:
+138|Zvuk u pozadini
+139|Svemirski zvuk
+140|Podržite stranicu
+141|Najanimiranija tema StrINGa: polje čestica koje mijenja oblik dok se stranica pomiče (piramida, strune, galaksija, DNK, beskonačnost, slova, planet), kao i posebni oblici za svaki odjeljak (knjiga, atom, cvijet, ekvilajzer, zviježđe, mreža, vatromet), boje koje se prelijevaju, slova koja se iznova slažu
+142|Mirna tema StrINGa: tintasto crna, koštano bijela, piramidalno crvena
+143|Svijetla tema StrINGa: pergament, crno i crveno
+144|Tema StrING: vibrirajuće strune, crveno i jantarno na crnom, pokretna pozadina
+145|Tema
+146|Tekst
+147|Tekst/pozadina {0}:1 ({1}) · naglasak/pozadina {2}:1 ({3})
+148|Vrijeme do sljedećeg događaja
+149|Ispiši / spremi kao PDF
+150|Svi plakati →
+151|Svi članci →
+152|Svi događaji →
+153|Svi svesci →
+154|Prijevod
+155|Pošalji e-poštom
+156|Najnoviji članci
+157|Najnovije vijesti
+158|Prati postavke uređaja (svijetla/tamna, kontrast)
+159|Sljedeći događaj
+160|Verzija videozapisa
+161|Vibracija
+162|Videoisječak
+163|Videozapis se učitava s {0} tek nakon klika.
+164|Brzina
+165|Glas
+166|Online glas (☁): tekst se može poslati pružatelju glasa.
+167|Svesci Centra
+168|članaka
+169|kolačića
+170|oznaka
+171|min
+172|h
+173|s
+174|ispod 4,5 — teško čitljivo ✗
+175|dana
+176|{0} od {1}
+177|{0} slika u najvišoj dostupnoj razlučivosti. Kliknite za povećanje; „Original“ otvara cijelu datoteku.
+178|{0} min
+179|{0} min čitanja
+180|{0} rezultata
+181|Natrag na početnu
+182|Učitaj kartu
+183|Zatvori odbrojavanje
+184|Zatvori sliku
+185|Tamna
+186|Znanost
+187|Vijesti
+188|‚Oznake‘
+189|← Članci
+190|← Članak
+191|← Oznake
+192|← Događaji
+193|Vizualne umjetnosti
+194|Astronomija
+195|Audio
+196|Kozmonautika
+197|Knjige
+198|Voditeljski tim
+199|Televizijske emisije
+200|Eseji
+201|Film
+202|Povijest
+203|Članovi
+204|Članovi osnivači
+205|Glazba
+206|Astronomski opservatorij
+207|Slikarstvo
+208|Poezija
+209|Proza
+210|Časopisi
+211|Kazalište
+212|Tekstovi
+213|Kritički tekstovi
+214|Ufologija
+215|Video
+216|Antologija
+217|Časopis STRING {0}
+218|Događaj
+219|Fantastika
+220|Fantasy
+221|Svesci
+222|Časopis STRING
+223|Sljedeća generacija
+224|Veterani Atlantykrona
+225|Filmovi s Atlantykrona
+226|O Centrul StrING
+227|Književni klub i Centar STRING
+228|Članak nije preveden; prikazan je izvorni tekst na rumunjskom.
+229|Prevedite ovaj članak u svom pregledniku
+230|Prevodim…
+231|Lokalni prijevod na ovaj jezik nije dostupan u vašem pregledniku.
+232|Automatski prijevod izveden lokalno u vašem pregledniku (ništa se ne šalje na internet).
+233|Odaberite jezik
+234|Potraži jezik…
+235|Jezik nije pronađen
+236|Zatvori
+237|Pogledajte stranicu na svom jeziku
+238|Jezici stranice
+239|Sučelje, izbornici i naslovi prevedeni su na sve jezike; tekst članaka može se prevesti lokalno, u pregledniku.
+240|{0} jezika
+241|Bez efekta
+242|Spora šetnja (Ken Burns)
+243|Disanje
+244|Duga
+245|Sjaj
+246|San (pulsirajuća zamućenost)
+247|Toplina (zlatna i crvena)
+248|Svježina (plava)
+249|Bez zvuka
+250|Valovi
+251|Topla rezonancija
+252|Zvončići
+253|Puls (srce)
+@titles
+0|Facebook — stranice i grupe
+1|Aktivnosti Centrul StrING na Atlantykronu 36
+2|Zaključci
+3|Istraživanje postanka čovjeka
+4|Istraživanje razvoja i evolucije života na Zemlji
+5|Istraživanje neobičnih pojava
+6|Istraživanje zakona prirode
+7|Istraživanje vodenog svijeta
+8|Istraživanje životinjskog svijeta
+9|Istraživanje podzemnog svijeta
+10|Istraživanje kopnenog svijeta
+11|Istraživanje mitologije drevnih izvanzemaljaca
+12|Istraživanje biljnih organizama
+13|Istraživanje kroz tehničko stvaralaštvo
+14|Istraživanje naših korijena
+15|Istraživanje svemira
+16|Istraživanje svemira pomoću umjetne inteligencije
+17|Istraživanje svemira kroz mitologiju
+18|Istraživanje snova i podsvijesti
+19|Uvod
+20|Putovanje u svijet izvan Složenosti
+21|Beskonačni kriteriji za znanstvenike
+22|Osvajanje beskonačnosti od strane čovjeka
+23|Ekskurs o beskonačnosti i gnoseologiji
+24|Postoji li beskonačnost?
+25|Kvantna fizika i konstruktivno mišljenje
+26|Beskonačnost stvaralaštva
+27|Biološko beskonačno malo
+28|Beskonačnost: o točki u kojoj Konačno diše Transcendentno
+29|Beskonačnost izvan Matematike i… u Matematici
+30|Beskonačnost u Biologiji. Je li život beskonačan?
+31|Beskonačnost u Eminescuovu stvaralaštvu
+32|Beskonačnost kroz povijest čovječanstva
+33|Beskonačnost očima hermetizma
+34|Beskonačnost
+35|Stvorene beskonačnosti
+36|Umjetna inteligencija prema beskonačnosti
+37|Čovjek koji se igrao beskonačnošću
+38|Povijest beskonačnosti: kratak pregled
+39|Predgovor
+40|Odraz beskonačnosti: veza između Umjetnosti, Prava i Duhovnosti
+41|Romb
+42|Prostor-Vrijeme STRING ’37
+43|STRING: 30 godina
+44|STRING: 35 godina
+45|Centrul StrING na Astrofestu 2025
+46|Centrul STRING vam želi sretnu Novu godinu!
+47|Natječaj za znanstvenofantastičnu prozu Atlantykron 2024
+48|Natječaj za znanstvenofantastičnu prozu Atlantykron 36
+49|Konferencija „Kulturna razmjena između Rumunjske i Koreje“
+50|Zajednica i grupa na Facebooku
+51|Instagram
+52|Telefon i e-pošta
+53|X
+54|YouTube kanali
+55|Uvodna riječ
+56|Određivanje dodatnih dimenzija
+57|35 godina od osnivanja Centrul String
+58|Glavna skupština književnog kluba StrING
+59|Glavna skupština i sastanak kluba 9. prosinca 2022.
+60|Prošlo je 39 godina od osnivanja Centrul StrING
+61|Autori sveska INFINIT
+62|Karavana „Znanost i mašta“ u Nacionalnoj knjižnici
+63|Sastanak kluba StrING 13. siječnja
+64|Češki centar: projekcija filma „I killed Einstein, Gentlemen“
+65|Centrul StrING proslavio je 35 godina
+66|Centrul StrING na ASTROFESTU 2023
+67|Centrul StrING nastavio je rad nakon odmora
+68|Konferencija o određivanju prioriteta mladih za buduće izabrane predstavnike
+69|„ECOUL STRINGURILOR“: predstavljanje svezaka CUANTIC STRING 38 i ECOUL STRINGURILOR
+70|Final Frontier #7 — sajam knjiga SF&Fantasy
+71|Sastanak s članovima ASFAN-a: prijedlog saveza ARES
+72|Mjesečni sastanak 19. siječnja 2024.
+73|„FANTASTIČNA NOĆ ZA MIR“: potpisivanje saveza ARES
+74|Laureati Centrul StrING na ATLANTYKRONU 2022
+75|„Ljetna škola za mlade“ u organizaciji FTMB-a
+76|Znanstvenofantastični kratki filmovi snimljeni na ATLANTYKRONU
+77|„PROSTOR – VRIJEME STRING 37“: projekt podržan u sjedištu FTMB-a
+78|Otvorenje izložbe „Od Ionicela i Aurela Manolea do Mihaija Constantina“ na ATLANTYKRONU 2022
+79|Svezak IZA HORIZONTA u izradi
+80|POZIV: NOVI ČLANOVI STRING 2023
+81|Aktivnosti članova STRING-a
+82|Zamjenik ravnatelja
+83|Generalni ravnatelj
+84|Predsjednik
+85|Glavni tajnik
+86|Upravni odbor
+87|Tim koordinatora
+88|Skupina stručnjaka
+89|Reprezentativna skupina
+90|Članovi osnivači
+91|Članovi Centrul StrING na 35. obljetnici FTMB-a
+92|Besmrtnost – nedostižan san ili sljedeća granica čovječanstva?
+93|Fantastična noć za istraživače: „Iza horizonta“
+94|Fantastična noć za INFINIT
+95|Među inteligencijama — večer malo drugačije, 8. svibnja 2026.
+96|Nastanak jubilarnog sveska PROSTOR – VRIJEME STRING 37
+97|Časopis
+98|Fanzin String
+99|Prostor – Vrijeme STRING 37
+100|StrING: Stvaralaštvo, fikcija i mogući svjetovi
+101|Teorija struna
+102|Centrul STRING na Atlantykronu

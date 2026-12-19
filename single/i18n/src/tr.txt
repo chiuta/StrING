@@ -1,0 +1,378 @@
+@meta
+name=Türkçe
+tagline=Bilim · Öngörü · Yaratıcılık · Kurgu — bilimkurgu edebiyatı, bilim, sanat, medya ve astronomi
+description=Centrul StrING (CSPCF): Bilim, Öngörü, Yaratıcılık ve Kurgu Merkezi — bilimkurgu edebiyatı, dergiler, kitaplar, etkinlikler (Atlantykron, INFINIT), bilim, sanat, medya ve Yıldızlar Kulübü. Çerez yok.
+footer.despre=Hakkımızda
+footer.facebook=Facebook
+footer.contact=İletişim
+stub.open=Siteyi aç
+stub.foot=Centrul StrING — çerezsiz ve izlemesiz.
+stub.noscript=Site en iyi JavaScript açıkken çalışır. JavaScript olmadan makaleleri doğrudan okuyabilirsiniz:
+stub.pages=Sayfalar
+stub.nf=Sayfa bulunamadı
+stub.nfp=Aradığınız sayfa mevcut değil.
+stub.back=Geri dön:
+stub.cardfoot=Centrul StrING · bilimkurgu · bilim · sanat
+stub.locale=tr_TR
+stub.loc=tr-TR
+stub.rss=Centrul StrING’in son makaleleri
+stub.date=tr-TR
+md.ext=(yeni sekmede açılır)
+md.play=▶ Videoyu oynat
+md.playAria=YouTube videosunu oynat (tıklayınca yüklenir)
+@terms
+0|1 sonuç
+1|Ana sayfa
+2|Vurgu
+3|İkinci vurgu
+4|Adres
+5|Adres, QR kodu için çok uzun.
+6|Kaynak adres
+7|Afiş
+8|QR kodlu afiş (yazdırmak için)
+9|Afişler ve görseller
+10|Saf beyaz, siyah metin, kalın çizgiler
+11|Turkuaz ve mor vurgulu gece mavisi
+12|Renkleri siz seçersiniz
+13|Hareketli
+14|Daha fazla göster
+15|Sanat
+16|Rastgele makale
+17|Makaleler
+18|Komşu makaleler
+19|Önceki makale
+20|Sonraki makale
+21|Dinle
+22|Çubukları gizle
+23|Görünüm
+24|Görünüm ve okunabilirlik
+25|Görünüm ve okunabilirlik: tema, renkler, metin boyutu (şu an: {0})
+26|centrulstring.ro sitesinin görünümü: gri arka plan, uzaydan görünen Dünya’lı başlık, büyük harfli menü, solda görselli makale listesi ve kenar çubuğu
+27|Hareketli kutup ışıkları ve yüzen arka planlar
+28|Otomatik
+29|Kenar çubuğu
+30|BİLİM, ÖNGÖRÜ, YARATICILIK VE KURGU MERKEZİ – CENTRUL STRING
+31|Ara
+32|Makalelerde ara
+33|Makalelerde ara…
+34|Ara…
+37|Bilim, Öngörü, Yaratıcılık ve Kurgu Merkezi
+38|Devamını oku
+39|Okuma
+40|Yıldızlar Kulübü
+41|Tel
+42|QR kodu
+43|Makalenin QR kodu
+44|{0} için QR kodu
+45|Sizin kodunuz
+46|QR kodları
+47|İletişim
+48|Yüksek karşıtlık · siyah üzerine sarı
+49|Yüksek karşıtlık · beyaz üzerine siyah
+50|Kopyalandı ✓
+51|Bağlantıyı kopyala
+52|Tırnaklı
+53|Özel renkler
+54|İçindekiler
+55|Arama
+56|{0} ile aç
+57|Ana menüyü aç veya kapat
+58|Google Haritalar’da aç
+59|OpenStreetMap’te aç
+60|Hakkımızda
+61|Merkez hakkında
+62|Özgün boyut
+63|Makaleyi paylaş
+64|Sayfayı paylaş
+65|{0} üzerinde paylaş (yeni sekmede açılır)
+66|Paylaş…
+67|E-posta
+68|Tutulma
+69|Özel efektler
+70|Etiketler
+71|Etiket
+72|Etkinlikler
+73|Konulara göre gez
+75|Çok net (Verdana)
+76|Yazı tipi
+77|Sistem yazı tipi
+78|Arka plan
+79|Sıcak arka plan, koyu metin
+80|Animasyonsuz ve hareketsiz
+81|Çerez yok, istatistik yok, izleme yok; tema seçimi yalnızca tarayıcınızda kalır.
+82|Arka plan görselleri yok (fraktallar)
+83|Tamam
+84|Başka bir kod oluştur
+85|Başka bir QR kodu oluştur →
+86|Harita yalnızca tıkladığınızda openstreetmap.org’dan yüklenir; o zamana kadar hiçbir şey gönderilmez.
+87|Voyager 1 istasyonunun haritası
+88|Büyütülmüş görsel
+89|Önceki görsel
+90|{0} için özgün görsel (yeni sekmede açılır)
+91|Sonraki görsel
+92|Görseller
+93|Sayfanın sonuna git
+94|Sayfanın başına git
+95|Okuma başlatılamadı. Başka bir ses deneyin.
+96|Sesli okuma
+97|Dil
+98|Edebiyat
+99|Edebiyat
+100|Açık
+101|Daha yeni
+102|Daha eski
+103|Medya
+104|Menü
+105|Sayfanın altındaki menü
+106|Başkalaşım
+107|Küçült
+108|Sabit genişlikli
+109|Büyüt
+110|Görseli büyüt: {0}
+111|Metin boyutu:
+112|Hızlı gezinme
+113|Altın vurgulu siyah
+114|Siyah, beyaz ve sarı, kalın çizgiler
+115|Bu cihazda “{0}” dili için ses yok. Sistem ayarlarından yükleyin (ör. “Natural”, “Premium” veya “Enhanced” sesler).
+116|Bu cihazda “{0}” dili için ses yok; en yakın olan kullanılıyor: {1}.
+117|Open Sans (centrulstring.ro’daki gibi, varsayılan)
+118|Okumayı durdur
+119|Slayt gösterisini durdur
+120|Özgün ↗
+121|Aradığınız sayfa mevcut değil.
+122|Sayfa bulunamadı
+123|Önceki paragraf
+124|Sonraki paragraf
+125|Duraklat
+126|Özel
+127|Piramit
+128|Slayt gösterisini başlat
+129|Öne çıkanlar
+130|Videoyu oynat: {0}
+131|Hepsini sıfırla
+132|Varsayılan renkleri geri yükle
+133|Rezonans
+134|İçeriğe geç
+135|Merkezin bölümleri
+136|Sosyal ağlar
+137|Satır aralığı:
+138|Arka plan sesi
+139|Uzay sesi
+140|Siteyi destekleyin
+141|StrING’in en hareketli teması: sayfayı kaydırdıkça biçim değiştiren bir parçacık alanı (piramit, teller, galaksi, DNA, sonsuzluk, harfler, gezegen) ve her bölümün kendine özgü biçimleri (kitap, atom, çiçek, ekolayzer, takımyıldız, ağ, havai fişek), dönüşen renkler, yeniden bir araya gelen harfler
+142|StrING’in sakin teması: mürekkep siyahı, kemik beyazı, piramit kırmızısı
+143|StrING’in açık teması: parşömen, siyah ve kırmızı
+144|StrING teması: titreşen teller, siyah üzerinde kırmızı ve kehribar, hareketli arka plan
+145|Tema
+146|Metin
+147|Metin/arka plan {0}:1 ({1}) · vurgu/arka plan {2}:1 ({3})
+148|Sonraki etkinliğe kalan süre
+149|Yazdır / PDF olarak kaydet
+150|Tüm afişler →
+151|Tüm makaleler →
+152|Tüm etkinlikler →
+153|Tüm ciltler →
+154|Çeviri
+155|E-postayla gönder
+156|Son makaleler
+157|Son haberler
+158|Cihaz ayarlarını izler (açık/koyu, karşıtlık)
+159|Sonraki etkinlik
+160|Video sürümü
+161|Titreşim
+162|Video klip
+163|Video yalnızca tıkladığınızda {0} sitesinden yüklenir.
+164|Hız
+165|Ses
+166|Çevrimiçi ses (☁): metin ses sağlayıcısına gönderilebilir.
+167|Merkezin ciltleri
+168|makale
+169|çerez
+170|etiket
+171|dk
+172|sa
+173|sn
+174|4,5’in altında — okunması zor ✗
+175|gün
+176|{0} / {1}
+177|{0} görsel, mevcut en yüksek çözünürlükte. Büyütmek için tıklayın; “Özgün” tüm dosyayı açar.
+178|{0} dk
+179|{0} dk okuma
+180|{0} sonuç
+181|Ana sayfaya dön
+182|Haritayı yükle
+183|Zamanlayıcıyı kapat
+184|Görseli kapat
+185|Koyu
+186|Bilim
+187|Haberler
+188|‘Etiketler’
+189|← Makaleler
+190|← Makale
+191|← Etiketler
+192|← Etkinlikler
+193|Görsel sanatlar
+194|Astronomi
+195|Ses
+196|Kozmonotik
+197|Kitaplar
+198|Yönetim ekibi
+199|Televizyon programları
+200|Denemeler
+201|Film
+202|Tarih
+203|Üyeler
+204|Kurucu üyeler
+205|Müzik
+206|Astronomi gözlemevi
+207|Resim
+208|Şiir
+209|Düzyazı
+210|Dergiler
+211|Tiyatro
+212|Metinler
+213|Eleştirel metinler
+214|Ufoloji
+215|Video
+216|Antoloji
+217|STRING dergisi {0}
+218|Etkinlik
+219|Fantastik
+220|Fantezi
+221|Ciltler
+222|STRING dergisi
+223|Yeni nesil
+224|Atlantykron gazileri
+225|Atlantykron filmleri
+226|Centrul StrING hakkında
+227|Edebiyat çevresi ve STRING Merkezi
+228|Makale çevrilmedi; özgün Romence metin gösteriliyor.
+229|Bu makaleyi tarayıcınızda çevirin
+230|Çevriliyor…
+231|Bu dile yerel çeviri tarayıcınızda mevcut değil.
+232|Tarayıcınızda yerel olarak yapılan otomatik çeviri (internete hiçbir şey gönderilmez).
+233|Dil seçin
+234|Dil ara…
+235|Dil bulunamadı
+236|Kapat
+237|Siteyi kendi dilinizde görün
+238|Sitenin dilleri
+239|Arayüz, menüler ve başlıklar tüm dillere çevrilmiştir; makale metinleri tarayıcıda yerel olarak çevrilebilir.
+240|{0} dil
+241|Efektsiz
+242|Yavaş gezinti (Ken Burns)
+243|Nefes
+244|Gökkuşağı
+245|Parıltı
+246|Rüya (titreşen bulanıklık)
+247|Sıcaklık (altın ve kırmızı)
+248|Serinlik (mavi)
+249|Sessiz
+250|Dalgalar
+251|Sıcak rezonans
+252|Küçük çanlar
+253|Nabız (kalp)
+@titles
+0|Facebook — sayfalar ve gruplar
+1|Centrul StrING’in Atlantykron 36’daki etkinlikleri
+2|Sonuçlar
+3|İnsanın ortaya çıkışının keşfi
+4|Dünya’da yaşamın gelişiminin ve evriminin keşfi
+5|Olağandışı olayların keşfi
+6|Doğa yasalarının keşfi
+7|Su dünyasının keşfi
+8|Hayvanlar dünyasının keşfi
+9|Yeraltı dünyasının keşfi
+10|Kara dünyasının keşfi
+11|Antik uzaylılar mitolojisinin keşfi
+12|Bitki organizmalarının keşfi
+13|Teknik yaratıcılık yoluyla keşif
+14|Köklerimizin keşfi
+15|Uzayın keşfi
+16|Evrenin yapay zekâ yardımıyla keşfi
+17|Evrenin mitoloji yoluyla keşfi
+18|Rüyaların ve bilinçaltının keşfi
+19|Giriş
+20|Karmaşıklığın ötesindeki dünyaya yolculuk
+21|Bilim insanları için sonsuz ölçütler
+22|İnsanın sonsuzluğu fethi
+23|Sonsuzluk ve bilgi kuramı üzerine bir ek
+24|Sonsuzluk var mıdır?
+25|Kuantum fiziği ve yapıcı düşünce
+26|Yaratıcılığın sonsuzluğu
+27|Biyolojik sonsuz küçük
+28|Sonsuzluk: Sonlu’nun Aşkın’ı soluduğu nokta üzerine
+29|Matematiğin ötesinde ve… Matematiğin içinde sonsuzluk
+30|Biyolojide sonsuzluk. Yaşam sonsuz mudur?
+31|Eminescu’nun eserinde sonsuzluk
+32|İnsanlık tarihi boyunca sonsuzluk
+33|Hermetizmin gözünden sonsuzluk
+34|Sonsuzluk
+35|Yaratılmış sonsuzluklar
+36|Sonsuzluğa doğru yapay zekâ
+37|Sonsuzlukla oynayan adam
+38|Sonsuzluğun tarihi: kısa bir bakış
+39|Önsöz
+40|Sonsuzluğun yansıması: Sanat, Hukuk ve Maneviyat arasındaki bağ
+41|Eşkenar dörtgen
+42|Uzay-Zaman STRING ’37
+43|STRING: 30 yıl
+44|STRING: 35 yıl
+45|Centrul StrING Astrofest 2025’te
+46|Centrul STRING size mutlu yıllar diler!
+47|Atlantykron 2024 bilimkurgu öykü yarışması
+48|Atlantykron 36 bilimkurgu öykü yarışması
+49|“Romanya ile Kore arasındaki kültürel alışverişler” konferansı
+50|Facebook’ta topluluk ve grup
+51|Instagram
+52|Telefon ve e-posta
+53|X
+54|YouTube kanalları
+55|Önsöz
+56|Ek boyutların belirlenmesi
+57|Centrul String’in kuruluşunun 35. yılı
+58|StrING edebiyat çevresinin genel kurulu
+59|9 Aralık 2022’de çevrenin genel kurulu ve toplantısı
+60|Centrul StrING’in kuruluşundan bu yana 39 yıl geçti
+61|INFINIT cildinin yazarları
+62|Ulusal Kütüphane’de “Bilim ve Hayal Gücü” kervanı
+63|StrING çevresinin 13 Ocak toplantısı
+64|Çek Merkezi: “I killed Einstein, Gentlemen” filminin gösterimi
+65|Centrul StrING 35. yılını kutladı
+66|Centrul StrING ASTROFEST 2023’te
+67|Centrul StrING tatilden sonra faaliyetine yeniden başladı
+68|Gelecekteki seçilmiş temsilciler için gençlerin önceliklerinin belirlenmesi konferansı
+69|“ECOUL STRINGURILOR”: CUANTIC STRING 38 ve ECOUL STRINGURILOR ciltlerinin tanıtımı
+70|Final Frontier #7 — SF&Fantasy kitap fuarı
+71|ASFAN üyeleriyle buluşma: ARES ittifakı önerisi
+72|19 Ocak 2024 aylık toplantısı
+73|“BARIŞ İÇİN FANTASTİK GECE”: ARES ittifakının imzalanması
+74|Centrul StrING’in ATLANTYKRON 2022 ödüllüleri
+75|FTMB’nin düzenlediği “Gençler için yaz okulu”
+76|ATLANTYKRON’da çekilen bilimkurgu kısa filmleri
+77|“UZAY – ZAMAN STRING 37”: FTMB merkezinde desteklenen proje
+78|ATLANTYKRON 2022’de “Ionicel ve Aurel Manole’den Mihai Constantin’e” sergisinin açılışı
+79|UFKUN ÖTESİNDE cildi hazırlanıyor
+80|DAVET: STRING 2023 YENİ ÜYELERİ
+81|STRING üyelerinin faaliyetleri
+82|Müdür yardımcısı
+83|Genel müdür
+84|Başkan
+85|Genel sekreter
+86|Yönetim kurulu
+87|Koordinatör ekibi
+88|Uzman grubu
+89|Temsilci grup
+90|Kurucu üyeler
+91|Centrul StrING üyeleri FTMB’nin 35. yıldönümünde
+92|Ölümsüzlük — ulaşılmaz bir hayal mi, insanlığın bir sonraki sınırı mı?
+93|Kâşifler için fantastik bir gece: “Ufkun ötesinde”
+94|INFINIT için fantastik bir gece
+95|Zekâlar arasında — farklı bir akşam, 8 Mayıs 2026
+96|Yıldönümü cildi UZAY – ZAMAN STRING 37’nin oluşumu
+97|Dergi
+98|String fanzini
+99|Uzay – Zaman STRING 37
+100|StrING: Yaratıcılık, kurgu ve olası dünyalar
+101|Sicim kuramı
+102|Atlantykron’da Centrul STRING

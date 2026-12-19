@@ -17,15 +17,23 @@ stub.locale=eo
 stub.loc=eo
 stub.rss=Plej novaj artikoloj de Centrul StrING
 stub.date=eo
+md.ext=(malfermiĝas en nova langeto)
+md.play=▶ Ludi la videon
+md.playAria=Ludi la YouTube-videon (ŝargiĝas per klako)
+months=de januaro|de februaro|de marto|de aprilo|de majo|de junio|de julio|de aŭgusto|de septembro|de oktobro|de novembro|de decembro
 @terms
 0|1 rezulto
 1|Hejmo
 2|Emfazo
 3|Dua emfazo
 4|Adreso
+5|La adreso estas tro longa por QR-kodo.
+6|Originala adreso
 7|Afiŝo
 8|Afiŝo kun QR-kodo (por presi)
 9|Afiŝoj kaj bildoj
+10|Pura blanko, nigra teksto, dikaj linioj
+11|Nokta bluo kun cianaj kaj violaj emfazoj
 12|Vi mem elektas la kolorojn
 13|Animita
 14|Montri pli
@@ -40,6 +48,8 @@ stub.date=eo
 23|Aspekto
 24|Aspekto kaj legebleco
 25|Aspekto kaj legebleco: etoso, koloroj, grando de la teksto (nun: {0})
+26|La aspekto de centrulstring.ro: griza fono, kapo kun la Tero vidata el la kosmo, menuo per majuskloj, listo de artikoloj kun bildo maldekstre kaj flanka strio
+27|Moviĝantaj aŭroroj kaj flosantaj fonoj
 28|Aŭtomata
 29|Flanka breto
 30|CENTRO POR SCIENCO, PROSPEKTIVO, KREEMO KAJ FIKCIO – CENTRUL STRING
@@ -60,6 +70,8 @@ stub.date=eo
 45|Via kodo
 46|QR-kodoj
 47|Kontakto
+48|Alta kontrasto · flava sur nigra
+49|Alta kontrasto · nigra sur blanka
 50|Kopiite ✓
 51|Kopii la ligilon
 52|Kun serifoj
@@ -89,12 +101,18 @@ stub.date=eo
 76|Tiparo
 77|Sistema tiparo
 78|Fono
+79|Varma fono, malhela teksto
+80|Sen animacioj kaj movo
+81|Sen kuketoj, sen statistikoj, sen spurado; via elekto de temo restas nur en via retumilo.
+82|Sen fonaj bildoj (fraktaloj)
 83|Preta
 84|Krei alian kodon
 85|Krei alian QR-kodon →
+86|La mapo ŝargiĝas el openstreetmap.org nur per klako; ĝis tiam nenio estas sendata.
 87|Mapo de la sondilo Voyager 1
 88|Pligrandigita bildo
 89|Antaŭa bildo
+90|Originala bildo por {0} (malfermiĝas en nova langeto)
 91|Sekva bildo
 92|Bildoj
 93|Al la fino de la paĝo
@@ -117,6 +135,10 @@ stub.date=eo
 110|Pligrandigi la bildon: {0}
 111|Grando de la teksto:
 112|Rapida navigado
+113|Nigra kun oraj emfazoj
+114|Nigra, blanka kaj flava, dikaj linioj
+115|Ne ekzistas voĉo por la lingvo {0} en ĉi tiu aparato. Instalu unu en la sistemaj agordoj (ekz. voĉoj «Natural», «Premium» aŭ «Enhanced»).
+116|Ne ekzistas voĉo por la lingvo {0} en ĉi tiu aparato; estas uzata la plej proksima: {1}.
 117|Open Sans (kiel en centrulstring.ro, apriora)
 118|Halti la legadon
 119|Halti la aŭtomatan prezenton
@@ -141,8 +163,14 @@ stub.date=eo
 138|Ĉirkaŭa sono
 139|Kosma sono
 140|Subteni la retejon
+141|La plej animita temo de StrING: kampo de partikloj, kiu ŝanĝas sian formon (piramido, kordoj, galaksio, DNA, senfineco, literoj, planedo) dum vi rulumas, plus propraj formoj por ĉiu sekcio (libro, atomo, floro, egaligilo, konstelacio, reto, artfajraĵo), koloroj kiuj transformiĝas, literoj kiuj rekomponiĝas
+142|La trankvila temo de StrING: inknigro, osta blanko, piramida ruĝo
+143|La hela temo de StrING: pergameno, nigro kaj ruĝo
+144|La temo StrING: vibrantaj kordoj, ruĝo kaj sukceno sur nigro, moviĝanta fono
 145|Etoso
 146|Teksto
+147|Teksto/fono {0}:1 ({1}) · emfazo/fono {2}:1 ({3})
+148|Restanta tempo ĝis la sekva evento
 149|Presi / konservi kiel PDF
 150|Ĉiuj afiŝoj →
 151|Ĉiuj artikoloj →
@@ -152,12 +180,15 @@ stub.date=eo
 155|Sendi per retpoŝto
 156|Plej novaj artikoloj
 157|Plej novaj novaĵoj
+158|Sekvas la agordojn de la aparato (hela/malhela, kontrasto)
 159|Sekva evento
 160|Versio de la filmeto
 161|Vibroj
 162|Filmeto
+163|La video ŝargiĝas el {0} nur per klako.
 164|Rapideco
 165|Voĉo
+166|Reta voĉo (☁): la teksto povas esti sendita al la voĉa provizanto.
 167|La volumoj de la Centro
 168|artikoloj
 169|kuketoj
@@ -165,8 +196,10 @@ stub.date=eo
 171|minutoj
 172|horoj
 173|sekundoj
+174|sub 4,5 — malfacile legebla ✗
 175|tagoj
 176|{0} el {1}
+177|{0} bildoj, en la plej alta disponebla distingivo. Klaku por pligrandigi; «Originalo» malfermas la tutan dosieron.
 178|{0} min.
 179|{0} min. por legi
 180|{0} rezultoj
@@ -217,6 +250,32 @@ stub.date=eo
 225|Filmoj de Atlantykron
 226|Pri Centrul StrING
 227|La Cenaklo kaj Centrul STRING
+228|Ĉi tiu artikolo ne estis tradukita; la originala teksto en la rumana estas montrata.
+229|Traduki ĉi tiun artikolon en via retumilo
+230|Tradukado…
+231|Loka traduko ne disponeblas por ĉi tiu lingvo en via retumilo.
+232|Aŭtomata traduko, farita loke en via retumilo (nenio estas sendata tra la interreto).
+233|Elektu lingvon
+234|Serĉi lingvon…
+235|Neniu lingvo troviĝis
+236|Fermi
+237|Vidu la retejon en via lingvo
+238|Lingvoj de la retejo
+239|La interfaco, la menuoj kaj la titoloj estas tradukitaj en ĉiujn lingvojn; la teksto de la artikoloj povas esti tradukata loke, en la retumilo.
+240|{0} lingvoj
+241|Sen efekto
+242|Malrapida promenado (Ken Burns)
+243|Spirado
+244|Ĉielarko
+245|Brilo
+246|Sonĝo (pulsanta malklareco)
+247|Varmo (oro kaj ruĝo)
+248|Freŝeco (blua)
+249|Sen sono
+250|Ondoj
+251|Varma resono
+252|Sonoriletoj
+253|Pulso (koro)
 @titles
 0|Facebook — paĝoj kaj grupoj
 1|Agadoj de Centrul StrING por Atlantykron 36
@@ -319,9 +378,5 @@ stub.date=eo
 98|String Fanzino
 99|Spaco – Tempo STRING 37
 100|StrING: kreado, fikcio kaj eblaj mondoj
-@terms
-228|Ĉi tiu artikolo ne estis tradukita; la originala teksto en la rumana estas montrata.
-229|Traduki ĉi tiun artikolon en via retumilo
-230|Tradukado…
-231|Loka traduko ne disponeblas por ĉi tiu lingvo en via retumilo.
-232|Aŭtomata traduko, farita loke en via retumilo (nenio estas sendata tra la interreto).
+101|Teorio de kordoj
+102|Centrul STRING ĉe Atlantykron

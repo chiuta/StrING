@@ -98,6 +98,32 @@ stub.date=en-GB
 225|Atlantykron Films
 226|About Centrul StrING
 227|The Cenacle and Centrul STRING
+228|This article has not been translated; the original Romanian text is shown.
+229|Translate this article in your browser
+230|Translating…
+231|Local translation is not available for this language in your browser.
+232|Automatic translation, done locally in your browser (nothing is sent over the internet).
+233|Choose language
+234|Search language…
+235|No language found
+236|Close
+237|View the site in your language
+238|Site languages
+239|The interface, menus and titles are translated into all languages; article text can be translated locally in your browser.
+240|{0} languages
+241|No effect
+242|Slow drift (Ken Burns)
+243|Breathing
+244|Rainbow
+245|Glow
+246|Dream (pulsing blur)
+247|Warmth (gold and red)
+248|Coolness (blue)
+249|No sound
+250|Waves
+251|Warm resonance
+252|Little bells
+253|Pulse (heartbeat)
 @titles
 0|Facebook — pages and groups
 1|Centrul StrING's activities for Atlantykron 36
@@ -200,9 +226,5 @@ stub.date=en-GB
 98|String Fanzine
 99|Space – Time STRING 37
 100|StrING: Creation, fiction and possible worlds
-@terms
-228|This article has not been translated; the original Romanian text is shown.
-229|Translate this article in your browser
-230|Translating…
-231|Local translation is not available for this language in your browser.
-232|Automatic translation, done locally in your browser (nothing is sent over the internet).
+101|String Theory
+102|Centrul STRING at Atlantykron

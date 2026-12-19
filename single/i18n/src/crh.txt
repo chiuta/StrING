@@ -1,0 +1,379 @@
+@meta
+name=Qırımtatarca
+tagline=İlim · Prognoz · Yaratıcılıq · Fantastika — ilmiy-fantastik edebiyat, ilim, san'at, media ve astronomiya
+description=Centrul StrING (CSPCF): İlim, Prognoz, Yaratıcılıq ve Fantastika Merkezi — ilmiy-fantastik edebiyat, mecmualar, kitaplar, tedbirler (Atlantykron, INFINIT), ilim, san'at, media ve Yıldızlar Kluby. Cookie yoq.
+footer.despre=Biz aqqında
+footer.facebook=Facebook
+footer.contact=Aloqa
+stub.open=Saytnı aç
+stub.foot=Centrul StrING — cookie ve közetüvsiz.
+stub.noscript=Sayt JavaScript açıq olğanda eñ yahşı çalışa. Onsız maqaleler doğrudan oqula bilir:
+stub.pages=Sahifeler
+stub.nf=Sahife tapılmadı
+stub.nfp=Qıdırğan sahifeñiz mevcut degil.
+stub.back=Keri qayt:
+stub.cardfoot=Centrul StrING · ilmiy fantastika · ilim · san'at
+stub.locale=crh_UA
+stub.loc=crh
+stub.rss=Centrul StrING'niñ soñki maqaleleri
+stub.date=crh
+months=Yanvar|Fevral|Mart|Aprel|Mayıs|İyun|İyul|Avgust|Sentâbr|Oktâbr|Noyabr|Dekabr
+md.ext=(yañı sekmede açıla)
+md.play=▶ Videoyu oyna
+md.playAria=YouTube videosını oyna (basqanda yüklenir)
+@terms
+0|1 netice
+1|Baş sahife
+2|Vurğu
+3|İkinci vurğu
+4|Adres
+5|Adres QR kod içün pek uzun.
+6|Menba adresi
+7|Afişa
+8|QR kodlı afişa (çap etmek içün)
+9|Afişalar ve resimler
+10|Saf aq, qara metin, qalın sızıqlar
+11|Firuze ve menekşe vurğularlı gece mavısı
+12|Reñlerni özüñiz saylaysıñız
+13|Animatsiyalı
+14|Daha çoq köster
+15|San'at
+16|Tesadüfiy maqale
+17|Maqaleler
+18|Yaqın maqaleler
+19|Evelki maqale
+20|Soñraki maqale
+21|Tıñla
+22|Panellerni gizle
+23|Körünüş
+24|Körünüş ve oqumağa qolaylıq
+25|Körünüş ve oqumağa qolaylıq: tema, reñler, metin ölçüsi (şimdi: {0})
+26|centrulstring.ro saytınıñ körünüşi: gri fon, kosmostan körünğen Yer ile başlıq, büyük arifli menü, solda resimli maqale cedveli ve yan panel
+27|Areketli şimal nurları ve yüzgen fonlar
+28|Avtomatik
+29|Yan panel
+30|İLİM, PROGNOZ, YARATICILIQ VE FANTASTİKA MERKEZİ – CENTRUL STRING
+31|Qıdır
+32|Maqalelerde qıdır
+33|Maqalelerde qıdır…
+34|Qıdır…
+37|İlim, Prognoz, Yaratıcılıq ve Fantastika Merkezi
+38|Daha çoq oqu
+39|Oqumaq
+40|Yıldızlar Kluby
+41|Tel
+42|QR kod
+43|Maqaleniñ QR kodu
+44|{0} içün QR kod
+45|Kodıñız
+46|QR kodlar
+47|Aloqa
+48|Yüksek kontrast · qara üstünde sarı
+49|Yüksek kontrast · aq üstünde qara
+50|Köçürildi ✓
+51|Rabıtanı köçür
+52|Serifli
+53|Şahsiy reñler
+54|Münderice
+55|Qıdırış
+56|{0} ile aç
+57|Baş menüni aç yaki qapat
+58|Google Maps'te aç
+59|OpenStreetMap'te aç
+60|Biz aqqında
+61|Merkez aqqında
+62|Asıl ölçü
+63|Maqaleni paylaş
+64|Sahifeni paylaş
+65|{0} üzerinde paylaş (yañı sekmede açıla)
+66|Paylaş…
+67|E-poçta
+68|Tutulma
+69|Maxsus effektler
+70|Etiketler
+71|Etiket
+72|Tedbirler
+73|Mevzularğa köre baqıñız
+75|Pek añıq (Verdana)
+76|Şrift
+77|Sistema şrifti
+78|Fon
+79|Issı fon, qaranğı metin
+80|Animatsiyasız ve areketsiz
+81|Cookie yoq, statistika yoq, közetüv yoq; tema saylavı yalıñız brauzeriñizde qalır.
+82|Fon resimleri yoq (fraktallar)
+83|Azır
+84|Başqa kod yarat
+85|Başqa QR kod yarat →
+86|Harita yalıñız basqanıñızda openstreetmap.org saytından yüklenir; ona qadar hiç bir şey yiberilmey.
+87|Voyager 1 istasyasınıñ haritası
+88|Büyütilgen resim
+89|Evelki resim
+90|{0} içün asıl resim (yañı sekmede açıla)
+91|Soñraki resim
+92|Resimler
+93|Sahifeniñ soñuna
+94|Sahifeniñ başına
+95|Oqumaq başlanamadı. Başqa ses deneñiz.
+96|Sesli oqumaq
+97|Til
+98|Edebiyat
+99|Edebiyat
+100|Yaruq
+101|Daha yañı
+102|Daha eski
+103|Media
+104|Menü
+105|Sahifeniñ aşağısındaki menü
+106|Metamorfoz
+107|Kiçilt
+108|Sabit enli
+109|Büyüt
+110|Resimni büyüt: {0}
+111|Metin ölçüsi:
+112|Tez navigatsiya
+113|Altın vurğularlı qara
+114|Qara, aq ve sarı, qalın sızıqlar
+115|Bu cihazda «{0}» tili içün ses yoq. Sistema sazlamalarından quruñız (meselâ «Natural», «Premium» yaki «Enhanced» sesler).
+116|Bu cihazda «{0}» tili içün ses yoq; eñ yaqını qullanıla: {1}.
+117|Open Sans (centrulstring.ro'daki kibi, standart)
+118|Oqumaqnı toqtat
+119|Slayd-şounı toqtat
+120|Asıl ↗
+121|Qıdırğan sahifeñiz mevcut degil.
+122|Sahife tapılmadı
+123|Evelki abzats
+124|Soñraki abzats
+125|Pauza
+126|Şahsiy
+127|Piramida
+128|Slayd-şounı başla
+129|Baş
+130|Videoyu oyna: {0}
+131|Er şeyni sıfırla
+132|Standart reñlerni qaytar
+133|Rezonans
+134|Mündericege keç
+135|Merkezniñ bölümleri
+136|İçtimaiy tarmaqlar
+137|Satır aralığı:
+138|Fon sesi
+139|Kosmik ses
+140|Saytnı destekleñiz
+141|StrING'niñ eñ animatsiyalı temasi: sahifeni aşağığa aydağanda şekilni deñiştirgen zerreçikler sahası (piramida, teller, galaktika, DNK, soñsuzlıq, arifler, sayyare) ve er bölümniñ öz şekilleri (kitap, atom, çiçek, ekvalayzer, yıldızlıq, tarmaq, fişenk), deñişken reñler, yañıdan cem olğan arifler
+142|StrING'niñ sakin temasi: mürekkep qarası, süyek aqı, piramida qırmızısı
+143|StrING'niñ yaruq temasi: pergament, qara ve qırmızı
+144|StrING temasi: titreşken teller, qara üstünde qırmızı ve kehribar, areketli fon
+145|Tema
+146|Metin
+147|Metin/fon {0}:1 ({1}) · vurğu/fon {2}:1 ({3})
+148|Soñraki tedbirge qadar vaqıt
+149|Çap et / PDF olaraq saqla
+150|Bütün afişalar →
+151|Bütün maqaleler →
+152|Bütün tedbirler →
+153|Bütün ciltler →
+154|Tercime
+155|E-poçta ile yibermek
+156|Soñki maqaleler
+157|Soñki haberler
+158|Cihaz sazlamalarına tabi (yaruq/qaranğı, kontrast)
+159|Soñraki tedbir
+160|Video versiyası
+161|Titreşim
+162|Videoklip
+163|Video yalıñız basqanıñızda {0} saytından yüklenir.
+164|Tezlik
+165|Ses
+166|Onlayn ses (☁): metin ses temin etkenge yiberilmesi mümkün.
+167|Merkezniñ ciltleri
+168|maqale
+169|cookie
+170|etiket
+171|daq
+172|sa
+173|san
+174|4,5 altında — oqumaq qıyın ✗
+175|kün
+176|{0} / {1}
+177|{0} resim, mevcut eñ yüksek açıqlıqta. Büyütmek içün basıñız; «Asıl» tam faylnı açar.
+178|{0} daq
+179|{0} daq oqumaq
+180|{0} netice
+181|Baş sahifege qayt
+182|Haritanı yükle
+183|Sayğaçnı qapat
+184|Resimni qapat
+185|Qaranğı
+186|İlim
+187|Haberler
+188|‘Etiketler’
+189|← Maqaleler
+190|← Maqale
+191|← Etiketler
+192|← Tedbirler
+193|Tasvir san'atı
+194|Astronomiya
+195|Audio
+196|Kosmonavtika
+197|Kitaplar
+198|İdare ekipi
+199|Televizion kösterüvler
+200|Esseler
+201|Film
+202|Tarih
+203|Azalar
+204|Qurucı azalar
+205|Musiqi
+206|Astronomik rasatxane
+207|Resim san'atı
+208|Şiir
+209|Nesir
+210|Mecmualar
+211|Teatr
+212|Metinler
+213|Tenqitiy metinler
+214|Ufologiya
+215|Video
+216|Antologiya
+217|STRING mecmuası {0}
+218|Tedbir
+219|Fantastika
+220|Fentezi
+221|Ciltler
+222|STRING mecmuası
+223|Soñraki nesil
+224|Atlantykron'nıñ veteranları
+225|Atlantykron'nıñ filmleri
+226|Centrul StrING aqqında
+227|Edebiy halqa ve STRING Merkezi
+228|Maqale tercime etilmegen; asıl rumın metni kösterile.
+229|Bu maqaleni brauzeriñizde tercime etiñiz
+230|Tercime etile…
+231|Bu tilge yerli tercime brauzeriñizde mevcut degil.
+232|Brauzeriñizde yerli olaraq yapılğan avtomatik tercime (internetke hiç bir şey yiberilmey).
+233|Tilni saylañız
+234|Til qıdır…
+235|Til tapılmadı
+236|Qapat
+237|Saytnı öz tiliñizde köriñiz
+238|Saytnıñ tilleri
+239|Interfeys, menüler ve başlıqlar bütün tillerge tercime etilgen; maqalelerniñ metni brauzerde yerli olaraq tercime etilebilir.
+240|{0} til
+241|Effektsiz
+242|Yavaş yürüyiş (Ken Burns)
+243|Nefes
+244|Gök qoşağı
+245|Parlaqlıq
+246|Tüş (titreşken bulanıqlıq)
+247|Issılıq (altın ve qırmızı)
+248|Serinlik (mavi)
+249|Sessiz
+250|Dalğalar
+251|Issı rezonans
+252|Kiçik çanlar
+253|Nabız (yürek)
+@titles
+0|Facebook — sahifeler ve gruplar
+1|Centrul StrING'niñ Atlantykron 36'daki faaliyeti
+2|Netice
+3|Insannıñ peyda olmasınıñ tedqiqı
+4|Yerde ayatnıñ inkişafı ve evolyutsiyasınıñ tedqiqı
+5|Adetiy olmağan hadiselerniñ tedqiqı
+6|Tabiat qanunlarınıñ tedqiqı
+7|Suv dünyasınıñ tedqiqı
+8|Hayvanlar dünyasınıñ tedqiqı
+9|Yer astı dünyasınıñ tedqiqı
+10|Qurğaq dünyasınıñ tedqiqı
+11|Qadimiy yerdışı mahluqlarnıñ mifologiyasınıñ tedqiqı
+12|Ösümlik organizmleriniñ tedqiqı
+13|Texnik yaratıcılıq ile tedqiqat
+14|Asıllarımıznıñ tedqiqı
+15|Kosmosnıñ tedqiqı
+16|Kainatnıñ suniy zeka yardımı ile tedqiqı
+17|Kainatnıñ mifologiya vastasınen tedqiqı
+18|Tüşlerniñ ve şuuraltınıñ tedqiqı
+19|Kirişüv
+20|Qarmaşıqlıqtan aşqarı dünyağa seyahat
+21|Alimler içün soñsuz kriteriyler
+22|Insannıñ soñsuzlıqnı feth etmesi
+23|Soñsuzlıq ve gnoseologiya aqqında bir ekskurs
+24|Soñsuzlıq bar mı?
+25|Kvant fizikası ve qurucı fikir
+26|Yaratıcılıqnıñ soñsuzlığı
+27|Biologik soñsuz kiçilik
+28|Soñsuzlıq: Soñlunıñ Aşqarını nefes aldığı noqta aqqında
+29|Matematikadan aşqarı ve… Matematikada soñsuzlıq
+30|Biologiyada soñsuzlıq. Ayat soñsuzmı?
+31|Eminescu yaratıcılığında soñsuzlıq
+32|Insaniyet tarihı boyunca soñsuzlıq
+33|Germetizm közü ile soñsuzlıq
+34|Soñsuzlıq
+35|Yaratılğan soñsuzlıqlar
+36|Soñsuzlıqqa doğru suniy zeka
+37|Soñsuzlıq ile oynağan adam
+38|Soñsuzlıq tarihı: qısqa bir baqış
+39|Ögsöz
+40|Soñsuzlıqnıñ aks etmesi: San'at, Qanun ve Ruhaniyet arasındaki bağ
+41|Romb
+42|Mekân-Vaqıt STRING ’37
+43|STRING: 30 yıl
+44|STRING: 35 yıl
+45|Centrul StrING Astrofest 2025'te
+46|Centrul STRING sizni Yañı yıl ile qutlay!
+47|Atlantykron 2024 ilmiy-fantastik nesir müsabaqası
+48|Atlantykron 36 ilmiy-fantastik nesir müsabaqası
+49|«Romaniya ile Koreya arasında medeniy almaşuvlar» konferentsiyası
+50|Facebook'ta cemaat ve grup
+51|Instagram
+52|Telefon ve e-poçta
+53|X
+54|YouTube kanalları
+55|Kirişüv sözü
+56|Qoşma ölçülerniñ tayin etilmesi
+57|Centrul String qurulğanına 35 yıl
+58|StrING edebiy halqasınıñ umumiy toplaşuvı
+59|Halqanıñ umumiy toplaşuvı ve oturışı, 9 dekabr 2022
+60|Centrul StrING qurulğanına 39 yıl keçti
+61|INFINIT cildiniñ müellifleri
+62|Milliy Kitapxanede «İlim ve Tahayyül» karvanı
+63|StrING halqasınıñ 13 yanvar oturışı
+64|Çeh Merkezi: «I killed Einstein, Gentlemen» filminiñ kösterilmesi
+65|Centrul StrING 35 yılını belgiledi
+66|Centrul StrING ASTROFEST 2023'te
+67|Centrul StrING tatilden soñ faaliyetine devam etti
+68|Kelecek saylanğan temsilciler içün yaşlarnıñ ehemiyetli meselelerini tayin etüv konferentsiyası
+69|«ECOUL STRINGURILOR»: CUANTIC STRING 38 ve ECOUL STRINGURILOR ciltleriniñ taqdimatı
+70|Final Frontier #7 — SF&Fantasy kitap yarmarkası
+71|ASFAN azaları ile körüşüv: ARES ittifaqı teklifi
+72|19 yanvar 2024 aylıq körüşüv
+73|«SULH İÇÜN FANTASTİK GECE»: ARES ittifaqınıñ imzalanması
+74|Centrul StrING'niñ ATLANTYKRON 2022 laureatları
+75|FTMB teşkil etken «Yaşlar içün yay mektebi»
+76|ATLANTYKRON'da çekilgen ilmiy-fantastik qısqa filmler
+77|«MEKÂN – VAQIT STRING 37»: FTMB merkezinde desteklengen layiha
+78|ATLANTYKRON 2022'de «Ionicel ve Aurel Manole'den Mihai Constantin'ge qadar» körgezmesiniñ açılışı
+79|«UFUQTAN AŞQARI» cildi hazırlanmaqta
+80|DAVET: STRING 2023 YAÑI AZALARI
+81|STRING azalarınıñ faaliyeti
+82|Direktor muavini
+83|Umumiy direktor
+84|Reis
+85|Umumiy katip
+86|Direktorlar şurası
+87|Koordinatorlar ekipi
+88|Mutaxassıslar topluğı
+89|Temsilci topluq
+90|Qurucı azalar
+91|Centrul StrING azaları FTMB'niñ 35 yıllığında
+92|Ölmezlik — erişilmez bir hayal mı, yoqsa insaniyetniñ soñraki hududı mı?
+93|Tedqiqatçılar içün fantastik gece: «Ufuqtan aşqarı»
+94|INFINIT içün fantastik gece
+95|Zekâlar arasında — bir başqa akşam, 8 mayıs 2026
+96|Yıllıq cilt MEKÂN – VAQIT STRING 37'niñ yaratılışı
+97|Mecmua
+98|String fanzini
+99|Mekân – Vaqıt STRING 37
+100|StrING: Yaratıcılıq, fantastika ve mümkün dünyalar
+101|Sicim nazariyesi
+102|Atlantykron'da Centrul STRING

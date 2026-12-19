@@ -1,0 +1,378 @@
+@meta
+name=Magyar
+tagline=Tudomány · Jövőkutatás · Kreativitás · Fikció — sci-fi irodalom, tudomány, művészetek, média és csillagászat
+description=Centrul StrING (CSPCF): a Tudomány, a Jövőkutatás, a Kreativitás és a Fikció Központja — tudományos-fantasztikus irodalom, folyóiratok, könyvek, események (Atlantykron, INFINIT), tudomány, művészetek, média és a Csillagok Klubja. Sütik nélkül.
+footer.despre=Rólunk
+footer.facebook=Facebook
+footer.contact=Kapcsolat
+stub.open=Az oldal megnyitása
+stub.foot=Centrul StrING — sütik és követés nélkül.
+stub.noscript=Az oldal JavaScripttel működik a legjobban. Nélküle a cikkeket közvetlenül is elolvashatod:
+stub.pages=Oldalak
+stub.nf=Az oldal nem található
+stub.nfp=A keresett oldal nem létezik.
+stub.back=Vissza ide:
+stub.cardfoot=Centrul StrING · sci-fi · tudomány · művészetek
+stub.locale=hu_HU
+stub.loc=hu-HU
+stub.rss=A Centrul StrING legfrissebb cikkei
+stub.date=hu-HU
+md.ext=(új lapon nyílik meg)
+md.play=▶ Videó lejátszása
+md.playAria=A YouTube-videó lejátszása (kattintásra töltődik be)
+@terms
+0|1 találat
+1|Kezdőlap
+2|Kiemelőszín
+3|Másodlagos kiemelőszín
+4|Cím
+5|A cím túl hosszú egy QR-kódhoz.
+6|Eredeti cím
+7|Plakát
+8|Plakát QR-kóddal (nyomtatáshoz)
+9|Plakátok és képek
+10|Tiszta fehér, fekete szöveg, vastag vonalak
+11|Éjkék, ciánkék és lila kiemelésekkel
+12|Te választod ki a színeket
+13|Animált
+14|Több megjelenítése
+15|Művészetek
+16|Véletlen cikk
+17|Cikkek
+18|Szomszédos cikkek
+19|Előző cikk
+20|Következő cikk
+21|Meghallgatás
+22|Sávok elrejtése
+23|Megjelenés
+24|Megjelenés és olvashatóság
+25|Megjelenés és olvashatóság: téma, színek, szövegméret (jelenleg: {0})
+26|A centrulstring.ro megjelenése: szürke háttér, az űrből látott Földet ábrázoló fejléc, nagybetűs menü, balra képpel ellátott cikklista és oldalsáv
+27|Mozgó sarki fények és lebegő hátterek
+28|Automatikus
+29|Oldalsáv
+30|A TUDOMÁNY, A JÖVŐKUTATÁS, A KREATIVITÁS ÉS A FIKCIÓ KÖZPONTJA – CENTRUL STRING
+31|Keresés
+32|Keresés a cikkekben
+33|Keresés a cikkekben…
+34|Keresés…
+37|A Tudomány, a Jövőkutatás, a Kreativitás és a Fikció Központja
+38|Tovább olvasom
+39|Olvasás
+40|A Csillagok Klubja
+41|A Húr
+42|QR-kód
+43|A cikk QR-kódja
+44|QR-kód ehhez: {0}
+45|A te kódod
+46|QR-kódok
+47|Kapcsolat
+48|Nagy kontraszt · sárga a feketén
+49|Nagy kontraszt · fekete a fehéren
+50|Másolva ✓
+51|Link másolása
+52|Talpas (serif)
+53|Egyéni színek
+54|Tartalom
+55|Keresés
+56|Megnyitás: {0}
+57|A főmenü megnyitása vagy bezárása
+58|Megnyitás a Google Térképen
+59|Megnyitás az OpenStreetMapen
+60|Rólunk
+61|A Központról
+62|Eredeti méret
+63|Cikk megosztása
+64|Oldal megosztása
+65|Megosztás: {0} (új lapon nyílik meg)
+66|Megosztás…
+67|E-mail
+68|Fogyatkozás
+69|Különleges effektek
+70|Címkék
+71|Címke
+72|Események
+73|Böngészés téma szerint
+75|Nagyon jól olvasható (Verdana)
+76|Betűtípus
+77|Rendszerbetűtípus
+78|Háttér
+79|Meleg háttér, sötét szöveg
+80|Animációk és mozgás nélkül
+81|Nincsenek sütik, statisztikák és követés; a téma kiválasztása csak a böngésződben marad meg.
+82|Háttérképek nélkül (fraktálok)
+83|Kész
+84|Másik kód létrehozása
+85|Másik QR-kód létrehozása →
+86|A térkép csak kattintásra töltődik be az openstreetmap.org oldalról; addig semmi nem kerül elküldésre.
+87|A Voyager I állomás térképe
+88|Nagyított kép
+89|Előző kép
+90|Eredeti kép: {0} (új lapon nyílik meg)
+91|Következő kép
+92|Képek
+93|Az oldal aljára
+94|Az oldal tetejére
+95|A felolvasás nem indult el. Próbálj ki másik hangot.
+96|Hangos felolvasás
+97|Nyelv
+98|Irodalom
+99|Irodalom
+100|Világos
+101|Újabb
+102|Régebbi
+103|Média
+104|Menü
+105|Lábléc menü
+106|Metamorfózis
+107|Kicsinyítés
+108|Egyenközű
+109|Nagyítás
+110|Kép nagyítása: {0}
+111|Szövegméret:
+112|Gyorsnavigáció
+113|Fekete, arany kiemelésekkel
+114|Fekete, fehér és sárga, vastag vonalak
+115|Ezen az eszközön nincs hang a(z) {0} nyelvhez. Telepíts egyet a rendszerbeállításokban (pl. „Natural”, „Premium” vagy „Enhanced” hangokat).
+116|Ezen az eszközön nincs hang a(z) {0} nyelvhez; a legközelebbit használjuk: {1}.
+117|Open Sans (mint a centrulstring.ro-n, alapértelmezett)
+118|Felolvasás leállítása
+119|Diavetítés leállítása
+120|Eredeti ↗
+121|A keresett oldal nem létezik.
+122|Az oldal nem található
+123|Előző bekezdés
+124|Következő bekezdés
+125|Szünet
+126|Egyéni
+127|A Piramis
+128|Diavetítés indítása
+129|Fő
+130|Videó lejátszása: {0}
+131|Minden visszaállítása
+132|Visszatérés az alapértelmezett színekhez
+133|Rezonancia
+134|Ugrás a tartalomhoz
+135|A Központ rovatai
+136|Közösségi
+137|Sortávolság:
+138|Környezeti hang
+139|Kozmikus hang
+140|Támogasd az oldalt
+141|A legmozgalmasabb StrING-téma: görgetés közben alakját váltó részecskemező (piramis, húrok, galaxis, DNS, végtelen, betűk, bolygó), valamint minden rovat saját formái (könyv, atom, virág, hangszínszabályzó, csillagkép, hálózat, tűzijáték), átalakuló színek, újra összeálló betűk
+142|A nyugodt StrING-téma: tintafekete, csontfehér, piramisvörös
+143|A világos StrING-téma: pergamen, fekete és vörös
+144|StrING-téma: rezgő húrok, vörös és borostyán a feketén, mozgó háttér
+145|Téma
+146|Szöveg
+147|Szöveg/háttér {0}:1 ({1}) · kiemelés/háttér {2}:1 ({3})
+148|A következő eseményig hátralévő idő
+149|Nyomtatás / mentés PDF-ként
+150|Összes plakát →
+151|Összes cikk →
+152|Összes esemény →
+153|Összes kötet →
+154|Fordítás
+155|Küldés e-mailben
+156|Legutóbbi cikkek
+157|Legfrissebb hírek
+158|Az eszköz beállításait követi (világos/sötét, kontraszt)
+159|Következő esemény
+160|A videó változata
+161|Rezgés
+162|Videóklip
+163|A videó csak kattintásra töltődik be innen: {0}.
+164|Sebesség
+165|Hang
+166|Online hang (☁): a szöveg elküldhető a hang szolgáltatójának.
+167|A Központ kötetei
+168|cikk
+169|süti
+170|címke
+171|perc
+172|óra
+173|másodperc
+174|4,5 alatt — nehezen olvasható ✗
+175|nap
+176|{0} / {1}
+177|{0} kép, a elérhető legnagyobb felbontásban. Kattints a nagyításhoz; az „Eredeti” megnyitja a teljes fájlt.
+178|{0} perc
+179|{0} perc olvasás
+180|{0} találat
+181|Vissza a kezdőlapra
+182|Térkép betöltése
+183|Visszaszámláló bezárása
+184|Kép bezárása
+185|Sötét
+186|Tudomány
+187|Hírek
+188|‘Címkék’
+189|← Cikkek
+190|← A cikk
+191|← Címkék
+192|← Események
+193|Vizuális művészetek
+194|Csillagászat
+195|Hanganyag
+196|Űrkutatás
+197|Könyvek
+198|Vezetőség
+199|TV-műsorok
+200|Esszék
+201|Film
+202|Történet
+203|Tagok
+204|Alapító tagok
+205|Zene
+206|Csillagvizsgáló
+207|Festészet
+208|Költészet
+209|Próza
+210|Folyóiratok
+211|Színház
+212|Szövegek
+213|Kritikai szövegek
+214|Ufológia
+215|Videó
+216|Antológia
+217|STRING folyóirat {0}
+218|Esemény
+219|Fantasztikus
+220|Fantasy
+221|Kötetek
+222|STRING folyóirat
+223|A következő nemzedék
+224|Az Atlantykron veteránjai
+225|Atlantykron-filmek
+226|A Centrul StrING-ről
+227|A STRING irodalmi kör és központ
+228|A cikk nincs lefordítva; az eredeti, román nyelvű szöveg látható.
+229|Fordítsd le ezt a cikket a böngésződben
+230|Fordítás folyamatban…
+231|A helyi fordítás ehhez a nyelvhez nem érhető el a böngésződben.
+232|Gépi fordítás, helyben, a böngésződben készült (semmi nem kerül az internetre).
+233|Nyelv kiválasztása
+234|Nyelv keresése…
+235|Nem található nyelv
+236|Bezárás
+237|Nézd meg az oldalt a saját nyelveden
+238|Az oldal nyelvei
+239|A felület, a menük és a címek minden nyelven le vannak fordítva; a cikkek szövege helyben, a böngészőben fordítható.
+240|{0} nyelv
+241|Nincs effekt
+242|Lassú sodródás (Ken Burns)
+243|Légzés
+244|Szivárvány
+245|Ragyogás
+246|Álom (lüktető elmosódás)
+247|Melegség (arany és vörös)
+248|Hűvösség (kék)
+249|Nincs hang
+250|Hullámok
+251|Meleg rezonancia
+252|Csengettyűk
+253|Pulzus (szívverés)
+@titles
+0|Facebook — oldalak és csoportok
+1|A Centrul StrING tevékenységei az Atlantykron 36-on
+2|Következtetések
+3|Az emberi fejlődés feltárása
+4|Az élet fejlődésének és evolúciójának feltárása a Földön
+5|A szokatlan jelenségek feltárása
+6|A természet törvényeinek feltárása
+7|A vízi világ feltárása
+8|Az állatvilág feltárása
+9|A földalatti világ feltárása
+10|A szárazföldi világ feltárása
+11|Az ókori földönkívüliek mitológiájának feltárása
+12|A növényi szervezetek feltárása
+13|Felfedezés a műszaki kreativitás útján
+14|Gyökereink feltárása
+15|A világűr felfedezése
+16|A világegyetem felfedezése a mesterséges intelligencia segítségével
+17|A világegyetem felfedezése a mitológián át
+18|Az álmok és a tudatalatti feltárása
+19|Bevezetés
+20|Utazás a Komplexitáson túli világba
+21|Végtelen kritériumok tudósok számára
+22|A végtelen meghódítása az ember által
+23|Kitérő a végtelenről és az ismeretelméletről
+24|Létezik a végtelen?
+25|A kvantumfizika és a konstruktív gondolkodásmód
+26|A kreativitás végtelensége
+27|A biológiai infinitezimális
+28|A végtelen: arról a pontról, ahol a Véges a Transzcendenst lélegzi
+29|A végtelen a matematikán túl és… a matematikában
+30|A végtelen a biológiában. Végtelen-e az élet?
+31|A végtelen Eminescu életművében
+32|A végtelen az emberiség története során
+33|A végtelen a hermetizmus szemével
+34|A végtelen
+35|Teremtett végtelenek
+36|A mesterséges intelligencia a végtelen felé
+37|Az ember, aki játszott a végtelennel
+38|A végtelen története: tömör átfogó áttekintés
+39|Előszó
+40|A végtelen tükröződése: a művészet, a jog és a spiritualitás kapcsolata
+41|A rombusz
+42|Tér-Idő STRING ’37
+43|STRING 30 éves
+44|STRING 35 éves
+45|A Centrul StrING az Astrofest 2025-ön
+46|A Centrul STRING boldog új évet kíván!
+47|Atlantykron sci-fi prózaverseny 2024
+48|Atlantykron sci-fi prózaverseny 36
+49|„Kulturális cserék Románia és Korea között” konferencia
+50|Közösség és Facebook-csoport
+51|Instagram
+52|Telefon és e-mail
+53|X
+54|YouTube-csatornák
+55|Előszó
+56|A többletdimenziók meghatározása
+57|35 éve alakult a Centrul String
+58|A StrING irodalmi kör közgyűlése
+59|Közgyűlés és irodalmi kör, 2022. december 9.
+60|39 éve alakult a Centrul StrING
+61|Az INFINIT kötet szerzői
+62|A Tudomány és Képzelet Karaván a Nemzeti Könyvtárban
+63|A StrING irodalmi kör január 13-i ülése
+64|Cseh Központ: az „I killed Einstein, Gentlemen” című film vetítése
+65|A Centrul StrING 35 éves fennállását ünnepelte
+66|A Centrul StrING az ASTROFEST 2023-on
+67|A Centrul StrING a szabadság után újrakezdte tevékenységét
+68|Konferencia a fiatalok prioritásainak meghatározására a jövő választott képviselői számára
+69|„ECOUL STRINGURILOR”: a CUANTIC STRING 38 és az ECOUL STRINGURILOR kötetek bemutatója
+70|Final Frontier #7 — SF&Fantasy könyvvásár
+71|Találkozó az ASFAN tagjaival: az ARES szövetség javaslata
+72|Havi találkozó, 2024. január 19.
+73|„FANTASZTIKUS ÉJSZAKA A BÉKÉÉRT”: az ARES szövetség aláírása
+74|A Centrul StrING díjazottjai az ATLANTYKRON 2022-n
+75|Az FTMB által szervezett „Nyári iskola fiataloknak”
+76|Az ATLANTYKRON-on készült sci-fi rövidfilmek
+77|„TÉR – IDŐ STRING 37”: az FTMB székhelyén támogatott projekt
+78|„Ionicel és Aurel Manolétől Mihai Constantinig” című kiállítás megnyitója az ATLANTYKRON 2022-n
+79|A HORIZONTON TÚL kötet, készülőben
+80|MEGHÍVÓ: ÚJ STRING-TAGOK 2023
+81|A STRING tagjai által végzett tevékenységek
+82|Igazgatóhelyettes
+83|Vezérigazgató
+84|Elnök
+85|Főtitkár
+86|Igazgatótanács
+87|Koordinátori csapat
+88|Szakértői csoport
+89|Képviseleti csoport
+90|Alapító tagok
+91|A Centrul StrING tagjai az FTMB 35. évfordulóján
+92|A halhatatlanság – lehetetlen álom vagy az emberiség következő határa?
+93|Fantasztikus éjszaka felfedezőknek: „A horizonton túl”
+94|Fantasztikus éjszaka az INFINIT-ért
+95|Intelligenciák között — egy különleges este, 2026. május 8.
+96|A TÉR – IDŐ STRING 37 jubileumi kötet elkészítése
+97|A folyóirat
+98|String fanzin
+99|Tér – Idő STRING 37
+100|StrING: Alkotás, fikció és lehetséges világok
+101|Húrelmélet
+102|Centrul STRING az Atlantykronon

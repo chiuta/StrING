@@ -1,0 +1,378 @@
+@meta
+name=Slovenčina
+tagline=Veda · Prognostika · Tvorba · Fikcia — science fiction, veda, umenie, médiá a astronómia
+description=Centrul StrING (CSPCF): Centrum vedy, prognostiky, tvorby a fikcie — science fiction, časopisy, knihy, udalosti (Atlantykron, INFINIT), veda, umenie, médiá a Klub hviezd. Bez cookies.
+footer.despre=O nás
+footer.facebook=Facebook
+footer.contact=Kontakt
+stub.open=Otvoriť web
+stub.foot=Centrul StrING — bez cookies a bez sledovania.
+stub.noscript=Web funguje najlepšie so zapnutým JavaScriptom. Bez neho možno články čítať priamo:
+stub.pages=Stránky
+stub.nf=Stránka sa nenašla
+stub.nfp=Stránka, ktorú hľadáte, neexistuje.
+stub.back=Späť na
+stub.cardfoot=Centrul StrING · science fiction · veda · umenie
+stub.locale=sk_SK
+stub.loc=sk-SK
+stub.rss=Najnovšie články Centrul StrING
+stub.date=sk-SK
+md.ext=(otvorí sa na novej karte)
+md.play=▶ Prehrať video
+md.playAria=Prehrať video z YouTube (načíta sa po kliknutí)
+@terms
+0|1 výsledok
+1|Domov
+2|Akcent
+3|Druhý akcent
+4|Adresa
+5|Adresa je príliš dlhá pre QR kód.
+6|Zdrojová adresa
+7|Plagát
+8|Plagát s QR kódom (na tlač)
+9|Plagáty a obrázky
+10|Čisto biela, čierny text, hrubé čiary
+11|Nočná modrá s tyrkysovými a fialovými akcentmi
+12|Farby si volíte sami
+13|Animovaný
+14|Zobraziť viac
+15|Umenie
+16|Náhodný článok
+17|Články
+18|Susedné články
+19|Predchádzajúci článok
+20|Nasledujúci článok
+21|Počúvať
+22|Skryť lišty
+23|Vzhľad
+24|Vzhľad a čitateľnosť
+25|Vzhľad a čitateľnosť: motív, farby, veľkosť textu (teraz: {0})
+26|Vzhľad webu centrulstring.ro: sivé pozadie, hlavička so Zemou videnou z vesmíru, menu veľkými písmenami, zoznam článkov s obrázkom vľavo a bočný panel
+27|Pohyblivé polárne žiary a plávajúce pozadia
+28|Automatický
+29|Bočný panel
+30|CENTRUM VEDY, PROGNOSTIKY, TVORBY A FIKCIE – CENTRUL STRING
+31|Hľadať
+32|Hľadať v článkoch
+33|Hľadať v článkoch…
+34|Hľadať…
+37|Centrum vedy, prognostiky, tvorby a fikcie
+38|Čítať ďalej
+39|Čítanie
+40|Klub hviezd
+41|Struna
+42|QR kód
+43|QR kód článku
+44|QR kód pre {0}
+45|Váš kód
+46|QR kódy
+47|Kontakt
+48|Vysoký kontrast · žltá na čiernej
+49|Vysoký kontrast · čierna na bielej
+50|Skopírované ✓
+51|Kopírovať odkaz
+52|Pätkové
+53|Vlastné farby
+54|Obsah
+55|Vyhľadávanie
+56|Otvoriť v {0}
+57|Otvoriť alebo zavrieť hlavné menu
+58|Otvoriť v Mapách Google
+59|Otvoriť v OpenStreetMap
+60|O nás
+61|O Centre
+62|Pôvodná veľkosť
+63|Zdieľať článok
+64|Zdieľať stránku
+65|Zdieľať na {0} (otvorí sa na novej karte)
+66|Zdieľať…
+67|E-mail
+68|Zatmenie
+69|Špeciálne efekty
+70|Štítky
+71|Štítok
+72|Udalosti
+73|Prehliadať podľa tém
+75|Veľmi čitateľné (Verdana)
+76|Písmo
+77|Systémové písmo
+78|Pozadie
+79|Teplé pozadie, tmavý text
+80|Bez animácií a pohybu
+81|Bez cookies, bez štatistík, bez sledovania; voľba motívu zostáva len vo vašom prehliadači.
+82|Bez obrázkov na pozadí (fraktály)
+83|Hotovo
+84|Vytvoriť iný kód
+85|Vytvoriť iný QR kód →
+86|Mapa sa načíta z openstreetmap.org až po kliknutí; dovtedy sa nič neodosiela.
+87|Mapa sondy Voyager 1
+88|Zväčšený obrázok
+89|Predchádzajúci obrázok
+90|Pôvodný obrázok pre {0} (otvorí sa na novej karte)
+91|Nasledujúci obrázok
+92|Obrázky
+93|Na koniec stránky
+94|Na začiatok stránky
+95|Čítanie sa nepodarilo spustiť. Skúste iný hlas.
+96|Čítanie nahlas
+97|Jazyk
+98|Literatúra
+99|Literatúra
+100|Svetlý
+101|Novšie
+102|Staršie
+103|Médiá
+104|Menu
+105|Menu v dolnej časti stránky
+106|Metamorfóza
+107|Zmenšiť
+108|Neproporcionálne
+109|Zväčšiť
+110|Zväčšiť obrázok: {0}
+111|Veľkosť textu:
+112|Rýchla navigácia
+113|Čierny so zlatými akcentmi
+114|Čierna, biela a žltá, hrubé čiary
+115|V tomto zariadení nie je hlas pre jazyk „{0}“. Nainštalujte ho v nastaveniach systému (napr. hlasy „Natural“, „Premium“ alebo „Enhanced“).
+116|V tomto zariadení nie je hlas pre jazyk „{0}“; použije sa najbližší: {1}.
+117|Open Sans (ako na centrulstring.ro, predvolené)
+118|Zastaviť čítanie
+119|Zastaviť prezentáciu
+120|Originál ↗
+121|Stránka, ktorú hľadáte, neexistuje.
+122|Stránka sa nenašla
+123|Predchádzajúci odsek
+124|Nasledujúci odsek
+125|Pozastaviť
+126|Vlastný
+127|Pyramída
+128|Spustiť prezentáciu
+129|Hlavné
+130|Prehrať video: {0}
+131|Obnoviť všetko
+132|Obnoviť predvolené farby
+133|Rezonancia
+134|Prejsť na obsah
+135|Sekcie Centra
+136|Sociálne siete
+137|Riadkovanie:
+138|Zvuk na pozadí
+139|Vesmírny zvuk
+140|Podporte web
+141|Najanimovanejší motív StrING: pole častíc, ktoré pri posúvaní mení tvar (pyramída, struny, galaxia, DNA, nekonečno, písmená, planéta), a aj vlastné tvary pre každú sekciu (kniha, atóm, kvet, ekvalizér, súhvezdie, sieť, ohňostroj), prelievajúce sa farby, písmená, ktoré sa znova skladajú
+142|Pokojný motív StrING: atramentová čerň, kostená belosť, pyramídová červeň
+143|Svetlý motív StrING: pergamen, čierna a červená
+144|Motív StrING: vibrujúce struny, červená a jantárová na čiernej, pohyblivé pozadie
+145|Motív
+146|Text
+147|Text/pozadie {0}:1 ({1}) · akcent/pozadie {2}:1 ({3})
+148|Čas do ďalšej udalosti
+149|Tlačiť / uložiť ako PDF
+150|Všetky plagáty →
+151|Všetky články →
+152|Všetky udalosti →
+153|Všetky zväzky →
+154|Preklad
+155|Odoslať e-mailom
+156|Najnovšie články
+157|Najnovšie správy
+158|Podľa nastavení zariadenia (svetlý/tmavý, kontrast)
+159|Ďalšia udalosť
+160|Verzia videa
+161|Vibrácia
+162|Videoklip
+163|Video sa načíta z {0} až po kliknutí.
+164|Rýchlosť
+165|Hlas
+166|Online hlas (☁): text sa môže odoslať poskytovateľovi hlasu.
+167|Zväzky Centra
+168|článkov
+169|cookies
+170|štítkov
+171|min
+172|h
+173|s
+174|pod 4,5 — zle čitateľné ✗
+175|dní
+176|{0} z {1}
+177|{0} obrázkov v najvyššom dostupnom rozlíšení. Kliknutím zväčšíte; „Originál“ otvorí celý súbor.
+178|{0} min
+179|{0} min čítania
+180|{0} výsledkov
+181|Späť na úvodnú stránku
+182|Načítať mapu
+183|Zavrieť časovač
+184|Zavrieť obrázok
+185|Tmavý
+186|Veda
+187|Správy
+188|‚Štítky‘
+189|← Články
+190|← Článok
+191|← Štítky
+192|← Udalosti
+193|Výtvarné umenie
+194|Astronómia
+195|Audio
+196|Kozmonautika
+197|Knihy
+198|Vedúci tím
+199|Televízne relácie
+200|Eseje
+201|Film
+202|História
+203|Členovia
+204|Zakladajúci členovia
+205|Hudba
+206|Astronomické observatórium
+207|Maliarstvo
+208|Poézia
+209|Próza
+210|Časopisy
+211|Divadlo
+212|Texty
+213|Kritické texty
+214|Ufológia
+215|Video
+216|Antológia
+217|Časopis STRING {0}
+218|Udalosť
+219|Fantastika
+220|Fantasy
+221|Zväzky
+222|Časopis STRING
+223|Nasledujúca generácia
+224|Veteráni Atlantykronu
+225|Filmy z Atlantykronu
+226|O Centrul StrING
+227|Literárny krúžok a Centrum STRING
+228|Článok nie je preložený; zobrazuje sa pôvodný rumunský text.
+229|Preložiť tento článok vo vašom prehliadači
+230|Prekladám…
+231|Lokálny preklad do tohto jazyka nie je vo vašom prehliadači k dispozícii.
+232|Automatický preklad vykonaný lokálne vo vašom prehliadači (na internet sa nič neodosiela).
+233|Vybrať jazyk
+234|Hľadať jazyk…
+235|Jazyk sa nenašiel
+236|Zavrieť
+237|Pozrite si web vo svojom jazyku
+238|Jazyky webu
+239|Rozhranie, menu a názvy sú preložené do všetkých jazykov; text článkov možno preložiť lokálne, v prehliadači.
+240|{0} jazykov
+241|Bez efektu
+242|Pomalá prechádzka (Ken Burns)
+243|Dýchanie
+244|Dúha
+245|Žiara
+246|Sen (pulzujúce rozostrenie)
+247|Teplo (zlatá a červená)
+248|Sviežosť (modrá)
+249|Bez zvuku
+250|Vlny
+251|Teplá rezonancia
+252|Zvončeky
+253|Pulz (srdce)
+@titles
+0|Facebook — stránky a skupiny
+1|Aktivity Centrul StrING na Atlantykrone 36
+2|Závery
+3|Skúmanie vzniku človeka
+4|Skúmanie vývoja a evolúcie života na Zemi
+5|Skúmanie nezvyčajných javov
+6|Skúmanie prírodných zákonov
+7|Skúmanie vodného sveta
+8|Skúmanie sveta zvierat
+9|Skúmanie podzemného sveta
+10|Skúmanie pozemského sveta
+11|Skúmanie mytológie dávnych mimozemšťanov
+12|Skúmanie rastlinných organizmov
+13|Skúmanie prostredníctvom technickej tvorby
+14|Skúmanie našich koreňov
+15|Skúmanie vesmíru
+16|Skúmanie vesmíru pomocou umelej inteligencie
+17|Skúmanie vesmíru prostredníctvom mytológie
+18|Skúmanie snov a podvedomia
+19|Úvod
+20|Cesta do sveta za hranicami Zložitosti
+21|Nekonečné kritériá pre vedcov
+22|Dobývanie nekonečna človekom
+23|Exkurz o nekonečne a gnozeológii
+24|Existuje nekonečno?
+25|Kvantová fyzika a konštruktívne myslenie
+26|Nekonečno tvorby
+27|Biologická nekonečne malá veličina
+28|Nekonečno: o bode, v ktorom Konečné dýcha Transcendentnom
+29|Nekonečno za hranicami Matematiky a… v Matematike
+30|Nekonečno v Biológii. Je život nekonečný?
+31|Nekonečno v diele Mihaia Eminescu
+32|Nekonečno naprieč dejinami ľudstva
+33|Nekonečno očami hermetizmu
+34|Nekonečno
+35|Stvorené nekonečná
+36|Umelá inteligencia k nekonečnu
+37|Muž, ktorý sa hral s nekonečnom
+38|Dejiny nekonečna: stručný prehľad
+39|Predhovor
+40|Odraz nekonečna: vzťah medzi Umením, Právom a Duchovnosťou
+41|Kosoštvorec
+42|Priestor-Čas STRING ’37
+43|STRING: 30 rokov
+44|STRING: 35 rokov
+45|Centrul StrING na Astrofeste 2025
+46|Centrul STRING vám praje šťastný nový rok!
+47|Súťaž science fiction prózy Atlantykron 2024
+48|Súťaž science fiction prózy Atlantykron 36
+49|Konferencia „Kultúrna výmena medzi Rumunskom a Kóreou“
+50|Komunita a skupina na Facebooku
+51|Instagram
+52|Telefón a e-mail
+53|X
+54|Kanály na YouTube
+55|Úvodné slovo
+56|Určenie dodatočných rozmerov
+57|35 rokov od založenia Centrul String
+58|Valné zhromaždenie literárneho krúžku StrING
+59|Valné zhromaždenie a stretnutie krúžku 9. decembra 2022
+60|Uplynulo 39 rokov od založenia Centrul StrING
+61|Autori zväzku INFINIT
+62|Karavána „Veda a predstavivosť“ v Národnej knižnici
+63|Stretnutie krúžku StrING 13. januára
+64|České centrum: premietanie filmu „I killed Einstein, Gentlemen“
+65|Centrul StrING oslávilo 35 rokov
+66|Centrul StrING na ASTROFESTE 2023
+67|Centrul StrING obnovilo činnosť po prázdninách
+68|Konferencia o stanovení priorít mládeže pre budúcich zvolených zástupcov
+69|„ECOUL STRINGURILOR“: uvedenie zväzkov CUANTIC STRING 38 a ECOUL STRINGURILOR
+70|Final Frontier #7 — knižný veľtrh SF&Fantasy
+71|Stretnutie s členmi ASFAN: návrh aliancie ARES
+72|Mesačné stretnutie 19. januára 2024
+73|„FANTASTICKÁ NOC PRE MIER“: podpis aliancie ARES
+74|Laureáti Centrul StrING na ATLANTYKRONE 2022
+75|„Letná škola pre mladých“ organizovaná FTMB
+76|Sci-fi krátke filmy natočené na ATLANTYKRONE
+77|„PRIESTOR – ČAS STRING 37“: projekt podporený v sídle FTMB
+78|Vernisáž výstavy „Od Ionicela a Aurela Manoleho k Mihaiovi Constantinovi“ na ATLANTYKRONE 2022
+79|Zväzok ZA HORIZONTOM vo výrobe
+80|POZVÁNKA: NOVÍ ČLENOVIA STRING 2023
+81|Činnosť členov STRING
+82|Zástupca riaditeľa
+83|Generálny riaditeľ
+84|Prezident
+85|Generálny tajomník
+86|Správna rada
+87|Tím koordinátorov
+88|Skupina expertov
+89|Reprezentatívna skupina
+90|Zakladajúci členovia
+91|Členovia Centrul StrING na 35. výročí FTMB
+92|Nesmrteľnosť – nedosiahnuteľný sen, alebo ďalšia hranica ľudstva?
+93|Fantastická noc pre bádateľov: „Za horizontom“
+94|Fantastická noc pre INFINIT
+95|Medzi inteligenciami — večer trochu inak, 8. mája 2026
+96|Vznik jubilejného zväzku PRIESTOR – ČAS STRING 37
+97|Časopis
+98|Fanzin String
+99|Priestor – Čas STRING 37
+100|StrING: Tvorba, fikcia a možné svety
+101|Teória strún
+102|Centrul STRING na Atlantykrone

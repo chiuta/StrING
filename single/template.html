@@ -23,11 +23,10 @@
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
   
-  <div class="ro-bar"><div class="ro-w"><a class="ro-tk" id="rotk" href="#/">StrING: Creație, ficțiune și lumi posibile</a><time id="rodate"></time></div></div>
+  <div class="ro-bar"><div class="ro-w"><a class="ro-tk" id="rotk" href="#/">StrING: Creație, ficțiune și lumi posibile</a><time id="rodate"></time><div class="ro-tools"><button type="button" class="lg-btn lg-open" aria-haspopup="dialog"></button><button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div></div></div>
   <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="Centrul StrING — acasă"></a><div class="ro-r"><p>Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune</p><div class="ro-big" role="img" aria-label="StrING"></div></div></div></div>
   <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
-  <nav id="menu" aria-label="Principal"></nav>
-  <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div>
+  <nav id="menu" aria-label="Principal"></nav></div>
 </header>
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
@@ -44,6 +43,8 @@ const OGS = new Set(D.OG || []);
 const { cfg, posts, pages, IM } = D;
 const T = D.T || {};
 const _ = (s, ...a) => (T[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? '');
+// nume de etichetă: dacă nu există ca atare (ex. «poezie»), se încearcă cu prima literă mare («Poezie»), apoi se readuce la litere mici
+const TG = t => { const r = _(t); if (r !== t || !t) return r; const u = t[0].toUpperCase() + t.slice(1); if (u === t || T[u] == null) return t; const r2 = _(u); return cfg.lang === 'de' ? r2 : r2[0].toLocaleLowerCase(cfg.lang || 'ro') + r2.slice(1); };
 const FB = cfg.fallbackBase; const alt0 = l => IM[l] || FB + l; // copii la 1400px, în repo, dacă originalul nu se încarcă
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -51,11 +52,64 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const NEXT_EVENT = Date.parse('2026-12-20T17:00:00+02:00'); // duminica viitoare, ora 17:00 (București)
-const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmt = d => { const x = new Date(d); return cfg.months ? `${x.getUTCDate()} ${cfg.months[x.getUTCMonth()]} ${x.getUTCFullYear()}` : cfg.num ? `${String(x.getUTCDate()).padStart(2, '0')}.${String(x.getUTCMonth() + 1).padStart(2, '0')}.${x.getUTCFullYear()}` : x.toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
 const tags = new Map();
-for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: _(t), p: [] }); tags.get(k).p.push(p); }
+for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: TG(t), p: [] }); tags.get(k).p.push(p); }
+
+/* ---------- selectorul de limbă (30 de limbi): buton cu glob în antet, panou pe desktop, foaie de jos pe telefon, rând în meniul mobil, listă în subsol ---------- */
+const LGS = cfg.langs || [], LCUR = LGS.find(l => l.c === cfg.lang) || { c: cfg.lang || 'ro', n: 'Română', e: 'Romanian', u: '' };
+const GLOBE = '<svg class="lg-gl" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+let lgDN = null; try { lgDN = new Intl.DisplayNames([cfg.lang || 'ro'], { type: 'language', fallback: 'none' }); } catch { }
+const lgExo = l => { // numele limbii în limba interfeței (Intl.DisplayNames); dacă browserul nu o cunoaște, numele englezesc
+  if (l.c === LCUR.c) return '';
+  let x = ''; try { x = (lgDN && lgDN.of(l.c)) || ''; } catch { }
+  x = x || l.e || '';
+  return norm(x) === norm(l.n) ? '' : x;
+};
+function langDlg() {
+  let dlg = $('#lgdlg');
+  if (!dlg) {
+    dlg = document.createElement('dialog'); dlg.id = 'lgdlg'; dlg.setAttribute('aria-labelledby', 'lg-t'); document.body.append(dlg);
+    dlg.addEventListener('close', () => document.documentElement.classList.remove('lg-lock'));
+  }
+  const h = location.hash;
+  dlg.innerHTML = `<div class="lg-h"><h2 id="lg-t">${esc(_('Alege limba'))}</h2><span class="lg-cnt">${esc(_('{0} limbi', LGS.length))}</span><button type="button" class="lg-x" aria-label="${esc(_('Închide'))}">×</button></div>
+  <div class="lg-s"><label class="sr" for="lg-q">${esc(_('Caută limba…'))}</label><input id="lg-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="${esc(_('Caută limba…'))}"></div>
+  <div class="lg-b"><ul class="lg-l">${LGS.map(l => { const x = lgExo(l); return `<li><a href="${esc(l.u + h)}" lang="${l.c}" hreflang="${l.c}"${l.c === LCUR.c ? ' aria-current="true"' : ''} data-k="${esc(norm([l.c, l.n, l.e, x].join(' ')))}"><span class="lg-en">${esc(l.n)}</span><span class="lg-cd" dir="ltr">${l.c}</span><span class="lg-ex" lang="${cfg.lang}"${cfg.dir ? ` dir="${cfg.dir}"` : ''}>${esc(x)}</span></a></li>`; }).join('')}</ul>
+  <p class="lg-no" role="status" hidden>${esc(_('Nicio limbă găsită'))}</p><p class="lg-hint">${esc(_('Interfața, meniurile și titlurile sunt traduse în toate limbile; textul articolelor se poate traduce local, în browser.'))}</p></div>`;
+  const q = $('#lg-q', dlg), items = $$('.lg-l li', dlg), no = $('.lg-no', dlg);
+  q.oninput = () => { const k = norm(q.value.trim()); let n = 0; items.forEach(li => { const on = !k || $('a', li).dataset.k.includes(k); li.hidden = !on; n += on; }); no.hidden = n > 0; };
+  q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const a = items.find(li => !li.hidden)?.firstElementChild; if (a) a.click(); } };
+  $('.lg-x', dlg).onclick = () => dlg.close();
+  dlg.onclick = e => { const a = e.target.closest('.lg-l a'); if (a) { LS('string-lang', a.hreflang); return; } if (e.target === dlg) dlg.close(); };
+  document.documentElement.classList.add('lg-lock');
+  dlg.showModal();
+  if (matchMedia('(pointer:fine)').matches) q.focus();
+  const c = $('.lg-l [aria-current]', dlg); if (c) c.scrollIntoView({ block: 'nearest' });
+}
+function lgInit() {
+  const b = $('.lg-btn'); if (b) { b.innerHTML = `${GLOBE}<span class="lg-n" lang="${LCUR.c}">${esc(LCUR.n)}</span><span class="lg-c" aria-hidden="true">${esc(LCUR.c.toUpperCase())}</span>`; b.setAttribute('aria-label', `${_('Alege limba')}: ${LCUR.n}`); b.title = _('Alege limba'); }
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.lg-open')) return; e.preventDefault();
+    const m = $('#menu'); if (m.classList.contains('open')) { m.classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
+    langDlg();
+  });
+}
+const lgSync = () => $$('.lg-foot a').forEach((a, i) => { if (LGS[i]) a.setAttribute('href', LGS[i].u + location.hash); });
+function lgSuggest() { // niciodată redirecționare automată: doar o bandă discretă, în limba țintă, dacă browserul cere altă limbă decât cea a paginii
+  try { if (LS('string-lang') || LS('string-lgsug') || LGS.length < 2) return; } catch { return; }
+  const prefs = (navigator.languages && navigator.languages.length ? [...navigator.languages] : [navigator.language]).filter(Boolean), alias = { mo: 'ro', sh: 'hr', bs: 'hr', ji: 'yi' };
+  let hit = null;
+  for (const x of prefs) { let b = String(x).toLowerCase().split('-')[0]; b = alias[b] || b; if (b === cfg.lang) return; const m = LGS.find(l => l.c === b); if (m) { hit = m; break; } }
+  if (!hit) return;
+  const bar = document.createElement('div'); bar.id = 'lgsug'; bar.className = 'noprint'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', cfg.sug[hit.c] || _('Vezi site-ul în limba ta')); bar.lang = hit.c; if (hit.r) bar.dir = 'rtl';
+  bar.innerHTML = `${GLOBE}<span>${esc(cfg.sug[hit.c] || _('Vezi site-ul în limba ta'))}</span><a class="go" href="${esc(hit.u + location.hash)}" hreflang="${hit.c}">${esc(hit.n)}</a><button type="button" aria-label="${esc(_('Închide'))}">×</button>`;
+  $('a.go', bar).onclick = () => LS('string-lang', hit.c);
+  $('button', bar).onclick = () => { LS('string-lgsug', '1'); bar.remove(); };
+  document.body.prepend(bar);
+}
 
 /* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
 const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
@@ -173,7 +227,7 @@ const setTheme = (t, save = true) => {
   if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'centrul' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
   const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
   const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
-  MFsync();
+  MFsync(); fitNav();
 };
 applyPrefs(); setTheme(chosen(), false); { const d = new Date(), z = n => String(n).padStart(2, '0'); const e = $('#rodate'); if (e) e.textContent = `${z(d.getDate())}/${z(d.getMonth() + 1)}/${d.getFullYear()}`; }
 for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) matchMedia(q).addEventListener('change', () => { if (chosen() === 'auto') { setTheme('auto', false); if (cvs) paletteChanged(); } });
@@ -241,15 +295,15 @@ const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
 function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
 
 /* ---------- componente ---------- */
-const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(_(t))}</a></li>`).join('')}</ul>` : '';
+const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(TG(t))}</a></li>`).join('')}</ul>` : '';
 const dated = p => p.g.some(g => slugify(g) === 'stiri');
 const card = p => `<article class="card">
-  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}<span class="ro-cat">${esc(_(p.g[0] || ''))}</span></a>` : ''}
-  <div class="card-body">${p.c || !p.g[0] ? '' : `<span class="ro-cat ro-in">${esc(_(p.g[0]))}</span>`}<p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
+  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}<span class="ro-cat">${esc(TG(p.g[0] || ''))}</span></a>` : ''}
+  <div class="card-body">${p.c || !p.g[0] ? '' : `<span class="ro-cat ro-in">${esc(TG(p.g[0]))}</span>`}<p class="meta">${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min', p.m)}</p>
   <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}<a class="ro-more" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${_('Citește mai mult')}</a></div></article>`;
 const TESTI_UNUSED = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
-const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
+const postUrl = p => `${cfg.url}${p.rl ? '' : cfg.base || ''}/articol/${p.s}/`; // textul netradus se distribuie cu adresa lui reală (română)
 function share(title, url) {
   const u = encodeURIComponent(url), t = encodeURIComponent(title);
   const L = [['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', `https://twitter.com/intent/tweet?url=${u}&text=${t}`], ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
@@ -269,7 +323,7 @@ const sideW = () => {
   const cl = TAGCLOUD.map(n => [slugify(n), n]).filter(([sl]) => tags.has(sl));
   const secs = [[_('Centrul STRING'), [mt[0], mt[1]].filter(Boolean)], ...['Literatura', 'Știință', 'Arte', 'Media', 'Clubul Astrelor'].map(n => { const e = mt.find(x => x.n === n); return e ? [_(n === 'Literatura' ? 'Literatură' : n), e.kids] : null; }).filter(Boolean)];
   return `<aside class="ro-side" aria-label="${esc(_('Bară laterală'))}">
-  ${cfg.langs && cfg.langs.length > 1 ? W(_('Traducere'), `<p class="ro-lg">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''}>${esc(l.n)}</a>`).join('')}</p>`) : ''}
+  ${LGS.length > 1 ? W(_('Traducere'), `<p class="ro-lg"><button type="button" class="lg-open lg-wide" aria-haspopup="dialog">${GLOBE}<span lang="${LCUR.c}">${esc(LCUR.n)}</span><small>${esc(_('{0} limbi', LGS.length))}</small></button></p>`) : ''}
   <section class="ro-w2"><form class="ro-sf" role="search" action="#/articole" onsubmit="location.hash='#/articole';return false"><label class="sr" for="ro-q">${_('Caută')}</label><input id="ro-q" type="search" placeholder="${esc(_('Caută…'))}"><button type="submit">${_('Caută')}</button></form></section>
   ${W(_('Social'), `<p class="ro-soc">${SOC.map(([n, u, g, c]) => `<a href="${u}" rel="noopener" aria-label="${esc(n)}" style="background:${c}">${g}</a>`).join('')}</p>`)}
   ${W(_('’Etichete’'), `<ul class="ro-tags">${cl.map(([sl, n]) => `<li><a href="#/eticheta/${sl}">${esc(tags.get(sl).n || n)}</a></li>`).join('')}</ul>`)}
@@ -314,11 +368,11 @@ const views = {
     const i = posts.indexOf(p), prev = posts[i + 1], next = posts[i - 1];
     const toc = [...p.h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
     document.title = `${p.t} · StrING`;
-    return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · ${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min de citit', p.m)}</p>
+    return `<article class="wrap post"><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · ${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min de citit', p.m)}</p>
       <h1>${esc(p.t)}</h1>
       ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
-      ${trBox(p)}<div class="prose">${fix(p.h)}</div>${chips(p.g)}
+      ${trBox(p)}<div class="prose"${roAttr(p)}>${fix(p.h)}</div>${chips(p.g)}
       ${share(p.t, postUrl(p))}
       <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
       <nav class="pn" aria-label="${esc(_('Articole vecine'))}">${prev ? `<a href="#/articol/${prev.s}"><small>${_('Mai vechi')}</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>${_('Mai nou')}</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;
@@ -329,9 +383,9 @@ const views = {
     if (s === 'rezervari') {
       let h = fix(p.h), poster = ''; h = h.replace(/<p>\s*(<img[^>]*>)\s*<\/p>/, (m, im) => { poster = im; return ''; });
       const map = mapBox();
-      return `<article class="wrap post rez"><h1>${esc(p.t)}</h1><div class="rez-grid"><div class="rez-l"><div class="prose">${h}</div>${map}</div><div class="rez-r">${poster}</div></div></article>`;
+      return `<article class="wrap post rez"><h1>${esc(p.t)}</h1><div class="rez-grid"><div class="rez-l"><div class="prose"${roAttr(p)}>${h}</div>${map}</div><div class="rez-r">${poster}</div></div></article>`;
     }
-    return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div></article>`;
+    return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose"${roAttr(p)}>${fix(p.h)}</div></article>`;
   },
   afise() {
     const items = posts.filter(p => p.c && !p.c.startsWith('/media/cards/'));
@@ -353,6 +407,7 @@ const views = {
   }
 };
 /* ---------- traducere locală a textului articolului (API-ul Translator al browserului: se face pe dispozitiv, nu se trimite nimic pe internet) ---------- */
+const roAttr = p => p.rl && cfg.lang && cfg.lang !== 'ro' ? ' lang="ro" dir="ltr"' : '';
 const trBox = p => p.rl && cfg.lang && cfg.lang !== 'ro' ? `<p class="muted ro-trn" lang="${cfg.lang}">${esc(_('Articolul nu a fost tradus; se afișează textul original, în română.'))} <button type="button" class="btn ghost" id="trb">${esc(_('Tradu acest articol în browserul tău'))}</button> <span id="trs" role="status"></span></p>` : '';
 function trInit(prose) {
   const b = $('#trb'), st = $('#trs'); if (!b || !prose) return;
@@ -368,7 +423,7 @@ function trInit(prose) {
       const w = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT, { acceptNode: n => /\S/.test(n.nodeValue) && !n.parentElement.closest('script,style,code,pre,svg') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
       const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
       let i = 0; for (const n of nodes) { const s = n.nodeValue; try { const lead = s.match(/^\s*/)[0], tail = s.match(/\s*$/)[0]; n.nodeValue = lead + await tr.translate(s.trim()) + tail; } catch { } st.textContent = _('Se traduce…') + ' ' + Math.round(++i / nodes.length * 100) + '%'; }
-      prose.lang = cfg.lang; st.textContent = _('Traducere automată, făcută local în browserul tău (nu se trimite nimic pe internet).');
+      prose.lang = cfg.lang; prose.dir = cfg.dir || 'ltr'; st.textContent = _('Traducere automată, făcută local în browserul tău (nu se trimite nimic pe internet).');
     } catch { no(); }
   };
 }
@@ -388,21 +443,37 @@ const MENU = [MT('Știri', 'stiri'),
   MT('Clubul Astrelor', 'clubul-astrelor', [MT('Astronomie', 'astronomie'), MT('Cosmonautică', 'cosmonautica'), MT('UFO-logie', 'ufo-logie'), MT('Observator Astronomic', 'observator-astronomic')])];
 const mhref = x => x[0] === '#' ? x : x.startsWith('t:') ? (tags.has(x.slice(2)) ? '#/eticheta/' + x.slice(2) : '') : (bySlug.has(x.slice(2)) ? '#/articol/' + x.slice(2) : '');
 // arborele meniului, fără intrările care nu au conținut în site
-const mtree = (L = MENU) => L.map(([n, x, k]) => { const h = mhref(x), kids = k ? mtree(k) : []; return h || kids.length ? { n, l: _(n), h, kids } : null; }).filter(Boolean);
+const mtree = (L = MENU) => L.map(([n, x, k]) => { const h = mhref(x), kids = k ? mtree(k) : []; return h || kids.length ? { n, l: x.startsWith('p:') && cfg.lang && cfg.lang !== 'ro' && bySlug.has(x.slice(2)) ? (bySlug.get(x.slice(2)).t || _(n)) : _(n), h, kids } : null; }).filter(Boolean);
 const mlist = (L, c) => L.length ? `<ul class="${c}">${L.map(e => `<li>${e.h ? `<a href="${e.h}">${esc(e.l ?? e.n)}</a>` : `<span>${esc(e.l ?? e.n)}</span>`}${mlist(e.kids, 'sub')}</li>`).join('')}</ul>` : '';
 const NAV = [['#/', _('Acasă')], ...mtree().map(e => [e.h || '#/eticheta/' + slugify(e.n), e.l, e.kids]), [`#/eticheta/${cfg.eventTag || 'eveniment'}`, _('Evenimente')], ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]].filter(x => x[0] !== '#/eticheta/eveniment' || tags.has('eveniment'));
+// meniul de pe desktop (tema Centrul): dacă etichetele (în limbile cu cuvinte lungi) nu încap pe un rând, se strâng pe trepte (spații și corp de literă mai mici), apoi trec pe două rânduri
+function fitNav() {
+  const n = document.getElementById('menu'); if (!n) return;
+  n.classList.remove('nv-t1', 'nv-t2', 'nv-wrap');
+  if (document.documentElement.dataset.theme !== 'centrul' || !n.firstElementChild) return;
+  const cs = getComputedStyle(n); if (cs.display === 'none' || cs.position === 'absolute' || cs.position === 'fixed' || cs.flexDirection === 'column') return; // meniul de telefon (burger) are alt aranjament
+  const box = n.parentElement, bs = getComputedStyle(box), avail = box.clientWidth - parseFloat(bs.paddingLeft) - parseFloat(bs.paddingRight);
+  const over = () => n.getBoundingClientRect().width > avail + 1 || n.scrollWidth > n.clientWidth + 1; // nav-ul flex se lățește odată cu conținutul, deci se compară cu spațiul din bara de meniu
+  for (const c of ['nv-t1', 'nv-t2', 'nv-wrap']) { if (!over()) break; n.classList.add(c); }
+}
+let fitRaf = 0; addEventListener('resize', () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(fitNav); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNav);
 function chrome(cur) {
-  $('#menu').innerHTML = NAV.map(([h, l, k]) => { const a = `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`; return k && k.length ? `<span class="nv">${a}${mlist(k, 'sub')}</span>` : a; }).join('') +
-    (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
+  $('#menu').innerHTML = (LGS.length > 1 ? `<button type="button" class="lg-row lg-open" aria-haspopup="dialog">${GLOBE}<span>${esc(_('Limba'))}: <b lang="${LCUR.c}">${esc(LCUR.n)}</b></span><span class="lg-go" aria-hidden="true">›</span></button>` : '') + NAV.map(([h, l, k]) => { const a = `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`; return k && k.length ? `<span class="nv">${a}<button type="button" class="nv-t" aria-expanded="false" aria-label="${esc(l)}"></button>${mlist(k, 'sub')}</span>` : a; }).join('') +
+    '';
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
+  fitNav();
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   <nav class="ro-fm" aria-label="${esc(_('Meniul din subsol'))}">${mtree().map(e => `<div><h3>${e.h ? `<a href="${e.h}">${esc(e.l)}</a>` : esc(e.l)}</h3>${mlist(e.kids, 'ro-fl')}</div>`).join('')}</nav>
+  ${LGS.length > 1 ? `<nav class="lg-foot" aria-label="${esc(_('Limbile site-ului'))}"><ul>${LGS.map(l => `<li><a href="${esc(l.u)}" lang="${l.c}" hreflang="${l.c}"${l.c === LCUR.c ? ' aria-current="true"' : ''}>${esc(l.n)}</a></li>`).join('')}</ul></nav>` : ''}
   <p class="ro-cp">© ${_('CENTRUL PENTRU ŞTIINŢE, PROSPECTIVĂ, CREATIVITATE ŞI FICŢIUNE – CENTRUL STRING')} 1987–${new Date().getFullYear()}</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} ${cfg.support ? ` · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a>` : ''} · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
 (() => {
   document.documentElement.lang = cfg.lang || 'ro';
+  document.documentElement.dir = cfg.dir || 'ltr'; lgInit();
+  $('#menu').addEventListener('click', e => { const t = e.target.closest('.nv-t'); if (!t) return; const o = t.parentElement.classList.toggle('open'); t.setAttribute('aria-expanded', o); }); // submeniuri pliabile în meniul de telefon
   $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
   fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
@@ -415,8 +486,8 @@ function setBg(name, b) {
   setTimeout(() => { el.className = 'bgi-' + k; requestAnimationFrame(() => el.classList.add('on')); }, el.dataset.init ? 180 : 0); el.dataset.init = 1;
 }
 let stop = null, cvs = null, paletteChanged = () => { };
-function setMeta(title, desc, path, image) {
-  const full = title === _('Centrul StrING') ? title : `${title} · StrING`, url = cfg.url + (cfg.base || '') + path, img = image || cfg.url + '/og-default.jpg';
+function setMeta(title, desc, path, image, ro) {
+  const full = title === _('Centrul StrING') ? title : `${title} · StrING`, url = cfg.url + (ro ? '' : cfg.base || '') + path, img = image || cfg.url + '/og-default.jpg';
   document.title = full; $('#live').textContent = full;
   const set = (sel, v) => { const e = $(sel); if (e) e.setAttribute(sel.includes('link') ? 'href' : 'content', v); };
   set('meta[name=description]', desc); set('link[rel=canonical]', url);
@@ -431,9 +502,9 @@ function route() {
   $$('h1', app).forEach(h => { if (!h.querySelector('.ro-h1t')) h.innerHTML = `<span class="ro-h1t">${h.innerHTML}</span>`; });
   setBg(name, b);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || name === 'eticheta') ? '/' + b : ''));
-  $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
-  if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : '')); }
-  else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — Centrul StrING', `/pagina/${p.s}/`); }
+  $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); lgSync();
+  if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : ''), p.rl); }
+  else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — Centrul StrING', `/pagina/${p.s}/`, '', p.rl); }
   else setMeta(({ home: _('Centrul StrING'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
   scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
@@ -886,6 +957,7 @@ cdBar();
   if (tk && hl.length) { const show = () => { tk.textContent = hl[ti].t; tk.href = '#/articol/' + hl[ti].s; }; show(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => { if (document.hidden) return; ti = (ti + 1) % hl.length; tk.classList.add('out'); setTimeout(() => { show(); tk.classList.remove('out'); }, 300); }, 4500); }
 }
 route();
+lgSuggest();
 })();
 </script>
 </body>

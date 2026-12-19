@@ -27,12 +27,25 @@ async function load_unused(dir) {
   return out;
 }
 
-// Limbile de pe centrulstring.ro (Transposh): română, engleză, franceză, germană, spaniolă, italiană, portugheză, japoneză, coreeană, chineză, latină, esperanto
-const LANGS = ['ro', 'en', 'fr', 'de', 'es', 'it', 'pt', 'ja', 'ko', 'zh', 'la', 'eo'];
+// Cele 30 de limbi: cele 27 din hubul chiuta.ro (ro en fr it es pt de hu uk ru bg sr mk pl cs sk hr sq el hy tr crh rmy rue yi eo la) + ja ko zh (de pe centrulstring.ro). Lista, endonimele și direcția sunt în single/langs.json.
+const LANGDEF = JSON.parse(await readFile(join(ROOT, 'single/langs.json'), 'utf8'));
+const LANGS = LANGDEF.map(l => l.c);
+const LDEF = Object.fromEntries(LANGDEF.map(l => [l.c, l]));
 const I18N = { ro: null };
 for (const l of LANGS.slice(1)) I18N[l] = JSON.parse(await readFile(join(ROOT, `single/i18n/${l}.json`), 'utf8'));
-const LNAME = { ro: 'Română', ...Object.fromEntries(LANGS.slice(1).map(l => [l, I18N[l].name])) };
+const LNAME = Object.fromEntries(LANGDEF.map(l => [l.c, l.n]));
 const BASE = Object.fromEntries(LANGS.map(l => [l, l === 'ro' ? '' : '/' + l]));
+// ce articole și pagini au corpul tradus (content/i18n/<lang>/{posts,pages}/<slug>.md); doar pentru ele se fac pagini-ghid și hreflang
+const TR = {};
+for (const l of LANGS) {
+  TR[l] = { posts: new Set(), pages: new Set() };
+  if (l === 'ro') continue;
+  for (const k of ['posts', 'pages']) { const d = join(ROOT, 'content/i18n', l, k); if (existsSync(d)) for (const f of await readdir(d)) if (f.endsWith('.md')) TR[l][k].add(f.replace(/\.md$/, '')); }
+}
+const has = (l, kind, slug) => l === 'ro' || TR[l][kind === 'articol' || kind === 'posts' ? 'posts' : 'pages'].has(slug);
+const availLangs = (kind, slug) => LANGS.filter(l => has(l, kind, slug));
+// textul bannerului „Vezi site-ul în limba ta”, în fiecare limbă (afișat în limba țintă)
+const SUG = Object.fromEntries(LANGS.map(c => [c, c === 'ro' ? 'Vezi site-ul în limba ta' : (I18N[c].ui['Vezi site-ul în limba ta'] || 'Vezi site-ul în limba ta')]));
 const slugifyL = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const now = new Date();
 
@@ -72,7 +85,7 @@ if (!SITE_DIR) for (const n of bgNames) bgB64[n] = (await readFile(join(ROOT, 's
 const DEFAULT_IMG = `${URL_}/og-default.jpg`;
 const ogDir = l => l === 'ro' ? '' : l + '/';
 const outFile = l => SITE_DIR ? join(SITE_DIR, l === 'ro' ? '' : l, 'index.html') : (l === 'ro' ? OUT0 : OUT0.replace(/\.html$/, `.${l}.html`));
-const langLinks = () => LANGS.map(c => ({ c, n: LNAME[c], u: SITE_DIR ? (BASE[c] || '') + '/' : (c === 'ro' ? 'index.html' : `index.${c}.html`) }));
+const langLinks = () => LANGS.map(c => ({ c, n: LNAME[c], e: LDEF[c].e, ...(LDEF[c].rtl ? { r: 1 } : {}), u: SITE_DIR ? (BASE[c] || '') + '/' : (c === 'ro' ? 'index.html' : `index.${c}.html`) }));
 const put = async (rel, txt) => { const f = join(SITE_DIR, rel); await mkdir(dirname(f), { recursive: true }); await writeFile(f, txt); };
 const LOGO_B64 = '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';
 const STUB_CSS = `.logo{height:34px;width:auto;vertical-align:middle;margin-right:.5rem;border-radius:4px}:root{color-scheme:dark light}body{margin:0;font:18px/1.7 system-ui,sans-serif;background:#06060f;color:#e9e8f7}a{color:#9be7ff}main,header,footer{max-width:760px;margin:0 auto;padding:1rem 1.2rem}img{max-width:100%;height:auto;border-radius:10px}h1{line-height:1.2}.m{color:#b9b7d3;font-size:.9rem}blockquote{border-left:3px solid #c18bff;margin:1rem 0;padding:.1rem 1rem;color:#c9c7e0}.video a{display:inline-block}.video img{display:none}@media(prefers-color-scheme:light){body{background:#f6f1e7;color:#1d1a16}a{color:#8c2f6b}.m{color:#6b6256}}`;
@@ -85,11 +98,11 @@ for (const lang of LANGS) {
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
     .map(({ meta, body, slug, rl }) => ({
       s: slug, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
-      u: meta.summary || '', c: meta.cover || '', h: md(body, lang), m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
+      u: meta.summary || '', c: meta.cover || '', h: md(body, lang, I && I.md), m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
       x: norm([meta.title, meta.summary, (meta.tags || []).join(' '), body.replace(/[#*>`\[\]()!_]/g, ' ')].join(' ')).replace(/\s+/g, ' ').slice(0, 9000),
       src: meta.source || '', ...(rl ? { rl: 1 } : {})
     })).sort((a, b) => new Date(b.d) - new Date(a.d));
-  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug }) => ({ s: slug, t: meta.title || slug, h: md(body, lang) }));
+  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl }) => ({ s: slug, t: meta.title || slug, h: md(body, lang, I && I.md), ...(rl ? { rl: 1 } : {}) }));
   const used = new Set();
   for (const p of [...posts, ...pages]) for (const m of (p.h + ' ' + (p.c || '')).matchAll(/\/media\/[A-Za-z0-9._\/-]+/g)) used.add(m[0]);
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
@@ -102,7 +115,8 @@ for (const lang of LANGS) {
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
-      lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
+      lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
+      ...(LDEF[lang].rtl ? { dir: 'rtl' } : {}), ...(I && I.months ? { months: I.months } : {}), ...(I && I.stub.datefmt === 'num' ? { num: 1 } : {}), sug: SUG
     },
     T: I ? I.ui : {},
     posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
@@ -113,10 +127,10 @@ for (const lang of LANGS) {
   for (const n of bgNames) bgCss += SITE_DIR ? `.bgi-${n}{--bgi:url("${up}bg/${n}.webp")}\n` : `.bgi-${n}{--bgi:url("data:image/webp;base64,${bgB64[n]}")}\n`;
   const css = minCss(css0) + '\n' + bgCss;
   const desc = data.cfg.description;
-  const alts = (path) => LANGS.map(c => `<link rel="alternate" hreflang="${c}" href="${URL_}${BASE[c]}${path}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${URL_}${path}">`;
-  const metaTags = ({ title, desc, url, image, type = 'website', extra = '', altPath = null }) => `<meta name="description" content="${e(desc)}">
+  const alts = (path, av = LANGS) => av.map(c => `<link rel="alternate" hreflang="${c}" href="${URL_}${BASE[c]}${path}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${URL_}${path}">`;
+  const metaTags = ({ title, desc, url, image, type = 'website', extra = '', altPath = null, altLangs = LANGS }) => `<meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${e(url)}">
-${SITE_DIR && altPath !== null ? alts(altPath) + '\n' : ''}<link rel="alternate" type="application/rss+xml" title="${e(SITE_NAME)}" href="${URL_}${base}/rss.xml">
+${SITE_DIR && altPath !== null && altLangs.length > 1 ? alts(altPath, altLangs) + '\n' : ''}<link rel="alternate" type="application/rss+xml" title="${e(SITE_NAME)}" href="${URL_}${base}/rss.xml">
 <meta property="og:site_name" content="${e(SITE_NAME)}">
 <meta property="og:locale" content="${ST.locale}">
 <meta property="og:type" content="${type}">
@@ -139,9 +153,9 @@ ${extra}`;
     extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: 'Centrul StrING', url: 'https://centrulstring.ro' } })
   });
   const noscript = `<noscript><div class="noscript-box"><h1>${e(SITE_NAME)}</h1><p>${e(ST.noscript)}</p>
-<ul>${posts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
-<p>${e(ST.pages)}: ${pages.map(p => `<a href="pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
-  const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"`)
+<ul>${posts.map(p => `<li><a href="${SITE_DIR && p.rl ? '../' : ''}articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
+<p>${e(ST.pages)}: ${pages.map(p => `<a href="${SITE_DIR && p.rl ? '../' : ''}pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
+  const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"${LDEF[lang].rtl ? ' dir="rtl"' : ''}`)
     .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
@@ -154,10 +168,10 @@ ${extra}`;
   const fixHtml = h => h
     .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${e(p)}" onerror="this.onerror=null;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'"${r}>`)
     .replace(/<audio controls preload="none" src="(\/media\/[^"]+)"><\/audio>/g, (m, p) => `<audio controls preload="none" src="${p}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'}"></audio>`)
-    .replace(/href="\/articol\/([^"\/]+)\/"/g, `href="${URL_}${base}/articol/$1/"`)
+    .replace(/href="\/articol\/([^"\/]+)\/"/g, (m, sl) => `href="${URL_}${has(lang, 'posts', sl) ? base : ''}/articol/${sl}/"`)
     .replace(/href="\/eticheta\/([^"\/]+)\/"/g, `href="${URL_}${base}/#/eticheta/$1"`)
-    .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${base}/pagina/${sl}/"` : m);
-  const dateL = d => new Date(d).toLocaleDateString(ST.date || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${has(lang, 'pages', sl) ? base : ''}/pagina/${sl}/"` : m);
+  const dateL = d => { const x = new Date(d), z = n => String(n).padStart(2, '0'); return I && I.months ? `${x.getUTCDate()} ${I.months[x.getUTCMonth()]} ${x.getUTCFullYear()}` : I && ST.datefmt === 'num' ? `${z(x.getUTCDate())}.${z(x.getUTCMonth() + 1)}.${x.getUTCFullYear()}` : x.toLocaleDateString(ST.date || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
   const root = lang === 'ro' ? '../../' : '../../../'; // spre rădăcina site-ului
   function stub({ kind, slug, title, desc, image, date, tags, body }) {
     const path = `/${kind}/${slug}/`, url = URL_ + base + path;
@@ -167,10 +181,10 @@ ${extra}`;
         author: { '@type': 'Person', name: site.author }, publisher: { '@type': 'Organization', name: 'Centrul StrING' }, mainEntityOfPage: url }
         : { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url, inLanguage: lang });
     return `<!doctype html>
-<html lang="${lang}"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${lang}"${LDEF[lang].rtl ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · StrING</title>
 <link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
-${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}
+${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path, altLangs: availLangs(kind, slug) })}
 <script>location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
 <header role="banner"><img class="logo" src="data:image/png;base64,${LOGO_B64}" width="34" height="34" alt=""><a href="../../">← ${e(SITE_NAME)}</a></header>
@@ -180,15 +194,16 @@ ${fixHtml(body)}</article>
 <footer class="m">${e(ST.foot)}</footer></body></html>`;
   }
   const cardOf = p => ogOk(p) ? `${process.env.OG_BASE || URL_ + '/og'}/${ogDir(lang)}${p.s}.jpg` : DEFAULT_IMG;
-  for (const p of posts) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
-  for (const p of pages) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
-  allUrls.push({ lang, path: '/' }, ...pages.map(p => ({ lang, path: `/pagina/${p.s}/` })), ...posts.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d })));
-  await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${base}/articol/${p.s}/</link><guid>${URL_}${base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(p.u)}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
-  SUM.posts += posts.length; SUM.pages += pages.length;
+  const sp = posts.filter(p => !p.rl), sg = pages.filter(p => !p.rl); // corpul rămas în română nu se dublează sub /<limbă>/ (vezi canonicul spre varianta românească)
+  for (const p of sp) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
+  for (const p of sg) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
+  allUrls.push({ lang, path: '/' }, ...sg.map(p => ({ lang, path: `/pagina/${p.s}/`, kind: 'pagina', slug: p.s })), ...sp.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d, kind: 'articol', slug: p.s })));
+  await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${p.rl ? '' : base}/articol/${p.s}/</link><guid>${URL_}${p.rl ? '' : base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(p.u)}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
+  SUM.posts += sp.length; SUM.pages += sg.length;
 }
 if (!SITE_DIR) process.exit(0);
 
-const urlEl = u => `<url><loc>${e(URL_ + BASE[u.lang] + u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${LANGS.map(c => `<xhtml:link rel="alternate" hreflang="${c}" href="${e(URL_ + BASE[c] + u.path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${e(URL_ + u.path)}"/></url>`;
+const urlEl = u => `<url><loc>${e(URL_ + BASE[u.lang] + u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${(u.kind ? availLangs(u.kind, u.slug) : LANGS).map(c => `<xhtml:link rel="alternate" hreflang="${c}" href="${e(URL_ + BASE[c] + u.path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${e(URL_ + u.path)}"/></url>`;
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${allUrls.map(urlEl).join('\n')}\n</urlset>\n`);
 await put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${URL_}/sitemap.xml\n`);
 await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pagina nu a fost găsită · StrING</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p><p lang="en">Page not found. <a href="/en/">Back to ${e(SITE_NAME)}</a>.</p><p lang="fr">Page introuvable. <a href="/fr/">Retour à ${e(SITE_NAME)}</a>.</p></main>`);
@@ -202,4 +217,4 @@ try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/medi
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'CNAME'), join(SITE_DIR, 'CNAME')); } catch { }
 try { await cp(join(ROOT, '.well-known'), join(SITE_DIR, '.well-known'), { recursive: true }); await writeFile(join(SITE_DIR, '.nojekyll'), ''); } catch { }
-console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (${LANGS.length} limbi), sitemap.xml, rss.xml ×3, robots.txt, 404.html`);
+console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (${LANGS.length} limbi), sitemap.xml, rss.xml pe limbă, robots.txt, 404.html`);

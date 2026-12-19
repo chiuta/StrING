@@ -1,0 +1,379 @@
+@meta
+name=Shqip
+tagline=Shkencë · Parashikim · Krijimtari · Trillim — letërsi shkencore-fantastike, shkencë, art, media dhe astronomi
+description=Centrul StrING (CSPCF): Qendra e Shkencës, e Parashikimit, e Krijimtarisë dhe e Trillimit — letërsi shkencore-fantastike, revista, libra, ngjarje (Atlantykron, INFINIT), shkencë, art, media dhe Klubi i Yjeve. Pa cookie.
+footer.despre=Rreth nesh
+footer.facebook=Facebook
+footer.contact=Kontakt
+stub.open=Hap faqen
+stub.foot=Centrul StrING — pa cookie dhe pa gjurmim.
+stub.noscript=Faqja funksionon më mirë me JavaScript të aktivizuar. Pa të, artikujt mund të lexohen drejtpërdrejt:
+stub.pages=Faqet
+stub.nf=Faqja nuk u gjet
+stub.nfp=Faqja që kërkoni nuk ekziston.
+stub.back=Kthehu te
+stub.cardfoot=Centrul StrING · shkencë-fantastikë · shkencë · art
+stub.locale=sq_AL
+stub.loc=sq-AL
+stub.rss=Artikujt më të fundit të Centrul StrING
+stub.date=sq-AL
+md.ext=(hapet në një skedë të re)
+md.play=▶ Luaj videon
+md.playAria=Luaj videon nga YouTube (ngarkohet pas klikimit)
+months=janar|shkurt|mars|prill|maj|qershor|korrik|gusht|shtator|tetor|nëntor|dhjetor
+@terms
+0|1 rezultat
+1|Kryefaqja
+2|Theks
+3|Theks i dytë
+4|Adresa
+5|Adresa është shumë e gjatë për një kod QR.
+6|Adresa burimore
+7|Afishe
+8|Afishe me kod QR (për shtypje)
+9|Afishe dhe imazhe
+10|E bardhë e pastër, tekst i zi, vija të trasha
+11|Blu nate me theksa ngjyrë turkez dhe vjollcë
+12|Ngjyrat i zgjidhni ju
+13|E animuar
+14|Shfaq më shumë
+15|Art
+16|Artikull i rastësishëm
+17|Artikuj
+18|Artikujt fqinj
+19|Artikulli i mëparshëm
+20|Artikulli tjetër
+21|Dëgjo
+22|Fshih shiritat
+23|Pamja
+24|Pamja dhe lexueshmëria
+25|Pamja dhe lexueshmëria: tema, ngjyrat, madhësia e tekstit (tani: {0})
+26|Pamja e faqes centrulstring.ro: sfond gri, kokë me Tokën e parë nga hapësira, meny me shkronja të mëdha, listë artikujsh me imazh në të majtë dhe shirit anësor
+27|Aurora polare në lëvizje dhe sfonde lundruese
+28|Automatike
+29|Shiriti anësor
+30|QENDRA E SHKENCËS, E PARASHIKIMIT, E KRIJIMTARISË DHE E TRILLIMIT – CENTRUL STRING
+31|Kërko
+32|Kërko në artikuj
+33|Kërko në artikuj…
+34|Kërko…
+37|Qendra e Shkencës, e Parashikimit, e Krijimtarisë dhe e Trillimit
+38|Lexo më tej
+39|Leximi
+40|Klubi i Yjeve
+41|Tela
+42|Kodi QR
+43|Kodi QR i artikullit
+44|Kodi QR për {0}
+45|Kodi juaj
+46|Kodet QR
+47|Kontakt
+48|Kontrast i lartë · e verdhë mbi të zezë
+49|Kontrast i lartë · e zezë mbi të bardhë
+50|U kopjua ✓
+51|Kopjo lidhjen
+52|Me serifë
+53|Ngjyra të personalizuara
+54|Përmbajtja
+55|Kërkimi
+56|Hap në {0}
+57|Hap ose mbyll menynë kryesore
+58|Hap në Google Maps
+59|Hap në OpenStreetMap
+60|Rreth nesh
+61|Rreth Qendrës
+62|Madhësia origjinale
+63|Ndaj artikullin
+64|Ndaj faqen
+65|Ndaj në {0} (hapet në një skedë të re)
+66|Ndaj…
+67|Email
+68|Eklips
+69|Efekte speciale
+70|Etiketa
+71|Etiketë
+72|Ngjarje
+73|Shfleto sipas temave
+75|Shumë i qartë (Verdana)
+76|Shkronjat
+77|Shkronja e sistemit
+78|Sfondi
+79|Sfond i ngrohtë, tekst i errët
+80|Pa animacione dhe lëvizje
+81|Pa cookie, pa statistika, pa gjurmim; zgjedhja e temës ruhet vetëm në shfletuesin tuaj.
+82|Pa imazhe në sfond (fraktale)
+83|U krye
+84|Krijo një kod tjetër
+85|Krijo një kod tjetër QR →
+86|Harta ngarkohet nga openstreetmap.org vetëm pas klikimit; deri atëherë nuk dërgohet asgjë.
+87|Harta e stacionit Voyager 1
+88|Imazhi i zmadhuar
+89|Imazhi i mëparshëm
+90|Imazhi burimor për {0} (hapet në një skedë të re)
+91|Imazhi tjetër
+92|Imazhe
+93|Në fund të faqes
+94|Në krye të faqes
+95|Leximi nuk mundi të nisë. Provoni një zë tjetër.
+96|Lexim me zë
+97|Gjuha
+98|Letërsi
+99|Letërsi
+100|E çelët
+101|Më të reja
+102|Më të vjetra
+103|Media
+104|Menyja
+105|Menyja në fund të faqes
+106|Metamorfozë
+107|Zvogëlo
+108|Me gjerësi fikse
+109|Zmadho
+110|Zmadho imazhin: {0}
+111|Madhësia e tekstit:
+112|Navigim i shpejtë
+113|E zezë me theksa të artë
+114|E zezë, e bardhë dhe e verdhë, vija të trasha
+115|Në këtë pajisje nuk ka zë për gjuhën „{0}“. Instalojeni te cilësimet e sistemit (p.sh. zërat „Natural“, „Premium“ ose „Enhanced“).
+116|Në këtë pajisje nuk ka zë për gjuhën „{0}“; përdoret më i afërti: {1}.
+117|Open Sans (si në centrulstring.ro, e parazgjedhur)
+118|Ndalo leximin
+119|Ndalo shfaqjen e imazheve
+120|Origjinali ↗
+121|Faqja që kërkoni nuk ekziston.
+122|Faqja nuk u gjet
+123|Paragrafi i mëparshëm
+124|Paragrafi tjetër
+125|Pauzë
+126|E personalizuar
+127|Piramida
+128|Nis shfaqjen e imazheve
+129|Kryesore
+130|Luaj videon: {0}
+131|Rivendos gjithçka
+132|Rivendos ngjyrat e parazgjedhura
+133|Rezonancë
+134|Kalo te përmbajtja
+135|Seksionet e Qendrës
+136|Rrjetet sociale
+137|Hapësira midis rreshtave:
+138|Zë në sfond
+139|Zë kozmik
+140|Mbështet faqen
+141|Tema më e animuar e StrING-ut: një fushë grimcash që ndryshon formë ndërsa lëvizni faqen (piramidë, tela, galaktikë, ADN, pafundësi, shkronja, planet), si dhe forma të veçanta për çdo seksion (libër, atom, lule, ekualizer, yjësi, rrjet, fishekzjarre), ngjyra që shkrihen, shkronja që ripërbëhen
+142|Tema e qetë e StrING-ut: e zezë boje, e bardhë kocke, e kuqe piramide
+143|Tema e çelët e StrING-ut: pergamenë, e zezë dhe e kuqe
+144|Tema StrING: tela që dridhen, e kuqe dhe qelibar mbi të zezë, sfond në lëvizje
+145|Tema
+146|Teksti
+147|Tekst/sfond {0}:1 ({1}) · theks/sfond {2}:1 ({3})
+148|Koha deri te ngjarja tjetër
+149|Shtyp / ruaj si PDF
+150|Të gjitha afishet →
+151|Të gjithë artikujt →
+152|Të gjitha ngjarjet →
+153|Të gjitha vëllimet →
+154|Përkthimi
+155|Dërgo me email
+156|Artikujt e fundit
+157|Lajmet e fundit
+158|Ndjek cilësimet e pajisjes (e çelët/e errët, kontrast)
+159|Ngjarja tjetër
+160|Versioni i videos
+161|Dridhje
+162|Videoklip
+163|Videoja ngarkohet nga {0} vetëm pas klikimit.
+164|Shpejtësia
+165|Zëri
+166|Zë në internet (☁): teksti mund t’i dërgohet ofruesit të zërit.
+167|Vëllimet e Qendrës
+168|artikuj
+169|cookie
+170|etiketa
+171|min
+172|orë
+173|s
+174|nën 4,5 — e vështirë për t’u lexuar ✗
+175|ditë
+176|{0} nga {1}
+177|{0} imazhe në rezolucionin më të lartë të disponueshëm. Klikoni për zmadhim; „Origjinali“ hap skedarin e plotë.
+178|{0} min
+179|{0} min lexim
+180|{0} rezultate
+181|Kthehu te kryefaqja
+182|Ngarko hartën
+183|Mbyll kohëmatësin
+184|Mbyll imazhin
+185|E errët
+186|Shkencë
+187|Lajme
+188|‘Etiketa’
+189|← Artikuj
+190|← Artikulli
+191|← Etiketa
+192|← Ngjarje
+193|Arte pamore
+194|Astronomi
+195|Audio
+196|Kozmonautikë
+197|Libra
+198|Ekipi drejtues
+199|Emisione televizive
+200|Ese
+201|Film
+202|Histori
+203|Anëtarët
+204|Anëtarët themelues
+205|Muzikë
+206|Observatori astronomik
+207|Pikturë
+208|Poezi
+209|Prozë
+210|Revista
+211|Teatër
+212|Tekste
+213|Tekste kritike
+214|Ufologji
+215|Video
+216|Antologji
+217|Revista STRING {0}
+218|Ngjarje
+219|Fantastikë
+220|Fantazi
+221|Vëllime
+222|Revista STRING
+223|Brezi i ardhshëm
+224|Veteranët e Atlantykron-it
+225|Filmat e Atlantykron-it
+226|Rreth Centrul StrING
+227|Rrethi letrar dhe Qendra STRING
+228|Artikulli nuk është përkthyer; shfaqet teksti origjinal në rumanisht.
+229|Përktheni këtë artikull në shfletuesin tuaj
+230|Po përkthehet…
+231|Përkthimi lokal në këtë gjuhë nuk është i disponueshëm në shfletuesin tuaj.
+232|Përkthim automatik i kryer lokalisht në shfletuesin tuaj (asgjë nuk dërgohet në internet).
+233|Zgjidhni gjuhën
+234|Kërkoni një gjuhë…
+235|Nuk u gjet asnjë gjuhë
+236|Mbyll
+237|Shihni faqen në gjuhën tuaj
+238|Gjuhët e faqes
+239|Ndërfaqja, menytë dhe titujt janë përkthyer në të gjitha gjuhët; teksti i artikujve mund të përkthehet lokalisht, në shfletues.
+240|{0} gjuhë
+241|Pa efekt
+242|Shëtitje e ngadaltë (Ken Burns)
+243|Frymëmarrje
+244|Ylber
+245|Shkëlqim
+246|Ëndërr (turbullim pulsues)
+247|Ngrohtësi (ar dhe e kuqe)
+248|Freski (blu)
+249|Pa tingull
+250|Valë
+251|Rezonancë e ngrohtë
+252|Kambanëza
+253|Puls (zemra)
+@titles
+0|Facebook — faqe dhe grupe
+1|Aktivitetet e Centrul StrING në Atlantykron 36
+2|Përfundime
+3|Eksplorimi i shfaqjes së njeriut
+4|Eksplorimi i zhvillimit dhe i evolucionit të jetës në Tokë
+5|Eksplorimi i dukurive të pazakonta
+6|Eksplorimi i ligjeve të natyrës
+7|Eksplorimi i botës ujore
+8|Eksplorimi i botës shtazore
+9|Eksplorimi i botës nëntokësore
+10|Eksplorimi i botës tokësore
+11|Eksplorimi i mitologjisë së alienëve të lashtë
+12|Eksplorimi i organizmave bimorë
+13|Eksplorimi përmes krijimtarisë teknike
+14|Eksplorimi i rrënjëve tona
+15|Eksplorimi i hapësirës kozmike
+16|Eksplorimi i Universit me ndihmën e inteligjencës artificiale
+17|Eksplorimi i Universit përmes mitologjisë
+18|Eksplorimi i ëndrrave dhe i nënndërgjegjes
+19|Hyrje
+20|Udhëtim në botën përtej Kompleksitetit
+21|Kritere të pafundme për shkencëtarët
+22|Pushtimi i pafundësisë nga njeriu
+23|Ekskurs mbi pafundësinë dhe gnoseologjinë
+24|A ekziston pafundësia?
+25|Fizika kuantike dhe mendimi konstruktiv
+26|Pafundësia e krijimtarisë
+27|E pafundmja e vogël biologjike
+28|Pafundësia: për pikën ku e Fundmja merr frymë të Transcendentes
+29|Pafundësia përtej Matematikës dhe… në Matematikë
+30|Pafundësia në Biologji. A është jeta e pafund?
+31|Pafundësia në krijimtarinë e Eminescut
+32|Pafundësia përgjatë historisë së njerëzimit
+33|Pafundësia përmes syve të hermetizmit
+34|Pafundësia
+35|Pafundësi të krijuara
+36|Inteligjenca artificiale drejt pafundësisë
+37|Njeriu që luante me pafundësinë
+38|Historia e pafundësisë: një vështrim i shkurtër
+39|Parathënie
+40|Pasqyrimi i pafundësisë: lidhja midis Artit, Drejtësisë dhe Shpirtërores
+41|Rombi
+42|Hapësirë-Kohë STRING ’37
+43|STRING: 30 vjet
+44|STRING: 35 vjet
+45|Centrul StrING në Astrofest 2025
+46|Centrul STRING ju uron Vitin e Ri të Lumtur!
+47|Konkursi i prozës shkencore-fantastike Atlantykron 2024
+48|Konkursi i prozës shkencore-fantastike Atlantykron 36
+49|Konferenca „Shkëmbimet kulturore midis Rumanisë dhe Koresë“
+50|Komuniteti dhe grupi në Facebook
+51|Instagram
+52|Telefoni dhe emaili
+53|X
+54|Kanalet në YouTube
+55|Fjalë hyrëse
+56|Përcaktimi i dimensioneve shtesë
+57|35 vjet nga themelimi i Centrul String
+58|Asambleja e përgjithshme e rrethit letrar StrING
+59|Asambleja e përgjithshme dhe mbledhja e rrethit më 9 dhjetor 2022
+60|Kanë kaluar 39 vjet nga themelimi i Centrul StrING
+61|Autorët e vëllimit INFINIT
+62|Karvani „Shkenca dhe Imagjinata“ në Bibliotekën Kombëtare
+63|Mbledhja e rrethit StrING më 13 janar
+64|Qendra Çeke: shfaqja e filmit „I killed Einstein, Gentlemen“
+65|Centrul StrING festoi 35 vjet
+66|Centrul StrING në ASTROFEST 2023
+67|Centrul StrING rifilloi veprimtarinë pas pushimeve
+68|Konferenca për përcaktimin e prioriteteve të të rinjve për përfaqësuesit e ardhshëm të zgjedhur
+69|„ECOUL STRINGURILOR“: prezantimi i vëllimeve CUANTIC STRING 38 dhe ECOUL STRINGURILOR
+70|Final Frontier #7 — panairi i librit SF&Fantasy
+71|Takim me anëtarët e ASFAN: propozimi për aleancën ARES
+72|Takimi mujor i 19 janarit 2024
+73|„NATA FANTASTIKE PËR PAQE“: nënshkrimi i aleancës ARES
+74|Të vlerësuarit e Centrul StrING në ATLANTYKRON 2022
+75|„Shkolla verore për të rinj“ e organizuar nga FTMB
+76|Filma të shkurtër shkencorë-fantastikë të xhiruar në ATLANTYKRON
+77|„HAPËSIRË – KOHË STRING 37“: projekt i mbështetur në selinë e FTMB
+78|Hapja e ekspozitës „Nga Ionicel dhe Aurel Manole te Mihai Constantin“ në ATLANTYKRON 2022
+79|Vëllimi PËRTEJ HORIZONTIT në përgatitje
+80|FTESË: ANËTARË TË RINJ TË STRING 2023
+81|Veprimtaritë e anëtarëve të STRING
+82|Zëvendësdrejtor
+83|Drejtor i përgjithshëm
+84|President
+85|Sekretar i përgjithshëm
+86|Këshilli drejtues
+87|Ekipi i koordinatorëve
+88|Grupi i ekspertëve
+89|Grupi përfaqësues
+90|Anëtarët themelues
+91|Anëtarët e Centrul StrING në 35-vjetorin e FTMB
+92|Pavdekësia – ëndërr e paarritshme apo kufiri tjetër i njerëzimit?
+93|Një natë fantastike për eksploruesit: „Përtej horizontit“
+94|Një natë fantastike për INFINIT
+95|Mes inteligjencave — një mbrëmje ndryshe, 8 maj 2026
+96|Krijimi i vëllimit jubilar HAPËSIRË – KOHË STRING 37
+97|Revista
+98|Fanzini String
+99|Hapësirë – Kohë STRING 37
+100|StrING: Krijimtari, trillim dhe botë të mundshme
+101|Teoria e fijeve
+102|Centrul STRING në Atlantykron

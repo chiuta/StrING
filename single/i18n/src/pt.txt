@@ -17,15 +17,22 @@ stub.locale=pt_PT
 stub.loc=pt-PT
 stub.rss=Últimos artigos do Centrul StrING
 stub.date=pt-PT
+md.ext=(abre num novo separador)
+md.play=▶ Reproduzir o vídeo
+md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 @terms
 0|1 resultado
 1|Início
 2|Destaque
 3|Destaque secundário
 4|Endereço
+5|O endereço é demasiado longo para um código QR.
+6|Endereço original
 7|Cartaz
 8|Cartaz com código QR (para imprimir)
 9|Cartazes e imagens
+10|Branco puro, texto preto, linhas grossas
+11|Azul-noite com destaques ciano e violeta
 12|Escolhe as cores
 13|Animada
 14|Mostrar mais
@@ -40,6 +47,8 @@ stub.date=pt-PT
 23|Aspeto
 24|Aspeto e legibilidade
 25|Aspeto e legibilidade: tema, cores, tamanho do texto (agora: {0})
+26|O aspeto de centrulstring.ro: fundo cinzento, cabeçalho com a Terra vista do espaço, menu em maiúsculas, lista de artigos com imagem à esquerda e barra lateral
+27|Auroras em movimento e fundos flutuantes
 28|Automática
 29|Barra lateral
 30|CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO – CENTRUL STRING
@@ -60,6 +69,8 @@ stub.date=pt-PT
 45|O teu código
 46|Códigos QR
 47|Contacto
+48|Contraste elevado · amarelo sobre preto
+49|Contraste elevado · preto sobre branco
 50|Copiado ✓
 51|Copiar a ligação
 52|Com serifa
@@ -89,12 +100,18 @@ stub.date=pt-PT
 76|Tipo de letra
 77|Tipo de letra do sistema
 78|Fundo
+79|Fundo quente, texto escuro
+80|Sem animações nem movimento
+81|Sem cookies, sem estatísticas, sem rastreamento; a tua escolha de tema fica apenas no teu navegador.
+82|Sem imagens de fundo (fractais)
 83|Concluído
 84|Gerar outro código
 85|Gerar outro código QR →
+86|O mapa é carregado a partir de openstreetmap.org apenas ao clicar; até lá, nada é enviado.
 87|Mapa da sonda Voyager 1
 88|Imagem ampliada
 89|Imagem anterior
+90|Imagem original de {0} (abre num novo separador)
 91|Imagem seguinte
 92|Imagens
 93|No fim da página
@@ -117,6 +134,10 @@ stub.date=pt-PT
 110|Ampliar a imagem: {0}
 111|Tamanho do texto:
 112|Navegação rápida
+113|Preto com destaques dourados
+114|Preto, branco e amarelo, linhas grossas
+115|Não existe nenhuma voz para o idioma {0} neste dispositivo. Instala uma nas definições do sistema (p. ex., vozes «Natural», «Premium» ou «Enhanced»).
+116|Não existe nenhuma voz para o idioma {0} neste dispositivo; é usada a mais próxima: {1}.
 117|Open Sans (como em centrulstring.ro, predefinição)
 118|Parar a leitura
 119|Parar a apresentação automática
@@ -141,8 +162,14 @@ stub.date=pt-PT
 138|Som ambiente
 139|Som cósmico
 140|Apoie o site
+141|O tema mais animado do StrING: um campo de partículas que muda de forma (pirâmide, cordas, galáxia, ADN, infinito, letras, planeta) ao deslocar a página, além de formas próprias para cada secção (livro, átomo, flor, equalizador, constelação, rede, fogo de artifício), cores que se transformam e letras que se recompõem
+142|O tema calmo do StrING: preto tinta, branco osso, vermelho pirâmide
+143|O tema luminoso do StrING: pergaminho, preto e vermelho
+144|O tema StrING: cordas que vibram, vermelho e âmbar sobre preto, fundo em movimento
 145|Tema
 146|Texto
+147|Texto/fundo {0}:1 ({1}) · destaque/fundo {2}:1 ({3})
+148|Tempo restante até ao próximo evento
 149|Imprimir / guardar como PDF
 150|Todos os cartazes →
 151|Todos os artigos →
@@ -152,12 +179,15 @@ stub.date=pt-PT
 155|Enviar por e-mail
 156|Últimos artigos
 157|Últimas notícias
+158|Segue as definições do dispositivo (claro/escuro, contraste)
 159|Próximo evento
 160|Versão do vídeo
 161|Vibrações
 162|Vídeo
+163|O vídeo é carregado a partir de {0} apenas ao clicar.
 164|Velocidade
 165|Voz
+166|Voz online (☁): o texto pode ser enviado ao fornecedor da voz.
 167|Os volumes do Centro
 168|artigos
 169|cookies
@@ -165,8 +195,10 @@ stub.date=pt-PT
 171|minutos
 172|horas
 173|segundos
+174|abaixo de 4,5 — difícil de ler ✗
 175|dias
 176|{0} de {1}
+177|{0} imagens, na resolução máxima disponível. Clica para ampliar; «Original» abre o ficheiro completo.
 178|{0} min
 179|{0} min de leitura
 180|{0} resultados
@@ -217,6 +249,32 @@ stub.date=pt-PT
 225|Filmes do Atlantykron
 226|Sobre o Centrul StrING
 227|O Cenáculo e o Centrul STRING
+228|Este artigo não foi traduzido; é apresentado o texto original, em romeno.
+229|Traduzir este artigo no seu navegador
+230|A traduzir…
+231|A tradução local não está disponível para este idioma no seu navegador.
+232|Tradução automática, feita localmente no seu navegador (nada é enviado pela internet).
+233|Escolher idioma
+234|Procurar idioma…
+235|Nenhum idioma encontrado
+236|Fechar
+237|Vê o site no teu idioma
+238|Idiomas do site
+239|A interface, os menus e os títulos estão traduzidos em todos os idiomas; o texto dos artigos pode ser traduzido localmente, no navegador.
+240|{0} idiomas
+241|Sem efeito
+242|Passeio lento (Ken Burns)
+243|Respiração
+244|Arco-íris
+245|Brilho
+246|Sonho (desfoque pulsante)
+247|Calor (ouro e vermelho)
+248|Frescor (azul)
+249|Sem som
+250|Ondas
+251|Ressonância cálida
+252|Sininhos
+253|Pulso (coração)
 @titles
 0|Facebook — páginas e grupos
 1|Atividades do Centrul StrING para o Atlantykron 36
@@ -319,9 +377,5 @@ stub.date=pt-PT
 98|String Fanzine
 99|Espaço – Tempo STRING 37
 100|StrING: criação, ficção e mundos possíveis
-@terms
-228|Este artigo não foi traduzido; é apresentado o texto original, em romeno.
-229|Traduzir este artigo no seu navegador
-230|A traduzir…
-231|A tradução local não está disponível para este idioma no seu navegador.
-232|Tradução automática, feita localmente no seu navegador (nada é enviado pela internet).
+101|Teoria das cordas
+102|Centrul STRING no Atlantykron
