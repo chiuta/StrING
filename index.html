@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ro" data-theme="animata">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GK45n4EYK8nekW6cd7GV3yDMWNby1VpisIWimfG/F4A=' 'sha256-Zmzd2nu7GRJRvIqlKrkk1dix3RQj8yG1ZVnKe+Z7HPk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GK45n4EYK8nekW6cd7GV3yDMWNby1VpisIWimfG/F4A=' 'sha256-6upK9PP5c7kZQp2z1WTOdtqyXWXZPSPkRJHlUp2ieEg='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -2681,10 +2681,13 @@ const qualityView = p => {
 function qualityLive() {
   const set = (id, ok, txt) => { const e = document.getElementById(id); if (!e) return; e.dataset.s = ok === null ? 'info' : ok ? 'ok' : 'bad'; e.querySelector('.qv').textContent = (ok === null ? 'ℹ ' : ok ? '✓ ' : '✗ ') + txt; };
   const nav = performance.getEntriesByType('navigation')[0], res = performance.getEntriesByType('resource');
-  if (nav) { set('qp-ttfb', nav.responseStart < 800, Math.round(nav.responseStart) + ' ms'); set('qp-load', nav.loadEventEnd ? nav.loadEventEnd < 3000 : null, nav.loadEventEnd ? (nav.loadEventEnd / 1000).toFixed(2) + ' s' : '…'); }
+  if (nav) {
+    set('qp-ttfb', nav.responseStart < 800, Math.round(nav.responseStart) + ' ms');
+    let tries = 0; const ld = () => { const n = performance.getEntriesByType('navigation')[0]; if (n && n.loadEventEnd) set('qp-load', n.loadEventEnd < 3000, (n.loadEventEnd / 1000).toFixed(2) + ' s'); else if (++tries < 40 && document.getElementById('qp-load')) setTimeout(ld, 250); }; ld(); // încărcarea poate să nu fie încheiată încă la deschiderea paginii
+  }
   const kb = n => (n / 1024).toFixed(0) + ' KiB', tot = res.reduce((a, r) => a + (r.transferSize || 0), 0) + (nav ? nav.transferSize || 0 : 0);
   set('qp-size', tot < 1.5e6, kb(tot) + ' (' + _('doar ce a fost descărcat, fără cache') + ')'); set('qp-req', null, String(res.length + 1));
-  const fcp = performance.getEntriesByName('first-contentful-paint')[0]; if (fcp) set('qp-fcp', fcp.startTime < 1800, (fcp.startTime / 1000).toFixed(2) + ' s');
+  try { new PerformanceObserver(l => { const e = l.getEntries().find(x => x.name === 'first-contentful-paint'); if (e) set('qp-fcp', e.startTime < 1800, (e.startTime / 1000).toFixed(2) + ' s'); }).observe({ type: 'paint', buffered: true }); } catch { set('qp-fcp', null, _('indisponibil în acest browser')); } // observator: prima afișare poate veni după deschiderea paginii
   try { new PerformanceObserver(l => { const e = l.getEntries().pop(); set('qp-lcp', e.startTime < 2500, (e.startTime / 1000).toFixed(2) + ' s'); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch { set('qp-lcp', null, _('indisponibil în acest browser')); }
   try { let c = 0; new PerformanceObserver(l => { l.getEntries().forEach(e => { if (!e.hadRecentInput) c += e.value; }); set('qp-cls', c < .1, c.toFixed(3)); }).observe({ type: 'layout-shift', buffered: true }); set('qp-cls', true, '0.000'); } catch { set('qp-cls', null, _('indisponibil în acest browser')); }
   set('qs-https', location.protocol === 'https:' || /^(localhost|127\.)/.test(location.hostname), location.protocol === 'https:' ? 'HTTPS' : _('local (fără HTTPS)'));
