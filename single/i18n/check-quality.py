@@ -5,6 +5,10 @@ Fiecare limbă din single/langs.json (în afară de ro) trebuie să aibă un blo
 aceleași chei ca engleza, plus footer.calitate și titles['Calitate și securitate'];
 textele trebuie să fie în NFC, fără litere din alfabete amestecate în interiorul
 aceluiași cuvânt și cu termenii tehnici păstrați (HTTPS, CSP, SHA-256, rel=noopener…).
+Nimic netradus: în limbile cu alfabet propriu nu rămân cuvinte latine (în afara termenilor tehnici și a
+împrumuturilor din ACCEPTAT); în limbile cu alfabet latin, valorile identice cu engleza sau cu româna, sau
+alcătuite în cea mai mare parte din cuvinte englezești/românești, sunt erori (excepții justificate în IDENTIC_OK);
+în limbile fără litere românești nu apar ă ș ț; japoneza, coreeana și chineza nu amestecă kana/hangul/han greșit.
 Ieșire: cod 0 dacă totul e în regulă, 1 altfel.   Rulare: python3 single/i18n/check-quality.py
 """
 import json, os, re, sys, unicodedata
@@ -26,12 +30,32 @@ REQUIRED = sorted((LITS | set(SECURITY) | ({TOOL} if TOOL else set())) - TERMS -
 
 # scripturile permise per limbă (latina pentru termeni tehnici întregi e permisă peste tot)
 EXP = {'ru': {'CYRILLIC'}, 'uk': {'CYRILLIC'}, 'bg': {'CYRILLIC'}, 'sr': {'CYRILLIC'}, 'mk': {'CYRILLIC'}, 'rue': {'CYRILLIC'},
-       'el': {'GREEK'}, 'hy': {'ARMENIAN'}, 'yi': {'HEBREW'}, 'ja': {'CJK', 'HIRAGANA', 'KATAKANA', 'KATAKANA-HIRAGANA'},
-       'ko': {'HANGUL', 'CJK'}, 'zh': {'CJK'}}
+       'el': {'GREEK'}, 'hy': {'ARMENIAN'}, 'yi': {'HEBREW'}, 'ja': {'CJK', 'HIRAGANA', 'KATAKANA', 'KATAKANA-HIRAGANA', 'IDEOGRAPHIC'},
+       'ko': {'HANGUL', 'CJK', 'IDEOGRAPHIC'}, 'zh': {'CJK', 'IDEOGRAPHIC'}}
 NO_MIX = {'ja', 'ko', 'zh'}   # în CJK cuvintele amestecă firesc scripturi
 TECH = ['HTTPS', 'CSP', 'SHA-256', 'FCP', 'LCP', 'CLS', 'upgrade-insecure-requests', 'strict-origin-when-cross-origin',
         'rel=noopener', 'base-uri', 'form-action', '/.well-known/security.txt', 'security.txt', 'Node.js', 'YouTube',
         'videos.trom.tf', 'OpenStreetMap', 'Lighthouse', '12.8.2', '4G', 'CPU', '×4']
+
+# împrumuturi tehnice care pot rămâne în litere latine în limbile cu alt alfabet
+ACCEPTAT = {'cookie', 'cookies', 'iframe', 'iframes', 'referrer', 'fingerprinting', 'byte', 'cache', 'pixels', 'seo', 'lighthouse',
+            'https', 'csp', 'sha', 'fcp', 'lcp', 'cls', 'tbt', 'cpu', 'esbuild', 'security', 'txt', 'well', 'known', 'base', 'uri',
+            'form', 'action', 'upgrade', 'insecure', 'requests', 'strict', 'origin', 'when', 'cross', 'rel', 'noopener', 'g',
+            'youtube', 'openstreetmap', 'videos', 'trom', 'tf', 'node', 'js', 'ms', 's', 'kib'}
+FORBID = {'ja': {'HANGUL'}, 'ko': {'HIRAGANA', 'KATAKANA'}, 'zh': {'HIRAGANA', 'KATAKANA', 'HANGUL'}}
+# valori care coincid legitim cu engleza sau româna: (limbă, cheia românească)
+IDENTIC_OK = {
+    ('fr', 'Performanță'), ('fr', 'pagini'), ('fr', 'articole'),                              # «Performance», «pages», «articles» sunt și franceze
+    ('it', 'Politică de securitate a conținutului (CSP)'), ('de', 'Politică de securitate a conținutului (CSP)'),   # nume consacrat, păstrat și în kit
+    ('it', 'Politică de referrer: strict-origin-when-cross-origin'),                           # «Referrer policy» (numele antetului)
+    ('rmy', 'articole'), ('rmy', 'pagini'),                                                    # împrumuturi românești uzuale în romani
+    ('es', 'Politică de referrer: strict-origin-when-cross-origin'), ('pt', 'Politică de referrer: strict-origin-when-cross-origin'),   # «Política de referrer» (rudă apropiată)
+}
+RO_CH = re.compile('[ăĂșȘțȚ]')
+words = lambda s: [w.lower() for w in re.findall(r'[^\W\d_]{2,}', s)]
+fold = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn')
+norm = lambda s: re.sub(r'[\W_]+', ' ', fold(s)).strip()   # fără diacritice: «Incarcare completa» = «Încărcare completă»
+RO_CH_RMY = re.compile('[ăĂșȘțȚîÎâÂ]')                      # romani nu folosește aceste litere: sunt rămășițe din română
 
 def script(ch):
     try:
@@ -76,6 +100,39 @@ for l in LANGS:
             for t in TECH:
                 if t in k and t not in v:
                     err(l, f'termenul tehnic {t!r} lipsește din {v!r}')
+    # nimic netradus (englezește sau românește) și sistemul de scriere potrivit
+    SRC = {'footer': ('Calitate', Q['en'].get('footer', {}).get('calitate')),
+           'titles': ('Calitate și securitate', Q['en'].get('titles', {}).get('Calitate și securitate'))}
+    for k, v in texts:
+        ro_v, en_v = SRC.get(k) or (k, Q['en']['ui'].get(k))
+        letters = [c for c in v if c.isalpha()]
+        scripts = {script(c) for c in letters} - {'UNK'}
+        if l in FORBID and scripts & FORBID[l]:
+            err(l, f'caractere din alt sistem de scriere {sorted(scripts & FORBID[l])} în {v!r}')
+        if l in EXP:
+            for w in re.findall(r'[A-Za-z]{2,}', v):
+                if w.lower() not in ACCEPTAT and not re.fullmatch(r'[A-Z]{2,6}', w):
+                    err(l, f'cuvânt latin netradus {w!r} în {v!r}')
+            core = [w for w in re.findall(r'[^\W\d_]+', v) if w.lower() not in ACCEPTAT and not re.fullmatch(r'[A-Z]{2,6}', w)]
+            if core and not any(script(c) in exp for c in letters):
+                err(l, f'nu conține litere din alfabetul limbii: {v!r}')
+            continue
+        if l == 'en' or (l, ro_v) in IDENTIC_OK:
+            continue
+        if RO_CH.search(v) and l != 'rmy' or l == 'rmy' and RO_CH_RMY.search(v):
+            err(l, f'literă specific românească (ă ș ț) în {v!r}')
+        vw = [w for w in words(v) if w not in ACCEPTAT]
+        if not vw:
+            continue
+        ew, rw = set(words(en_v or '')), set(words(ro_v))
+        if en_v is not None and norm(v) == norm(en_v) and (len(vw) >= 2 or len(vw[0]) > 6):
+            err(l, f'netradus (identic cu engleza): {v!r}')
+        elif norm(v) == norm(ro_v) and len(vw[0]) > 3:
+            err(l, f'netradus (identic cu româna): {v!r}')
+        elif len(vw) >= 3 and sum(w in ew for w in vw) / len(vw) >= .8:
+            err(l, f'în mare parte engleză: {v!r}')
+        elif l != 'rmy' and len(vw) >= 3 and sum(w in rw for w in vw) / len(vw) >= .8:
+            err(l, f'în mare parte română: {v!r}')
     if l not in EXP:   # limbile cu alfabet latin: nicio literă din alt alfabet
         for k, v in texts:
             odd = {script(c) for c in v if c.isalpha()} - {'LATIN'}
