@@ -112,7 +112,7 @@ for (const lang of LANGS) {
       x: norm([meta.title, meta.summary, (meta.tags || []).join(' '), body.replace(/[#*>`\[\]()!_]/g, ' ')].join(' ')).replace(/\s+/g, ' ').slice(0, 9000),
       src: meta.source || '', ...(rl ? { rl: 1 } : {})
     })).sort((a, b) => new Date(b.d) - new Date(a.d));
-  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl }) => ({ s: slug, t: meta.title || slug, h: md(body, lang, I && I.md), ...(rl ? { rl: 1 } : {}) }));
+  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl }) => ({ s: slug, t: meta.title || slug, ...(meta.summary && !rl ? { u: meta.summary } : {}), h: md(body, lang, I && I.md), ...(rl ? { rl: 1 } : {}) }));
   const used = new Set();
   for (const p of [...posts, ...pages]) for (const m of (p.h + ' ' + (p.c || '')).matchAll(/\/media\/[A-Za-z0-9._\/-]+/g)) used.add(m[0]);
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
@@ -207,7 +207,7 @@ ${fixHtml(body)}</article>
   const cardOf = p => ogOk(p) ? `${process.env.OG_BASE || URL_ + '/og'}/${ogDir(lang)}${p.s}.jpg` : DEFAULT_IMG;
   const sp = posts.filter(p => !p.rl), sg = pages.filter(p => !p.rl); // corpul rămas în română nu se dublează sub /<limbă>/ (vezi canonicul spre varianta românească)
   for (const p of sp) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
-  for (const p of sg) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
+  for (const p of sg) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: p.u || `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
   allUrls.push({ lang, path: '/' }, ...sg.map(p => ({ lang, path: `/pagina/${p.s}/`, kind: 'pagina', slug: p.s })), ...sp.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d, kind: 'articol', slug: p.s })));
   await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${p.rl ? '' : base}/articol/${p.s}/</link><guid>${URL_}${p.rl ? '' : base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(p.u)}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
   SUM.posts += sp.length; SUM.pages += sg.length;

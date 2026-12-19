@@ -53,7 +53,8 @@ export function md(src, lang = 'ro', tr = null) {
     if ((m = l.trim().match(/^<audio[^>]*\ssrc="(\/media\/[^"<>]+\.(?:mp3|ogg|wav|m4a))"[^>]*><\/audio>$/))) { out.push(`<audio controls preload="none" src="${esc(m[1])}"></audio>`); i++; continue; }
     if ((m = l.match(/^(#{1,4})\s+(.*)$/))) {
       const n = Math.max(2, m[1].length); // # și ## => h2 (h1 e titlul paginii)
-      out.push(`<h${n} id="${slugify(m[2])}">${inline(m[2])}</h${n}>`); i++; continue;
+      const hid = slugify(m[2]) || 'h-' + [...m[2]].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7).toString(36); // titlurile în alfabete nelatine nu dau slug
+      out.push(`<h${n} id="${hid}">${inline(m[2])}</h${n}>`); i++; continue;
     }
     if (/^(-{3,}|\*{3,})$/.test(l.trim())) { out.push('<hr>'); i++; continue; }
     if (l.startsWith('>')) {
