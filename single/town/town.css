@@ -1,0 +1,118 @@
+/* ===== Orășelul științelor — interfața ===== */
+html.tw-open, html.tw-open body { overflow: hidden !important }
+#town { position: fixed; inset: 0; z-index: 9000; background: #050914; color: #eef2ff; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow: hidden; touch-action: none; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none }
+#town *, #town *::before, #town *::after { box-sizing: border-box }
+#town .tw-cv { position: absolute; inset: 0; display: block; width: 100%; height: 100%; outline: none; touch-action: none; cursor: grab }
+#town .tw-cv:active { cursor: grabbing }
+#town .tw-cv:focus-visible { box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 6px #000 }
+#town .tw-lbls { position: absolute; inset: 0; overflow: hidden; pointer-events: none }
+#town button, #town a, #town input { font: inherit; letter-spacing: normal; text-transform: none }
+#town .tw-b { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 44px; min-width: 44px; padding: 0 12px; margin: 0; border: 1px solid rgba(255, 255, 255, .34); border-radius: 999px; background: rgba(8, 12, 28, .66); color: #fff; text-decoration: none; cursor: pointer; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: 0 2px 10px rgba(0, 0, 0, .35); line-height: 1.1; transition: background .15s, color .15s }
+#town .tw-b:hover { background: rgba(40, 56, 110, .86) }
+#town .tw-b[aria-pressed="true"], #town .tw-b[aria-expanded="true"] { background: #fff; color: #0a0f1e; border-color: #fff }
+#town .tw-b:focus-visible, #town .tw-lb:focus-visible, #town .tw-places button:focus-visible, #town .tw-pp a:focus-visible, #town .tw-chips a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #000 }
+#town .tw-b svg { flex: none }
+#town .tw-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap }
+@media (min-width: 760px) { #town #tw-tour .tw-t, #town #tw-walk .tw-t, #town #tw-dim .tw-t, #town .tw-exit .tw-t, #town .tw-all .tw-t, #town .tw-p4 .tw-t { position: static; width: auto; height: auto; overflow: visible; clip: auto; clip-path: none; white-space: normal } }
+#town .tw-top { position: absolute; inset-inline: 0; top: 0; display: flex; align-items: center; gap: 12px; padding: max(10px, env(safe-area-inset-top)) 12px 0; pointer-events: none }
+#town .tw-top > * { pointer-events: auto }
+#town .tw-title { margin: 0; padding: 0; border: 0; font-size: clamp(15px, 2.2vw, 20px); font-weight: 650; letter-spacing: .03em; color: #fff; text-shadow: 0 1px 8px #000, 0 0 2px #000; background: none; pointer-events: none }
+#town .tw-title::before, #town .tw-title::after { content: none }
+#town .tw-tools { position: absolute; inset-inline: 0; bottom: max(12px, env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0 12px; pointer-events: none }
+#town .tw-tools > * { pointer-events: auto }
+#town .tw-pop { position: absolute; left: 50%; bottom: 74px; transform: translateX(-50%); z-index: 3; width: min(420px, calc(100% - 24px)); margin: 0; padding: 12px 14px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .3); background: rgba(8, 12, 28, .92); box-shadow: 0 8px 30px rgba(0, 0, 0, .5); font-size: 14px }
+#town .tw-pop[hidden], #town [hidden] { display: none !important }
+#town .tw-pop label { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 }
+#town .tw-pop input[type=range] { flex: 1 1 160px; min-height: 32px; accent-color: #ff3b3b }
+#town .tw-pop input[type=checkbox] { width: 22px; height: 22px; accent-color: #ff3b3b }
+#town .tw-dim { position: absolute; left: 50%; top: max(14px, env(safe-area-inset-top)); transform: translateX(-50%); min-width: 200px; text-align: center; pointer-events: none }
+#town .tw-dim b { display: block; font-size: clamp(18px, 3.4vw, 30px); letter-spacing: .06em; color: #fff; text-shadow: 0 0 14px #f00, 0 0 2px #000 }
+#town .tw-dim i { display: block; height: 4px; margin-top: 6px; border-radius: 3px; background: linear-gradient(90deg, #f00 calc(var(--p, 0) * 100%), rgba(255, 255, 255, .22) 0) }
+#town .tw-panel { position: absolute; inset-inline-end: 12px; top: 64px; bottom: 76px; width: min(380px, 40vw); overflow: auto; padding: 14px 16px 16px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, .26); border-top: 4px solid var(--tw-c, #f33); background: rgba(8, 12, 28, .88); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 10px 40px rgba(0, 0, 0, .55); touch-action: pan-y; user-select: text; -webkit-user-select: text; z-index: 2 }
+#town .tw-ph { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+#town .tw-ph h3 { margin: 0; padding: 0; border: 0; font-size: 22px; line-height: 1.15; color: #fff; background: none; outline: none }
+#town .tw-ph h3::before, #town .tw-ph h3::after { content: none }
+#town .tw-pd { margin: 10px 0; color: #dfe6ff; font-size: 15px }
+#town .tw-pl { margin: 6px 0 10px; font-size: 13.5px; color: #fff }
+#town .tw-pl b { color: #ff6b6b }
+#town .tw-pn { margin: 12px 0 6px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #aebbe8 }
+#town .tw-pp, #town .tw-chips, #town .tw-places { list-style: none; margin: 0; padding: 0 }
+#town .tw-pp li { margin: 0 }
+#town .tw-pp a { display: flex; align-items: center; gap: 10px; padding: 6px; border-radius: 10px; color: #fff; text-decoration: none; line-height: 1.25 }
+#town .tw-pp a:hover, #town .tw-pp a:focus-visible { background: rgba(255, 255, 255, .12); text-decoration: underline }
+#town .tw-th { display: block; flex: none; width: 48px; height: 64px; border-radius: 5px; background: #1a2340 no-repeat; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18) }
+#town .tw-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px }
+#town .tw-chips a { display: inline-block; padding: 6px 10px; min-height: 32px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .3); color: #fff; text-decoration: none; font-size: 13px }
+#town .tw-chips a:hover { background: rgba(255, 255, 255, .16) }
+#town .tw-chips b { color: var(--tw-c); font-weight: 700 }
+#town .tw-pa { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px }
+#town .tw-all { margin-inline-end: auto }
+#town .tw-p4 { margin-top: 4px }
+#town .tw-lb, #town .tw-mk { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: 6px; max-width: 230px; padding: 4px 11px 4px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--tw-c, #fff) 72%, #fff); background: rgba(6, 10, 24, .8); color: #fff; font: 600 13px/1.2 system-ui, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transform: translate3d(-999px, -999px, 0); will-change: transform, opacity; transition: opacity .25s; pointer-events: auto; cursor: pointer; text-shadow: none }
+#town .tw-lb::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--tw-c, #fff); box-shadow: 0 0 8px var(--tw-c, #fff) }
+#town .tw-lb.hot { background: #fff; color: #0a0f1e; z-index: 2 }
+#town .tw-mk { pointer-events: none; cursor: default; font-size: 12px; background: rgba(0, 0, 0, .72) }
+#town .tw-mk.m13 { border-color: #f00; box-shadow: 0 0 10px rgba(255, 0, 0, .55) }
+#town .tw-mk.m23 { border-color: #fff }
+#town .off { opacity: 0; pointer-events: none !important }
+#town .tw-map { position: absolute; inset-inline-start: 12px; bottom: 76px; width: 132px; height: 132px; border-radius: 50%; overflow: hidden; border: 1px solid rgba(255, 255, 255, .3); box-shadow: 0 4px 16px rgba(0, 0, 0, .5); z-index: 1 }
+#town .tw-map canvas { display: block; width: 100%; height: 100%; cursor: pointer }
+#town .tw-hint { position: absolute; inset-inline: 0; bottom: 76px; margin: 0 auto; width: fit-content; max-width: min(560px, calc(100% - 300px)); padding: 7px 14px; border-radius: 999px; background: rgba(8, 12, 28, .75); color: #dfe6ff; font-size: 13px; text-align: center; opacity: 0; transition: opacity .6s; pointer-events: none }
+#town .tw-hint.on { opacity: 1 }
+#town .tw-intro { position: absolute; inset-inline: 0; top: 11%; text-align: center; padding: 0 16px; pointer-events: none; opacity: 0 }
+#town .tw-intro h3 { margin: 0; padding: 0; border: 0; font-size: clamp(26px, 6vw, 62px); font-weight: 300; letter-spacing: .14em; text-transform: uppercase; color: #fff; text-shadow: 0 0 24px rgba(255, 60, 60, .6), 0 2px 6px #000; background: none }
+#town .tw-intro h3::before, #town .tw-intro h3::after { content: none }
+#town .tw-intro p { margin: 8px 0 0; font-size: clamp(14px, 2vw, 20px); color: #ffd9d9; text-shadow: 0 1px 6px #000 }
+#town #tw-skip { position: fixed; inset-inline-end: 14px; bottom: max(14px, env(safe-area-inset-bottom)); pointer-events: auto }
+#town .tw-tools, #town .tw-map, #town .tw-lbls, #town .tw-top .tw-b { transition: opacity .8s }
+#town.tw-intro-on .tw-tools, #town.tw-intro-on .tw-map, #town.tw-intro-on .tw-lbls { opacity: 0; pointer-events: none }
+#town .tw-load { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #050914; z-index: 5; font-size: 16px }
+#town .tw-bar { display: block; width: min(320px, 70vw); height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .2); overflow: hidden }
+#town .tw-bar b { display: block; width: 0; height: 100%; background: #f33; transition: width .35s }
+#town .tw-places { position: absolute; inset-inline-start: 12px; top: 64px; z-index: 3; width: min(280px, calc(100% - 24px)); max-height: calc(100% - 150px); overflow: auto; padding: 6px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .3); background: rgba(8, 12, 28, .94);
+  clip: rect(0 0 0 0); clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; border: 0; padding: 0 }
+#town .tw-places.open, #town .tw-places:focus-within { clip: auto; clip-path: none; height: auto; width: min(280px, calc(100% - 24px)); overflow: auto; padding: 6px; border: 1px solid rgba(255, 255, 255, .3) }
+#town .tw-places button { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 6px 12px; border: 0; border-radius: 10px; background: none; color: #fff; text-align: start; cursor: pointer }
+#town .tw-places button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--tw-c); flex: none }
+#town .tw-places button span { flex: 1 }
+#town .tw-places button b { color: #aebbe8; font-weight: 500; font-size: 13px }
+#town .tw-places button:hover, #town .tw-places button[aria-current="true"] { background: rgba(255, 255, 255, .14) }
+#town .tw-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap }
+#town .tw-toast { position: absolute; left: 50%; top: 66px; transform: translateX(-50%); max-width: calc(100% - 24px); padding: 8px 14px; border-radius: 12px; background: rgba(8, 12, 28, .92); border: 1px solid rgba(255, 255, 255, .3); font-size: 14px; z-index: 4 }
+@media (max-width: 759px) {
+  #town .tw-top { gap: 8px }
+  #town .tw-tools { inset-block: 56px auto; justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding: 4px 12px; pointer-events: auto; touch-action: pan-x; scrollbar-width: none }
+  #town .tw-tools::-webkit-scrollbar { display: none }
+  #town .tw-tools .tw-b { flex: none }
+  #town .tw-pop { bottom: auto; top: 116px }
+  #town .tw-dim { top: 116px }
+  #town .tw-panel { inset-inline: 0; top: auto; bottom: 0; width: auto; max-height: 48vh; border-radius: 18px 18px 0 0; padding-bottom: max(16px, env(safe-area-inset-bottom)) }
+  #town .tw-map { width: 92px; height: 92px; bottom: max(12px, env(safe-area-inset-bottom)) }
+  #town .tw-hint { bottom: max(12px, env(safe-area-inset-bottom)); max-width: calc(100% - 130px); inset-inline-start: 112px; inset-inline-end: 12px; margin: 0; width: auto; border-radius: 12px; text-align: start }
+  #town .tw-places { top: 116px }
+  #town .tw-toast { top: 116px }
+}
+@media (prefers-reduced-motion: reduce) { #town * { transition: none !important } }
+@media (forced-colors: active) { #town .tw-b, #town .tw-lb, #town .tw-panel { border: 1px solid ButtonText; background: Canvas; color: CanvasText } }
+@media print { #town { display: none } }
+
+/* ===== interioare ===== */
+#town.tw-in-on #tw-tour, #town.tw-in-on #tw-walk, #town.tw-in-on #tw-dim, #town.tw-in-on #tw-time, #town.tw-in-on .tw-map, #town.tw-in-on .tw-timep { display: none }
+#town .tw-out[hidden], #town .tw-lv[hidden], #town .tw-tip[hidden] { display: none }
+#town .tw-out { gap: .4em; padding-inline: 12px }
+#town .tw-lv { position: absolute; inset-inline-start: 12px; top: 64px; display: flex; flex-direction: column; gap: 8px; z-index: 3; max-width: min(300px, calc(100% - 24px)) }
+#town .tw-lv .tw-b { padding: 8px 14px; background: rgba(8, 12, 28, .82); text-align: center; line-height: 1.2 }
+#town .tw-lv .tw-b[aria-pressed="true"] { background: #fff; color: #0a0f1e }
+#town .tw-tip { position: absolute; z-index: 4; transform: translate(-50%, -140%); max-width: min(320px, 80vw); padding: 7px 11px; border-radius: 10px; background: rgba(6, 9, 22, .92); border: 1px solid rgba(255, 255, 255, .35); color: #fff; font-size: 14px; line-height: 1.3; pointer-events: none }
+#town .tw-fade { position: absolute; inset: 0; z-index: 6; background: #050914; opacity: 0; pointer-events: none; transition: opacity .36s ease }
+#town .tw-fade.on { opacity: 1; pointer-events: auto }
+#town .tw-lb.tw-in { font-size: 13px; letter-spacing: .04em; background: rgba(6, 9, 22, .62) }
+#town .tw-ex { display: flex; gap: 14px; align-items: flex-end; margin-top: 10px }
+#town .tw-thb { display: block; flex: none; width: 96px; height: 128px; border-radius: 6px; background: #1b2240 center / cover no-repeat; box-shadow: 0 0 0 2px var(--tw-c, #fff) }
+#town .tw-ex .tw-pn { margin: 0 0 4px }
+#town .tw-pi { margin-top: 12px }
+@media (max-width: 759px) { #town .tw-lv { top: 112px; flex-direction: row; width: calc(100% - 24px); max-width: none } #town .tw-lv .tw-b { flex: 1; font-size: 13px; padding: 6px 8px } #town .tw-thb { width: 72px; height: 96px } }
+@media (prefers-reduced-motion: reduce) { #town .tw-fade { transition: none } }
+#town .tw-open { text-decoration: none; color: inherit }
+#town .tw-open:focus-visible { outline: 3px solid #fff; outline-offset: 2px }
+@media (max-width: 759px) { #town.tw-in-on .tw-hint { inset-inline-start: 12px; max-width: calc(100% - 24px) } }

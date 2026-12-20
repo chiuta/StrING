@@ -23,12 +23,27 @@ export function parseFront(raw) {
 }
 
 /* ---------- Markdown minimal ---------- */
+const PU = '\\p{P}\\p{S}';
+// accent (*): delimitatori „flanking” ca în CommonMark; îngroșat (**) și ***ambele***: doar fără spațiu lipit de text (exportul WordPress pune ** și lângă punctuație)
+const EM = new RegExp(`(?<!\\*)(?:(?<=^|[\\s${PU}])|(?=\\*[^\\s${PU}]))\\*(?=[^\\s*])([^*]*?)(?<=[^\\s*])(?:(?<![${PU}])|(?=\\*(?:$|[\\s${PU}])))\\*(?!\\*)`, 'gu');
+const STRONG = /(?<!\*)\*\*(?=[^\s*])([^*]*?)(?<=[^\s*])\*\*(?!\*)/g, STRONGEM = /(?<!\*)\*\*\*(?=[^\s*])([^*]*?)(?<=[^\s*])\*\*\*(?!\*)/g;
 function inline(t) {
   t = esc(t);
-  t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, '<img src="$2" alt="$1" loading="lazy">');
-  t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, h) => `<a href="${h}"${/^https?:/.test(h) ? ' rel="noopener" target="_blank"' : ''}>${a}${/^https?:/.test(h) ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`);
+  // secvențe escapate cu backslash (\_ \* \[ …), rămase din exportul WordPress → caracterul însuși, ferit de interpretarea ca marcaj
+  t = t.replace(/\\([\\`*_{}\[\]()#+\-.!|~])/g, (_, c) => `&#${c.charCodeAt(0)};`);
+  // grupuri de spații nedespărțitoare între cuvinte (resturi de formatare Word) → un singur spațiu
+  t = t.replace(/([^\s\u00a0])([ \u00a0]{2,})(?=[^\s\u00a0])/g, (m, c, run) => /\u00a0/.test(run) ? c + ' ' : m);
+  // trimiteri la ancore din pagină rămase din Word (note de subsol, [[1]](#_ftn1)): ancorele nu există în articolul randat și ar rupe rutarea prin #, deci rămâne doar textul (cifra, ca indice)
+  t = t.replace(/\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(#(?:_[^)\s]*)?\)/g, (_, a) => /^[\s*]*\[[^\]]*\][\s*]*$/.test(a) ? `<sup>${a}</sup>` : a);
+  // titlul opțional al legăturilor și imaginilor, [text](adresă "titlu"), este citit și lăsat deoparte (esc() a transformat ghilimelele în &quot;)
+  t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;.*?&quot;)?\)/g, '<img src="$2" alt="$1" loading="lazy">');
+  t = t.replace(/\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;.*?&quot;)?\)/g, (_, a, h) => `<a href="${h}"${/^https?:/.test(h) ? ' rel="noopener" target="_blank"' : ''}>${a || (/\.(mp4|mov|webm|m4v|ogv)(\?|$)/i.test(h) ? LS.play : decodeURIComponent(h.split('?')[0].split('/').filter(Boolean).pop() || h))}${/^https?:/.test(h) ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`); // text gol = videoclip încorporat în WordPress
+  // adrese între paranteze unghiulare: <https://…>
+  t = t.replace(/&lt;(https?:\/\/(?:(?!&gt;)\S)+)&gt;/g, (_, h) => `<a href="${h}" rel="noopener" target="_blank">${h}<span class="sr"> ${LS.ext}</span></a>`);
   t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
-  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*]+)\*/g, '$1<em>$2</em>');
+  // ***text***, apoi accent, îngroșat, accent (așa încât **text cu *accent* în el** și *<strong>…</strong>* să iasă corect); două îngroșate lipite (**a****b**) se despart printr-un spațiu
+  t = t.replace(/(?<=[^\s*])\*\*\*\*(?=[^\s*])/g, '** **');
+  t = t.replace(STRONGEM, '<strong><em>$1</em></strong>').replace(EM, '<em>$1</em>').replace(STRONG, '<strong>$1</strong>').replace(EM, '<em>$1</em>');
   return t;
 }
 const MD_T = {
@@ -39,6 +54,14 @@ const MD_T = {
 let LS = MD_T.ro;
 // textele din interiorul articolelor (sufixul linkurilor externe, butonul de redare video), în limba cerută; tr = secțiunea md din single/i18n/<limbă>.json
 export const mdStrings = (lang = 'ro', tr = null) => ({ ...MD_T.ro, ...(MD_T[lang] || {}), ...(tr || {}) });
+const tcells = r => r.replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+function table(rows) {
+  const sep = rows.length > 1 && /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?$/.test(rows[1]);
+  const head = sep ? tcells(rows[0]) : null, body = rows.slice(sep ? 2 : 0).map(tcells);
+  const tr = cs => `<tr>${cs.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`;
+  if (head && head.some(Boolean)) return `<table><thead><tr>${head.map(c => `<th scope="col">${inline(c)}</th>`).join('')}</tr></thead><tbody>${body.map(tr).join('')}</tbody></table>`;
+  return `<table role="presentation"><tbody>${(head ? [head] : []).concat(body).filter(r => r.some(Boolean)).map(tr).join('')}</tbody></table>`; // antet gol = legende de imagini rămase din WordPress: tabel de așezare fără antet
+}
 export function md(src, lang = 'ro', tr = null) {
   LS = mdStrings(lang, tr);
   const lines = src.replace(/\r/g, '').split('\n');
@@ -53,12 +76,17 @@ export function md(src, lang = 'ro', tr = null) {
       i++; out.push(`<pre><code>${esc(buf.join('\n'))}</code></pre>`); continue;
     }
     if ((m = l.trim().match(/^<audio[^>]*\ssrc="(\/media\/[^"<>]+\.(?:mp3|ogg|wav|m4a))"[^>]*><\/audio>$/))) { out.push(`<audio controls preload="none" src="${esc(m[1])}"></audio>`); i++; continue; }
-    if ((m = l.match(/^(#{1,4})\s+(.*)$/))) {
-      const n = Math.max(2, m[1].length); // # și ## => h2 (h1 e titlul paginii)
+    if ((m = l.match(/^(#{1,6})\s+(.*)$/))) {
+      const n = Math.min(4, Math.max(2, m[1].length)); // # și ## => h2 (h1 e titlul paginii); ##### și ###### => h4
       const hid = slugify(m[2]) || 'h-' + [...m[2]].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7).toString(36); // titlurile în alfabete nelatine nu dau slug
       out.push(`<h${n} id="${hid}">${inline(m[2])}</h${n}>`); i++; continue;
     }
     if (/^(-{3,}|\*{3,})$/.test(l.trim())) { out.push('<hr>'); i++; continue; }
+    if (l.trimStart().startsWith('|')) { // tabel (GFM): rânduri consecutive care încep cu |
+      const rows = [];
+      while (i < lines.length && lines[i].trimStart().startsWith('|')) rows.push(lines[i++].trim());
+      out.push(table(rows)); continue;
+    }
     if (l.startsWith('>')) {
       const buf = [];
       while (i < lines.length && lines[i].startsWith('>')) buf.push(lines[i++].replace(/^>\s?/, ''));
@@ -70,7 +98,7 @@ export function md(src, lang = 'ro', tr = null) {
       out.push(`<${ordered ? 'ol' : 'ul'}>${buf.join('')}</${ordered ? 'ol' : 'ul'}>`); continue;
     }
     const buf = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|```|>|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++]);
+    while (i < lines.length && lines[i].trim() && !/^(#{1,6}\s|```|>|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++].replace(/^[ \t]+/, '')); // indentarea (continuări de listă din exportul WordPress) nu se păstrează
     const yt = buf.length === 1 && buf[0].trim().match(/^\[[^\]]*\]\(https?:\/\/(?:www\.)?(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})[^)]*\)$/);
     if (yt) { out.push(`<div class="video" data-yt="${yt[1]}"><a href="https://www.youtube.com/watch?v=${yt[1]}" rel="noopener" target="_blank" role="button" aria-label="${LS.playAria}"><img src="https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg" alt="" loading="lazy"><span>${LS.play}</span></a></div>`); continue; }
     out.push(`<p>${inline(buf.map(x => x.endsWith('  ') ? x.trimEnd() + '⏎' : x).join(' ')).replace(/⏎ ?/g, '<br>')}</p>`);

@@ -20,19 +20,20 @@
 <div id="live" class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
 <div id="bg" aria-hidden="true"></div>
 <canvas id="mf" aria-hidden="true"></canvas>
-<a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
+<a class="skip" href="#app">Sari la conținut</a>
   
   <div class="ro-bar"><div class="ro-w"><a class="ro-tk" id="rotk" href="#/">StrING: Creație, ficțiune și lumi posibile</a><time id="rodate"></time><div class="ro-tools"><button type="button" class="lg-btn lg-open" aria-haspopup="dialog"></button><button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div></div></div>
   <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="Centrul StrING — acasă"></a><div class="ro-r"><p>Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune</p><div class="ro-big" role="img" aria-label="StrING"></div></div></div></div>
-  <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
+  <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu: Deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav></div>
 </header>
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
 <footer class="foot" id="foot" role="contentinfo"></footer>
-<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><select class="fx" aria-label="Efecte speciale"></select><select class="snd" aria-label="Sunet ambiental"></select><button class="vib" aria-pressed="false" hidden>≋</button><span class="lb-n" aria-live="polite"></span></div></div>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="100%: Dimensiune inițială">100%</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><select class="fx" aria-label="Efecte speciale"></select><select class="snd" aria-label="Sunet ambiental"></select><button class="vib" aria-pressed="false" hidden>≋</button><span class="lb-n" aria-live="polite"></span></div></div>
 
+<script>/*@TOWN*/</script>
 <script>/*@QR*/</script>
 <script id="data" type="application/json">/*@DATA*/</script>
 <script>
@@ -90,7 +91,7 @@ function langDlg() {
   const c = $('.lg-l [aria-current]', dlg); if (c) c.scrollIntoView({ block: 'nearest' });
 }
 function lgInit() {
-  const b = $('.lg-btn'); if (b) { b.innerHTML = `${GLOBE}<span class="lg-n" lang="${LCUR.c}">${esc(LCUR.n)}</span><span class="lg-c" aria-hidden="true">${esc(LCUR.c.toUpperCase())}</span>`; b.setAttribute('aria-label', `${_('Alege limba')}: ${LCUR.n}`); b.title = _('Alege limba'); }
+  const b = $('.lg-btn'); if (b) { b.innerHTML = `${GLOBE}<span class="lg-n" lang="${LCUR.c}">${esc(LCUR.n)}</span><span class="lg-c" aria-hidden="true">${esc(LCUR.c.toUpperCase())}</span>`; b.setAttribute('aria-label', `${LCUR.n} ${LCUR.c.toUpperCase()}: ${_('Alege limba')}`); b.title = _('Alege limba'); }
   document.addEventListener('click', e => {
     if (!e.target.closest('.lg-open')) return; e.preventDefault();
     const m = $('#menu'); if (m.classList.contains('open')) { m.classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
@@ -113,7 +114,7 @@ function lgSuggest() { // niciodată redirecționare automată: doar o bandă di
 
 /* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
 const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
-const img = (l, cls = '', alt = '') => `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(alt0(l))}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+const img = (l, cls = '', alt = '') => { const d = cfg.dim && cfg.dim[l]; return `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}"${d ? ` width="${d[0]}" height="${d[1]}"` : ''} data-fb="${esc(alt0(l))}" alt="${esc(alt)}" loading="lazy" decoding="async">`; };
 addEventListener('error', e => {
   const t = e.target;
   if (t && (t.tagName === 'IMG' || t.tagName === 'AUDIO') && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
@@ -325,8 +326,8 @@ const sideW = () => {
   const secs = [[_('Centrul STRING'), [mt[0], mt[1]].filter(Boolean)], ...['Literatura', 'Știință', 'Arte', 'Media', 'Clubul Astrelor'].map(n => { const e = mt.find(x => x.n === n); return e ? [_(n === 'Literatura' ? 'Literatură' : n), e.kids] : null; }).filter(Boolean)];
   return `<aside class="ro-side" aria-label="${esc(_('Bară laterală'))}">
   ${LGS.length > 1 ? W(_('Traducere'), `<p class="ro-lg"><button type="button" class="lg-open lg-wide" aria-haspopup="dialog">${GLOBE}<span lang="${LCUR.c}">${esc(LCUR.n)}</span><small>${esc(_('{0} limbi', LGS.length))}</small></button></p>`) : ''}
-  <section class="ro-w2"><form class="ro-sf" role="search" action="#/articole"><label class="sr" for="ro-q">${_('Caută')}</label><input id="ro-q" type="search" placeholder="${esc(_('Caută…'))}"><button type="submit">${_('Caută')}</button></form></section>
-  ${W(_('Social'), `<p class="ro-soc">${SOC.map(([n, u, g, c]) => `<a href="${u}" rel="noopener" aria-label="${esc(n)}" style="background:${c}">${g}</a>`).join('')}</p>`)}
+  <section class="ro-w2"><form class="ro-sf" role="search" action="#/articole" aria-label="${esc(_('Caută'))}"><label class="sr" for="ro-q">${_('Caută')}</label><input id="ro-q" type="search" placeholder="${esc(_('Caută…'))}"><button type="submit">${_('Caută')}</button></form></section>
+  ${W(_('Social'), `<p class="ro-soc">${SOC.map(([n, u, g, c]) => `<a href="${u}" rel="noopener" aria-label="${esc(n)}" data-g="${esc(g)}" style="background:${c}"></a>`).join('')}</p>`)}
   ${W(_('’Etichete’'), `<ul class="ro-tags">${cl.map(([sl, n]) => `<li><a href="#/eticheta/${sl}">${esc(tags.get(sl).n || n)}</a></li>`).join('')}</ul>`)}
   ${secs.map(([t, L]) => W(esc(t), mlist(L.map(e => e.h ? e : { ...e, h: '' }), 'ro-ml'))).join('')}</aside>`;
 };
@@ -372,6 +373,13 @@ function qualityLive() {
 }
 
 const views = {
+  '3d'() { // varianta text a simulării 3D (se vede cât se încarcă motorul, fără WebGL2 sau cu cititor de ecran); simularea se deschide peste ea
+    const secs = SECTIONS.filter(([sl]) => tags.has(sl));
+    return `<article class="prose t3d"><h1>${_('Centrul StrING')} 3D</h1><p class="lead">${_('Tot ce fac membrii StrING, începând cu cărțile')}</p>
+    <p>${_('Centrul StrING în 3D este o simulare interactivă: fiecare clădire e un cartier al Centrului — cărți, reviste, proză, știință, arte, media, evenimente, astronomie, istorie, știri, Facebook, muzică — și poți intra în ea. În mijloc se află piramida din siglă, cu tot conținutul site-ului și al Facebook-ului în interior.')}</p>
+    <p><button type="button" class="btn" id="t3d-go">${_('Explorează Centrul în 3D')}</button></p><p id="t3d-msg" role="status" aria-live="polite"></p>
+    <h2 class="sect">${_('Secțiunile Centrului')}</h2><ul class="chips big">${secs.map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul></article>`;
+  },
   home() {
     const evAll = tags.get(cfg.eventTag || 'eveniment')?.p || [], evSet = new Set(evAll.map(p => p.s));
     const latest = (tags.get('stiri')?.p || posts).filter(p => !evSet.has(p.s)).slice(0, cfg.postsOnHome), vols = (tags.get('volume')?.p || []).slice(0, 6); // evenimentele nu se repetă la articole
@@ -381,7 +389,7 @@ const views = {
     return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
       <img class="hero-logo" src="data:image/webp;base64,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" width="110" height="110" alt="StrING">
       <p class="eyebrow">${_('Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune')}</p><h1>Centrul <em>StrING</em></h1><p class="lead">${esc(cfg.tagline)}</p>
-      <p><a class="btn" href="#/eticheta/stiri">${_('Ultimele știri')}</a> <a class="btn ghost" href="#/eticheta/despre">${_('Despre Centru')}</a> <a class="btn ghost" href="#/pagina/facebook">${_('Facebook')}</a></p>
+      <p><a class="btn" href="#/3d">${_('Explorează Centrul în 3D')}</a> <a class="btn ghost" href="#/eticheta/stiri">${_('Ultimele știri')}</a> <a class="btn ghost" href="#/eticheta/despre">${_('Despre Centru')}</a> <a class="btn ghost" href="#/pagina/facebook">${_('Facebook')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
       <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section><div class="ro-cols"><div class="ro-main">
     ${band('media', `<h2 class="sect">${_('Secțiunile Centrului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
@@ -393,7 +401,7 @@ const views = {
     ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('string.fediverse.ro', cfg.url)}${qrCard('centrulstring.ro', cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}</div>${sideW()}</div>`;
   },
   articole() {
-    return wrap(`<h1>${_('Articole')}</h1><form role="search"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
+    return wrap(`<h1>${_('Articole')}</h1><form role="search" aria-label="${esc(_('Caută în articole'))}"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
       <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   etichete() {
@@ -432,7 +440,7 @@ const views = {
     const items = posts.filter(p => p.c && !p.c.startsWith('/media/cards/'));
     return wrap(`<h1>${_('Afișe și imagini')}</h1><p class="muted">${_('{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.', items.length)}</p>
       <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
-      <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
+      <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Original ↗').replace(/\s*↗\s*$/, '') + ': ' + _('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
   },
   qr() {
     return wrap(`<h1>${_('Coduri QR')}</h1><div class="qr-row">${qrCard('string.fediverse.ro', cfg.url)}${qrCard('centrulstring.ro', cfg.blog)}</div>
@@ -486,7 +494,7 @@ const mhref = x => x[0] === '#' ? x : x.startsWith('t:') ? (tags.has(x.slice(2))
 // arborele meniului, fără intrările care nu au conținut în site
 const mtree = (L = MENU) => L.map(([n, x, k]) => { const h = mhref(x), kids = k ? mtree(k) : []; return h || kids.length ? { n, l: x.startsWith('p:') && cfg.lang && cfg.lang !== 'ro' && bySlug.has(x.slice(2)) ? (bySlug.get(x.slice(2)).t || _(n)) : _(n), h, kids } : null; }).filter(Boolean);
 const mlist = (L, c) => L.length ? `<ul class="${c}">${L.map(e => `<li>${e.h ? `<a href="${e.h}">${esc(e.l ?? e.n)}</a>` : `<span>${esc(e.l ?? e.n)}</span>`}${mlist(e.kids, 'sub')}</li>`).join('')}</ul>` : '';
-const NAV = [['#/', _('Acasă')], ...mtree().map(e => [e.h || '#/eticheta/' + slugify(e.n), e.l, e.kids]), [`#/eticheta/${cfg.eventTag || 'eveniment'}`, _('Evenimente')], ['#/pagina/facebook', _('Facebook')], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]].filter(x => x[0] !== '#/eticheta/eveniment' || tags.has('eveniment'));
+const NAV = [['#/', _('Acasă')], ...mtree().map(e => [e.h || '#/eticheta/' + slugify(e.n), e.l, e.kids]), [`#/eticheta/${cfg.eventTag || 'eveniment'}`, _('Evenimente')], ['#/pagina/facebook', _('Facebook')], ['#/3d', _('Centrul StrING') + ' 3D'], ['#/articole', _('Căutare')], ['#/pagina/contact', _('Contact')]].filter(x => x[0] !== '#/eticheta/eveniment' || tags.has('eveniment'));
 // meniul de pe desktop (tema Centrul): dacă etichetele (în limbile cu cuvinte lungi) nu încap pe un rând, se strâng pe trepte (spații și corp de literă mai mici), apoi trec pe două rânduri
 function fitNav() {
   const n = document.getElementById('menu'); if (!n) return;
@@ -506,7 +514,7 @@ function chrome(cur) {
   fitNav();
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
-  <nav class="ro-fm" aria-label="${esc(_('Meniul din subsol'))}">${mtree().map(e => `<div><h3>${e.h ? `<a href="${e.h}">${esc(e.l)}</a>` : esc(e.l)}</h3>${mlist(e.kids, 'ro-fl')}</div>`).join('')}</nav>
+  <nav class="ro-fm" aria-label="${esc(_('Meniul din subsol'))}">${mtree().map(e => `<div><h2>${e.h ? `<a href="${e.h}">${esc(e.l)}</a>` : esc(e.l)}</h2>${mlist(e.kids, 'ro-fl')}</div>`).join('')}</nav>
   ${LGS.length > 1 ? `<nav class="lg-foot" aria-label="${esc(_('Limbile site-ului'))}"><ul>${LGS.map(l => `<li><a href="${esc(l.u)}" lang="${l.c}" hreflang="${l.c}"${l.c === LCUR.c ? ' aria-current="true"' : ''}>${esc(l.n)}</a></li>`).join('')}</ul></nav>` : ''}
   <p class="ro-cp">© ${_('CENTRUL PENTRU ŞTIINŢE, PROSPECTIVĂ, CREATIVITATE ŞI FICŢIUNE – CENTRUL STRING')} 1987–${new Date().getFullYear()}</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
@@ -515,9 +523,9 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   document.documentElement.lang = cfg.lang || 'ro';
   document.documentElement.dir = cfg.dir || 'ltr'; lgInit();
   $('#menu').addEventListener('click', e => { const t = e.target.closest('.nv-t'); if (!t) return; const o = t.parentElement.classList.toggle('open'); t.setAttribute('aria-expanded', o); }); // submeniuri pliabile în meniul de telefon
-  $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
+  $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', `${_('Meniu')}: ${_('Deschide sau închide meniul principal')}`);
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
-  fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
+  fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', '100%: ' + _('Dimensiune inițială'));
 })();
 const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
@@ -573,6 +581,31 @@ const hay = p => p.x + (XB[p.s] || '');
   const pf = e => { const a = cfg.lazy && e.target.closest && e.target.closest('a[href^="#/articol/"]'); if (!a) return; const p = bySlug.get(dec(a.getAttribute('href').slice(10))); if (p && p.h == null && !LZB.has(p.s)) { clearTimeout(tm); tm = setTimeout(() => bodyFetch(p).catch(() => { }), 120); } };
   document.addEventListener('mouseover', pf); document.addEventListener('focusin', pf); document.addEventListener('mouseout', () => clearTimeout(tm));
 }
+/* ---------- Centrul StrING 3D: motorul WebGL2 propriu (fără biblioteci), încărcat la cerere ---------- */
+let townP = null;
+const loadTown = () => townP || (townP = new Promise((res, rej) => {
+  if (window.StrINGTown) return res(window.StrINGTown);
+  if (window.StrINGTownLoader) { try { window.StrINGTownLoader(); res(window.StrINGTown); } catch (e) { rej(e); } return; }
+  if (!cfg.town) return rej(new Error('town'));
+  const s = document.createElement('script'); s.src = cfg.town; s.async = true; s.onload = () => window.StrINGTown ? res(window.StrINGTown) : rej(new Error('town')); s.onerror = () => rej(new Error('town')); document.head.appendChild(s);
+})).catch(e => { townP = null; throw e; });
+function open3d(b, tok) {
+  const [key = '', mode = ''] = b.split('/'), msg = $('#t3d-msg'), go = $('#t3d-go');
+  const fail = () => { if (msg) msg.textContent = _('Grafica 3D (WebGL2) nu este disponibilă în acest browser. Poți parcurge cartierele din lista de mai jos.'); };
+  const run = () => loadTown().then(T => {
+    if (tok !== routeTok) return;
+    if (!T.supported()) return fail();
+    const inst = T.open({
+      lang: cfg.lang || 'ro', dir: cfg.dir || 'ltr', t: (s, ...a) => _(s, ...a), tg: TG, esc, tags, postHref: p => '#/articol/' + p.s, tagHref: sl => '#/eticheta/' + sl, atlasUrl: cfg.atlas,
+      reduced: matchMedia('(prefers-reduced-motion: reduce)').matches, startKey: key, startIn: mode === 'in', skipIntro: !!key,
+      onSelect: k => { const h = '#/3d' + (k ? '/' + k : ''); if (location.hash !== h) history.replaceState(null, '', h); },
+      onExit: () => { location.hash = '#/'; }, onFail: fail
+    });
+    stop = () => inst.close();
+  }).catch(fail);
+  if (go) go.addEventListener('click', run);
+  run();
+}
 function route() {
   const tok = ++routeTok; pendingGoto = '';
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
@@ -586,9 +619,10 @@ function route() {
   if (name === 'pagina' && dec(b) === 'calitate') setTimeout(qualityLive, 50);
   if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : ''), p.rl); }
   else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — Centrul StrING', `/pagina/${p.s}/`, '', p.rl); }
-  else setMeta(({ home: _('Centrul StrING'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
+  else setMeta(({ home: _('Centrul StrING'), '3d': _('Centrul StrING') + ' 3D', articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
   scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
+  if (name === '3d') open3d(dec(b), tok);
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
   if (name === 'pagina' || name === 'articol') {
@@ -786,7 +820,7 @@ function lbPlay(on) {
 
 /* zoom în fereastra cu imaginea: butoane, rotiță, dublu-clic, pinch, tragere */
 const Z = { s: 1, x: 0, y: 0 }, zimg = () => $('#lb img');
-function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s !== 1); const zr = $('.lb-zreset'); if (zr) zr.textContent = Math.round(Z.s * 100) + '%'; }
+function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s !== 1); const zr = $('.lb-zreset'); if (zr) { const pc = Math.round(Z.s * 100) + '%'; zr.textContent = pc; zr.setAttribute('aria-label', pc + ': ' + _('Dimensiune inițială')); } }
 function zReset() { Z.s = 1; Z.x = Z.y = 0; zApply(); }
 function zBy(f, cx, cy) {
   const im = zimg(), r = im.getBoundingClientRect(); let ns = Math.min(3, Math.max(0.1, Z.s * f)); if (Math.abs(ns - 1) < 0.02) ns = 1; if (f > 1 && Z.s < 1 && ns > 1) ns = 1; if (ns === Z.s) return;
@@ -1033,8 +1067,10 @@ cdBar();
   const L = document.createElement('div'); L.className = 'ro-fl-share noprint'; L.setAttribute('role', 'group'); L.setAttribute('aria-label', _('Distribuie pagina'));
   const sh = [['Facebook', 'f', '#1877f2', u => `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', 'X', '#000', (u, t) => `https://twitter.com/intent/tweet?url=${u}&text=${t}`], ['WhatsApp', 'W', '#25d366', (u, t) => `https://wa.me/?text=${t}%20${u}`], ['Telegram', 'T', '#2aabee', (u, t) => `https://t.me/share/url?url=${u}&text=${t}`], ['LinkedIn', 'in', '#0a66c2', u => `https://www.linkedin.com/sharing/share-offsite/?url=${u}`], ['Reddit', 'R', '#ff4500', (u, t) => `https://www.reddit.com/submit?url=${u}&title=${t}`], ['E-mail', '@', '#555', (u, t) => `mailto:?subject=${t}&body=${u}`]];
   L.innerHTML = sh.map(([n, g, c]) => `<a data-sh="${n}" style="background:${c}" target="_blank" rel="noopener" aria-label="${esc(_('Distribuie pe {0} (se deschide într-o filă nouă)', n))}">${g}</a>`).join('');
-  L.addEventListener('click', e => { const a = e.target.closest('a[data-sh]'); if (!a) return; const x = sh.find(z => z[0] === a.dataset.sh), u = encodeURIComponent(location.href.replace(/#.*/, '') + location.hash), t = encodeURIComponent(document.title); a.href = x[3](u, t); });
-  const Rb = document.createElement('div'); Rb.className = 'ro-fl-nav noprint'; Rb.setAttribute('role', 'group'); Rb.setAttribute('aria-label', _('Navigare rapidă'));
+  const shUpd = () => { const u = encodeURIComponent(location.href.replace(/#.*/, '') + location.hash), t = encodeURIComponent(document.title); L.querySelectorAll('a[data-sh]').forEach(a => { const x = sh.find(z => z[0] === a.dataset.sh); if (x) a.href = x[3](u, t); }); };
+  shUpd(); addEventListener('hashchange', () => setTimeout(shUpd, 60)); // linkurile au mereu o adresă reală (se pot indexa și deschide cu clic dreapta); se reîmprospătează la schimbarea paginii și chiar înainte de clic
+  L.addEventListener('click', e => { if (e.target.closest('a[data-sh]')) shUpd(); });
+  const Rb = document.createElement('div'); Rb.className = 'ro-fl-nav noprint'; Rb.setAttribute('role', 'navigation'); Rb.setAttribute('aria-label', _('Navigare rapidă'));
   const cur = () => { const m = location.hash.match(/^#\/articol\/([^\/]+)/); return m ? posts.findIndex(p => p.s === dec(m[1])) : -1; };
   const go = i => { if (posts[i]) location.hash = '#/articol/' + posts[i].s; };
   const acts = { next: () => go(cur() < 0 ? 0 : cur() - 1), prev: () => go(cur() < 0 ? 0 : cur() + 1), rnd: () => go(Math.random() * posts.length | 0), up: () => scrollTo({ top: 0, behavior: 'smooth' }), down: () => scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }), home: () => { location.hash = '#/'; }, x: () => { L.remove(); Rb.remove(); } };

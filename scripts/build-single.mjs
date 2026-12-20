@@ -2,7 +2,7 @@
 // Imaginile rămân EXTERNE, la rezoluție maximă (originalele de pe WordPress), cu copii de rezervă în repo.
 // Folosire: node scripts/build-single.mjs [fișier-ieșire]
 import { readdir, readFile, writeFile, mkdir, cp, stat } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, openSync, readSync, closeSync, fstatSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -12,6 +12,56 @@ const seal = h => { // CSP: scripturile inline sunt permise doar prin hash SHA-2
 };
 
 import { parseFront, md, mdStrings, slugify } from '../lib.mjs';
+
+/* ---------- dimensiunile imaginilor, citite din antetul fișierelor (width/height rezervă locul înainte de încărcare: fără salturi de pagină, butoane-imagine cu înălțimea corectă) ---------- */
+const DIMC = new Map();
+function readDim(file) {
+  const fd = openSync(file, 'r');
+  try {
+    const size = fstatSync(fd).size;
+    for (const cap of [65536, 1 << 20]) {
+      const b = Buffer.alloc(Math.min(cap, size)); const n = readSync(fd, b, 0, b.length, 0);
+      if (n > 24 && b.toString('latin1', 1, 4) === 'PNG') return [b.readUInt32BE(16), b.readUInt32BE(20)];
+      if (n > 10 && b.toString('latin1', 0, 3) === 'GIF') return [b.readUInt16LE(6), b.readUInt16LE(8)];
+      if (n > 30 && b.toString('latin1', 0, 4) === 'RIFF' && b.toString('latin1', 8, 12) === 'WEBP') {
+        const t = b.toString('latin1', 12, 16);
+        if (t === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+        if (t === 'VP8L') { const v = b.readUInt32LE(21); return [(v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1]; }
+        if (t === 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+        return null;
+      }
+      if (n > 4 && b[0] === 0xff && b[1] === 0xd8) {
+        let pos = 2, rot = false;
+        while (pos + 9 < n) {
+          if (b[pos] !== 0xff) { pos++; continue; }
+          const m = b[pos + 1];
+          if (m === 0xff) { pos++; continue; }
+          if (m === 0xe1 && b.toString('latin1', pos + 4, pos + 8) === 'Exif') { // orientarea EXIF 5–8 schimbă lățimea cu înălțimea
+            const t = pos + 10, le = b.toString('latin1', t, t + 2) === 'II', u16 = o => le ? b.readUInt16LE(o) : b.readUInt16BE(o), u32 = o => le ? b.readUInt32LE(o) : b.readUInt32BE(o);
+            try { const ifd = t + u32(t + 4), cnt = u16(ifd); for (let i = 0; i < cnt; i++) { const e = ifd + 2 + i * 12; if (u16(e) === 0x0112) { const o = u16(e + 8); rot = o >= 5 && o <= 8; } } } catch { }
+          }
+          if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) { const w = b.readUInt16BE(pos + 7), h = b.readUInt16BE(pos + 5); return rot ? [h, w] : [w, h]; }
+          pos += 2 + b.readUInt16BE(pos + 2);
+        }
+        if (n >= size) return null; continue;
+      }
+      if (/\.svg$/i.test(file)) {
+        const t = b.toString('utf8', 0, Math.min(n, 4096)), vb = t.match(/viewBox\s*=\s*["']\s*[-\d.]+[ ,]+[-\d.]+[ ,]+([\d.]+)[ ,]+([\d.]+)/), tag = (t.match(/<svg\b[^>]*>/) || [''])[0];
+        const wa = tag.match(/\swidth\s*=\s*["']([\d.]+)(?:px)?["']/), ha = tag.match(/\sheight\s*=\s*["']([\d.]+)(?:px)?["']/);
+        const w = wa ? +wa[1] : vb ? +vb[1] : 0, h = ha ? +ha[1] : vb ? +vb[2] : 0;
+        return w > 0 && h > 0 ? [Math.round(w), Math.round(h)] : null;
+      }
+      return null;
+    }
+    return null;
+  } finally { closeSync(fd); }
+}
+const imgDim = p => {
+  if (!/^\/media\//.test(p || '')) return null;
+  if (!DIMC.has(p)) { let r = null; try { r = readDim(join(dirname(dirname(fileURLToPath(import.meta.url))), 'content', p)); } catch { } DIMC.set(p, r && r[0] > 0 && r[1] > 0 ? r : null); }
+  return DIMC.get(p);
+};
+const addDims = h => h.replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => { const d = /\s(width|height)=/.test(r) ? null : imgDim(p); return d ? `<img src="${p}" width="${d[0]}" height="${d[1]}"${r}>` : m; });
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DRAFTS = process.argv.includes('--drafts');
@@ -74,7 +124,7 @@ async function loadAll(dir, lang) {
       } else {
         rl = true; // corpul rămâne în română; titlul se traduce din tabelul de titluri
         const tt = String(meta.title || ''), rv = tt.match(/^Revista STRING (\d+)$/);
-        meta = { ...meta, title: rv ? (L.ui['Revista STRING {0}'] || tt).replace('{0}', rv[1]) : (L.titles[tt] || tt) };
+        meta = { ...meta, title: rv ? (L.ui['Revista STRING {0}'] || tt).replace('{0}', rv[1]) : (L.titles[tt] || tt), summary: (L.sum && L.sum[meta.summary]) || meta.summary };
       }
     }
     out.push({ meta, body, slug, rl });
@@ -86,7 +136,15 @@ const e = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const URL_ = (site.singleUrl || site.url).replace(/\/$/, '');
 const minCss = x => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replace(/\s{2,}/g, ' ').replace(/;}/g, '}').trim();
-const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
+const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/town/town.css'), 'utf8'));
+// Centrul StrING 3D: motor WebGL2 propriu, fără biblioteci externe; atlasul coperților și sigla se leagă aici (atlasul în sine e fișier separat, încărcat la cerere)
+const TOWN_FILES = ['engine.js', 'city.js', 'districts1.js', 'districts2.js', 'hyper.js', 'interiors.js', 'app.js'];
+const townLogo = 'data:image/png;base64,' + (await readFile(join(ROOT, 'assets/town/logo.png'))).toString('base64');
+const townAtlas = (await readFile(join(ROOT, 'assets/town/atlas.json'), 'utf8')).trim();
+const townSrc = (await Promise.all(TOWN_FILES.map(f => readFile(join(ROOT, 'single/town', f), 'utf8')))).join('\n')
+  .replace('/*@ATLAS*/null', () => townAtlas).replace("/*@LOGO*/''", () => JSON.stringify(townLogo)).replace(/<\/script/gi, '<\\/script');
+const townInline = `window.StrINGTownLoader=function(){"use strict";\n${townSrc}\n};`; // varianta single-file: doar se definește; rulează când se deschide simularea
+const townFile = `(function(){"use strict";\n${townSrc}\n})();\n`;                  // varianta de site: fișier separat (assets/town/town.js)
 const bgNames = ['home', 'articole', 'etichete', 'laborator', 'media', 'afise', 'qr', 'contact', 'articol'];
 const qr = (await readFile(join(ROOT, 'vendor/qrcode.js'), 'utf8')).replace(/<\/script/gi, '<\\/script');
 const tpl = await readFile(join(ROOT, 'single/template.html'), 'utf8');
@@ -111,12 +169,12 @@ for (const lang of LANGS) {
   const unmark = h => h.replace(/\{\{(ext|play|playAria)\}\}/g, (m, k) => MDS[k]);
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
     .map(({ meta, body, slug, rl }) => {
-      const h = md(body, lang, I && I.md), cover = meta.cover || '';
+      const h = addDims(md(body, lang, I && I.md)), cover = meta.cover || '';
       const full = norm([meta.title, meta.summary, (meta.tags || []).join(' '), body.replace(/[#*>`\[\]()!_]/g, ' ')].join(' ')).replace(/\s+/g, ' ').slice(0, 9000);
       const head = norm([meta.title, meta.summary, (meta.tags || []).join(' ')].join(' ')).replace(/\s+/g, ' '); // titlu + rezumat + etichete (în limba interfeței); restul textului e indexul de căutare încărcat la cerere
       const k = full.startsWith(head) ? head.length : full.length;
       const toc = [...h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)].map(m => [m[1], m[2]]);
-      const hm = LAZY && (lang === 'ro' || !rl) ? md(body, lang, MK) : '';
+      const hm = LAZY && (lang === 'ro' || !rl) ? addDims(md(body, lang, MK)) : '';
       if (hm && unmark(hm) !== h) throw new Error(`Corp randat diferit după înlocuirea markerelor: ${lang}/${slug}`);
       return {
         s: slug, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
@@ -128,7 +186,7 @@ for (const lang of LANGS) {
     }).sort((a, b) => new Date(b.d) - new Date(a.d));
   const ownBody = p => lang === 'ro' || !p.rl; // corpul tradus (sau cel românesc, în varianta ro) are fișier propriu; restul folosesc fișierul românesc comun
   const slim = p => { const { _hm, _xb, _xh, ...r } = p; if (!LAZY) return r; const { h, x, ...q } = r; return { ...q, x: _xh }; };
-  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl }) => ({ s: slug, t: meta.title || slug, ...(meta.summary && !rl ? { u: meta.summary } : {}), h: md(body, lang, I && I.md), ...(rl ? { rl: 1 } : {}) }));
+  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl }) => ({ s: slug, t: meta.title || slug, ...(meta.summary && !rl ? { u: meta.summary } : {}), h: addDims(md(body, lang, I && I.md)), ...(rl ? { rl: 1 } : {}) }));
   const used = new Set();
   for (const p of [...posts, ...pages]) for (const m of (p.h + ' ' + (p.c || '')).matchAll(/\/media\/[A-Za-z0-9._\/-]+/g)) used.add(m[0]);
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
@@ -141,8 +199,10 @@ for (const lang of LANGS) {
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
+      dim: Object.fromEntries([...new Set(posts.map(p => p.c).filter(Boolean))].map(c => [c, imgDim(c)]).filter(([, d]) => d)), // dimensiunile copertelor (/media/…) pentru width/height
       quality: { ...JSON.parse(await readFile(join(ROOT, 'content/quality.json'), 'utf8').catch(() => '{}')), built: new Date().toISOString().slice(0, 10), posts: posts.length, pages: pages.length },
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
+      atlas: `${lang === 'ro' || !SITE_DIR ? '' : '../'}assets/town/atlas.webp`, ...(SITE_DIR ? { town: `${lang === 'ro' ? '' : '../'}assets/town/town.js` } : {}),
       ...(LAZY ? { lazy: 1, md: MDS, xs: ['/cautare/ro.json', ...(lang !== 'ro' && posts.some(ownBody) ? [`/cautare/${lang}.json`] : [])] } : {}),
       ...(LDEF[lang].rtl ? { dir: 'rtl' } : {}), ...(I && I.months ? { months: I.months } : {}), ...(I && I.stub.datefmt === 'num' ? { num: 1 } : {}), sug: SUG
     },
@@ -184,7 +244,7 @@ ${extra}`;
 <ul>${posts.map(p => `<li><a href="${SITE_DIR && p.rl ? '../' : ''}articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="${SITE_DIR && p.rl ? '../' : ''}pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
   const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"${LDEF[lang].rtl ? ' dir="rtl"' : ''}`)
-    .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
+    .replace('/*@STYLE*/', () => css).replace(SITE_DIR ? '<script>/*@TOWN*/</script>\n' : '/*@TOWN*/', () => SITE_DIR ? '' : townInline).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), seal(html));
@@ -244,6 +304,9 @@ await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><met
 await put('.nojekyll', '');
 await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
 for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
+await mkdir(join(SITE_DIR, 'assets/town'), { recursive: true });
+await writeFile(join(SITE_DIR, 'assets/town/town.js'), townFile);
+await cp(join(ROOT, 'assets/town/atlas.webp'), join(SITE_DIR, 'assets/town/atlas.webp'));
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
 await cp(join(ROOT, 'single/icon-192.png'), join(SITE_DIR, 'icon-192.png'));

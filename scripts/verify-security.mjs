@@ -30,7 +30,7 @@ for (const r of want) { try { await stat(join(ROOT, r)); } catch { bad.push(r + 
 
 // Corpurile încărcate la cerere ajung în pagină prin innerHTML: se verifică la fel de strict ca paginile.
 // Lista de etichete e cea pe care o poate produce md() din lib.mjs; orice altceva oprește publicarea.
-const ALLOW = new Set(['a', 'audio', 'blockquote', 'br', 'code', 'div', 'em', 'h2', 'h3', 'h4', 'hr', 'img', 'li', 'ol', 'p', 'pre', 'span', 'strong', 'ul']);
+const ALLOW = new Set(['a', 'audio', 'blockquote', 'br', 'code', 'div', 'em', 'h2', 'h3', 'h4', 'hr', 'img', 'li', 'ol', 'p', 'pre', 'span', 'strong', 'sup', 'table', 'tbody', 'td', 'th', 'thead', 'tr', 'ul']);
 async function* walkJson(d) { for (const e of await readdir(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) yield* walkJson(p); else if (e.name.endsWith('.json')) yield p; } }
 let nb = 0, nc = 0;
 for (const sub of ['corp', 'cautare']) {
