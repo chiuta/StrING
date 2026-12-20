@@ -244,7 +244,7 @@ function aspect() {
   const cur = chosen(), c = readCustom(), p = readPrefs();
   const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.piramida[0], PAL.coarda[0], PAL.coarda[2]] : PAL[id]; return `<span class="sw${id === 'metamorfoza' || id === 'rezonanta' || id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
   dlg.innerHTML = `<form method="dialog"><h2 id="asp-t">${_('Aspect și lizibilitate')}</h2>
-  <fieldset class="opts"><legend>${_('Temă')}</legend>${THEMES.map(([id, n, d]) => `<label class="opt"><input type="radio" name="tema" value="${id}"${id === cur ? ' checked' : ''}>${sw(id)}<span><strong>${n}</strong><small>${d}</small></span></label>`).join('')}</fieldset>
+  <fieldset class="opts"><legend>${_('Temă')}</legend>${THEMES.map(([id, n, d]) => `<label class="opt"><input type="radio" name="tema" value="${id}"${id === cur ? ' checked' : ''}>${sw(id)}<span><strong>${n}</strong><small>${d}</small></span></label>`).join('')}<a class="opt opt3d" id="asp-3d" href="#/3d"><span class="sw" aria-hidden="true" style="--a:#c4221b;--b:#14110f;--c:#f4efe4"></span><span><strong>${_('Centrul StrING')} 3D</strong><small>${_('Explorează Centrul în 3D')}</small></span></a></fieldset>
   <fieldset id="cust" class="cust"${cur === 'custom' ? '' : ' hidden'}><legend>${_('Culori personalizate')}</legend>
     <label>${_('Fundal')} <input type="color" data-c="bg" value="${c.bg}"></label><label>${_('Text')} <input type="color" data-c="fg" value="${c.fg}"></label>
     <label>${_('Accent')} <input type="color" data-c="acc" value="${c.acc}"></label><label>${_('Accent secundar')} <input type="color" data-c="acc2" value="${c.acc2}"></label>
@@ -275,9 +275,10 @@ function aspect() {
   dlg.onclick = e => {
     if (e.target.id === 'cr0') { LS('string-custom', null); dlg.querySelectorAll('[data-c]').forEach(i => i.value = DEFC[i.dataset.c]); live(); }
     if (e.target.id === 'asp-reset') { LS('string-custom', null); LS('string-lectura', null); LS('string-tema', null); applyPrefs(); setTheme(DEF(), false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
+    if (e.target.closest && e.target.closest('#asp-3d')) { dlg.dataset.go = '1'; dlg.close(); }
     if (e.target === dlg) dlg.close();
   };
-  dlg.onclose = () => { chrome(location.hash || '#/'); $('#tema')?.focus(); };
+  dlg.onclose = () => { chrome(location.hash || '#/'); if (dlg.dataset.go) { delete dlg.dataset.go; return; } $('#tema')?.focus(); };
   cr(); dlg.showModal();
 }
 

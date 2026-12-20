@@ -122,7 +122,8 @@ html[data-theme=animata]::before{content:"";position:fixed;inset:-25%;z-index:-2
 .opt>span:not(.sw){min-width:0;overflow-wrap:anywhere} /* cuvinte foarte lungi (hy: „Կերպարանափոխություն”) ieșeau din cartonaș */
 .sw{flex:0 0 38px;height:38px;border-radius:50%;border:2px solid var(--line);background:linear-gradient(135deg,var(--a) 0 50%,var(--b) 50% 72%,var(--c) 72%)}
 .sw.an{background:conic-gradient(#3b1d8f,#00d4ff,#ff4fd8,#3b1d8f);animation:aur 8s linear infinite}
-#aspect .cust{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}#aspect .cust p,#aspect .cust button{grid-column:1/-1}
+.opt3d{text-decoration:none;color:inherit}.opt3d:hover,.opt3d:focus-visible{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+#aspect .cust{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}#aspect .cust[hidden]{display:none}#aspect .cust p,#aspect .cust button{grid-column:1/-1}
 #aspect label{display:flex;flex-direction:column;gap:.25rem;font-size:.92rem}#aspect label.chk,#aspect .opt{flex-direction:row}
 #aspect input[type=color]{width:100%;height:44px;border:1px solid var(--line);background:none;padding:2px;border-radius:8px}
 #aspect input[type=range]{width:100%;accent-color:var(--acc);min-height:32px}
