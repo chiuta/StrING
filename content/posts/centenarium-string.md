@@ -12,9 +12,9 @@ Antologia String cuprinde texte diverse, de la fantastic la SF, datorate unor sc
 Antologia cuprinde și o secțiune dedicată tinerilor scriitori, atât celor care își fac acum intrarea în lumea literară, cât și celor care au mai publicat, dar se află încă la început de drum. O secțiune de non-ficțiune vine să întregească imaginea acestei zone mai puțin vizitate de critica literară — SF-ul românesc. Indiferent de vârstă și de subgenul preferat, scriitorii SF-ului românesc creează lumi, generatoare sau nu de noi idei ştiinţifice, dar care rămân nişte zone în care orice este posibil, atâta timp cât acceptăm jocul imaginaţiei şi convenţia de spaţii insolite, ascunse în umbra realităţii.
 
 - Cuprins
-  - [**Ana-Maria Negrilă**, Cuvânt Înainte](cuvant-inainte)
+  - [**Ana-Maria Negrilă**, Cuvânt Înainte](/articol/cuvant-inainte/)
 - GENERAȚIA STRING
-  - [**MIHAI GRĂMESCU**, Cântecul libelungilor](cantecul-libelungilor)
+  - [**MIHAI GRĂMESCU**, Cântecul libelungilor](/articol/cantecul-libelungilor/)
   - [**LIVIU RADU**, Trudnică procurare a hranei…](/articol/trudnica-procurare-a-hranei/)
   - [**IONUȚ BĂNUȚĂ,** re-venirea (o poveste din lumile inelului)](#)
   - [**OVIDIU BUFNILĂ**, Cruciada lui Moreaugarin](/articol/cruciada-lui-moreaugarin/)
@@ -37,7 +37,7 @@ Antologia cuprinde și o secțiune dedicată tinerilor scriitori, atât celor ca
   - [**MARIA-LAURA ANTOHE**, Costumul](#)
   - [**VLĂDUȚ VLĂȘCEANU**, O punte între două lumi… Veneția](#)
   - [**ANDRA IUȘCU**, Divina ispită](#)
-  - [**CRISTINA GHIDOVEANU**, Tuanaki](tuanaki)
+  - [**CRISTINA GHIDOVEANU**, Tuanaki](#)
 - NON-FICȚIUNE
   - [**ȘTEFAN BOLEA**, Vampirul ca umbră în filmul horror](#)
   - [**OLIVIU CRÂZNIC**, Fantasticul delimitat](#)

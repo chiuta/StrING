@@ -5,7 +5,7 @@ tm: seg-assemble
 ---
 Les membres de notre centre ont été appréciés pour leurs réalisations dans les domaines de la littérature, de la science, de l’art et du cinéma, comme en témoignent les innombrables prix remportés lors des événements nationaux ou internationaux auxquels ils ont participé.
 
-Les œuvres primées et publiées appartiennent à :
+Les œuvres primées et publiées appartiennent à :
 
 Dr [Ana-Maria Negrilă](https://centrulstring.ro/author/anamaria/),
 
@@ -51,7 +51,7 @@ Adrian BĂNUȚĂ,
 
 [Andrei ALEXANDRU](https://centrulstring.ro/author/aa2/)
 
-et de nombreux autres :
+et de nombreux autres :
 
 1. Docteur en philosophie
 2. Docteur en gérontologie

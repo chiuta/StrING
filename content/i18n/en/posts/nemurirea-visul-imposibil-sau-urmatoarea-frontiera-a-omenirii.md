@@ -11,7 +11,7 @@ tm: seg-assemble
 
 ————————————————————–
 
-From the myths of ancient civilisations to biotechnology laboratories, from the alchemists who sought the elixir of life to the researchers who today study genetics, cellular regeneration, artificial intelligence and consciousness transfer, immortality has remained one of humanity's most disturbing aspirations.
+From the myths of ancient civilisations to biotechnology laboratories, from the alchemists who sought the elixir of life to the researchers who today study genetics, cellular regeneration, artificial intelligence and consciousness transfer, immortality has remained one of humanity's most unsettling aspirations.
 
 This conference invites the participants of the Atlantykron Academy 2026 on a fascinating journey through science, philosophy, literature and imagination. What does it actually mean to live forever? Is immortality a biological extension of life, a form of survival through memory, creation and culture, or a possible digital existence in a future of artificial intelligence?
 

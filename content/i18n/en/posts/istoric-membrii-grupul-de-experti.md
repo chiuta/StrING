@@ -1,11 +1,11 @@
 ---
 title: "Group of Experts"
-summary: "The members of our centre have been appreciated for their achievements in the fields of literature, science, art and film, proof being the countless awards they have won at…"
+summary: "The members of our centre have been recognised for their achievements in the fields of literature, science, art and film, as shown by the countless awards they have won at…"
 tm: seg-assemble
 ---
-The members of our centre have been appreciated for their achievements in the fields of literature, science, art and film, proof being the countless awards they have won at the domestic or international events in which they took part.
+The members of our centre have been recognised for their achievements in the fields of literature, science, art and film, as shown by the countless awards they have won at the national or international events in which they took part.
 
-The prize-winning and published works belong to:
+The prize-winning and published works are by:
 
 Dr. [Ana-Maria Negrilă](https://centrulstring.ro/author/anamaria/),
 

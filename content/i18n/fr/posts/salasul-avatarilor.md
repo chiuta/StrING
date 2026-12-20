@@ -1,12 +1,12 @@
 ---
 title: "la demeure des avatars"
-summary: "1. Primordial 2. La demeure des avatars 3. La prière de l’avatar 4. Semer la pierre 5. Sous ton souffle 6. Pèlerin 7. Terriens 8. Y(Pythagore) 9. Addition 10. Crépuscule 11. Les Mal-venus 12. Parents du corps…"
+summary: "1. Primordial 2. La demeure des avatars 3. La prière de l’avatar 4. L’ensemencement de la pierre 5. Sous ton souffle 6. Pèlerin 7. Terriens 8. Y(Pythagore) 9. Addition 10. Crépuscule 11. Les Mal-venus 12. Parents du corps…"
 tm: seg-assemble
 ---
 1. Primordial
 2. La demeure des avatars
 3. La prière de l’avatar
-4. Semer la pierre
+4. L’ensemencement de la pierre
 5. Sous ton souffle
 6. Pèlerin
 7. Terriens
@@ -45,7 +45,7 @@ tm: seg-assemble
 40. Le fils de ma parole
 41. Concave
 42. Sommeil
-43. Disparus ensemble
+43. Disparus simultanément
 44. J’ai tenté de connaître
 45. Interpénétration
 46. Sous ce jeu
@@ -60,8 +60,8 @@ tm: seg-assemble
 55. Les cueilleurs de parole
 56. Jeu fantastique (poème-fleuve)
 57. Fluides (poème-fleuve)
-58. Les non-nés
+58. Le non-né
 59. Nos fils
-60. Je vous dédie mes fils
+60. Je te dédie mes fils
 61. Supplication
 62. Arc

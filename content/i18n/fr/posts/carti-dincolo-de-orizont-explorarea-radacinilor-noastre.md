@@ -1,9 +1,9 @@
 ---
 title: "Explorer nos racines"
-summary: "Intentions et méthode : Structure génétique de la population de Roumanie : Le Paléolithique : « La Vieille Europe » : L’arrivée des Indo-Européens : L’âge du fer…"
+summary: "Intentions et méthode : Structure génétique de la population de Roumanie : Le Paléolithique : « La Vieille Europe » : L’arrivée des Indo-Européens : L’âge du fer…"
 tm: seg-assemble
 ---
-> ***Intentions et méthode*** : ***Structure génétique de la population de Roumanie*** : ***Le Paléolithique*** : ***« La Vieille Europe »*** : ***L’arrivée des Indo-Européens*** : ***L’âge du fer et l’influence celte*** : ***Paradigmes de l’histoire*** : ***Invasions des peuples des steppes*** : ***Burebista et Décébale*** : ***La Dacie romaine*** : ***Les Daces libres et les Goths*** : ***Domination slave et bulgare*** : ***L’arrivée des Hongrois*** : ***La fondation des Principautés roumaines*** : ***Leçons de notre histoire*** :
+> ***Intentions et méthode*** : ***Structure génétique de la population de Roumanie*** : ***Le Paléolithique*** : ***« La Vieille Europe »*** : ***L’arrivée des Indo-Européens*** : ***L’âge du fer et l’influence celte*** : ***Paradigmes de l’histoire*** : ***Invasions des peuples des steppes*** : ***Burebista et Décébale*** : ***La Dacie romaine*** : ***Les Daces libres et les Goths*** : ***Domination slave et bulgare*** : ***L’arrivée des Hongrois*** : ***La fondation des Principautés roumaines*** : ***Leçons de notre histoire*** :
 
 ## Auteur
 

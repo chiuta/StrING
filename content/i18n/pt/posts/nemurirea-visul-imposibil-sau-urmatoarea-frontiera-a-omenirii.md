@@ -1,13 +1,13 @@
 ---
 title: "A imortalidade: sonho impossível ou próxima fronteira da humanidade?"
-summary: "🗓 6 de agosto | 🕦 17:00 | Atlantykron – A Ilha do Futuro. Conferência da Dra. Mihaela Muraru-Mândrea Dos mitos das antigas civilizações aos…"
+summary: "🗓 6 de agosto | 🕦 17:00 | Atlantykron – A Ilha do Futuro. Conferência proferida pela Dr.ª Mihaela Muraru-Mândrea Dos mitos das antigas civilizações aos…"
 tm: seg-assemble
 ---
 **🗓 6 de agosto | 🕦 17:00 | Atlantykron – A Ilha do Futuro.**
 
 —————————————————————
 
-**Conferência da Dra. Mihaela Muraru-Mândrea**
+**Conferência proferida pela Dr.ª Mihaela Muraru-Mândrea**
 
 ————————————————————–
 
@@ -27,4 +27,4 @@ Exploraremos as grandes questões da condição humana: porque tememos a morte, 
 
 *Coordenadora:***Dr.ª jr.** **Mihaela MURARU – MÂNDREA**
 
-*Participantes a bordo: membros da StrING*
+*Participantes a bordo: membros do StrING*

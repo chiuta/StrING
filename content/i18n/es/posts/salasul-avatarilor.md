@@ -13,7 +13,7 @@ tm: seg-assemble
 8. Y(Pitágoras)
 9. Adición
 10. Ocaso
-11. Los no bienvenidos
+11. Los no admitidos
 12. Padres del cuerpo
 13. Volvemos a entrar en el planeta
 14. Encarnaciones
@@ -56,7 +56,7 @@ tm: seg-assemble
 51. Regreso
 52. Excogitación
 53. AntOM
-54. Subcuantos
+54. Subcuanto
 55. Los recolectores de la palabra
 56. Juego fantástico (poema río)
 57. Fluidos (poema río)

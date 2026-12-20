@@ -27,6 +27,14 @@ const PU = '\\p{P}\\p{S}';
 // accent (*): delimitatori „flanking” ca în CommonMark; îngroșat (**) și ***ambele***: doar fără spațiu lipit de text (exportul WordPress pune ** și lângă punctuație)
 const EM = new RegExp(`(?<!\\*)(?:(?<=^|[\\s${PU}])|(?=\\*[^\\s${PU}]))\\*(?=[^\\s*])([^*]*?)(?<=[^\\s*])(?:(?<![${PU}])|(?=\\*(?:$|[\\s${PU}])))\\*(?!\\*)`, 'gu');
 const STRONG = /(?<!\*)\*\*(?=[^\s*])([^*]*?)(?<=[^\s*])\*\*(?!\*)/g, STRONGEM = /(?<!\*)\*\*\*(?=[^\s*])([^*]*?)(?<=[^\s*])\*\*\*(?!\*)/g;
+// dimensiunile imaginilor externe cunoscute (miniaturi YouTube, emoticoane Facebook): width/height rezervă locul înainte de încărcare (fără salt de pagină)
+const YTD = { maxresdefault: [1280, 720], sddefault: [640, 480], hqdefault: [480, 360], mqdefault: [320, 180], default: [120, 90] };
+const extDim = u => {
+  let m = u.match(/^https:\/\/i\.ytimg\.com\/vi(?:_webp)?\/[\w-]{11}\/(maxresdefault|sddefault|hqdefault|mqdefault|default)\.(?:jpg|webp)(?:[?#].*)?$/);
+  if (m) return ` width="${YTD[m[1]][0]}" height="${YTD[m[1]][1]}"`;
+  m = u.match(/^https:\/\/static\.xx\.fbcdn\.net\/images\/emoji\.php\/[^/]+\/[^/]+\/\d\/(\d{1,3})\/[\w-]+\.png$/);
+  return m ? ` width="${m[1]}" height="${m[1]}"` : '';
+};
 function inline(t) {
   t = esc(t);
   // secvențe escapate cu backslash (\_ \* \[ …), rămase din exportul WordPress → caracterul însuși, ferit de interpretarea ca marcaj
@@ -36,7 +44,7 @@ function inline(t) {
   // trimiteri la ancore din pagină rămase din Word (note de subsol, [[1]](#_ftn1)): ancorele nu există în articolul randat și ar rupe rutarea prin #, deci rămâne doar textul (cifra, ca indice)
   t = t.replace(/\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(#(?:_[^)\s]*)?\)/g, (_, a) => /^[\s*]*\[[^\]]*\][\s*]*$/.test(a) ? `<sup>${a}</sup>` : a);
   // titlul opțional al legăturilor și imaginilor, [text](adresă "titlu"), este citit și lăsat deoparte (esc() a transformat ghilimelele în &quot;)
-  t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;.*?&quot;)?\)/g, '<img src="$2" alt="$1" loading="lazy">');
+  t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;.*?&quot;)?\)/g, (_, a, s) => `<img src="${s}" alt="${a}"${extDim(s)} loading="lazy">`);
   t = t.replace(/\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;.*?&quot;)?\)/g, (_, a, h) => `<a href="${h}"${/^https?:/.test(h) ? ' rel="noopener" target="_blank"' : ''}>${a || (/\.(mp4|mov|webm|m4v|ogv)(\?|$)/i.test(h) ? LS.play : decodeURIComponent(h.split('?')[0].split('/').filter(Boolean).pop() || h))}${/^https?:/.test(h) ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`); // text gol = videoclip încorporat în WordPress
   // adrese între paranteze unghiulare: <https://…>
   t = t.replace(/&lt;(https?:\/\/(?:(?!&gt;)\S)+)&gt;/g, (_, h) => `<a href="${h}" rel="noopener" target="_blank">${h}<span class="sr"> ${LS.ext}</span></a>`);
@@ -62,7 +70,7 @@ function table(rows) {
   if (head && head.some(Boolean)) return `<table><thead><tr>${head.map(c => `<th scope="col">${inline(c)}</th>`).join('')}</tr></thead><tbody>${body.map(tr).join('')}</tbody></table>`;
   return `<table role="presentation"><tbody>${(head ? [head] : []).concat(body).filter(r => r.some(Boolean)).map(tr).join('')}</tbody></table>`; // antet gol = legende de imagini rămase din WordPress: tabel de așezare fără antet
 }
-export function md(src, lang = 'ro', tr = null) {
+export function md(src, lang = 'ro', tr = null, ids = new Set()) { // ids: identificatorii de titlu deja folosiți în articol (ancorele rămân unice, inclusiv în citate)
   LS = mdStrings(lang, tr);
   const lines = src.replace(/\r/g, '').split('\n');
   const out = []; let i = 0;
@@ -78,7 +86,8 @@ export function md(src, lang = 'ro', tr = null) {
     if ((m = l.trim().match(/^<audio[^>]*\ssrc="(\/media\/[^"<>]+\.(?:mp3|ogg|wav|m4a))"[^>]*><\/audio>$/))) { out.push(`<audio controls preload="none" src="${esc(m[1])}"></audio>`); i++; continue; }
     if ((m = l.match(/^(#{1,6})\s+(.*)$/))) {
       const n = Math.min(4, Math.max(2, m[1].length)); // # și ## => h2 (h1 e titlul paginii); ##### și ###### => h4
-      const hid = slugify(m[2]) || 'h-' + [...m[2]].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7).toString(36); // titlurile în alfabete nelatine nu dau slug
+      const hid0 = slugify(m[2]) || 'h-' + [...m[2]].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7).toString(36); // titlurile în alfabete nelatine nu dau slug
+      let hid = hid0; for (let k = 2; ids.has(hid); k++) hid = `${hid0}-${k}`; ids.add(hid); // un titlu repetat în același articol primește sufixul -2, -3… (id-uri unice: ancore și cuprins corecte)
       out.push(`<h${n} id="${hid}">${inline(m[2])}</h${n}>`); i++; continue;
     }
     if (/^(-{3,}|\*{3,})$/.test(l.trim())) { out.push('<hr>'); i++; continue; }
@@ -90,7 +99,7 @@ export function md(src, lang = 'ro', tr = null) {
     if (l.startsWith('>')) {
       const buf = [];
       while (i < lines.length && lines[i].startsWith('>')) buf.push(lines[i++].replace(/^>\s?/, ''));
-      out.push(`<blockquote>${md(buf.join('\n'), lang, tr)}</blockquote>`); continue; // limba și textele se păstrează și în citate (altfel LS revenea la română pentru restul articolului)
+      out.push(`<blockquote>${md(buf.join('\n'), lang, tr, ids)}</blockquote>`); continue; // limba și textele se păstrează și în citate (altfel LS revenea la română pentru restul articolului)
     }
     if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
       const ordered = /^\s*\d+\./.test(l); const buf = [];
@@ -100,7 +109,7 @@ export function md(src, lang = 'ro', tr = null) {
     const buf = [];
     while (i < lines.length && lines[i].trim() && !/^(#{1,6}\s|```|>|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++].replace(/^[ \t]+/, '')); // indentarea (continuări de listă din exportul WordPress) nu se păstrează
     const yt = buf.length === 1 && buf[0].trim().match(/^\[[^\]]*\]\(https?:\/\/(?:www\.)?(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})[^)]*\)$/);
-    if (yt) { out.push(`<div class="video" data-yt="${yt[1]}"><a href="https://www.youtube.com/watch?v=${yt[1]}" rel="noopener" target="_blank" role="button" aria-label="${LS.playAria}"><img src="https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg" alt="" loading="lazy"><span>${LS.play}</span></a></div>`); continue; }
+    if (yt) { out.push(`<div class="video" data-yt="${yt[1]}"><a href="https://www.youtube.com/watch?v=${yt[1]}" rel="noopener" target="_blank" role="button" aria-label="${LS.playAria}"><img src="https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span>${LS.play}</span></a></div>`); continue; }
     out.push(`<p>${inline(buf.map(x => x.endsWith('  ') ? x.trimEnd() + '⏎' : x).join(' ')).replace(/⏎ ?/g, '<br>')}</p>`);
   }
   return out.join('\n');

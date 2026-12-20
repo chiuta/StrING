@@ -1,5 +1,5 @@
 ---
-title: "Filmes de Atlantykron"
+title: "Filmes do Atlantykron"
 summary: "Curtas-metragens de ficção científica realizadas pelos membros do Centrul STRING no âmbito do Atlantykron Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente…"
 tm: seg-assemble
 ---

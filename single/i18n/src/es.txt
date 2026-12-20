@@ -34,7 +34,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 10|Blanco puro, texto negro, líneas gruesas
 11|Azul noche con acentos cian y violeta
 12|Tú eliges los colores
-13|Animada
+13|Animado
 14|Mostrar más
 15|Artes
 16|Artículo al azar
@@ -49,7 +49,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 25|Aspecto y legibilidad: tema, colores, tamaño del texto (ahora: {0})
 26|El aspecto de centrulstring.ro: fondo gris, cabecera con la Tierra vista desde el espacio, menú en mayúsculas, lista de artículos con imagen a la izquierda y barra lateral
 27|Auroras en movimiento y fondos flotantes
-28|Automática
+28|Automático
 29|Barra lateral
 30|CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – CENTRUL STRING
 31|Buscar
@@ -121,7 +121,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 97|Idioma
 98|Literatura
 99|Literatura
-100|Clara
+100|Claro
 101|Más reciente
 102|Más antiguo
 103|Medios
@@ -147,7 +147,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 123|Párrafo anterior
 124|Párrafo siguiente
 125|Pausa
-126|Personalizada
+126|Personalizado
 127|La Pirámide
 128|Iniciar la presentación automática
 129|Principal
@@ -162,7 +162,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 138|Sonido ambiental
 139|Sonido cósmico
 140|Apoya el sitio
-141|El tema más animado de StrING: un campo de partículas que cambia de forma (pirámide, cuerdas, galaxia, ADN, infinito, letras, planeta) al desplazarse, más formas propias para cada sección (libro, átomo, flor, ecualizador, constelación, red, fuegos artificiales), colores que se transforman y letras que se recomponen
+141|El tema más animado de StrING: un campo de partículas que cambia de forma (pirámide, cuerdas, galaxia, ADN, infinito, letras, planeta) al desplazarse por la página, más formas propias para cada sección (libro, átomo, flor, ecualizador, constelación, red, fuegos artificiales), colores que se transforman y letras que se recomponen
 142|El tema tranquilo de StrING: negro tinta, blanco hueso, rojo pirámide
 143|El tema luminoso de StrING: pergamino, negro y rojo
 144|El tema StrING: cuerdas que vibran, rojo y ámbar sobre negro, fondo en movimiento
@@ -206,7 +206,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 182|Cargar el mapa
 183|Cerrar el cronómetro
 184|Cerrar la imagen
-185|Oscura
+185|Oscuro
 186|Ciencia
 187|Noticias
 188|«Etiquetas»
@@ -307,7 +307,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 25|La física cuántica y una mentalidad constructiva
 26|La infinitud de la creatividad
 27|El infinitesimal biológico
-28|El infinito: el punto en que lo Finito respira lo Trascendente
+28|El infinito: sobre el punto en el que lo Finito respira lo Trascendente
 29|El infinito más allá de la Matemática y… dentro de la Matemática
 30|El infinito en la Biología. ¿Es infinita la vida?
 31|El infinito en la obra de Eminescu
@@ -317,7 +317,7 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 35|Infinitos creados
 36|La Inteligencia Artificial hacia el infinito
 37|El hombre que jugó con el infinito
-38|La historia del infinito: una breve perspectiva de conjunto
+38|La historia del infinito: una sucinta perspectiva de conjunto
 39|Prefacio
 40|El reflejo del infinito: el vínculo entre el Arte, el Derecho y la Espiritualidad
 41|El Rombo
@@ -341,22 +341,22 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 59|Asamblea General y Cenáculo del 9 de diciembre de 2022
 60|Han pasado 39 años desde la fundación del Centrul StrING
 61|Los autores del volumen INFINIT
-62|La Caravana de la Ciencia y la Imaginación en la Biblioteca Nacional
+62|Caravana de Ciencia e Imaginación, en la Biblioteca Nacional
 63|El Cenáculo StrING del 13 de enero
 64|Centro Checo: proyección de la película «I killed Einstein, Gentlemen»
 65|El Centrul StrING celebró 35 años
 66|El Centrul StrING en ASTROFEST 2023
 67|El Centrul StrING reanudó su actividad tras las vacaciones
-68|Conferencia para establecer las prioridades de los jóvenes ante los futuros electos
+68|Conferencia para establecer las prioridades de los jóvenes de cara a los futuros electos
 69|«ECOUL STRINGURILOR»: presentación de los volúmenes CUANTIC STRING 38 y ECOUL STRINGURILOR
-70|Final Frontier #7 — Feria del libro de SF y fantasía
+70|Final Frontier #7 — Feria del libro de CF y fantasía
 71|Encuentro con los miembros de ASFAN: la propuesta de la alianza ARES
 72|Reunión mensual del 19 de enero de 2024
 73|«UNA NOCHE FANTÁSTICA POR LA PAZ»: firma de la alianza ARES
 74|Los premiados del Centrul StrING en ATLANTYKRON 2022
 75|«Escuela de verano para jóvenes» organizada por la FTMB
 76|Cortometrajes de ciencia ficción realizados en ATLANTYKRON
-77|«ESPACIO – TIEMPO STRING 37»: proyecto respaldado en la sede de la FTMB
+77|«ESPACIO – TIEMPO STRING 37»: proyecto presentado en la sede de la FTMB
 78|Inauguración de la exposición «De Ionicel y Aurel Manole a Mihai Constantin», en ATLANTYKRON 2022
 79|El volumen MÁS ALLÁ DEL HORIZONTE, en preparación
 80|INVITACIÓN: NUEVOS MIEMBROS STRING 2023
@@ -373,12 +373,12 @@ md.playAria=Reproducir el vídeo de YouTube (se carga al hacer clic)
 91|Los miembros del Centrul StrING en el 35.º aniversario de la FTMB
 92|La inmortalidad: ¿sueño imposible o próxima frontera de la humanidad?
 93|Una noche fantástica para los exploradores: «Más allá del horizonte»
-94|Una noche fantástica para INFINIT
+94|Una noche fantástica para el INFINITO
 95|Entre inteligencias — una velada diferente, el 8 de mayo de 2026
 96|La realización del volumen aniversario ESPACIO – TIEMPO STRING 37
 97|La Revista
 98|String Fanzine
 99|Espacio – Tiempo STRING 37
 100|StrING: creación, ficción y mundos posibles
-101|Teoría de cuerdas
+101|TEORÍA DE CUERDAS
 102|Centrul STRING en Atlantykron

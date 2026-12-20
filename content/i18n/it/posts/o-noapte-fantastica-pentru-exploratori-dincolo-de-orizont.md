@@ -1,6 +1,6 @@
 ---
 title: "Una notte fantastica per gli esploratori: «Oltre l’orizzonte»"
-summary: "Il Centro per la Scienza, la Prospettiva, la Creatività e la Finzione, abbreviato Centrul StrING, organizzazione membro dell’Assemblea Generale della Fondazione per la Gioventù del Municipio di Bucarest (FTMB), ha sostenuto il…"
+summary: "Il Centro per la Scienza, la Prospettiva, la Creatività e la Finzione, abbreviato Centrul StrING, organizzazione membro dell’Assemblea Generale della Fondazione per la Gioventù del Municipio di Bucarest…"
 tm: seg-assemble
 ---
 ![💥](https://static.xx.fbcdn.net/images/emoji.php/v9/t40/1/16/1f4a5.png)

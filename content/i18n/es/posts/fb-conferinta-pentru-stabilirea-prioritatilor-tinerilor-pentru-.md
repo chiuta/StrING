@@ -1,5 +1,5 @@
 ---
-title: "Conferencia para establecer las prioridades de los jóvenes ante los futuros electos"
+title: "Conferencia para establecer las prioridades de los jóvenes de cara a los futuros electos"
 tm: seg-assemble
 ---
 Del 12 al 14 de enero tuvo lugar la «Conferencia para establecer las prioridades de los jóvenes de cara a los futuros electos», organizada por el Consejo de la Juventud de Rumanía.

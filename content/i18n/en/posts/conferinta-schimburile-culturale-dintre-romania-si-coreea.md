@@ -1,5 +1,5 @@
 ---
-title: "Conference "Cultural exchanges between Romania and Korea""
+title: "Conference “Cultural exchanges between Romania and Korea”"
 summary: "37 years ago, the StrING Cenacle was founded at the Faculty of Power Engineering of the Bucharest Polytechnic. We have reached its fourth generation… Back then it never even crossed our minds…"
 tm: seg-assemble
 ---

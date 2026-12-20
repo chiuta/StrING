@@ -49,6 +49,8 @@ function Chapters(W, IN, A) {
   const orb = (v, x, y, z, r, m, seg = 10) => sphere(v, x, y, z, r, seg, m);
   const pal = n => CH_PAL[n] || (n < CH_N ? DIMS[n].p : CH_PAL[61]);
   CH.name = n => n >= CH_N ? 'Dincolo' : DIMS[n].n; CH.tag = n => n >= CH_N ? '61D…∞D' : n + 'D';
+  /* «a II-a» → «II»: etichetele de părți nu poartă ordinale românești în celelalte limbi */
+  const partNo = r => String(r).replace(/^a\s+/, '').replace(/-a$/, '');
   CH.title = n => CH.tag(n) + ' · ' + CH.T(CH.name(n)); CH.hex = n => pal(n)[1];
   const lookFor = (name, p) => { // înfățișare: cunoscută sau deterministă din nume + paleta lumii
     const nm = CH_NAMED[sk(name)]; if (nm) return nm;
@@ -270,7 +272,7 @@ function Chapters(W, IN, A) {
   const build = n => {
     const beyond = n >= CH_N, dm = beyond ? null : DIMS[n], key = 'd' + n, p = pal(n), ox = 5200 + (n % 8) * 300, oz = 1500 + Math.floor(n / 8) * 300, I = H.newW(key, ox, oz);
     const c1 = hex3(p[0]), c2 = hex3(p[1]), c3 = hex3(p[2]), rnd = mkr(n * 7919 + 17), hexc = c => '#' + c.map(v => Math.round(clamp(v, 0, 1) * 255).toString(16).padStart(2, '0')).join('');
-    I.n = n; I.R = CH_R; I.dm = dm; I.hex = p[1]; I.env = null; I.portals = []; I.ev = 0; I.evN = 0; I.evT = 0; I.titleF = () => CH.title(n); I.music = dm && dm.a || null; I.count = 0; I.intro = dm ? dm.df : '';
+    I.n = n; I.R = CH_R; I.dm = dm; I.hex = p[1]; I.env = null; I.portals = []; I.ev = 0; I.evN = 0; I.evT = 0; I.titleF = () => CH.title(n); I.music = beyond ? (typeof CH_BEYOND_A !== 'undefined' ? CH_BEYOND_A : null) : dm && dm.a || null; I.count = 0; I.intro = dm ? dm.df : '';
     const X = { I, n, dm, rnd, c1, c2, c3, vb: I.vb, tA: I.tA, tB: I.tB, lb: I.lb, dyn: f => I.dyn.push(f), cc: (x, z, r, h) => H.cc(I, x, z, r, h), sp: (x, y, z, c, a, s, d) => W.spr.add(I.ox + x, y, I.oz + z, c, a, s, d || 0),
       mMain: M(mixc(c1, [1, 1, 1], .1), .1, K.PEARL), mAcc: M(c2, .9, K.NEON), mDark: M(mixc(c3, c1, .2), 0, K.MARBLE), mMetal: M(mixc(c1, c3, .45), .05, K.METAL), mBulb: M(mixc(c2, [1, 1, 1], .4), 1, K.BULB),
       mGlass: M(c2, .5, K.HOLOW, .55), mHolo: M(c1, .55, K.HOLO, .55), mBeam: M(mixc(c2, [1, 1, 1], .3), 1, K.BEAM, .9), mBark: M(mixc(c3, c1, .45), 0, K.MARBLE), mLeaf: M(mixc(c2, [.4, 1, .4], .3), .5, K.LEAF) };
@@ -295,11 +297,11 @@ function Chapters(W, IN, A) {
     const ratio = W.atlas && W.atlas.th ? W.atlas.tw / W.atlas.th : .7, hh = 1.5, hw = clamp(hh * ratio, .9, 2.3);
     sc.forEach((q, i) => {
       const a = sc.length === 1 ? 0 : -2.45 + 4.9 * i / (sc.length - 1), r = 23, x = Math.sin(a) * r, z = -Math.cos(a) * r, nn = [-x / r, 0, -z / r], yaw = Math.atan2(nn[0], nn[2]);
-      const post = { s: dm.s ? 'ecoul-stringurilor-' + dm.s : 'definirea-dimensiunilor-suplimentare', t: CH.T('Partea') + ' ' + q[0] + ' · ' + ttl, u: q[1], d: dm.dt || '', g: [], ro: 1 };
+      const post = { s: dm.s ? 'ecoul-stringurilor-' + dm.s : 'definirea-dimensiunilor-suplimentare', t: CH.T('Partea') + ' ' + partNo(q[0]) + ' · ' + ttl, u: q[1], d: dm.dt || '', g: [], ro: 1 };
       vb.push(mat.trs(x, 0, z, 0, yaw, 0)); box(vb, 0, 2.7, -.3, hw * 2 + 1.1, hh * 2 + 1.5, .6, X.mDark); cyl(vb, 0, 0, -.1, 2.2, 2, .4, 20, X.mDark, { top: true, bot: false }); ring(vb, 0, .42, -.1, 1.75, 1.95, 28, X.mAcc); vb.pop();
       cyl(X.tB, x, 0, z, .45, .45, 11, 10, X.mBeam, { top: false, bot: false, vuv: true });
       const e = H.addEx(I, post, [x + nn[0] * .06, 2.75, z + nn[2] * .06], nn, hw, hh, p[1], i); e.col = p[1]; H.cc(I, x, z, 2.1, 6);
-      I.labels.push({ txt: CH.T('Partea') + ' ' + q[0], col: p[1], p: [x, 6.4, z] });
+      I.labels.push({ txt: CH.T('Partea') + ' ' + partNo(q[0]), col: p[1], p: [x, 6.4, z] });
     });
     I.count = I.ex.length;
     /* personajele din capitol */
@@ -310,7 +312,7 @@ function Chapters(W, IN, A) {
     if (n > 0) portal(X, -(CH_R - 6), 0, PI / 2, CH.hex(n - 1), '← ' + CH.tag(n - 1), 'dim', n - 1);
     if (n < CH.N - 1) portal(X, CH_R - 6, 0, -PI / 2, CH.hex(n + 1), CH.tag(n + 1) + ' →', 'dim', n + 1);
     /* ciclul de evenimente: monumentul pulsează, personajele se adună, apare o scenă */
-    I.scene = k => sc.length ? { l: sc[k % sc.length][0], t: sc[k % sc.length][1] } : null;
+    I.scene = k => sc.length ? { l: partNo(sc[k % sc.length][0]), t: sc[k % sc.length][1] } : null;
     X.dyn((t, v, S, dt) => { for (const g of dg) { const ex = S.eye ? S.eye[0] - I.ox - g[0] : 0, ez = S.eye ? S.eye[2] - I.oz - g[2] : 1; v.push(mat.trs(g[0], g[1], g[2], 0, Math.atan2(ex, ez), 0, 3.2)); text3D(v, label, md, 1); v.pop(); }
       I.evT += dt; const u = I.evT - 6, ph = u < 0 ? -1 : u % 50; if (ph >= 0 && ph < dt) I.evN++; I.ev = ph >= 0 && ph < 16 ? 16 - ph : 0;
       if (I.ev > 0) { const f = ph / 16; W.dynLB.circle(0, .14, 0, f * 40, 120, X.c2, (1 - f) * .9, 0, 'xz'); cyl(W.dynTB, 0, .7, 0, 1.1, 1.1, 40 * Math.sin(f * PI), 16, X.mBeam, { top: false, bot: false, vuv: true }); }

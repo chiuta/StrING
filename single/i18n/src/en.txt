@@ -13,7 +13,7 @@ stub.nf=Page not found
 stub.nfp=The page you are looking for does not exist.
 stub.back=Back to
 stub.cardfoot=Centrul StrING · science fiction · science · arts
-stub.locale=en_US
+stub.locale=en_GB
 stub.loc=en-GB
 stub.rss=Latest articles from Centrul StrING
 stub.date=en-GB
@@ -23,7 +23,7 @@ stub.date=en-GB
 19|Previous article
 20|Next article
 22|Hide the bars
-26|The look of centrulstring.ro: grey background, header with the Earth seen from space, uppercase menu, article list with images
+26|The look of centrulstring.ro: grey background, header with the Earth seen from space, uppercase menu, article list with an image on the left and a sidebar
 29|Sidebar
 30|CENTRE FOR SCIENCE, FORESIGHT, CREATIVITY AND FICTION – CENTRUL STRING
 31|Search
@@ -52,7 +52,7 @@ stub.date=en-GB
 135|The Centre's sections
 136|Social
 139|Cosmic sound
-141|The most animated StrING theme: a particle field that changes shape (pyramid, strings, galaxy, DNA, infinity, letters, planet)
+141|The most animated StrING theme: a particle field that changes shape (pyramid, strings, galaxy, DNA, infinity, letters, planet) as you scroll, plus shapes specific to each section (book, atom, flower, equaliser, constellation, network, fireworks), colours that transform and letters that reassemble
 142|The calm StrING theme: ink black, bone white, pyramid red
 143|The light StrING theme: parchment, black and red
 144|The StrING theme: vibrating strings, red and amber on black, moving background
@@ -177,10 +177,10 @@ stub.date=en-GB
 46|Centrul STRING wishes you a Happy New Year!
 47|Atlantykron Science-Fiction Prose Contest 2024
 48|Atlantykron Science-Fiction Prose Contest 36
-49|Conference "Cultural exchanges between Romania and Korea"
+49|Conference “Cultural exchanges between Romania and Korea”
 50|Community and Facebook group
 51|Instagram
-52|Phone and e-mail
+52|Phone and email
 53|X
 54|YouTube channels
 55|Foreword
@@ -192,21 +192,21 @@ stub.date=en-GB
 61|The authors of the INFINIT volume
 62|The Science & Imagination Caravan at the National Library
 63|The StrING Cenacle of 13 January
-64|Czech Centre: screening of the film "I killed Einstein, Gentlemen"
+64|Czech Centre: screening of the film “I Killed Einstein, Gentlemen”
 65|Centrul StrING celebrated 35 years
 66|Centrul StrING at ASTROFEST 2023
 67|Centrul StrING resumed its activity after the holidays
 68|Conference to set young people's priorities for future elected officials
-69|"ECOUL STRINGURILOR": launch of the volumes CUANTIC STRING 38 and ECOUL STRINGURILOR
+69|“ECOUL STRINGURILOR”: launch of the volumes CUANTIC STRING 38 and ECOUL STRINGURILOR
 70|Final Frontier #7 — SF&Fantasy Book Fair
 71|Meeting with ASFAN members: the proposal for the ARES alliance
 72|Monthly meeting of 19 January 2024
-73|"A FANTASTIC NIGHT FOR PEACE": signing of the ARES alliance
+73|“A FANTASTIC NIGHT FOR PEACE”: signing of the ARES alliance
 74|Centrul StrING prize-winners at ATLANTYKRON 2022
-75|"Summer School for Young People" organised by FTMB
+75|“Summer School for Young People” organised by FTMB
 76|SF short films made at ATLANTYKRON
-77|"SPACE – TIME STRING 37": project supported at the FTMB headquarters
-78|Opening of the exhibition "From Ionicel and Aurel Manole to Mihai Constantin", at ATLANTYKRON 2022
+77|“SPACE – TIME STRING 37”: project supported at the FTMB headquarters
+78|Opening of the exhibition “From Ionicel and Aurel Manole to Mihai Constantin”, at ATLANTYKRON 2022
 79|The volume BEYOND THE HORIZON, in progress
 80|INVITATION: NEW STRING MEMBERS 2023
 81|Activities carried out by STRING members
@@ -221,7 +221,7 @@ stub.date=en-GB
 90|Founding members
 91|Members of Centrul StrING at FTMB's 35th anniversary
 92|Immortality – the impossible dream or humanity's next frontier?
-93|A fantastic night for explorers: "Beyond the Horizon"
+93|A fantastic night for explorers: “Beyond the Horizon”
 94|A fantastic night for INFINIT
 95|Among Intelligences — a different kind of evening, 8 May 2026
 96|Making the anniversary volume SPACE – TIME STRING 37

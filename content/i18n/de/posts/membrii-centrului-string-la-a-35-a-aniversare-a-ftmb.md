@@ -9,7 +9,7 @@ DAS ZENTRUM FÜR WISSENSCHAFT, PROSPEKTIVE, KREATIVITÄT UND FIKTION möchte der
 
  Das erste von der FTMB unterstützte Projekt stammt aus dem Jahr 1990 und markiert den Beginn einer dauerhaften Zusammenarbeit voller innovativer Ideen.
 
-Danke, FTMB, für Ihr Vertrauen und dafür, dass Sie in unserer Mission, Bildung durch Fantasie und Wissen zu fördern, an unserer Seite stehen!
+Danke, FTMB, für Ihr Vertrauen und dafür, dass Sie uns in unserer Mission, Bildung durch Fantasie und Wissen zu fördern, zur Seite gestanden haben!
 
 ![💡](https://static.xx.fbcdn.net/images/emoji.php/v9/t3c/1/16/1f4a1.png)
 

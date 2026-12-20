@@ -2,16 +2,16 @@
 title: About Centrul StrING
 summary: The Centre for Science, Foresight, Creativity and Fiction (CSPCF) — its history, purpose and departments.
 ---
-The **Centre for Science, Foresight, Creativity and Fiction (CSPCF)**, or **Centrul StrING** for short, is a non-profit association of researchers in the technical and humanistic sciences, in foresight and futurology, in creativity, invention and innovation, and in literary and artistic creation.
+The **Centre for Science, Foresight, Creativity and Fiction (CSPCF)**, or **Centrul StrING** for short, is a non-profit association of researchers in the technical and humanistic sciences, in the foresight sciences and futurology, in creativity, invention and innovation, and in literary and artistic creation.
 
-Its roots lie in the **STRING Literary Circle** (Cenaclul STRING), founded unofficially in 1987 at the Faculty of Power Engineering of the Politehnica University of Bucharest, and in the magazine **STRING** (first issue in 1990). The complete history is in the [About](#/eticheta/despre) section.
+Its roots lie in the **STRING Cenacle**, founded unofficially in 1987 at the Faculty of Power Engineering of the Politehnica University of Bucharest, and in the magazine **STRING** (first issue in 1990). The complete history is in the [About](#/eticheta/despre) section.
 
 ## Departments
 
 - Laboratory of foresight sciences
 - IT laboratory
 - Art’SF Club — theatre, visual arts, design, fashion of the future
-- “STRING” Literary Circle — the editorial board of the STRING magazine
+- “STRING” Cenacle — the editorial board of the STRING magazine
 - Cine’SF — videos, films, documentaries
 - The STRING Music Club — composition, performance, dance
 - The Astral Club — astronomy, cosmonautics, ufology, astronomical observatory

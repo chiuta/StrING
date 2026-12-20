@@ -3,7 +3,7 @@ title: "Explorar as nossas raízes"
 summary: "Intenções e método: Estrutura genética da população da Roménia: O Paleolítico: «A Velha Europa»: A chegada dos indo-europeus: A Idade do Ferro…"
 tm: seg-assemble
 ---
-> ***Intenções e método***: ***Estrutura genética da população da Roménia***: ***O Paleolítico***: ***«A Velha Europa»***: ***A chegada dos indo-europeus***: ***A Idade do Ferro e a influência celta***: ***Paradigmas da história***: ***As invasões das populações das estepes***: ***Burebista e Decébalo***: ***A Dácia romana***: ***Os Dácios livres e os Godos***: ***O domínio eslavo e búlgaro***: ***A chegada dos Húngaros***: ***A fundação dos Principados Romenos***: ***Os ensinamentos da nossa história***:
+> ***Intenções e método***: ***Estrutura genética da população da Roménia***: ***O Paleolítico***: ***«A Velha Europa»***: ***A chegada dos indo-europeus***: ***A Idade do Ferro e a influência celta***: ***Paradigmas da história***: ***As invasões das populações das estepes***: ***Burebista e Decébalo***: ***A Dácia romana***: ***Os dácios livres e os godos***: ***O domínio eslavo e búlgaro***: ***A chegada dos húngaros***: ***A fundação dos Principados Romenos***: ***Os ensinamentos da nossa história***:
 
 ## Autor
 

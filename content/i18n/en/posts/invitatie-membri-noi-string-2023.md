@@ -3,7 +3,7 @@ title: "INVITATION: NEW STRING MEMBERS 2023"
 summary: "CENTRUL STRING – 1987 THE CENTRE FOR SCIENCE, FORESIGHT, CREATIVITY AND FICTION was founded on 3 October 1987 at the POLITEHNICA UNIVERSITY OF BUCHAREST, at the Faculty of POWER ENGINEERING…"
 tm: seg-assemble
 ---
-![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/string-logo.png)
+![](/media/2023/10/string-logo.png)
 
 CENTRUL STRING – 1987
 

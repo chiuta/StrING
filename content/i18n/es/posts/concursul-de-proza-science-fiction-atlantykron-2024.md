@@ -13,7 +13,7 @@ CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – **CENTR
 
 con el tema: **ESPACIO – TIEMPO, TEORÍA DE CUERDAS**
 
-1. **Los trabajos «para casa»****, de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2024, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
+1. **Los trabajos «hechos en casa»****, de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2024, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
 
 **Los premiados recibirán diplomas y verán sus trabajos publicados en el volumen ESPACIO – TIEMPO,** **«StrING 37», presentado en octubre de 2024**
 

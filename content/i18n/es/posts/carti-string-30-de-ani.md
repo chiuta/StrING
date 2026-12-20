@@ -14,7 +14,7 @@ Prof. Dr. Ing. Ion N. Chiuță, Dr. Ing. Prof. adj. Alexandru Chiuță, Ing. Dan
 Robert David – El Cenáculo literario String / Rutas alternativas  
 Dan Farcaș – Ion Hobana y los Fenómenos Aeroespaciales No Identificados  
 Cristina Ghidoveanu – El Cenáculo literario String / Una historia antigua  
-Ștefan Ghidoveanu – Una estrella partida a lo lejos  
+Ștefan Ghidoveanu – Una estrella que se fue a lo lejos  
 Mihail Grămescu – El velo de Isis / El paso de arriba  
 Cătălin Badea-Gheracostea – La poética de Mihail Grămescu  
 Costi Gurgu – STRING, el laboratorio de la generación de los ’90 / Recetas secretas  
@@ -24,11 +24,11 @@ Monica Lenos – …
 Mihai Manea (cROCo) – La vibración del recuerdo / Al principio / El escaparate  
 Dr. Aurel Manole – …  
 Alexandru Mironov – La sombra del tigre  
-Dr. Florin Munteanu – Pensamientos en memoria / Fotogramas  
+Dr. Florin Munteanu – Pensamientos para el recuerdo / Fotogramas  
 Dra. Mihaela Muraru – Mândrea – Retezat, encuentro del tercer tipo  
 Claudiu Murgan – El Cenáculo String, un vivero que brotó con dificultad / El intento Fibonacci  
 Ana-Maria Negrilă – Pensamientos sobre el String / La ciudad oculta  
 Liviu Radu – El polluelo de diamante / Temperamento de actriz / El teléfono / El suicidio de Giuseppe Balsamo  
 Mihai Răuță – Una cura larga / El caballo y nosotros / Los átomos de Tesla  
-Valentin Simion – El Club C.F. «String», inspiración y respiración científica  
+Valentin Simion – El Club CF «String», inspiración y respiración científica  
 Mihai Sindile – CANTO PARA ATLANTYKRON

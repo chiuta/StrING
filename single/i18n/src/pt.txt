@@ -6,11 +6,11 @@ footer.despre=Sobre
 footer.facebook=Facebook
 footer.contact=Contacto
 stub.open=Abrir o site
-stub.foot=Centrul StrING — sem cookies, sem rastreamento.
-stub.noscript=O site funciona melhor com JavaScript ativado. Sem ele, pode ler os artigos diretamente:
+stub.foot=Centrul StrING — sem cookies, sem rastreio.
+stub.noscript=O site funciona melhor com JavaScript ativado. Sem ele, podes ler os artigos diretamente:
 stub.pages=Páginas
 stub.nf=Página não encontrada
-stub.nfp=A página que procura não existe.
+stub.nfp=A página que procuras não existe.
 stub.back=Voltar a
 stub.cardfoot=Centrul StrING · ficção científica · ciência · artes
 stub.locale=pt_PT
@@ -33,7 +33,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 9|Cartazes e imagens
 10|Branco puro, texto preto, linhas grossas
 11|Azul-noite com destaques ciano e violeta
-12|Escolhe as cores
+12|Escolhes tu as cores
 13|Animada
 14|Mostrar mais
 15|Artes
@@ -47,7 +47,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 23|Aspeto
 24|Aspeto e legibilidade
 25|Aspeto e legibilidade: tema, cores, tamanho do texto (agora: {0})
-26|O aspeto de centrulstring.ro: fundo cinzento, cabeçalho com a Terra vista do espaço, menu em maiúsculas, lista de artigos com imagem à esquerda e barra lateral
+26|O aspeto do site centrulstring.ro: fundo cinzento, cabeçalho com a Terra vista do espaço, menu em maiúsculas, lista de artigos com imagem à esquerda e barra lateral
 27|Auroras em movimento e fundos flutuantes
 28|Automática
 29|Barra lateral
@@ -96,13 +96,13 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 72|Eventos
 73|Explorar por tema
 74|Facebook
-75|Muito clara (Verdana)
+75|Muito legível (Verdana)
 76|Tipo de letra
 77|Tipo de letra do sistema
 78|Fundo
 79|Fundo quente, texto escuro
 80|Sem animações nem movimento
-81|Sem cookies, sem estatísticas, sem rastreamento; a tua escolha de tema fica apenas no teu navegador.
+81|Sem cookies, sem estatísticas, sem rastreio; a tua escolha de tema fica apenas no teu navegador.
 82|Sem imagens de fundo (fractais)
 83|Concluído
 84|Gerar outro código
@@ -116,7 +116,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 92|Imagens
 93|No fim da página
 94|No início da página
-95|Não foi possível iniciar a leitura. Experimente outra voz.
+95|Não foi possível iniciar a leitura. Experimenta outra voz.
 96|Leitura áudio
 97|Idioma
 98|Literatura
@@ -138,11 +138,11 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 114|Preto, branco e amarelo, linhas grossas
 115|Não existe nenhuma voz para o idioma {0} neste dispositivo. Instala uma nas definições do sistema (p. ex., vozes «Natural», «Premium» ou «Enhanced»).
 116|Não existe nenhuma voz para o idioma {0} neste dispositivo; é usada a mais próxima: {1}.
-117|Open Sans (como em centrulstring.ro, predefinição)
+117|Open Sans (como em centrulstring.ro, por predefinição)
 118|Parar a leitura
 119|Parar a apresentação automática
 120|Original ↗
-121|A página que procura não existe.
+121|A página que procuras não existe.
 122|Página não encontrada
 123|Parágrafo anterior
 124|Parágrafo seguinte
@@ -161,7 +161,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 137|Espaçamento entre linhas:
 138|Som ambiente
 139|Som cósmico
-140|Apoie o site
+140|Apoia o site
 141|O tema mais animado do StrING: um campo de partículas que muda de forma (pirâmide, cordas, galáxia, ADN, infinito, letras, planeta) ao deslocar a página, além de formas próprias para cada secção (livro, átomo, flor, equalizador, constelação, rede, fogo de artifício), cores que se transformam e letras que se recompõem
 142|O tema calmo do StrING: preto tinta, branco osso, vermelho pirâmide
 143|O tema luminoso do StrING: pergaminho, preto e vermelho
@@ -250,10 +250,10 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 226|Sobre o Centrul StrING
 227|O Cenáculo e o Centrul STRING
 228|Este artigo não foi traduzido; é apresentado o texto original, em romeno.
-229|Traduzir este artigo no seu navegador
+229|Traduzir este artigo no teu navegador
 230|A traduzir…
-231|A tradução local não está disponível para este idioma no seu navegador.
-232|Tradução automática, feita localmente no seu navegador (nada é enviado pela internet).
+231|A tradução local não está disponível para este idioma no teu navegador.
+232|Tradução automática, feita localmente no teu navegador (nada é enviado pela internet).
 233|Escolher idioma
 234|Procurar idioma…
 235|Nenhum idioma encontrado
@@ -276,7 +276,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 252|Sininhos
 253|Pulso (coração)
 254|A carregar o texto do artigo…
-255|Não foi possível carregar o texto do artigo. Verifique a sua ligação à internet.
+255|Não foi possível carregar o texto do artigo. Verifica a tua ligação à internet.
 256|Tentar novamente
 @titles
 0|Facebook — páginas e grupos
@@ -299,7 +299,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 17|Explorar o universo através da mitologia
 18|Explorar os sonhos e o subconsciente
 19|Introdução
-20|Uma viagem ao mundo para além da Complexidade
+20|Uma viagem rumo ao mundo para além da Complexidade
 21|Critérios infinitos para os cientistas
 22|A conquista do infinito pelo ser humano
 23|Excurso sobre o infinito e a gnoseologia
@@ -307,7 +307,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 25|A física quântica e uma mentalidade construtiva
 26|A infinitude da criatividade
 27|O infinitesimal biológico
-28|O infinito: o ponto em que o Finito respira o Transcendente
+28|O infinito: sobre o ponto em que o Finito respira o Transcendente
 29|O infinito para além da Matemática e… dentro da Matemática
 30|O infinito na Biologia. A vida é infinita?
 31|O infinito na obra de Eminescu
@@ -325,7 +325,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 43|STRING faz 30 anos
 44|STRING faz 35 anos
 45|O Centrul StrING na Astrofest 2025
-46|O Centrul STRING deseja-lhe um Feliz Ano Novo!
+46|O Centrul STRING deseja-vos um Feliz Ano Novo!
 47|Concurso de prosa de ficção científica Atlantykron 2024
 48|Concurso de prosa de ficção científica Atlantykron 36
 49|Conferência «Os intercâmbios culturais entre a Roménia e a Coreia»
@@ -347,7 +347,7 @@ md.playAria=Reproduzir o vídeo do YouTube (carrega ao clicar)
 65|O Centrul StrING celebrou 35 anos
 66|O Centrul StrING na ASTROFEST 2023
 67|O Centrul StrING retomou a atividade depois das férias
-68|Conferência para definir as prioridades dos jovens junto dos futuros eleitos
+68|Conferência para estabelecer as prioridades dos jovens para os futuros eleitos
 69|«ECOUL STRINGURILOR»: lançamento dos volumes CUANTIC STRING 38 e ECOUL STRINGURILOR
 70|Final Frontier #7 — Feira do livro de FC e fantasia
 71|Encontro com os membros da ASFAN: a proposta da aliança ARES

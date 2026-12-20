@@ -48,7 +48,7 @@ html.tw-open, html.tw-open body { overflow: hidden !important }
 #town .tw-pa { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px }
 #town .tw-all { margin-inline-end: auto }
 #town .tw-p4 { margin-top: 4px }
-#town .tw-lb, #town .tw-mk { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: 6px; max-width: 230px; padding: 4px 11px 4px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--tw-c, #fff) 72%, #fff); background: rgba(6, 10, 24, .8); color: #fff; font: 600 13px/1.2 system-ui, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transform: translate3d(-999px, -999px, 0); will-change: transform, opacity; transition: opacity .25s; pointer-events: auto; cursor: pointer; text-shadow: none }
+#town .tw-lb, #town .tw-mk { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: 6px; max-width: 230px; padding: 4px 11px 4px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--tw-c, #fff) 72%, #fff); background: rgba(6, 10, 24, .8); color: #fff; font: 600 13px/1.2 system-ui, sans-serif; white-space: normal; overflow-wrap: anywhere; text-align: center; overflow: hidden; transform: translate3d(-999px, -999px, 0); will-change: transform, opacity; transition: opacity .25s; pointer-events: auto; cursor: pointer; text-shadow: none }
 #town .tw-lb::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--tw-c, #fff); box-shadow: 0 0 8px var(--tw-c, #fff) }
 #town .tw-lb.hot { background: #fff; color: #0a0f1e; z-index: 2 }
 #town .tw-mk { pointer-events: none; cursor: default; font-size: 12px; background: rgba(0, 0, 0, .72) }

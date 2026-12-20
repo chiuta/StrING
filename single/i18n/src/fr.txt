@@ -1,13 +1,13 @@
 @meta
 name=Français
 tagline=Sciences · Prospective · Créativité · Fiction — littérature de science-fiction, science, arts, médias et astronomie
-description=Centrul StrING (CSPCF) : Centre pour les Sciences, la Prospective, la Créativité et la Fiction — littérature de science-fiction, revues, livres, événements (Atlantykron, INFINIT), science, arts, médias et Club des Astres. Sans cookies.
+description=Centrul StrING (CSPCF) : Centre pour les Sciences, la Prospective, la Créativité et la Fiction — littérature de science-fiction, revues, livres, événements (Atlantykron, INFINIT), science, arts, médias et Club des Astres. Sans cookies.
 footer.despre=À propos
 footer.facebook=Facebook
 footer.contact=Contact
 stub.open=Ouvrir le site
 stub.foot=Centrul StrING — sans cookies, sans suivi.
-stub.noscript=Le site fonctionne mieux avec JavaScript activé. Sans lui, vous pouvez lire les articles directement :
+stub.noscript=Le site fonctionne mieux avec JavaScript activé. Sans lui, vous pouvez lire les articles directement :
 stub.pages=Pages
 stub.nf=Page introuvable
 stub.nfp=La page recherchée n’existe pas.
@@ -23,11 +23,11 @@ stub.date=fr-FR
 19|Article précédent
 20|Article suivant
 22|Masquer les barres
-26|L’aspect du site centrulstring.ro : fond gris, en-tête avec la Terre vue de l’espace, menu en majuscules, liste d’articles avec images
+26|L’aspect du site centrulstring.ro : fond gris, en-tête avec la Terre vue de l’espace, menu en majuscules, liste d’articles avec image à gauche et barre latérale
 29|Barre latérale
 30|CENTRE POUR LES SCIENCES, LA PROSPECTIVE, LA CRÉATIVITÉ ET LA FICTION – CENTRUL STRING
-31|Chercher
-34|Chercher…
+31|Rechercher
+34|Rechercher…
 35|Centrul STRING
 36|Centrul StrING
 37|Centre pour les Sciences, la Prospective, la Créativité et la Fiction
@@ -52,17 +52,17 @@ stub.date=fr-FR
 135|Les sections du Centre
 136|Réseaux sociaux
 139|Son cosmique
-141|Le thème StrING le plus animé : un champ de particules qui change de forme (pyramide, cordes, galaxie, ADN, infini, lettres, planète)
-142|Le thème StrING calme : noir d’encre, blanc d’os, rouge pyramide
-143|Le thème StrING clair : parchemin, noir et rouge
-144|Le thème StrING : cordes qui vibrent, rouge et ambre sur noir, fond en mouvement
+141|Le thème StrING le plus animé : un champ de particules qui change de forme (pyramide, cordes, galaxie, ADN, infini, lettres, planète) au fil du défilement, avec en plus des formes propres à chaque section (livre, atome, fleur, égaliseur, constellation, réseau, feux d’artifice), des couleurs qui se transforment et des lettres qui se recomposent
+142|Le thème StrING calme : noir d’encre, blanc d’os, rouge pyramide
+143|Le thème StrING clair : parchemin, noir et rouge
+144|Le thème StrING : cordes qui vibrent, rouge et ambre sur noir, fond en mouvement
 153|Tous les volumes →
 154|Traduction
 157|Dernières actualités
 167|Les volumes du Centre
 186|Science
 187|Actualités
-188|« Étiquettes »
+188|« Étiquettes »
 193|Arts visuels
 194|Astronomie
 195|Audio
@@ -95,10 +95,10 @@ stub.date=fr-FR
 222|Revue STRING
 223|La génération suivante
 224|Vétérans d’Atlantykron
-225|Films Atlantykron
+225|Films d’Atlantykron
 226|À propos du Centrul StrING
 227|Le Cénacle et le Centrul STRING
-228|Cet article n’a pas été traduit ; le texte original, en roumain, est affiché.
+228|Cet article n’a pas été traduit ; le texte original, en roumain, est affiché.
 229|Traduire cet article dans votre navigateur
 230|Traduction en cours…
 231|La traduction locale n’est pas disponible pour cette langue dans votre navigateur.
@@ -109,14 +109,14 @@ stub.date=fr-FR
 236|Fermer
 237|Voir le site dans votre langue
 238|Langues du site
-239|L’interface, les menus et les titres sont traduits dans toutes les langues ; le texte des articles peut être traduit localement, dans votre navigateur.
+239|L’interface, les menus et les titres sont traduits dans toutes les langues ; le texte des articles peut être traduit localement, dans votre navigateur.
 240|{0} langues
 241|Aucun effet
 242|Dérive lente (Ken Burns)
 243|Respiration
 244|Arc-en-ciel
 245|Lueur
-246|Rêve (flou pulsé)
+246|Rêve (flou pulsant)
 247|Chaleur (or et rouge)
 248|Fraîcheur (bleu)
 249|Sans son
@@ -139,7 +139,7 @@ stub.date=fr-FR
 8|Explorer le monde animal
 9|Explorer le monde souterrain
 10|Explorer le monde terrestre
-11|Explorer la mythologie des extraterrestres antiques
+11|Explorer la mythologie des anciens extraterrestres
 12|Explorer les organismes végétaux
 13|Explorer par la créativité technique
 14|Explorer nos racines
@@ -149,16 +149,16 @@ stub.date=fr-FR
 18|Explorer les rêves et le subconscient
 19|Introduction
 20|Un voyage vers le monde au-delà de la Complexité
-21|Des critères infinis pour les scientifiques
+21|Critères infinis pour les scientifiques
 22|La conquête de l’infini par l’homme
 23|Excursus sur l’infini et la gnoséologie
-24|L’infini existe-t-il ?
+24|L’infini existe-t-il ?
 25|La physique quantique et un état d’esprit constructif
 26|L’infinité de la créativité
 27|L’infinitésimal biologique
-28|L’infini : le point où le Fini respire le Transcendant
+28|L’infini : à propos du point où le Fini respire le Transcendant
 29|L’infini au-delà des Mathématiques et… dans les Mathématiques
-30|L’infini en Biologie. La vie est-elle infinie ?
+30|L’infini en Biologie. La vie est-elle infinie ?
 31|L’infini dans l’œuvre d’Eminescu
 32|L’infini au cours de l’histoire de l’humanité
 33|L’infini à travers le regard de l’hermétisme
@@ -166,18 +166,18 @@ stub.date=fr-FR
 35|Infinis créés
 36|L’intelligence artificielle vers l’infini
 37|L’homme qui a joué avec l’infini
-38|L’histoire de l’infini : un bref aperçu d’ensemble
+38|L’histoire de l’infini : un bref aperçu d’ensemble
 39|Préface
-40|Le reflet de l’infini : le lien entre l’Art, le Droit et la Spiritualité
+40|Le reflet de l’infini : le lien entre l’Art, le Droit et la Spiritualité
 41|Le Losange
 42|Espace-Temps STRING ’37
 43|STRING a 30 ans
 44|STRING a 35 ans
 45|Le Centrul StrING à Astrofest 2025
-46|Le Centrul STRING vous souhaite une bonne année !
+46|Le Centrul STRING vous souhaite une bonne année !
 47|Concours de prose de science-fiction Atlantykron 2024
 48|Concours de prose de science-fiction Atlantykron 36
-49|Conférence « Les échanges culturels entre la Roumanie et la Corée »
+49|Conférence « Les échanges culturels entre la Roumanie et la Corée »
 50|Communauté et groupe Facebook
 51|Instagram
 52|Téléphone et e-mail
@@ -192,23 +192,23 @@ stub.date=fr-FR
 61|Les auteurs du volume INFINIT
 62|La Caravane de la Science et de l’Imagination à la Bibliothèque nationale
 63|Le Cénacle StrING du 13 janvier
-64|Centre tchèque : projection du film « I killed Einstein, Gentlemen »
+64|Centre tchèque : projection du film « I killed Einstein, Gentlemen »
 65|Le Centrul StrING a fêté ses 35 ans
 66|Le Centrul StrING à ASTROFEST 2023
 67|Le Centrul StrING a repris son activité après les vacances
 68|Conférence pour établir les priorités des jeunes auprès des futurs élus
-69|« ECOUL STRINGURILOR » : lancement des volumes CUANTIC STRING 38 et ECOUL STRINGURILOR
+69|« ECOUL STRINGURILOR » : lancement des volumes CUANTIC STRING 38 et ECOUL STRINGURILOR
 70|Final Frontier #7 — Salon du livre SF&Fantasy
-71|Rencontre avec les membres d’ASFAN : la proposition de l’alliance ARES
+71|Rencontre avec les membres d’ASFAN : la proposition de l’alliance ARES
 72|Réunion mensuelle du 19 janvier 2024
-73|« UNE NUIT FANTASTIQUE POUR LA PAIX » : signature de l’alliance ARES
+73|« UNE NUIT FANTASTIQUE POUR LA PAIX » : signature de l’alliance ARES
 74|Les lauréats du Centrul StrING à ATLANTYKRON 2022
-75|« École d’été pour les jeunes » organisée par la FTMB
+75|« École d’été pour les jeunes » organisée par la FTMB
 76|Courts métrages de SF réalisés à ATLANTYKRON
-77|« ESPACE – TEMPS STRING 37 » : projet soutenu au siège de la FTMB
-78|Vernissage de l’exposition « D’Ionicel et Aurel Manole à Mihai Constantin », à ATLANTYKRON 2022
+77|« ESPACE – TEMPS STRING 37 » : projet soutenu au siège de la FTMB
+78|Vernissage de l’exposition « D’Ionicel et Aurel Manole à Mihai Constantin », à ATLANTYKRON 2022
 79|Le volume AU-DELÀ DE L’HORIZON, en cours de réalisation
-80|INVITATION : NOUVEAUX MEMBRES STRING 2023
+80|INVITATION : NOUVEAUX MEMBRES STRING 2023
 81|Activités menées par les membres de STRING
 82|Directeur adjoint
 83|Directeur général
@@ -220,14 +220,14 @@ stub.date=fr-FR
 89|Groupe de représentation
 90|Membres fondateurs
 91|Les membres du Centrul StrING au 35e anniversaire de la FTMB
-92|L’immortalité – rêve impossible ou prochaine frontière de l’humanité ?
-93|Une nuit fantastique pour les explorateurs : « Au-delà de l’horizon »
+92|L’immortalité – rêve impossible ou prochaine frontière de l’humanité ?
+93|Une nuit fantastique pour les explorateurs : « Au-delà de l’horizon »
 94|Une nuit fantastique pour INFINIT
 95|Parmi les intelligences — une soirée pas comme les autres, le 8 mai 2026
 96|La réalisation du volume anniversaire ESPACE – TEMPS STRING 37
 97|La Revue
 98|String Fanzine
 99|Espace – Temps STRING 37
-100|StrING : création, fiction et mondes possibles
+100|StrING : création, fiction et mondes possibles
 101|Théorie des cordes
-102|Centrul STRING à Atlantykron
+102|Le Centrul STRING à Atlantykron

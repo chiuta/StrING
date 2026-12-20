@@ -2,9 +2,9 @@
 title: Über das Centrul StrING
 summary: Das Zentrum für Wissenschaft, Prospektive, Kreativität und Fiktion (CSPCF) — Geschichte, Zweck, Abteilungen.
 ---
-Das **Zentrum für Wissenschaft, Prospektive, Kreativität und Fiktion (CSPCF)**, kurz **Centrul StrING**, ist ein gemeinnütziger Verein von Forschenden aus den technischen und geisteswissenschaftlichen Disziplinen, der Zukunftsforschung und Futurologie, der Kreativität, des Erfindens und der Innovation sowie des literarischen und künstlerischen Schaffens.
+Das **Zentrum für Wissenschaft, Prospektive, Kreativität und Fiktion (CSPCF)**, kurz **Centrul StrING**, ist ein gemeinnütziger Verein von Forschenden aus den Bereichen der technischen und geisteswissenschaftlichen Disziplinen, der Zukunftsforschung und Futurologie, der Kreativität, des Erfindens und der Innovation sowie des literarischen und künstlerischen Schaffens.
 
-Seine Wurzeln liegen im **STRING-Zirkel** (Cenaclul STRING), der 1987 inoffiziell an der Fakultät für Energetik der Politehnica Bukarest gegründet wurde, und in der Zeitschrift **STRING** (erste Ausgabe 1990). Die vollständige Geschichte steht im Bereich [Über uns](#/eticheta/despre).
+Seine Wurzeln liegen im **STRING-Zirkel** (Cenaclul STRING), der 1987 inoffiziell an der Fakultät für Energietechnik der Politehnica Bukarest gegründet wurde, und in der Zeitschrift **STRING** (erste Ausgabe 1990). Die vollständige Geschichte steht im Bereich [Über uns](#/eticheta/despre).
 
 ## Abteilungen
 
@@ -14,7 +14,7 @@ Seine Wurzeln liegen im **STRING-Zirkel** (Cenaclul STRING), der 1987 inoffiziel
 - Zirkel „STRING“ — die Redaktion der Zeitschrift STRING
 - Cine’SF — Videoclips, Filme, Dokumentarfilme
 - Musikclub des STRING — Komposition, Interpretation, Tanz
-- Der Astral-Club — Astronomie, Raumfahrt, Ufologie, astronomisches Observatorium
+- Der Astral-Club — Astronomie, Kosmonautik, Ufologie, astronomisches Observatorium
 
 ## Diese Website
 

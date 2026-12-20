@@ -85,7 +85,7 @@
 186|=
 187|Eu, aquele do espelho
 188|Os seres da última noite
-189|Filmes de Atlantykron
+189|Filmes do Atlantykron
 190|=
 191|Inteligências
 192|=
@@ -108,7 +108,7 @@
 209|O espaço banhado em tempo
 210|O árduo aprovisionamento de alimento…
 211|As Torres Gémeas
-212|Os veteranos de Atlantykron
+212|Veteranos do Atlantykron
 @summaries
 0|Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul STRING, é uma associação sem fins lucrativos de investigadores de…
 1|Autor - Alexandru-Ionuț Chiuță Nasceu a 31 de janeiro de 1978, em Bucareste. Engenheiro diplomado pela Universidade «Politehnica» de Bucareste, Departamento de Ciências da Engenharia…
@@ -122,37 +122,37 @@
 9|O metro estava cheio de empregados de multinacionais com auscultadores nos ouvidos que olhavam para o vazio, tentando ignorar-se uns aos outros. Após duas estações vagou um lugar, que Ruxandra ocupou de imediato, provavelmente…
 10|1. — Que verão tão seco! suspirou o rapaz, olhando para o céu vermelho, límpido como uma cúpula de vidro. — Sim, concordou também o velho. Está um calor terrível. Estavam à beira da planície gretada…
 11|Alegremo-nos e celebremos a EXPLORAÇÃO, aquela que leva a nossa civilização em frente. Os mistérios da ciência oferecem-nos uma perspetiva sobre a vastidão do Universo e sobre a complexidade da natu…
-12|O que nos torna humanos? Historial Realizações notáveis: A história fóssil da espécie humana; A savana com árvores; A savana com arbustos; Adaptações do ser humano à obtenção de alimento e…
+12|O que nos torna humanos? História Realizações notáveis: A história fóssil da espécie humana; A savana com árvores; A savana com arbustos; Adaptações do ser humano à obtenção de alimento e…
 13|O surgimento da vida ou a evolução pré-biótica: as eras geológicas; o surgimento da vida na Terra deu-se por etapas, a saída das águas e a conquista do meio terrestre foram uma etapa importante da evolu…
 14|As atividades paranormais: Parapsicologia, Fenómenos psicocinéticos (PK), Visões e aparições Análise de acontecimentos inexplicáveis: Sinais de rádio cósmicos repetidos (FRB…
-15|Introdução: O que é este mundo? Como surgiu? De que é feito? Como funciona? Terminará alguma vez? Se sim, de que modo? Historial: Matemática, Astro…
+15|Introdução: O que é este mundo? Como surgiu? De que é feito? Como funciona? Terminará alguma vez? Se sim, de que modo? História: Matemática, Astro…
 16|Breve história do domínio de exploração, desde os primórdios da humanidade até ao presente: Oceanografia, Biologia marinha, Geologia subaquática, Arqueologia subaquática, Cartografia subaqu…
 17|Uma breve história: A Biologia A inteligência dos animais — exploração através do imaginário/ficção especulativa: o estudo da inteligência dos animais Realizações notáveis: Gimn…
-18|Historial: a exploração e o uso dos espaços subterrâneos A estrutura da Terra: núcleo, manto, crosta terrestre Realizações notáveis: a mineração de sal, a explora…
+18|História: a exploração e o uso dos espaços subterrâneos A estrutura da Terra: núcleo, manto, crosta terrestre Realizações notáveis: a mineração de sal, a explora…
 19|Introdução: a ANTROPOLOGIA e a EXPLORAÇÃO Os grandes descobrimentos geográficos: A época dos vikings, O período das Grandes Viagens, A América pré-colombiana, o Extremo Oriente, Quem desc…
 20|Ásia: O Imperador Amarelo, Dragões, As pedras de Dropa, Vimana, Brahmastra, O Templo de Kailasa, Arkaim, A escultura de Shigir, Anunnaki, O zigurate, As tábuas Mul Apin, A bateria de Bagdade, Car…
-21|Plantas, botânica, agronomia, historial: o reino vegetal, o estudo das plantas, flora, botânica, agronomia, fins económicos e utilitários, plantas exóticas A adaptação primária…
-22|Historial: os primeiros instrumentos, o fogo, a revolução neolítica, a irrigação, a navegação, a invenção da escrita, o ferro, a pólvora, o moinho de vento, a bússola, o relógio mecânico, desenhos e…
+21|Plantas, botânica, agronomia, história: o reino vegetal, o estudo das plantas, flora, botânica, agronomia, fins económicos e utilitários, plantas exóticas A adaptação primária…
+22|História: os primeiros instrumentos, o fogo, a revolução neolítica, a irrigação, a navegação, a invenção da escrita, o ferro, a pólvora, o moinho de vento, a bússola, o relógio mecânico, desenhos e…
 23|Intenções e método: Estrutura genética da população da Roménia: O Paleolítico: «A Velha Europa»: A chegada dos indo-europeus: A Idade do Ferro…
 24|Breve introdução: O espaço cósmico, Universo, Isaac Newton, Mecânica quântica, Partículas subatómicas, Sol, Lua, Céu planetário, Estrela (corpo cósmico), Constelação, Astrologia, Astro…
-25|Historial: autómatos inteligentes (Talos), seres artificiais (Galateia e Pandora), Ars Magna, um cálculo universal do raciocínio (o alfabeto do pensamento humano), o conceito de «utili…
-26|Introdução: o método de estudo é científico, mas o Mito e a Mitologia não são teorias científicas O tema em movimento. Historial, definição e classificação: Os mitos rit…
+25|História: autómatos inteligentes (Talos), seres artificiais (Galateia e Pandora), Ars Magna, um cálculo universal do raciocínio (o alfabeto do pensamento humano), o conceito de «utili…
+26|Introdução: o método de estudo é científico, mas o Mito e a Mitologia não são teorias científicas O tema em movimento. História, definição e classificação: Os mitos rit…
 27|Breve história: A comunidade indo-europeia, Persas com profissionais instruídos chamados magus, Mesopotâmios, Antigo Egito, Antiga Grécia, Índia, o período da Idade Média, surgimen…
-28|Quer tenham apetite de mitos e de maravilhas, quer desejem ver a ciência do laboratório vertida numa cultura acessível a todos, esperamos que este livro vos ofereça uma…
+28|Quer tenham apetite por mitos e por maravilhas, quer desejem ver a ciência do laboratório vertida numa cultura acessível a todos, esperamos que este livro vos ofereça uma…
 29|Nasce uma nova Visão do Universo: a ciência da Complexidade, a geocomplexidade e a biocomplexidade, o modelo GAIA, a Noosfera, a perspetiva astrogeofísica, a perspetiva biológ…
 30|Critérios infinitos para os cientistas Autor: dr. eng. Alexandru-Ionuț Chiuță Este capítulo procura oferecer uma compreensão profunda do conceito de «critérios infinitos» em…
-31|A conquista do Infinito pelo homem – evolução da investigação abstrata ao concreto Abstract em romeno: O presente artigo propõe uma revisão da evolução da noção de i…
-32|Excurso sobre o infinito e a gnoseologia Dra. Adriana Mascsut Definição do tema A gnoseologia é a ciência ou o discurso sobre o conhecimento (de gnosis-conhecimento e logos-palavra…
+31|A conquista do Infinito pelo ser humano – evolução da investigação abstrata ao concreto Abstract em romeno: O presente artigo propõe uma revisão da evolução da noção de i…
+32|Excurso sobre o infinito e a gnoseologia Dr.ª Adriana Mascsut Definição do tema A gnoseologia é a ciência ou o discurso sobre o conhecimento (de gnosis-conhecimento e logos-palavra…
 33|Existe o infinito? Dan D. Farcaș Lema: «Só duas coisas são infinitas: o Universo e a estupidez humana; mas do Universo não tenho a certeza» (Albert Einstein) Creio ter descoberto…
 34|A física quântica e uma mentalidade construtiva Daria Drăgotoiu A mentalidade (mindset, em inglês) representa o sistema de crenças de uma pessoa sobre a natureza das suas capacidades e aptidões…
 35|Dr. jr. Mihaela MURARU – MÂNDREA A INFINITUDE DA CRIATIVIDADE Considerarei aqui a CRIAÇÃO como sendo de natureza divina, e a CRIATIVIDADE uma atividade humana no sentido da criação. Es…
 36|O INFINITESIMAL BIOLÓGICO – BASES DE DADOS ORGÂNICAS Dr. eng. quím. Ciprian-Gabriel CHISEGA-NEGRILĂ Lema: No princípio era a simplicidade. É bastante difícil explicar o princípio…
-37|O Infinito, ou o ponto em que o Finito respira o Transcendente Autor: Florin Munteanu Abre a Mente e desenvolve o Conhecimento se queres utilizar a Inteligência Artificial…
+37|O Infinito: sobre o ponto em que o Finito respira o Transcendente Autor: Florin Munteanu Abre a Mente e desenvolve o Conhecimento se queres utilizar a Inteligência Artificial…
 38|O INFINITO PARA ALÉM DA MATEMÁTICA E… NA MATEMÁTICA Invest. cient. Eng. Quím. Lucreția Euenia BREZEANU A palavra «infinito» é um adjetivo usado para descrever algo que não tem limi…
 39|O infinito na biologia. A vida é infinita? Amalia Gabriela Diaconeasa O infinito na biologia parece uma contradição nos termos. Porque a vida parece, pela sua natureza, finita. Desde a Antigu…
 40|O infinito na obra de Eminescu «O Deus do génio sorveu-me do povo, como o sol sorve uma nuvem de ouro do mar de amargura.» Mihai Eminescu. Sabemos pela biograf…
-41|O infinito ao longo da humanidade Sasha Răuță O infinito ao longo da humanidade A ideia de infinito e o seu conceito despertaram o interesse das pessoas desde a antiguidade, em…
-42|O infinito pelos olhos do Hermetismo de Naomi Patricia Corciu Muito provavelmente estás a ler isto na mente neste momento. Neste momento, quem és? Que voz lê no teu lugar? Faz a ti próprio as perguntas…
+41|O infinito ao longo da história da humanidade Sasha Răuță O infinito ao longo da história da humanidade A ideia de infinito e o seu conceito despertaram o interesse das pessoas desde a antiguidade, em…
+42|O infinito pelos olhos do Hermetismo de Naomi Patricia Corciu Muito provavelmente estás a ler isto mentalmente neste momento. Neste momento, quem és? Que voz lê no teu lugar? Faz a ti próprio as perguntas…
 43|O INFINITO – UM CONCEITO INTIMIDANTE Valentin Simion Lema: «Nenhum outro problema abalou tão profundamente o espírito do homem» – David Hilbert O infinito foi um ponto de atra…
 44|INFINITOS CRIADOS A todos nos falta algo. Até ao Universo falta o fim… A espécie humana caracteriza-se pelo instinto de exploração e pelo desejo de conhecimento.
 45|Introdução Rumo ao infinito, uma corrente que pressupõe uma propagação ilimitada, é uma ideia que leva até ao limite a nossa capacidade de perceção e de compreensão dos acontecimentos passados, atu…
@@ -164,11 +164,11 @@
 51|Centenarium StrING (2017) STRING faz 30 anos (2017) STRING faz 35 anos (2022) Para além do horizonte (2024) Espaço-Tempo, STRING ’37 (2024) Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a…
 52|Gravações de 1990 com os membros do Cenáculo StrING Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul STRING, é uma associação sem fins…
 53|A antologia String reúne textos diversos, do fantástico à FC, da autoria de escritores igualmente diversos. É uma mensagem que se transmite de geração em geração, daqueles que…
-54|No sábado, 24 de maio de 2025, os membros da StrING estiveram no ASTROFEST, no Parque Crângași, evento desenrolado sob a batuta de Adrian BĂNUȚĂ. O entusiasmo e a paixão pelo conhecimento foram postos à prova pelo frio e pela chuva…
+54|No sábado, 24 de maio de 2025, os membros do StrING estiveram no ASTROFEST, no Parque Crângași, evento realizado sob a batuta de Adrian BĂNUȚĂ. O entusiasmo e a paixão pelo conhecimento foram postos à prova pelo frio e pela chuva…
 55|2011 2012 2013 Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul STRING, é uma associação sem fins lucrativos…
 56|CuDragaVoie.ro Em 2026, os humanos escreveram um volume académico intitulado Entre Inteligências. Pouco depois, de diversos pontos do tempo — alguns anteriores ao nascimento da imprensa…
 57|CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO – CENTRUL STRING 1987 – 2024 ANUNCIA O CONCURSO LITERÁRIO DE FC com o tema: ESPAÇO – TEMPO, TEORIA DAS CORDAS…
-58|CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO – CENTRUL STRING 1987 – 2025 ANUNCIA O CONCURSO LITERÁRIO DE FC com o tema: QUÂNTICO 1. Trabalhos «para casa»…
+58|CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO – CENTRUL STRING 1987 – 2025 ANUNCIA O CONCURSO LITERÁRIO DE FC com o tema: QUÂNTICO 1. Trabalhos «feitos em casa»…
 59|Há 37 anos foi fundado, na Faculdade de Energética da Politécnica de Bucareste, o Cenáculo StrING. Chegámos com ele à quarta geração… Naquela altura, nem nos passava pela cabeça…
 60|=
 61|=
@@ -177,7 +177,7 @@
 64|=
 65|1. Canais do YouTube 2. Comunidade e grupo do Facebook 3. Instagram 4. X 5. Telefone e e-mail Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente…
 66|Ibhib, o artilheiro de Longville, tinha-me desentocado da toca. Durante uma semana inteira andara inquieto pelas catacumbas de Beauburg. Perguntara por mim a torto e a direito…
-67|Onesa ria de todo o coração enquanto o tio Sile contava, rindo também, como propusera a uma cigana que lhe lesse a sorte nas conchas, e esta desencadeara uma torrente de insultos…
+67|Onesa ria de todo o coração enquanto o tio Sile contava, rindo também, como propusera a uma cigana ser ele a ler-lhe a sorte nas conchas, e esta desencadeara uma torrente de insultos…
 68|Os mundos fantásticos não são uma criação da literatura moderna; pelo contrário, fazem parte das primeiras invenções do homem, quando começou a tomar o gosto de contar histórias e do…
 69|Se olharmos para o tecido espaço-tempo como manifestação 3D de um fenómeno 5D, em que o tempo e a gravidade são dimensões acrescentadas às três espaciais, podemos continuar a analogia e definir outra…
 70|A Nau de Sangue dos autistas deslizava sem ruído na névoa viscosa. Alexandru Vromihene tentava manter a postura erguida no convés, ao lado do comandante do bando de mercenários.
@@ -239,10 +239,10 @@
 126|Depois do confronto com a Sombra da Verdade Fractal, MaRa e CosTelor velavam pelo Multiverso com uma consciência profunda da sua fragilidade. Os nós fractais que estabilizavam…
 127|Caros leitores \ , ouvintes \ \ e espectadores \ \ \ , Ecoul Stringurilor é uma fascinante incursão na vastidão do Multiverso, onde o tempo, o espaço e o destino estão entreteci…
 128|Um homem que viveu toda a vida na decadência e na ignorância, levado sempre como uma folha ao sabor do vento, agarrar-se-á a qualquer ilusão, fará todo o tipo de cenários irrealistas em que…
-129|A noite… A noite assombrara Andrei Iorga como uma amante inquieta, arruinada pelo ciúme, uma amante que nos arrasta para as suas garras e gostaria de nunca mais nos largar, estrangulando…
+129|A noite… A noite assombrara Andrei Iorga como uma namorada inquieta, arruinada pelo ciúme, uma amante que nos arrasta para as suas garras e gostaria de nunca mais nos largar, estrangulando…
 130|Curtas-metragens de ficção científica realizadas pelos membros do Centrul STRING no âmbito do Atlantykron Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente…
 131|CENTRUL STRING – 1987 O CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO foi fundado a 3 de outubro de 1987 na UNIVERSIDADE POLITÉCNICA DE BUCARESTE, na Faculdade de ENERG…
-132|Olho a corda e o corpo pequeno cai, bate de forma arrepiante, aperto-o nos braços, ficamos deitados os dois, chove sobre nós, chove. Devagar, muito devagar, o tamborilar torna-se mais fraco, o ruído…
+132|Olho a corda e o corpo pequeno cai, com um baque arrepiante, aperto-o nos braços, ficamos deitados os dois, chove sobre nós, chove. Devagar, muito devagar, o tamborilar torna-se mais fraco, o ruído…
 133|Atividades específicas do cenáculo e dos clubes do centro: 1. Organização do evento nacional de FC ROMCON’ 90. 2. Publicação de fanzines próprios STRING, SATELIT-STRING, QU…
 134|Responsável pela educação formal e não formal, cursos e conferências, promoção de programas e projetos. Autor - Eugen Dan Cadaru Licenciado em ciências jurídicas (Faculdade de…
 135|Responsável pela comunicação e relações com o público (PR), artes audiovisuais, literatura e jornalismo. Autor - Mihai Manea Ver todas as publicações
@@ -255,13 +255,13 @@
 142|Os membros do nosso centro foram apreciados pelas suas realizações nos domínios literário, científico, artístico e cinematográfico, prova disso os inúmeros prémios por eles obtidos nas…
 143|1. Presidente fundador 2. Presidente honorário 3. Membro fundador 4. Redatora-chefe da Revista STRING 5. Membro fundador, Presidente de ESTUDOS COMPLEXOS Autor - Centrul STRING…
 144|Conselho de administração Grupo de representação Grupo de peritos Equipa de coordenadores Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a…
-145|O Centro de Ciência Prospetiva e Science-Fiction foi fundado como organização não governamental com base na Lei 21 de 1924, em setembro de 1990, tendo as suas raízes e história em…
+145|O Centro de Ciência Prospetiva e Ficção Científica foi fundado como organização não governamental com base na Lei 21 de 1924, em setembro de 1990, tendo as suas raízes e história em…
 146|— Vivek, como decorre a atividade neuronal de Bart? perguntou o homem gorducho, de óculos e com uma barba fina em redor da boca, que dava a impressão de sujidade deixada pelas mãos…
 147|O CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO deseja transmitir uma mensagem calorosa e sincera de gratidão à Fundação da Juventude do Município de Bucareste (FTMB)…
-148|🗓 6 de agosto | 🕦 17:00 | Atlantykron – A Ilha do Futuro. Conferência da Dra. Mihaela Muraru-Mândrea Dos mitos das antigas civilizações aos…
+148|🗓 6 de agosto | 🕦 17:00 | Atlantykron – A Ilha do Futuro. Conferência proferida pela Dr.ª Mihaela Muraru-Mândrea Dos mitos das antigas civilizações aos…
 149|Ecoul Stringurilor: 1. O tempo desfeito – MaRa 2. O espaço turbilhonante 3. As sombras do multiverso 4. Multiversos imaginários 5. O novo alicerce – CosTelor 6. Gerações em ressonância…
 150|O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul StrING, organização membro da Assembleia Geral da Fundação da Juventude do Município de Bucareste (FTMB), apoiou o…
-151|A 9 de maio de 2025, «UMA NOITE FANTÁSTICA PARA O INFINITO», o projeto anual do CENTRUL STRING, realizado ininterruptamente há 30 anos. Os 12 membros da StrING, doutores em diversas ciências, e os convidados…
+151|A 9 de maio de 2025, «UMA NOITE FANTÁSTICA PARA INFINIT», o projeto anual do CENTRUL STRING, realizado ininterruptamente há 30 anos. Os 12 membros do StrING, doutores em diversas ciências, e os convidados…
 152|PRIMORDIAL Flui de um olho gigantesco, a lágrima do início, o Universo fantasma jaz apagado na transparência, cai a forma globular por um espaço concebido por um pensamento infernal…
 153|Uma noite fantástica • 8 de maio de 2026, a partir das 17:00 Sede da FTMB • Calea Șerban Vodă 213-217, Bucareste • Entrada livre O que é, afinal, a inteligência? Aquela que nos habita. Aque…
 154|O Centrul STRING iniciou a sua atividade no novo ano criativo a 6 de setembro de 2024, com o tema ESPAÇO – TEMPO STRING 37. Foram fixados os marcos do aniversário da associação, a partir de…
@@ -273,7 +273,7 @@
 160|Luz das profundezas 1. Arv saiu nesse dia pela primeira vez do seu canto escuro e húmido. Isto tinha acontecido três semanas antes da festa de Zarni. O seu corpo não…
 161|RELIGIÃO E F.C. – UMA BLASFÉMIA? Ao conversar com um amigo sobre a intenção de realizar um número da revista STRING dedicado à religião e à sua relação com a F.C., provoquei uma rea…
 162|RELAÇÕES CULTURAIS «Senhor embaixador, a nave está a dois minutos da órbita. O comandante aguarda-o na ponte.» O oficial retira-se educadamente e faz-me sinal em direção à porta. Saio, apressado…
-163|Revista STRING Satelit-STRING Fanzine String Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul STRING, é uma associação sem fins…
+163|Revista STRING Satelit-STRING String Fanzine Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul STRING, é uma associação sem fins…
 164|A String foi uma revista de ciência e ficção científica editada na Roménia. Os dois primeiros números foram editados pela Editora Baricada, os seguintes pela Editora Tornada em colaboração com…
 165|1. Primordial 2. A morada dos avatares 3. A oração do avatar 4. A sementeira da pedra 5. Sob o teu sopro 6. Peregrino 7. Terráqueos 8. Y(Pitágoras) 9. Adição 10. Ocaso 11. Os não acolhidos 12. Pais do corpo…
 166|💥🌎🎬🎤 O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul StrING, organização membro da Assembleia Geral da Fundação da Juventude do Município…
@@ -283,58 +283,207 @@
 170|Os cavaleiros tinham parado no cume, observando a longa serpente da caravana que se arrastava pesadamente no pó. Então um dos soldados soltou um grito agudo, penetrante. Aydin virou a cabeça…
 171|As pessoas gostam de mistério. Gostam de entrar em jogos que não compreendem. Em desenrolares de acontecimentos de que podem ganhar alguma coisa ou sair com a satisfação de que o bem triunfa…
 172|2008 Autor - Centrul STRING O Centro para a Ciência, a Prospetiva, a Criatividade e a Ficção, abreviadamente Centrul STRING, é uma associação sem fins lucrativos de investigadores…
+
 @terms
-257|A Cidade das ciências
-258|Tudo o que fazem os membros da StrING, a começar pelos livros
-259|Sair da cidade
-260|Saltar a introdução
-261|Visita guiada
-262|Parar a visita
-263|Passear
-264|Vista aérea
-265|Dimensões
-266|Transformar a pirâmide em 4D e mais além
-267|Dimensão: {0}D
-268|Dia e noite
-269|Hora do dia
-270|Ciclo dia-noite
-271|Pausar animações
-272|Lista de bairros
-273|Qualidade gráfica: {0}
-274|automática
-275|alta
-276|reduzida
-277|Ajuda
-278|Arraste para rodar, roda do rato ou pinça para ampliar, toque num bairro para ver os detalhes.
-279|Caminhar: setas ou WASD, Shift para correr, toque no chão para ir até lá.
-280|Publicações: {0}
-281|Todos os artigos
-282|Ir para aqui
-283|Bairro anterior
-284|Bairro seguinte
-285|A Pirâmide StrING
-286|O plano do conhecimento
-287|1/3 a partir da base
-288|2/3 a partir do vértice
-289|A carregar a cidade…
-290|Os gráficos 3D (WebGL2) não estão disponíveis neste navegador. Pode percorrer os bairros na lista abaixo.
-291|Mapa
-292|Bairro: {0}
-293|Os gráficos foram reduzidos automaticamente para maior fluidez.
-294|A Cidade das ciências é uma simulação 3D interativa: uma cidade com um bairro para cada atividade dos membros da StrING, a começar pelos livros, em torno da pirâmide do logótipo.
-295|Entrar na cidade
-296|O logótipo do Centro: a pirâmide com o plano do conhecimento (a moldura vermelha) a 1/3 da base e a 2/3 do vértice. É daqui que partem as «cordas».
-297|A torre dos Livros e as suas bibliotecas: os volumes, antologias e romances da StrING, com as capas a girar em volta da torre.
-298|A tipografia das revistas: tambores que fazem girar as páginas e um carrossel de capas da Revista STRING e de fanzines.
-299|Torres de prosa e poesia: cada agulha de pedra é um texto e os candeeiros acendem-se à medida que lê.
-300|O Eco das Cordas: torres de anéis que se torcem e regressam como um eco, em torno do romance de estreia.
-301|O observatório das ideias: ensaios, ciência e infinito — o átomo, a espiral do ADN e a lemniscata que não pára.
-302|A galeria de arte: pintura e artes visuais, com uma escultura em movimento e capas emolduradas a flutuar.
-303|O cinema: filmes e gravações no ecrã gigante, com projetores, rolos de película e holofotes.
-304|O palco dos eventos: lasers, fogo de artifício e uma roda-gigante para os encontros e aniversários da StrING.
-305|O Clube dos Astros: o observatório com cúpula rotativa, o radiotelescópio, a esfera armilar e um disco voador.
-306|O anfiteatro da história: o Cenáculo String, as gerações e os membros fundadores, com marcos de 1987 até hoje.
-307|A torre de emissão: as notícias do Centro correm no anel luminoso, enquanto as antenas escutam o mundo.
-308|As bolhas da comunidade: as páginas e os grupos do Facebook, ligados num grafo em torno de um nó central.
-309|A sala de música: equalizadores que dançam, a harpa de cordas vibrantes e as gravações áudio do Centro.
-310|A ilha de Atlantykron: o acampamento do concurso, com fogueira, farol, ruínas antigas e um foguetão a descolar.
+257|Tudo o que os membros do StrING fazem, a começar pelos livros
+258|Saltar a introdução
+259|Visita guiada
+260|Parar a visita
+261|A pé
+262|Vista aérea
+263|Dimensões
+264|Transformar a pirâmide em 4D e mais além
+265|Dimensão: {0}D
+266|Dia e noite
+267|Hora do dia
+268|Ciclo de dia e noite
+269|Pausa nas animações
+270|Lista de bairros
+271|Qualidade gráfica: {0}
+272|automática
+273|alta
+274|reduzida
+275|Ajuda
+276|Arrasta para rodar, usa a roda do rato ou o gesto de pinça para fazer zoom e toca num bairro para ver os detalhes.
+277|A pé: setas ou WASD para andar, Shift para correr, toca no chão para ir até lá.
+278|Publicações: {0}
+279|Os autores do Centro
+280|Autor anterior
+281|Autor seguinte
+282|Todos os artigos
+283|Ir até lá
+284|Bairro anterior
+285|Bairro seguinte
+286|As dimensões
+287|As personagens
+288|Parte
+289|Entrar na dimensão {0}D
+290|Entrar nas dimensões de Ecoul Stringurilor
+291|O portal para as dimensões
+292|Atravessa os portais para mudar de dimensão; cada estação conta uma cena do capítulo; as personagens reúnem-se em torno do monumento a cada evento.
+293|A Pirâmide StrING
+294|O plano do conhecimento
+295|1/3 a partir da base
+296|2/3 a partir do topo
+297|A carregar o Centro…
+298|Os gráficos 3D (WebGL2) não estão disponíveis neste navegador. Podes percorrer os bairros na lista abaixo.
+299|Mapa
+300|Bairro: {0}
+301|Os gráficos foram reduzidos automaticamente para maior fluidez.
+302|O Centrul StrING em 3D é uma simulação interativa: cada edifício é um bairro do Centro — livros, revistas, prosa, ciência, artes, media, eventos, astronomia, história, notícias, Facebook, música — e podes entrar nele. No meio está a pirâmide do logótipo, com todo o conteúdo do site e do Facebook no interior.
+303|Explorar o Centro em 3D
+304|Entrar
+305|Sair
+306|No interior: setas ou WASD para andar, arrasta para olhar à volta, toca numa peça exposta para ver os detalhes.
+307|Abrir o artigo
+308|Rés-do-chão: arquivo do site
+309|O plano do conhecimento: Facebook
+310|Interior: {0}
+311|No interior: todo o conteúdo do site no rés-do-chão e, no plano do conhecimento, tudo o que vem do Facebook.
+312|O logótipo do Centro: a pirâmide com o plano do conhecimento (a moldura vermelha) a 1/3 da base e a 2/3 do topo. Daqui partem as «cordas».
+313|A Torre de Livros e as bibliotecas: os volumes, as antologias e os romances StrING, com as capas a rodar à volta da torre.
+314|A tipografia das revistas: tambores que fazem rodar as páginas e um carrossel de capas da Revista STRING e de fanzines.
+315|Torres de prosa e poesia: cada pináculo de pedra é um texto, e as lanternas acendem-se à medida que lês.
+316|Ecoul Stringurilor: torres de anéis que se torcem e regressam como um eco, em torno do romance de estreia.
+317|O observatório das ideias: ensaios, ciência e infinito — o átomo, a espiral de ADN e a lemniscata que não para.
+318|A galeria de arte: pintura e artes visuais, com uma escultura em movimento e capas emolduradas a flutuar.
+319|O cinema: filmes e gravações no ecrã gigante, com projetores, rolos de película e holofotes.
+320|O palco dos eventos: lasers, fogo de artifício e uma roda-gigante para os encontros e aniversários do StrING.
+321|O Clube dos Astros: o observatório com cúpula giratória, o radiotelescópio, a esfera armilar e um disco voador.
+322|O anfiteatro da história: o Cenáculo String, as gerações e os membros fundadores, com estelas que assinalam os marcos de 1987 até hoje.
+323|A torre de emissão: as notícias do Centro deslizam no anel luminoso, enquanto as antenas escutam o mundo.
+324|As bolhas da comunidade: as páginas e os grupos do Facebook, ligados num grafo em torno de um nó central.
+325|A sala de música: equalizadores que dançam, a harpa de cordas vibrantes e as gravações áudio do Centro.
+326|A Ilha Atlantykron: o acampamento do concurso, com fogueira, farol, ruínas antigas e um foguetão a descolar.
+327|O Tecelão de Cordas
+328|O Cartógrafo das Mentes
+329|A Rainha dos Fenómenos
+330|A Senhora do Verde
+331|O Sintético
+332|O Cavaleiro da Rosa
+333|A Entidade Helicoidal
+334|O Espírito das Águas
+335|O Gnomo de Cristal
+336|A Poetisa da Terra
+337|O Antigo
+338|A Árvore das Raízes
+339|O Navegador das Estrelas
+340|O Oráculo do Mito
+341|O Fractal Vivo
+342|O Cavaleiro de Moreaugarin
+343|O Guardião do Farol
+344|A Ira dos Deuses
+345|A Anomalia
+346|O Arqueólogo do Artefacto
+347|O Tentador
+348|O Cantor dos Libelungos
+349|O Senhor dos Animais
+350|A Tecelã de Sonhos
+351|A Conquistadora do Infinito
+352|A Onda-Partícula
+353|O Guardião do Tempo
+354|A Alquimista Hermética
+355|A Sombra Imensa
+356|O Jogador do Infinito
+357|O Losango
+358|O Tremor
+359|A Arauta
+360|A Senhora da Meia-Noite
+361|Aquele do Espelho
+362|A Criatura da Noite
+363|O Mago do Pó de Estrelas
+364|O Arauto do Som
+365|O Integrador
+366|A Linguagem da Água
+367|As Torres Gémeas
+368|Espaço de dimensão zero
+369|Saída
+370|Espaço unidimensional
+371|Espaço bidimensional
+372|Espaço tridimensional
+373|Espaço-tempo
+374|Gravidade
+375|A dimensão da energia
+376|A dimensão da informação
+377|A dimensão da consciência / perceção
+378|A dimensão da causalidade múltipla (causalidade ramificada)
+379|A dimensão da coerência quântica
+380|A dimensão da ressonância
+381|A dimensão da harmonia / entropia inversa
+382|A dimensão dos arquétipos
+383|A dimensão da criação / emergência
+384|A dimensão da unidade
+385|A dimensão da observação absoluta
+386|A dimensão do paradoxo
+387|A dimensão do potencial infinito
+388|A dimensão da reflexão infinita
+389|A dimensão da simultaneidade total
+390|A dimensão da intenção
+391|A dimensão da memória cósmica
+392|A dimensão da transcendência
+393|A dimensão do paradoxo resolvido
+394|A dimensão da fonte pura
+395|A dimensão da harmonização cósmica
+396|A dimensão do sentido
+397|A dimensão da estruturação dos padrões dinâmicos
+398|A dimensão da negociação entre realidades
+399|A dimensão da metacriatividade
+400|A dimensão da legislação cósmica
+401|A dimensão da equivalência de valor
+402|A dimensão da sincronização intencional
+403|A dimensão das configurações meta-históricas
+404|A dimensão do equilíbrio dinâmico
+405|A dimensão da pluralidade do eu
+406|A dimensão da metaperceção
+407|A dimensão relacional primordial
+408|A dimensão da equivalência temporal
+409|A dimensão da metacoesão
+410|A dimensão da dialética universal
+411|A dimensão da topologia sensível
+412|A dimensão da metainformação
+413|A dimensão da atualização contínua
+414|A dimensão da reciprocidade criativa
+415|A dimensão da arquitetura das relações sagradas
+416|A dimensão da invariância de valor
+417|A dimensão da metafinalidade
+418|A dimensão da infraestrutura das possibilidades
+419|A dimensão da convergência total
+420|A dimensão da reescrita fundamental
+421|A dimensão da convergência das identidades
+422|A dimensão do eco eterno
+423|A dimensão da transparência absoluta
+424|A dimensão do silêncio cósmico
+425|A dimensão da autossustentação
+426|A dimensão da rede absoluta
+427|A dimensão da transfiguração
+428|A dimensão da liberdade pura
+429|A dimensão do regresso à origem
+430|Além
+431|a sobrevivente da experiência de viagem no tempo
+432|antigo colega, que parece mais do que humano
+433|Os Deuses do Nó
+434|um dos Antigos Criadores
+435|O Caído
+436|Guardião do Multiverso
+437|O Arquiteto da Sincronicidade
+438|O Primeiro Convergente
+439|A Sombra da Imortalidade
+440|O Aprendiz do Nada
+441|O Rompedor de Barreiras
+442|A Tecelã das Dimensões
+443|O Guardião do Equilíbrio
+444|A Tecelã do Inevitável
+445|O Refletor Final
+446|A Essência do Tempo
+447|O Momento Oportuno
+448|A Eternidade Circular
+449|O Perturbador do Equilíbrio
+450|O Reflexo da Contradição
+451|a personificação do equilíbrio perfeito entre todas as forças da existência
+452|a personificação da desordem e da mudança imprevista
+453|O Tecelão do Impossível
+454|O Reflexo dos Contrários
+455|O Alfa e o Ómega da Existência
+456|a personificação do caos descontrolado
+457|a personificação do próprio infinito
+458|O Centrul StrING em 3D é uma simulação interativa: cada edifício é um bairro do Centro — livros, revistas, prosa, ciência, artes, media, eventos, astronomia, história, notícias, Facebook, música — e podes entrar nele. No meio encontra-se a pirâmide do logótipo, com todo o conteúdo do site e do Facebook no interior.

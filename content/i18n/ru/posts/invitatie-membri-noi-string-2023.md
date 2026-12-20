@@ -3,7 +3,7 @@ title: "ПРИГЛАШЕНИЕ: НОВЫЕ ЧЛЕНЫ STRING 2023"
 summary: "CENTRUL STRING – 1987 ЦЕНТР НАУКИ, ПРОГНОЗИРОВАНИЯ, ТВОРЧЕСТВА И ФИКЦИИ был основан 3 октября 1987 года в БУХАРЕСТСКОМ ПОЛИТЕХНИЧЕСКОМ УНИВЕРСИТЕТЕ, на факультете ЭНЕРГЕТИКИ…"
 tm: seg-assemble
 ---
-![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/string-logo.png)
+![](/media/2023/10/string-logo.png)
 
 CENTRUL STRING – 1987
 

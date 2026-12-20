@@ -34,7 +34,7 @@ tm: seg-assemble
   
 **[14. Explorar a mitologia dos extraterrestres antigos](/articol/carti-dincolo-de-orizont-explorarea-mitologiei-extraterestrilor-antici/) /** Andrei ALEXANDRU
   
-**[15. Explorar os fenómenos insólitos](/articol/carti-dincolo-de-orizont-explorarea-fenomenelor-neobisnuite/) /**Dr.ª Mihaela MURARU-MÂNDREA
+**[15. Explorar os fenómenos invulgares](/articol/carti-dincolo-de-orizont-explorarea-fenomenelor-neobisnuite/) /**Dr.ª Mihaela MURARU-MÂNDREA
   
 **[16. Explorar os sonhos e o subconsciente](/articol/carti-dincolo-de-orizont-explorarea-viselor-si-subconstientului/) /** Cristina NEGREANU, escritora
   

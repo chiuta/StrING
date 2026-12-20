@@ -2,7 +2,7 @@
 title: Facebook — Seiten und Gruppen
 summary: Die Facebook-Seiten und -Gruppen des Centrul StrING.
 ---
-Die Gemeinschaft des Centrul StrING trifft sich auch auf Facebook. Die Beiträge der offiziellen Seite mit den Ankündigungen, Veranstaltungen und der monatlichen Aktivität des Zentrums seit 2022 gibt es jetzt auch hier: [alle Facebook-Beiträge](#/eticheta/facebook). Die Daten einiger Beiträge sind ungefähr (Facebook zeigt sie nicht immer vollständig an).
+Die Gemeinschaft des Centrul StrING trifft sich auch auf Facebook. Die Beiträge der offiziellen Seite mit den Ankündigungen, Veranstaltungen und der monatlichen Aktivität des Zentrums seit 2022 gibt es jetzt auch hier: [alle Facebook-Beiträge](#/eticheta/facebook). Die Datumsangaben einiger Beiträge sind nur annähernd richtig (Facebook zeigt sie nicht immer vollständig an).
 
 ## Die Seite des Zentrums
 

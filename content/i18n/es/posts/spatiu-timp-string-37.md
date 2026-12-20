@@ -3,7 +3,7 @@ title: "Espacio – Tiempo STRING 37"
 summary: "💥🌎🎬🎤 El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio…"
 tm: seg-assemble
 ---
-💥🌎🎬🎤 El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (F.T.M.B.), apoyó, el 4 de octubre, en la sede de la F.T.M.B., el proyecto «ESPACIO – TIEMPO STRING 37», proyecto financiado también por la F.T.M.B., conforme al Calendario de proyectos propios y en asociación con la F.T.M.B. para el año 2024.
+💥🌎🎬🎤 El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (F.T.M.B.), presentó, el 4 de octubre, en la sede de la F.T.M.B., el proyecto «ESPACIO – TIEMPO STRING 37», proyecto financiado también por la F.T.M.B., conforme al Calendario de proyectos propios y en asociación con la F.T.M.B. para el año 2024.
 
 📖🖋🎂🎊🎁 En esta ocasión, los miembros del Centrul StrING presentaron el volumen conmemorativo «ESPACIO – TIEMPO STRING 37», que realiza una incursión en el espacio-tiempo y también en el pensamiento cuántico humano, subrayando así no solo la pasión por la ciencia, sino también la capacidad de entrelazar el conocimiento con la creatividad, en vísperas del 37.º aniversario de actividad, el 6 de octubre.
 

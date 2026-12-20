@@ -1,9 +1,9 @@
 ---
 title: "Generalsekretär"
-summary: "Zuständig für die Pflege der Beziehungen zu staatlichen Institutionen, zur Zivilgesellschaft und der internen Beziehungen des Vereins. Autor - Alexandru-Ionuț Chiuță Geboren am 31. Januar…"
+summary: "Zuständig für die Pflege der Beziehungen zu staatlichen Institutionen und zur Zivilgesellschaft sowie der internen Beziehungen des Vereins. Autor - Alexandru-Ionuț Chiuță Geboren am 31. Januar…"
 tm: seg-assemble
 ---
-Zuständig für die Pflege der Beziehungen zu staatlichen Institutionen, zur Zivilgesellschaft und der internen Beziehungen des Vereins.
+Zuständig für die Pflege der Beziehungen zu staatlichen Institutionen und zur Zivilgesellschaft sowie der internen Beziehungen des Vereins.
 
 ## Autor
 

@@ -11,7 +11,7 @@ Responsabile della gestione dell’associazione e delle attività legate ai rapp
 
   [Andrei Alexandru](https://centrulstring.ro/author/aa2/ "Andrei Alexandru")
 
-  Studente presso l’Università Nazionale di Scienza e Tecnologia «Politehnica» di Bucarest, alla Facoltà di Ingegneria in Lingue Straniere.  
+  Studente presso l’Università Nazionale di Scienza e Tecnologia «Politehnica» di Bucarest, alla Facoltà di Ingegneria e Lingue Straniere.  
   Guida della 4ª generazione del Centro per la Scienza, la Prospettiva, la Creatività e la Finzione CSPCF — Centrul STRING dal 2018.  
   Membro del consiglio della Fondazione per la Gioventù del Municipio di Bucarest dal 2020.  
   Partecipante al Campo Atlantykron del 2014.  

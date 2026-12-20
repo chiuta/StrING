@@ -9,7 +9,7 @@ Für den Zirkel und die Clubs im Zentrum typische Aktivitäten:
 
 2. Herausgabe eigener Fanzines STRING, SATELIT-STRING, QUADRANT, der Zeitschrift STRING und Mitwirkung an der Herstellung der Zeitschrift Ouasar.
 
-3. Teilnahme an allen ROMCONs und Conventions der Gattung, organisiert von verschiedenen Zirkeln und Organisationen (auch der FNTSF) im Land: ARSFAN, HELION, WELLS – Timișoara; QUASAR – Iași; ACSF – Craiova;
+3. Teilnahme an allen ROMCONs und einschlägigen Conventions, organisiert von verschiedenen Zirkeln und Organisationen (auch der FNTSF) im Land: ARSFAN, HELION, WELLS – Timișoara; QUASAR – Iași; ACSF – Craiova;
 GENEZE – Buzău; PENTAGRAMA – Cluj-Napoca; NOI PENTRU VOI, A CINCEA DIMENSIUNE, NOVA 5,5 – Galați; BRAIN & BRANT und ANTARES – Brașov; ATLANTIS – Cernavodă; SFERA – Brăila; QUO VADIS – Giurgiu; REGII NISIPURILOR – Constanța; VLADIMIR COLIN – Oțelu Roșu; ARGONAUT – Târgoviște.
 
 4. Teilnahme an europäischen und weltweiten Science-Fiction-Conventions: FREUCON’92 – Deutschland, EUROCON ‘93 – England, EUROCON ‘94 – Timișoara, EUROCON und WORLDCON ‘95 – Großbritannien, EUROCON’96 – Spanien, WORLDCON’96 – USA.

@@ -7,7 +7,7 @@ footer.facebook=Facebook
 footer.contact=Kontakt
 stub.open=Website öffnen
 stub.foot=Centrul StrING — ohne Cookies, ohne Tracking.
-stub.noscript=Die Website funktioniert am besten mit aktiviertem JavaScript. Ohne es können Sie die Artikel direkt lesen:
+stub.noscript=Die Website funktioniert am besten mit aktiviertem JavaScript. Ohne JavaScript kannst du die Artikel direkt lesen:
 stub.pages=Seiten
 stub.nf=Seite nicht gefunden
 stub.nfp=Die gesuchte Seite existiert nicht.
@@ -47,7 +47,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 23|Erscheinungsbild
 24|Erscheinungsbild und Lesbarkeit
 25|Erscheinungsbild und Lesbarkeit: Thema, Farben, Textgröße (aktuell: {0})
-26|Das Aussehen von centrulstring.ro: grauer Hintergrund, Kopfbereich mit der Erde aus dem All, Menü in Großbuchstaben, Artikelliste mit Bildern
+26|Das Aussehen der Website centrulstring.ro: grauer Hintergrund, Kopfbereich mit der Erde aus dem All, Menü in Großbuchstaben, Artikelliste mit Bild links und Seitenleiste
 27|Bewegte Polarlichter und schwebende Hintergründe
 28|Automatisch
 29|Seitenleiste
@@ -117,7 +117,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 93|Zum Seitenende
 94|Zum Seitenanfang
 95|Das Vorlesen konnte nicht starten. Versuche eine andere Stimme.
-96|Audio-Vorlesung
+96|Vorlesefunktion
 97|Sprache
 98|Literatur
 99|Literatur
@@ -150,7 +150,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 126|Benutzerdefiniert
 127|Die Pyramide
 128|Automatische Präsentation starten
-129|Hauptsächlich
+129|Hauptmenü
 130|Video abspielen: {0}
 131|Alles zurücksetzen
 132|Zu den Standardfarben zurückkehren
@@ -162,7 +162,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 138|Umgebungsklang
 139|Kosmischer Klang
 140|Die Website unterstützen
-141|Das animierteste StrING-Thema: ein Partikelfeld, das seine Form wechselt (Pyramide, Saiten, Galaxie, DNA, Unendlichkeit, Buchstaben, Planet)
+141|Das am stärksten animierte StrING-Thema: ein Partikelfeld, das beim Scrollen seine Form wechselt (Pyramide, Saiten, Galaxie, DNA, Unendlichkeit, Buchstaben, Planet), dazu eigene Formen für jeden Bereich (Buch, Atom, Blume, Equalizer, Sternbild, Netz, Feuerwerk), sich verwandelnde Farben und Buchstaben, die sich neu zusammensetzen
 142|Das ruhige StrING-Thema: Tintenschwarz, Knochenweiß, Pyramidenrot
 143|Das helle StrING-Thema: Pergament, Schwarz und Rot
 144|Das StrING-Thema: schwingende Saiten, Rot und Bernstein auf Schwarz, bewegter Hintergrund
@@ -198,20 +198,20 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 174|unter 4,5 — schwer lesbar ✗
 175|Tage
 176|{0} von {1}
-177|{0} Bilder in der höchsten verfügbaren Auflösung. Klick zum Vergrößern; „Original“ öffnet die Datei in einem neuen Tab.
+177|{0} Bilder in der höchsten verfügbaren Auflösung. Klick zum Vergrößern; „Original“ öffnet die vollständige Datei.
 178|{0} Min.
 179|{0} Min. Lesezeit
 180|{0} Ergebnisse
 181|Zurück zur Startseite
 182|Karte laden
-183|Zeitmesser schließen
+183|Countdown schließen
 184|Bild schließen
 185|Dunkel
 186|Wissenschaft
 187|Nachrichten
 188|‚Schlagwörter‘
 189|← Artikel
-190|← Der Artikel
+190|← Zum Artikel
 191|← Schlagwörter
 192|← Veranstaltungen
 193|Bildende Kunst
@@ -250,10 +250,10 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 226|Über das Centrul StrING
 227|Der Zirkel und das Centrul STRING
 228|Dieser Artikel wurde nicht übersetzt; es wird der rumänische Originaltext angezeigt.
-229|Diesen Artikel in Ihrem Browser übersetzen
+229|Diesen Artikel in deinem Browser übersetzen
 230|Wird übersetzt…
-231|Die lokale Übersetzung ist für diese Sprache in Ihrem Browser nicht verfügbar.
-232|Automatische Übersetzung, lokal in Ihrem Browser erstellt (es wird nichts ins Internet gesendet).
+231|Die lokale Übersetzung ist für diese Sprache in deinem Browser nicht verfügbar.
+232|Automatische Übersetzung, lokal in deinem Browser erstellt (es wird nichts ins Internet gesendet).
 233|Sprache wählen
 234|Sprache suchen…
 235|Keine Sprache gefunden
@@ -289,7 +289,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 7|Die Wasserwelt erkunden
 8|Die Tierwelt erkunden
 9|Die unterirdische Welt erkunden
-10|Die Landwelt erkunden
+10|Die terrestrische Welt erkunden
 11|Die Mythologie der antiken Außerirdischen erkunden
 12|Pflanzenorganismen erkunden
 13|Durch technische Kreativität erkunden
@@ -324,7 +324,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 42|Raum-Zeit STRING ’37
 43|STRING wird 30
 44|STRING wird 35
-45|Das Centrul StrING auf der Astrofest 2025
+45|Das Centrul StrING auf dem Astrofest 2025
 46|Das Centrul STRING wünscht Ihnen ein frohes neues Jahr!
 47|Science-Fiction-Prosawettbewerb Atlantykron 2024
 48|Science-Fiction-Prosawettbewerb Atlantykron 36
@@ -334,7 +334,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 52|Telefon und E-Mail
 53|X
 54|YouTube-Kanäle
-55|Vorwort des Herausgebers
+55|Vorwort
 56|Die zusätzlichen Dimensionen definieren
 57|35 Jahre seit der Gründung des Centrul String
 58|Generalversammlung des StrING-Zirkels
@@ -345,7 +345,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 63|Der StrING-Zirkel vom 13. Januar
 64|Tschechisches Zentrum: Vorführung des Films „I killed Einstein, Gentlemen“
 65|Das Centrul StrING feierte 35 Jahre
-66|Das Centrul StrING auf der ASTROFEST 2023
+66|Das Centrul StrING auf dem ASTROFEST 2023
 67|Das Centrul StrING hat nach den Ferien seine Arbeit wieder aufgenommen
 68|Konferenz zur Festlegung der Prioritäten der Jugend für die künftigen Mandatsträger
 69|„ECOUL STRINGURILOR“: Vorstellung der Bände CUANTIC STRING 38 und ECOUL STRINGURILOR

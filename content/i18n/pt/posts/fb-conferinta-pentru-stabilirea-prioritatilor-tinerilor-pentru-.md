@@ -1,5 +1,5 @@
 ---
-title: "Conferência para definir as prioridades dos jovens junto dos futuros eleitos"
+title: "Conferência para estabelecer as prioridades dos jovens para os futuros eleitos"
 tm: seg-assemble
 ---
 De 12 a 14 de janeiro realizou-se a «Conferência para estabelecer as prioridades dos jovens para os futuros eleitos», organizada pelo Conselho da Juventude da Roménia.

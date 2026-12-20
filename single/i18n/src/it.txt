@@ -34,7 +34,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 10|Bianco puro, testo nero, linee spesse
 11|Blu notte con accenti ciano e viola
 12|Scegli tu i colori
-13|Animata
+13|Animato
 14|Mostra di più
 15|Arti
 16|Articolo casuale
@@ -49,7 +49,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 25|Aspetto e leggibilità: tema, colori, dimensione del testo (ora: {0})
 26|L’aspetto di centrulstring.ro: sfondo grigio, intestazione con la Terra vista dallo spazio, menu in maiuscolo, elenco di articoli con immagine a sinistra e barra laterale
 27|Aurore in movimento e sfondi fluttuanti
-28|Automatica
+28|Automatico
 29|Barra laterale
 30|CENTRO PER LA SCIENZA, LA PROSPETTIVA, LA CREATIVITÀ E LA FINZIONE – CENTRUL STRING
 31|Cerca
@@ -96,7 +96,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 72|Eventi
 73|Esplora per tema
 74|Facebook
-75|Molto chiara (Verdana)
+75|Molto chiaro (Verdana)
 76|Carattere
 77|Carattere di sistema
 78|Sfondo
@@ -121,9 +121,9 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 97|Lingua
 98|Letteratura
 99|Letteratura
-100|Chiara
-101|Più recenti
-102|Più vecchi
+100|Chiaro
+101|Più recente
+102|Più vecchio
 103|Media
 104|Menu
 105|Menu del piè di pagina
@@ -147,7 +147,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 123|Paragrafo precedente
 124|Paragrafo successivo
 125|Pausa
-126|Personalizzata
+126|Personalizzato
 127|La Piramide
 128|Avvia la presentazione automatica
 129|Principale
@@ -206,7 +206,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 182|Carica la mappa
 183|Chiudi il cronometro
 184|Chiudi l’immagine
-185|Scura
+185|Scuro
 186|Scienza
 187|Notizie
 188|«Etichette»
@@ -249,7 +249,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 225|Film di Atlantykron
 226|Il Centrul StrING
 227|Il Cenacolo e il Centrul STRING
-228|Questo articolo non è stato tradotto; viene mostrato il testo originale in rumeno.
+228|Questo articolo non è stato tradotto; viene mostrato il testo originale in romeno.
 229|Traduci questo articolo nel tuo browser
 230|Traduzione in corso…
 231|La traduzione locale non è disponibile per questa lingua nel tuo browser.
@@ -307,9 +307,9 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 25|La fisica quantistica e una mentalità costruttiva
 26|L’infinità della creatività
 27|L’infinitesimale biologico
-28|L’infinito: il punto in cui il Finito respira il Trascendente
-29|L’infinito oltre la Matematica e… dentro la Matematica
-30|L’infinito nella Biologia. La vita è infinita?
+28|L’infinito: sul punto in cui il Finito respira il Trascendente
+29|L’infinito oltre la matematica e… dentro la matematica
+30|L’infinito in biologia. La vita è infinita?
 31|L’infinito nell’opera di Eminescu
 32|L’infinito nel corso della storia dell’umanità
 33|L’infinito attraverso gli occhi dell’ermetismo
@@ -353,7 +353,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 71|Incontro con i membri di ASFAN: la proposta dell’alleanza ARES
 72|Riunione mensile del 19 gennaio 2024
 73|«UNA NOTTE FANTASTICA PER LA PACE»: firma dell’alleanza ARES
-74|I premiati del Centrul StrING a ATLANTYKRON 2022
+74|I premiati del Centrul StrING ad ATLANTYKRON 2022
 75|«Scuola estiva per giovani» organizzata dalla FTMB
 76|Cortometraggi di fantascienza realizzati ad ATLANTYKRON
 77|«SPAZIO – TEMPO STRING 37»: progetto sostenuto presso la sede della FTMB
@@ -375,7 +375,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 93|Una notte fantastica per gli esploratori: «Oltre l’orizzonte»
 94|Una notte fantastica per INFINIT
 95|Tra le intelligenze — una serata diversa, l’8 maggio 2026
-96|La realizzazione del volume anniversario SPAZIO – TEMPO STRING 37
+96|La realizzazione del volume celebrativo SPAZIO – TEMPO STRING 37
 97|La Rivista
 98|String Fanzine
 99|Spazio – Tempo STRING 37

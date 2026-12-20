@@ -115,10 +115,11 @@ html[data-theme=animata]::before{content:"";position:fixed;inset:-25%;z-index:-2
 #aspect::backdrop{background:rgba(0,0,0,.6)}
 #aspect h2{margin:.1em 0 .6em}#aspect fieldset{border:1px solid var(--line);border-radius:12px;margin:0 0 1rem;padding:.7rem .9rem}
 #aspect legend{padding:0 .4rem;font-weight:700;color:var(--acc)}
-#aspect .opts{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+#aspect .opts{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
 .opt{display:flex;gap:.7rem;align-items:center;border:1px solid var(--line);border-radius:12px;padding:.5rem .7rem;cursor:pointer;min-height:44px}
 .opt:has(input:checked){border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
 .opt input{accent-color:var(--acc);width:1.1rem;height:1.1rem}.opt small{display:block;color:var(--mut);font-size:.78rem;line-height:1.3}
+.opt>span:not(.sw){min-width:0;overflow-wrap:anywhere} /* cuvinte foarte lungi (hy: „Կերպարանափոխություն”) ieșeau din cartonaș */
 .sw{flex:0 0 38px;height:38px;border-radius:50%;border:2px solid var(--line);background:linear-gradient(135deg,var(--a) 0 50%,var(--b) 50% 72%,var(--c) 72%)}
 .sw.an{background:conic-gradient(#3b1d8f,#00d4ff,#ff4fd8,#3b1d8f);animation:aur 8s linear infinite}
 #aspect .cust{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}#aspect .cust p,#aspect .cust button{grid-column:1/-1}
@@ -128,7 +129,9 @@ html[data-theme=animata]::before{content:"";position:fixed;inset:-25%;z-index:-2
 #aspect select,#aspect button{font:inherit;background:var(--bg2);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;min-height:44px}
 #aspect .btn{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:700}
 #aspect .acts{display:flex;gap:.6rem;justify-content:space-between;flex-wrap:wrap}
-#aspect .read{display:grid;gap:.7rem}#aspect #cr{margin:0;font-size:.9rem}
+#aspect .read{display:grid;grid-template-columns:minmax(0,1fr);gap:.7rem}#aspect #cr{margin:0;font-size:.9rem}
+/* telefon: fieldset-ul are implicit min-width:min-content (lățimea celei mai lungi opțiuni din „Font”), ceea ce lărgea dialogul peste ecran și tăia glisoarele */
+#aspect fieldset,#aspect label{min-width:0}#aspect select{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis}#aspect input[type=range]{margin:0}
 [tabindex="-1"]:focus,[data-theme^=contrast] [tabindex="-1"]:focus-visible{outline:none!important}
 
 /* ---- Safari / iOS / viteză ---- */
@@ -145,7 +148,8 @@ input,select,textarea{font-size:16px}
 img{-webkit-user-drag:none}
 #bg,.hero canvas{-webkit-transform:translateZ(0);transform:translateZ(0)}
 .band,.card{content-visibility:auto;contain-intrinsic-size:auto 420px}
-.hero,.band:first-of-type{content-visibility:visible}
+.hero,.band:first-of-type,.grid>.card:nth-child(-n+4),[data-theme=centrul] .ro-main>.bgi-articole{content-visibility:visible} /* prima bandă (în tema Centrul e „Ultimele articole”, mutată sus cu order) și primele 4 carduri se așază de la prima imagine la dimensiunea reală: altfel CLS ≈ 0,06 (1280 px) – 0,19 (768 px) */
+@media (scripting:enabled){body:has(>main#app:empty) :is(header.top,.foot){visibility:hidden}} /* până la prima randare a aplicației (JS activ) învelișul static nu se desenează: pe procesoare lente subsolul „sărea” de sub antet la sfârșitul paginii (CLS ≈ 0,07) și se vedea o clipă antetul în tema/limba implicită */
 @media(max-width:760px),(pointer:coarse){
   .band .card,.band .qr-card,.wrap.post,.wrap.page{-webkit-backdrop-filter:none;backdrop-filter:none}
   html[data-theme=animata]::before{filter:blur(40px);animation:none}
@@ -507,7 +511,8 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 @media(max-width:760px){.lg-btn{min-height:44px}}
 :root:not([data-theme=centrul]) .top .lg-btn{order:8;margin-inline-start:auto}
 :root:not([data-theme=centrul]) .top #tema{order:9;margin-inline-start:.4rem}
-@media(max-width:1100px){:root:not([data-theme=centrul]) .top .lg-btn{order:1;margin-inline-start:auto}:root:not([data-theme=centrul]) .top #tema{order:2;margin-inline-start:.4rem}}
+@media(max-width:1100px){:root:not([data-theme=centrul]) .top .lg-btn{order:1;margin-inline-start:auto}:root:not([data-theme=centrul]) .top #tema{order:2;margin-inline-start:.4rem}
+ [dir=rtl]:root:not([data-theme=centrul]) .top #tema{margin-left:.5rem;margin-right:.4rem}} /* RTL: marginile fizice „auto/.5rem” ale butonului Aspect împrăștiau grupul de butoane din antet */
 /* rând în meniul de telefon */
 .lg-row{display:none;align-items:center;gap:.6rem;width:100%;min-height:48px;padding:.4rem .9rem;border:1px solid var(--line);border-radius:12px;background:none;color:var(--fg);font:inherit;font-size:.82rem;letter-spacing:.06em;text-align:start;cursor:pointer}
 .lg-row .lg-go{margin-inline-start:auto;font-size:1.3rem;line-height:1}
@@ -580,7 +585,7 @@ html.lg-lock{overflow:hidden}
 [dir=rtl] .ro-tk{direction:rtl}
 [dir=rtl][data-theme=centrul] .ro-wt::before,[dir=rtl][data-theme=centrul] .sect::before{left:auto;right:-5px}
 [dir=rtl][data-theme=centrul] .ro-cat:not(.ro-in){left:auto;right:20px}
-[dir=rtl][data-theme=centrul] .ro-r{text-align:left;align-items:flex-start}
+[dir=rtl][data-theme=centrul] .ro-r{text-align:left;align-items:flex-end}
 [dir=rtl][data-theme=centrul] .ro-big{margin-right:0;margin-left:40px}
 [dir=rtl][data-theme=centrul] .card-body{padding:0 10px 0 0}
 [dir=rtl][data-theme=centrul] nav#menu a[href="#/articole"]{margin-left:0;margin-right:auto}
@@ -588,6 +593,25 @@ html.lg-lock{overflow:hidden}
 [dir=rtl][data-theme=centrul] .nv>a::after{margin:-3px 8px 0 0}
 [dir=rtl] .card-body>p:not(.meta){text-align:justify}
 [dir=rtl] .toc ol,[dir=rtl] .prose ul,[dir=rtl] .prose ol{padding-inline-start:1.6rem;padding-inline-end:0}
+/* idiș – completări (margini, aliniere, indentări și poziții care rămâneau „fizice”; verificat la 1280/768/390 px) */
+@media(max-width:760px){[dir=rtl] #lgdlg{left:0;right:0}} /* foaia de jos a selectorului de limbă: regula de mai sus o muta ~10 px în afara ecranului */
+[dir=rtl] .btn{margin:.3rem 0 .3rem .4rem}
+[dir=rtl] .chips span{margin-left:0;margin-right:.3rem}
+[dir=rtl] .more{text-align:left}[dir=rtl][data-theme=centrul] .more{text-align:right}
+[dir=rtl] .pn a.r{text-align:left}
+[dir=rtl] .prose:not([dir=ltr]) blockquote{border-left:0;border-right:3px solid var(--acc2);border-radius:8px 0 0 8px}
+[dir=rtl] .flogo{margin-right:0;margin-left:.5rem}
+[dir=rtl] .lb-prev{left:auto;right:.5rem}[dir=rtl] .lb-next{right:auto;left:.5rem}
+[dir=rtl][data-theme=centrul] .ro-fm{text-align:right}
+[dir=rtl][data-theme=centrul] .ro-fl .sub{margin:.2rem 1rem .2rem 0}
+[dir=rtl][data-theme=centrul] .ro-ml .sub{margin:.4rem 1rem 0 0}
+[dir=rtl][data-theme=centrul] .ro-sf button{border-left:1px solid #bbb;border-right:0}
+[dir=rtl][data-theme=centrul] nav#menu .sub .sub{left:auto;right:100%}
+[dir=rtl][data-theme=centrul] nav#menu .sub li:has(>.sub)>a::after{margin-left:0;margin-right:10px}
+@media(max-width:900px){
+ [dir=rtl][data-theme=centrul] nav#menu .sub a{padding:8px 36px 8px 20px!important}
+ [dir=rtl][data-theme=centrul] .sub .sub a{padding-left:20px!important;padding-right:52px!important}
+}
 /* ===== Meniul de telefon (tema Centrul, ≤900 px): rânduri pline, submeniuri pliabile, derulabil de sus; rândul „Limba” primul ===== */
 .nv-t{display:none}
 @media(max-width:900px){
@@ -623,3 +647,45 @@ html.lg-lock{overflow:hidden}
 .qi[data-s=ok]{border-inline-start-color:#1aa968}.qi[data-s=bad]{border-inline-start-color:#e0483d}.qi[data-s=info]{border-inline-start-color:#4a8fe0}
 .qv{text-align:end;overflow-wrap:anywhere}
 .prose[aria-busy="true"]{min-height:60vh}
+/* ===== Tipografie pe scripturi (30 de limbi; verificat în Chromium cu fonturi CJK/armene/ebraice) ===== */
+:lang(ko){word-break:keep-all} /* coreeana se desparte la spații, nu în mijlocul cuvântului („역사|는”) */
+:lang(ja){line-break:strict}   /* fără rupturi interzise înaintea kana mici, ー, semnelor de punctuație */
+:lang(yi) :is(.eyebrow,.sect,.brand,nav#menu a,details.toc summary,.cdb-n){letter-spacing:0} /* spațierea literelor (.14–.3em) rupe cuvintele ebraice; rămâne doar la scriptul latin */
+:lang(ja),:lang(zh){text-autospace:normal} /* spațiu fin între ideograme și litere/cifre latine (Centrul StrING創立から39年); nu și în coreeană, unde particulele se lipesc de cuvântul latin (1987년) */
+/* tătara crimeeană (alfabet latin) are İ/ı ca turca, dar Chromium nu are reguli de majuscule pentru «crh» (i → I): fără majuscule automate */
+:lang(crh) :is(nav#menu a,.sect,.ro-wt,.ro-h1t,.ro-fm h2,.ro-cp,.eyebrow,details.toc summary,.cdb-n,.lg-row){text-transform:none!important}
+/* ===== A11Y: contrast, focalizare, mișcare, reflow (WCAG 2.2 AA) — bloc separat, la sfârșitul fișierului ===== */
+/* etichetă de categorie și „Citește mai mult”: elemente doar ale temei Centrul (aria-hidden, tabindex=-1); în celelalte teme n-aveau stil și apăreau ca text rătăcit sub copertă (contrast 1–3:1) */
+:root:not([data-theme=centrul]) .ro-cat,:root:not([data-theme=centrul]) .ro-more{display:none}
+/* 1.4.3: butonul plin își păstrează culoarea textului (--on) și la :hover; a:hover{color:var(--fg)} îl făcea ilizibil pe gradientul de accent în 7 teme (contrast 1,2–2,3:1) */
+.btn:not(.ghost):hover,.btn:not(.ghost):focus-visible{color:var(--on)}
+/* substituent (placeholder): culoarea implicită a browserului (#757575) nu atinge 4,5:1 pe fundalurile temelor */
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
+/* 1.4.10: un card în afara ecranului primea lățime intrinsecă de 420px și lărgea pagina (derulare orizontală pe #/articole sub ~420px); doar înălțimea rămâne estimată */
+.band,.card{contain-intrinsic-size:none auto 420px}
+/* 2.4.11: antetul lipicios nu acoperă elementul focalizat / ținta unui salt la titlu */
+:root:not([data-theme=centrul]){scroll-padding-top:calc(var(--tph,64px) + 12px)}
+/* 1.4.13: meniul desfăcut la hover/focus poate fi închis cu Esc fără a muta cursorul sau focalizarea (vezi .nv-off în template) */
+@media(min-width:901px){[data-theme=centrul] .nv.nv-off>.sub{display:none!important}}
+/* 2.2.2: butonul de pauză al titlurilor care se schimbă singure (doar în Centrul, unde apare banda cu titluri) */
+.ro-tkp{display:none}
+[data-theme=centrul] .ro-tkp{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:28px;height:28px;margin-inline:.7rem 0;padding:0 .4rem;background:none;border:1px solid rgba(255,255,255,.55);border-radius:3px;color:#fff;font:700 10px/1 Arial,sans-serif;letter-spacing:0;cursor:pointer}
+[data-theme=centrul] .ro-tkp:hover{background:rgba(255,255,255,.2);border-color:#fff;color:#fff}
+@media(max-width:900px){[data-theme=centrul] .ro-tkp{display:none}}
+/* Centrul: meniul stă peste fotografia antetului (text #333 pe albastru/gri închis = 1,4:1): bandă translucidă dedesubt, pe toată lățimea; culoarea de hover/curent îndeajuns de închisă pe ea */
+[data-theme=centrul] header.top{overflow-x:clip}
+[data-theme=centrul] .ro-nav{z-index:1}
+[data-theme=centrul] .ro-nav::before{content:"";position:absolute;top:0;bottom:0;left:-100vw;right:-100vw;background:rgba(255,255,255,.88);z-index:-1;pointer-events:none}
+[data-theme=centrul] nav#menu a:hover,[data-theme=centrul] nav#menu a[aria-current]{color:#b3261e}
+[data-theme=centrul] nav#menu a[href="#/articole"]:hover{background-color:#b3261e;color:#fff}
+[data-theme=centrul] .btn:hover,[data-theme=centrul] .ro-more:hover{background:#b3261e}
+@media(max-width:900px){[data-theme=centrul] .ro-nav::before{display:none}}
+/* inel de focalizare vizibil pe fundalul negru al benzii de sus, pe fotografia antetului și pe pictogramele sociale */
+[data-theme=centrul] .ro-bar :focus-visible{outline-color:#fff;outline-offset:-4px}
+[data-theme=centrul] .ro-ban :focus-visible{outline:3px solid #000;outline-offset:2px;box-shadow:0 0 0 2px #fff}
+[data-theme=centrul] .ro-soc a:focus-visible{outline:3px solid #000;outline-offset:2px}
+/* 2.3.3 / 2.2.2: la „mișcare redusă” (sistem) și la „Fără animații și mișcare” (Aspect) se opresc și animațiile de pe elementul rădăcină și de pe pseudo-elemente (.band::before, html::before) */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+html[data-calm="1"],html[data-calm="1"]::before,html[data-calm="1"]::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+/* culori forțate (Windows High Contrast): pictograma de căutare din meniul Centrul e un fundal SVG alb pe negru, fără text; fără asta ar rămâne un pătrat gol */
+@media(forced-colors:active){[data-theme=centrul] nav#menu a[href="#/articole"]{forced-color-adjust:none;outline:2px solid ButtonText;outline-offset:-2px}}

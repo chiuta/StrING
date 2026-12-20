@@ -1,6 +1,6 @@
 ---
 title: "Книги"
-summary: "Centenarium StrING (2017) STRING: 30 лет (2017) STRING: 35 лет (2022) За горизонтом (2024) Пространство-Время, STRING ’37 (2024) Автор - Centrul STRING Центр науки, прогнозирования, творчества и фикции, сокращённо Centrul STRING, — некоммерческая ассоциация исследователей…"
+summary: "Centenarium StrING (2017) STRING: 30 лет (2017) STRING: 35 лет (2022) За горизонтом (2024) Пространство-Время, STRING ’37 (2024) Автор — Centrul STRING Центр науки, прогнозирования, творчества и фикции, сокращённо Centrul STRING, — некоммерческая ассоциация исследователей…"
 tm: seg-assemble
 ---
 [Centenarium StrING](/articol/centenarium-string/) (2017)

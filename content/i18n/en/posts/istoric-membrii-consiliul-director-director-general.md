@@ -11,7 +11,7 @@ In charge of the management of the association and of activities related to inte
 
   [Andrei Alexandru](https://centrulstring.ro/author/aa2/ "Andrei Alexandru")
 
-  Student at the “Politehnica” National University of Science and Technology of Bucharest, at the Faculty of Engineering in Foreign Languages.  
+  Student at the National University of Science and Technology “Politehnica” Bucharest, at the Faculty of Engineering in Foreign Languages.  
   Leader of the 4th generation of the Centre for Science, Foresight, Creativity and Fiction CSPCF — Centrul STRING since 2018.  
   Member of the board of the Youth Foundation of the Municipality of Bucharest since 2020.  
   Participant in the Atlantykron Camp in 2014.  

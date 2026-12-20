@@ -3,7 +3,7 @@ title: "Entre inteligencias — una velada diferente, el 8 de mayo de 2026"
 summary: "Una noche fantástica • 8 de mayo de 2026, a partir de las 17:00 Sede de la FTMB • Calea Șerban Vodă 213-217, Bucarest • Entrada libre ¿Qué es, al fin y al cabo, la inteligencia? La que vive en nosotros. La…"
 tm: seg-assemble
 ---
-**Una noche fantástica • 8 de mayo de 2026, desde las 17:00** **Sede de la FTMB • Calea Șerban Vodă 213-217, Bucarest** **•** **Entrada libre**
+**Una noche fantástica • 8 de mayo de 2026, a partir de las 17:00** **Sede de la FTMB • Calea Șerban Vodă 213-217, Bucarest** **•** **Entrada libre**
 
 ---
 

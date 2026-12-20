@@ -15,7 +15,7 @@ on the theme: QUANTUM
 
 1. **“Take-home” works, maximum 10 pages, are to be handed to one of the jury members by 6 August 2025, 6:00 pm.** (works may be: SF stories, articles, essays)
 
-****The winners will receive diplomas, cash prizes (I – 300, II – 200, III – 100 lei) with the support of FTMB, and will have their works published in the volume “CUANTIC, StrING 38”, launched on 3 October 2025, for both contests.****
+****The winners will receive diplomas, cash prizes (1st – 300, 2nd – 200, 3rd – 100 lei) with the support of FTMB, and will have their works published in the volume “CUANTIC, StrING 38”, launched on 3 October 2025, for both contests.****
 
 2. “ONE A DAY”
 

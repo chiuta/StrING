@@ -6,14 +6,14 @@ tm: seg-assemble
 
 СОДЕРЖАНИЕ  
 Д-р Mihaela Muraru – Mândrea – История  
-George Anania & Romulus Bărbulescu – Призыв к новой волне  
+George Anania & Romulus Bărbulescu – В защиту новой волны  
 Adrian Bănuță / STRadaINGinerilor  
 Ionuț Bănuță – M – кубическая константа String / Птицелов  
 Nicu Cozma – Год приносит не то, что приносит «String» / Элементы пропаганды в научно-фантастическом кино  
-Проф. д-р инж. Ion N. Chiuță, д-р инж. науч. сотр. Alexandru Chiuță, инж. Daniel Botoagă – Урбанизация и изменение климатических факторов  
+Проф. д-р инж. Ion N. Chiuță, д-р инж., ст. преп. Alexandru Chiuță, инж. Daniel Botoagă – Урбанизация и изменение климатических факторов  
 Robert David – Литературный кружок String / Альтернативные маршруты  
 Dan Farcaș – Ion Hobana и Неопознанные Аэрокосмические Явления  
-Cristina Ghidoveanu – Литературный кружок String / Древняя история  
+Cristina Ghidoveanu – Литературный кружок String / Старая история  
 Ștefan Ghidoveanu – Звезда, улетевшая далеко  
 Mihail Grămescu – Покрывало Исиды / Шаг сверху  
 Cătălin Badea-Gheracostea – Поэтика Mihail Grămescu  

@@ -4,7 +4,7 @@ tm: seg-assemble
 ---
 [📄 Open the PDF](/media/pdf/DINCOLO-DE-ORIZONT-2024.pdf)
 
-## An incursion into the anthropology of human exploration
+## A foray into the anthropology of human exploration
 
 **[1. Introduction](/articol/carti-dincolo-de-orizont-introducere/)  /**Dr. Eugen Dan CADARU
   

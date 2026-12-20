@@ -1,5 +1,5 @@
 ---
-title: "La realizzazione del volume anniversario SPAZIO – TEMPO STRING 37"
+title: "La realizzazione del volume celebrativo SPAZIO – TEMPO STRING 37"
 summary: "Il Centrul STRING ha avviato la propria attività nel nuovo anno creativo, a partire dal 6 settembre 2024, con l’argomento SPAZIO – TEMPO STRING 37. Sono state fissate le tappe dell’anniversario dell’associazione, dal…"
 tm: seg-assemble
 ---

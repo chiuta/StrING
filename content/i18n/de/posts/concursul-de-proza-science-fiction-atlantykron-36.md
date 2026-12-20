@@ -1,6 +1,6 @@
 ---
 title: "Science-Fiction-Prosawettbewerb Atlantykron 36"
-summary: "ZENTRUM FÜR WISSENSCHAFT, PROSPEKTIVE, KREATIVITÄT UND FIKTION – CENTRUL STRING 1987 – 2025 KÜNDIGT DEN LITERARISCHEN SF-WETTBEWERB AN zum Thema: QUANTISCH 1. „Take-home“-Arbeiten…"
+summary: "ZENTRUM FÜR WISSENSCHAFT, PROSPEKTIVE, KREATIVITÄT UND FIKTION – CENTRUL STRING 1987 – 2025 KÜNDIGT DEN LITERARISCHEN SF-WETTBEWERB AN zum Thema: QUANTISCH 1. Hausarbeiten…"
 tm: seg-assemble
 ---
 ZENTRUM FÜR WISSENSCHAFT, PROSPEKTIVE, KREATIVITÄT UND FIKTION – **CENTRUL STRING**
@@ -9,13 +9,13 @@ ZENTRUM FÜR WISSENSCHAFT, PROSPEKTIVE, KREATIVITÄT UND FIKTION – **CENTRUL S
 
 **1987** – **2025**
 
-**KÜNDIGT** **DEN LITERARISCHEN****SF-WETTBEWERB AN**
+**KÜNDIGT** **DEN LITERARISCHEN** **SF-WETTBEWERB AN**
 
 zum Thema: QUANTISCH
 
-1. **„Take-home“-Arbeiten, höchstens 10 Seiten, sind bis zum 6. August 2025, 18:00 Uhr, bei einem der Jurymitglieder abzugeben.** (Arbeiten können sein: SF-Erzählungen, Artikel, Essays)
+1. **Hausarbeiten, höchstens 10 Seiten, sind bis zum 6. August 2025, 18:00 Uhr, bei einem der Jurymitglieder abzugeben.** (Arbeiten können sein: SF-Erzählungen, Artikel, Essays)
 
-****Die Gewinner erhalten Urkunden, Geldpreise (I – 300, II – 200, III – 100 Lei) mit Unterstützung der FTMB, und ihre Werke werden im Band „QUANTISCH, StrING 38“ veröffentlicht, der am 3. Oktober 2025 für beide Wettbewerbe vorgestellt wird.****
+****Die Preisträger erhalten Urkunden, Geldpreise (I – 300, II – 200, III – 100 Lei) mit Unterstützung der FTMB, und ihre Werke werden im Band „QUANTISCH, StrING 38“ veröffentlicht, der am 3. Oktober 2025 für beide Wettbewerbe vorgestellt wird.****
 
 2. „EINE PRO TAG“
 

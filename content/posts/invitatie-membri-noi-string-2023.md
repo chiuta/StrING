@@ -7,7 +7,7 @@ cover: /media/2023/10/cropped-logo_string_white_small.png
 source: https://centrulstring.ro/invitatie-membri-noi-string-2023/
 draft: false
 ---
-![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/string-logo.png)
+![](/media/2023/10/string-logo.png)
 
 CENTRUL STRING – 1987
 

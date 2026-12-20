@@ -3,7 +3,7 @@ title: "INVITACIÓN: NUEVOS MIEMBROS STRING 2023"
 summary: "CENTRUL STRING – 1987 EL CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN se fundó el 3 de octubre de 1987 en la UNIVERSIDAD POLITÉCNICA DE BUCAREST, en la Facultad de ENERG…"
 tm: seg-assemble
 ---
-![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/string-logo.png)
+![](/media/2023/10/string-logo.png)
 
 CENTRUL STRING – 1987
 
@@ -27,7 +27,7 @@ organizados especialmente para darlos a conocer al público especializado.
 la cuerda y las dimensiones, las exploraciones (espaciales, terrestres, mentales, interdimensionales, etc.)
 
 Al estar en vísperas de elaborar proyectos importantes, deseamos recibir nuevos miembros de entre los  
-estudiantes vanguardistas y no solo…**Les esperamos en el móvil:  
+estudiantes vanguardistas y no solo…**Esperamos tu llamada al móvil:  
 0722 303 529, Mihaela, 0744 954 444, Andrei**
 
 ![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/CenalculSTRING.jpg)

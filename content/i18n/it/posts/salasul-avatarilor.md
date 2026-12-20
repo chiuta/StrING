@@ -1,6 +1,6 @@
 ---
 title: "la dimora degli avatar"
-summary: "1. Primordiale 2. La dimora degli avatar 3. La preghiera dell’avatar 4. La semina della pietra 5. Sotto il tuo soffio 6. Pellegrino 7. Terrestri 8. Y(Pitagora) 9. Addizione 10. Tramonto 11. Non accolti 12. Genitori del corpo…"
+summary: "1. Primordiale 2. La dimora degli avatar 3. La preghiera dell’avatar 4. La semina della pietra 5. Sotto il tuo soffio 6. Pellegrino 7. Terrestri 8. Y(Pitagora) 9. Aggiunta 10. Tramonto 11. Non accolti 12. Genitori del corpo…"
 tm: seg-assemble
 ---
 1. Primordiale
@@ -11,7 +11,7 @@ tm: seg-assemble
 6. Pellegrino
 7. Terrestri
 8. Y(Pitagora)
-9. Addizione
+9. Aggiunta
 10. Tramonto
 11. Non accolti
 12. Genitori del corpo

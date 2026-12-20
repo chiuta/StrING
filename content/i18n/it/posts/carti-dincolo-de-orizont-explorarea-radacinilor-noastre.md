@@ -1,6 +1,6 @@
 ---
 title: "Esplorare le nostre radici"
-summary: "Intenzioni e metodo: Struttura genetica della popolazione della Romania: Il Paleolitico: «La Vecchia Europa»: L’arrivo degli indoeuropei: L’età del fer…"
+summary: "Intenzioni e metodo: Struttura genetica della popolazione della Romania: Il Paleolitico: «La Vecchia Europa»: L’arrivo degli indoeuropei: L’età del ferro…"
 tm: seg-assemble
 ---
 > ***Intenzioni e metodo***: ***Struttura genetica della popolazione della Romania***: ***Il Paleolitico***: ***«La Vecchia Europa»***: ***L’arrivo degli indoeuropei***: ***L’età del ferro e l’influenza celtica***: ***Paradigmi della storia***: ***Le invasioni delle popolazioni della steppa***: ***Burebista e Decebalo***: ***La Dacia romana***: ***I Daci liberi e i Goti***: ***Il dominio slavo e bulgaro***: ***L’arrivo degli Ungheresi***: ***La fondazione dei Principati Romeni***: ***Gli insegnamenti della nostra storia***:

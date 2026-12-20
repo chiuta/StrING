@@ -1,6 +1,6 @@
 ---
 title: "Фильмы Atlantykron"
-summary: "Научно-фантастические короткометражки, снятые членами Centrul STRING на Atlantykron Автор - Centrul STRING Центр науки, прогнозирования, творчества и фикции, сокращённо…"
+summary: "Научно-фантастические короткометражки, снятые членами Centrul STRING на Atlantykron Автор — Centrul STRING Центр науки, прогнозирования, творчества и фикции, сокращённо…"
 tm: seg-assemble
 ---
 Научно-фантастические короткометражки, снятые членами Centrul STRING в рамках Atlantykron

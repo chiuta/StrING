@@ -1,6 +1,6 @@
 ---
 title: "Unter Intelligenzen — ein besonderer Abend am 8. Mai 2026"
-summary: "Eine phantastische Nacht • 8. Mai 2026, ab 17:00 Uhr FTMB-Sitz • Calea Șerban Vodă 213–217, Bukarest • Eintritt frei Was ist eigentlich Intelligenz ? Die, die in uns lebt. Die…"
+summary: "Eine phantastische Nacht • 8. Mai 2026, ab 17:00 Uhr FTMB-Sitz • Calea Șerban Vodă 213–217, Bukarest • Eintritt frei Was ist eigentlich Intelligenz? Die, die in uns lebt. Die…"
 tm: seg-assemble
 ---
 **Eine phantastische Nacht • 8. Mai 2026, ab 17:00 Uhr** **FTMB-Sitz • Calea Șerban Vodă 213–217, Bukarest** **•** **Eintritt frei**

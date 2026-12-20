@@ -1,6 +1,6 @@
 ---
 title: "Membres"
-summary: "Conseil d’administration Groupe de représentation Groupe d’experts Équipe de coordinateurs Auteur - Centrul STRING Le Centre pour les sciences, la prospective, la créativité et…"
+summary: "Conseil d’administration Groupe de représentation Groupe d’experts Équipe de coordinateurs Auteur - Centrul STRING Le Centre pour les Sciences, la Prospective, la Créativité et…"
 tm: seg-assemble
 ---
 [**Conseil d’administration**](/articol/istoric-membrii-consiliul-director/)

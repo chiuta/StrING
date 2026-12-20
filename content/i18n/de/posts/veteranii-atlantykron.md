@@ -1,5 +1,5 @@
 ---
-title: "Die Veteranen von Atlantykron"
+title: "Atlantykron-Veteranen"
 summary: "2008 Autor - Centrul STRING Das Zentrum für Wissenschaft, Prospektive, Kreativität und Fiktion, kurz Centrul STRING, ist ein gemeinnütziger Verein von Forschern…"
 tm: seg-assemble
 ---

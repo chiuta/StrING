@@ -2,9 +2,9 @@
 title: Acerca del Centrul StrING
 summary: El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción (CSPCF) — historia, objetivo, departamentos.
 ---
-El **Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción (CSPCF)**, en breve **Centrul StrING**, es una asociación sin ánimo de lucro de investigadores de las ciencias técnicas y humanísticas, de las ciencias prospectivas y la futurología, de la creatividad, la inventiva y la innovación, de la creación literaria y artística.
+El **Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción (CSPCF)**, abreviado **Centrul StrING**, es una asociación sin ánimo de lucro de investigadores de las ciencias técnicas y humanísticas, de las ciencias prospectivas y la futurología, de la creatividad, la inventiva y la innovación, de la creación literaria y artística.
 
-Sus raíces están en el **Cenáculo STRING** (Cenaclul STRING), fundado de manera informal en 1987 en la Facultad de Energética de la Politehnica de Bucarest, y en la revista **STRING** (primer número en 1990). La historia completa está en la sección [Acerca de](#/eticheta/despre).
+Sus raíces están en el **Cenáculo STRING** (Cenaclul STRING), fundado de manera informal en 1987 en la Facultad de Energética de la Politécnica de Bucarest, y en la revista **STRING** (primer número en 1990). La historia completa está en la sección [Acerca de](#/eticheta/despre).
 
 ## Departamentos
 
@@ -14,7 +14,7 @@ Sus raíces están en el **Cenáculo STRING** (Cenaclul STRING), fundado de mane
 - Cenáculo «STRING» — la redacción de la revista STRING
 - Cine’SF — videoclips, películas, documentales
 - Club Música de STRING — composición, interpretación, danza
-- El Club de los Astros — astronomía, cosmonáutica, ufología, observatorio astronómico
+- Club de los Astros — astronomía, cosmonáutica, ufología, observatorio astronómico
 
 ## Este sitio
 

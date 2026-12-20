@@ -3,7 +3,7 @@ title: "CONVITE: NOVOS MEMBROS STRING 2023"
 summary: "CENTRUL STRING – 1987 O CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO foi fundado a 3 de outubro de 1987 na UNIVERSIDADE POLITÉCNICA DE BUCARESTE, na Faculdade de ENERG…"
 tm: seg-assemble
 ---
-![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/string-logo.png)
+![](/media/2023/10/string-logo.png)
 
 CENTRUL STRING – 1987
 
@@ -18,7 +18,7 @@ Os seus membros têm profissões diferentes e pertencem a várias gerações, ma
 
 **«O StrING» ocupa-se da inovação na ciência, na filosofia, na literatura e na arte**
 
-Os resultados das pesquisas, a literatura criada… etc. são apresentados por ocasião de eventos  
+Os resultados das investigações, a literatura criada… etc. são apresentados por ocasião de eventos  
 organizados especialmente para os dar a conhecer ao público especializado.
 
 **Art. 2.º, ESTATUTO**: *O C.S.P.C.F. tem uma duração de funcionamento ilimitada e fornece o quadro legal organizativo necessário para os jovens e os adultos interessados em ampliar e aprofundar os conhecimentos nos domínios: das ciências de fronteira e da complexidade, da criação literária e artística, do desenvolvimento e da estimulação da criatividade, da imaginação e da inventiva na esfera da investigação e da inovação.*

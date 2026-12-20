@@ -1,6 +1,6 @@
 ---
 title: "Actividades realizadas por los miembros de STRING"
-summary: "Actividades propias del cenáculo y de los clubes del centro: 1. Organización del evento nacional de SF ROMCON’ 90. 2. Publicación de fanzines propios STRING, SATELIT-STRING, QU…"
+summary: "Actividades propias del cenáculo y de los clubes del centro: 1. Organización del evento nacional de CF ROMCON’ 90. 2. Publicación de fanzines propios STRING, SATELIT-STRING, QU…"
 tm: seg-assemble
 ---
 Actividades propias del cenáculo y de los clubes del centro:

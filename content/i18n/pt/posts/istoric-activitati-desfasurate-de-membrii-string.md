@@ -12,9 +12,9 @@ Atividades específicas do cenáculo e dos clubes do centro:
 3. Participações em todos os ROMCON e nas convenções do género organizadas por diversos cenáculos e organizações (incluindo as da FNTSF) do país: ARSFAN, HELION, WELLS – Timișoara; QUASAR – Iași; ACSF – Craiova;
 GENEZE – Buzău; PENTAGRAMA – Cluj-Napoca; NOI PENTRU VOI, A CINCEA DIMENSIUNE, NOVA 5,5 – Galați; BRAIN & BRANT e ANTARES – Brașov; ATLANTIS – Cernavodă; SFERA – Brăila; QUO VADIS – Giurgiu; REGII NISIPURILOR – Constanța; VLADIMIR COLIN – Oțelu Roșu; ARGONAUT – Târgoviște.
 
-4. Participação em convenções europeias e mundiais de Ficção Científica: FREUCON’92 – Alemanha, EUROCON ‘93 – Inglaterra, EUROCON ‘94 – Timișoara, EUROCON e WORLDCON ‘95 – Grã-Bretanha, EUROCON’96 – Espanha, WORLDCON’96 – EUA.
+4. Participação em convenções europeias e mundiais de ficção científica: FREUCON’92 – Alemanha, EUROCON ‘93 – Inglaterra, EUROCON ‘94 – Timișoara, EUROCON e WORLDCON ‘95 – Grã-Bretanha, EUROCON’96 – Espanha, WORLDCON’96 – EUA.
 
-5. Realização de diapositivos no âmbito da atividade de pesquisa.
+5. Realização de diapositivos no âmbito da atividade de investigação.
 
 6. Participação em concursos de dança moderna e realização de espetáculos com a companhia de dança DANSTRING;
 

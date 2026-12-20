@@ -55,9 +55,9 @@ und vielen anderen:
 
 1. Doktor der Philosophie
 2. Doktor der Gerontologie
-3. Doktor der Frühen Literatur
-4. Wissenschaftlicher Forscher
-5. Doktor der Wirtschaftsingenieurwesen
+3. Doktor der Älteren Literatur
+4. Wissenschaftlicher Mitarbeiter
+5. Doktor des Wirtschaftsingenieurwesens
 6. Doktor der Chemie
 7. Doktor der Luft- und Raumfahrttechnik
 

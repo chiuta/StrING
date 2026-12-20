@@ -2,12 +2,12 @@
 1|[📄 Abrir el PDF](⟦1⟧)
 2|=
 3|=
-4|=
+4|Correo electrónico:
 5|Teléfono: +4031.4028657
 6|[SPATIUL-SCALDAT-IN-TIMP\_2024\_](⟦1⟧)[Descargar](⟦2⟧)
 7|[Revista STRING](⟦1⟧)
 8|=
-9|Fanzine String
+9|String Fanzine
 10|[Presidente](⟦1⟧)
 11|[Director general](⟦1⟧)
 12|[Director adjunto](⟦1⟧)
@@ -28,7 +28,7 @@
 27|*Presidente fundador*
 28|*Presidente de honor*
 29|*Miembro fundador*
-30|*Redactora jefa de la Revista STRING*
+30|*Redactor jefe de la Revista STRING*
 31|*Miembro fundador, Presidente de ESTUDIOS COMPLEJOS*
 32|=
 33|[STRING cumple 30 años](⟦1⟧) (2017)
@@ -51,8 +51,8 @@
 50|El viernes 9 de diciembre de 2022 tuvimos Asamblea General y Cenáculo... Estuvo bien... no logramos hacer una foto de grupo porque la gente se fue por turnos... Pero estas también están bien.
 51|*Publicación de la [página de Facebook del Centro](⟦1⟧).*
 52|5 de septiembre de 2025. El Centrul String ha retomado su actividad tras las vacaciones. Muchos planes, buen humor, fotografías y zumos... ¡Buen trabajo, stringistas!
-53|Aquí verán a los autores del volumen INFINIT y al público interesado en este tema SIN LÍMITES. Pronto publicaremos el libro, junto con nuestras otras creaciones, en el sitio www.centrulstring.ro
-54|Los días 24 y 25 de marzo, en Final Frontier #7 – Feria del libro SF&Fantasy, en la Universidad Cristiana Dimitrie Cantemir, puedes montar tu #BibliotecaenMarte, entrar en universos paralelos y #jointhegeekside #FF7
+53|Aquí verán a los autores del volumen INFINIT y al público interesado en este tema ILIMITADO. Pronto publicaremos el libro, junto con nuestras otras creaciones, en el sitio www.centrulstring.ro
+54|Los días 24 y 25 de marzo, en Final Frontier #7 – Feria del libro de CF y fantasía, en la Universidad Cristiana Dimitrie Cantemir, puedes montar tu #BibliotecaenMarte, entrar en universos paralelos y #jointhegeekside #FF7
 55|Gracias, IaVezi.com
 56|#String #String35. 35 años desde la fundación del Centrul String. Recuerdos del pasado, pero también recuerdos del futuro, viviendo intensamente el presente. ¡Felicidades a la señora Mihaela Mac Muraru-Mândrea y al equipo, que van ya por la cuarta generación!
 57|Ayer, 13 de enero, tuvimos cenáculo... Una velada muy agradable, 3 textos de «fan fiction» (Bogdan, Mac y Marius), dos textos realizados por Alex y Adriana con la ayuda de un programa especializado. Conversaciones encendidas. Hermoso y constructivo...
@@ -83,7 +83,7 @@
 82|Por la noche en la CARAVANA DE CIENCIA E IMAGINACIÓN. El avión Aurel Vlaicu 2 los espera junto al escenario en la CARAVANA DE CIENCIA E IMAGINACIÓN.
 83|=
 84|Hace 37 años se fundó en la Facultad de Energética de la Politécnica de Bucarest el Cenáculo StrING. Hemos llegado con él a la cuarta generación… Entonces ni se nos pasaba por la cabeza que llegaría el momento en que podríamos desarrollar relaciones con países superdesarrollados. El 20 de julio, el Secretario General del Centrul StrING y el Director de proyectos se pusieron en contacto con un componente cultural del Estado de Corea del Sur.
-85|El viernes 6 de febrero de 2026, el Cenáculo StrING celebró su Asamblea General, con la participación de 17 miembros. Decidimos cómo será el volumen ENTRE INTELIGENCIAS, la reanudación de la Revista STRING a partir del n.º 21, en línea, y la composición de la redacción. Redactora jefa: prof. asoc. Dra. Ana-Maria NEGRILĂ-CHISEGA, Presidenta de Honor del CSPCF-CENTRUL STRING. La sesión se celebró, como de costumbre, en la sede de la FTMB. Celebramos también el cumpleaños de nuestro SG, Alexandru-Ionuț CHIUȚĂ.
+85|El viernes 6 de febrero de 2026, el Cenáculo StrING celebró su Asamblea General, con la participación de 17 miembros. Decidimos cómo será el volumen ENTRE INTELIGENCIAS, la reanudación de la Revista STRING a partir del n.º 21, en línea, y la composición de la redacción. Redactora jefa: Prof. asoc. Dra. Ana-Maria NEGRILĂ-CHISEGA, Presidenta de Honor del CSPCF-CENTRUL STRING. La sesión se celebró, como de costumbre, en la sede de la FTMB. Celebramos también el cumpleaños de nuestro SG, Alexandru-Ionuț CHIUȚĂ.
 86|La inauguración de la exposición de pintura (pictografía) «DE IONICEL Y AUREL MANOLE A MIHAI CONSTANTIN» tuvo lugar en ATLANTYKRON 2022, en el Pabellón del Centrul StrING, en presencia de un grupo de atlantykronautas que vinieron a participar también en el debate que lanzamos: «ENTRE TEORÍAS». Detalles... en el próximo volumen «STRING 35», que se presentará el 7 de octubre de 2022, cuando celebremos los 35 años de existencia del STRING.
 87|El 9 de mayo de 2025, «UNA NOCHE FANTÁSTICA PARA EL INFINITO», el proyecto anual del CENTRUL STRING, desarrollado de forma constante durante 30 años. Los 12 miembros de StrING, doctores en distintas ciencias, y sus invitados debatieron la existencia del INFINITO, en torno a [**la presentación del volumen INFINIT**](⟦1⟧). Sobre el fondo sonoro y visual de la videoexposición «EL ABISMO DE LA CREACIÓN», obra del pintor Mihai CONSTANTIN, las conferencias fueron densas y apreciadas. ¡El evento fue un ÉXITO EXCEPCIONAL!
 88|Han pasado 39 años desde que creamos el CSPCF-Centrul StrING... UN TIEMPO LARGO PARA LA VIDA DE UN SER HUMANO. Por eso celebramos este acontecimiento con la presentación del volumen «INMORTALIDAD» y una serie de conferencias sobre este tema, impartidas por miembros de StrING en la sala de conferencias de la Fundación de la Juventud del Municipio de Bucarest. Al mismo tiempo entregamos los premios a los ganadores del concurso de literatura de ciencia ficción con el tema LA INMORTALIDAD, organizado por nosotros en el campamento ATLANTYKRON 37.
@@ -94,7 +94,7 @@
 93|El sábado 24 de mayo de 2025, los miembros de StrING estuvieron en el [**ASTROFEST**](⟦1⟧) del parque Crângași, un evento desarrollado bajo la batuta de Adrian BĂNUȚĂ. El entusiasmo y la pasión por el conocimiento se pusieron a prueba con el frío y la lluvia. Hay que destacar el debut de Alex, con [**música realizada en equipo con la IA, en el ASTROFEST**](⟦2⟧), donde StrING está presente desde el comienzo de este Festival de los astros (hace 5 años). ȘTIINȚĂ ȘI TEHNICĂ, Alexandru MIRONOV, Adrian y Daniela BĂNUȚĂ… y muchos otros se esforzaron como siempre y lograron que todo fuera maravilloso. ¡GRACIAS!
 94|El Centro Checo (Czech Centre Bucharest) los espera el martes 27 de marzo, a las 20:00, en la proyección del filme de ciencia ficción futurista «I killed Einstein, Gentlemen», cuya acción transcurre en el año 1999, cuando, por la explosión de una bomba atómica, todas las mujeres tienen barba y son infértiles. En una cumbre de las Naciones Unidas se propone la construcción de una máquina del tiempo como solución a la situación creada. Se decide viajar al año 1911 para poder matar a Einstein, y el resultado previsto se basa en la idea de que, sin sus teorías, no se habría llegado a la invención de las bombas atómicas.
 95|La entrada es libre.
-96|El 5 de mayo, el Centrul StrING apoyó el proyecto «UNA NOCHE FANTÁSTICA POR LA PAZ» en la sede de la FTMB – Fundación de la Juventud del Municipio de Bucarest. Se firmó el documento de la alianza ARES (ALIANZA PARA LA RESILIENCIA, LA EXOPOLÍTICA Y LA EXTRAÑEZA), por el cual las organizaciones Centrul StrING y ASFAN acordaron un programa común para los próximos años. Cabe señalar que la alianza no tiene personalidad jurídica ni sede. Hubo intervenciones conforme a la Agenda adjunta.
+96|El 5 de mayo, el Centrul StrING presentó el proyecto «UNA NOCHE FANTÁSTICA POR LA PAZ» en la sede de la FTMB – Fundación de la Juventud del Municipio de Bucarest. Se firmó el documento de la alianza ARES (ALIANZA PARA LA RESILIENCIA, LA EXOPOLÍTICA Y LA EXTRAÑEZA), por el cual las organizaciones Centrul StrING y ASFAN acordaron un programa común para los próximos años. Cabe señalar que la alianza no tiene personalidad jurídica ni sede. Hubo intervenciones conforme a la Agenda adjunta.
 97|La estudiante del Conservatorio Ana CREANGĂ interpretó la BANDA SONORA POR LA PAZ.
 98|Agradecemos a los miembros e invitados su participación masiva en nuestro evento.
 99|EL CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN desea transmitir un mensaje cálido y sincero de gratitud a la Fundación de la Juventud del Municipio de Bucarest (FTMB) por el apoyo constante y valioso que ha brindado a nuestros proyectos a lo largo de los años.
@@ -103,7 +103,7 @@
 102|![¡Feliz aniversario, FTMB!](⟦1⟧)
 103|=
 104|**¡Feliz aniversario, FTMB!**
-105|El viernes 19.01.2024, el Centrul StrING desarrolló su actividad mensual en la sede de la FTMB – Fundación de la Juventud del Municipio de Bucarest. En el Departamento científico se analizaron los borradores de los trabajos que componen el volumen enciclopédico «MÁS ALLÁ DEL HORIZONTE», bajo la coordinación del escritor Eugen Cadaru, que se presentará en mayo de este año. Los autores de las presentaciones fueron: Alexandru Chiuță, Ciprian Chisega-Negrilă y Mihaela Adriana Macsut. La coordinadora del Cenáculo StrING, Cristina Ghidoveanu, leyó el boceto de ciencia ficción recibido en nuestro sitio centrulstring.ro de un escritor del país. Los debates, de cuatro horas, fueron especialmente productivos.
+105|El viernes 19.01.2024, el Centrul StrING desarrolló su actividad mensual en la sede de la FTMB – Fundación de la Juventud del Municipio de Bucarest. En el Departamento científico se analizaron los borradores de los trabajos que componen el volumen enciclopédico «MÁS ALLÁ DEL HORIZONTE», bajo la coordinación del escritor Eugen Cadaru, que se presentará en mayo de este año. Los autores de las presentaciones fueron: Alexandru Chiuță, Ciprian Chisega-Negrilă y Mihaela Adriana Macsut. La coordinadora del Cenáculo StrING, Cristina Ghidoveanu, leyó el relato breve de ciencia ficción recibido en nuestro sitio centrulstring.ro de un escritor del país. Los debates, de cuatro horas, fueron especialmente productivos.
 106|El sábado 20 de mayo de 2023 tuvo lugar en el parque Crângași – Sector 6, organizado por la Revista Știință&Tehnică, con el apoyo del Ayuntamiento del Sector 6, el evento anual ASTROFEST. Participaron cientos de ciudadanos, acompañados de sus hijos. El Centrul STRING, miembro de la FTMB – Fundación de la Juventud del Municipio de Bucarest, estuvo presente a través de sus miembros, pero también de ARES, la alianza con la Asociación para el Estudio de los Fenómenos Aeroespaciales No Identificados – ASFAN. Funcionaron una serie de talleres impartidos por organizaciones científicas del país y se pronunciaron numerosas conferencias. El mérito del éxito de este evento se debe a Adrian Bănuță, director de la revista. ¡FELICIDADES!
 107|Primordial
 108|La morada de los avatares
@@ -115,7 +115,7 @@
 114|Y(Pitágoras)
 115|Adición
 116|Ocaso
-117|Los no bienvenidos
+117|Los no admitidos
 118|Padres del cuerpo
 119|Volvemos a entrar en el planeta
 120|Encarnaciones
@@ -156,7 +156,7 @@
 155|Regreso
 156|Excogitación
 157|=
-158|Subcuantos
+158|Subcuanto
 159|Los recolectores de la palabra
 160|Juego fantástico (poema río)
 161|Fluidos (poema río)
@@ -165,9 +165,9 @@
 164|Te consagro a mis hijos
 165|Plegaria
 166|Arco
-167|El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul String, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), apoyó ayer, 4 de octubre, en la sede de la FTMB, el proyecto «ESPACIO – TIEMPO STRING 37», proyecto financiado también por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2024.
+167|El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul String, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), presentó ayer, 4 de octubre, en la sede de la FTMB, el proyecto «ESPACIO – TIEMPO STRING 37», proyecto financiado también por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2024.
 168|En esta ocasión, los miembros del Centrul StrING presentaron el volumen conmemorativo «ESPACIO – TIEMPO STRING 37», que realiza una incursión en el espacio-tiempo y también en el pensamiento cuántico humano, subrayando así no solo la pasión por la ciencia, sino también la capacidad de entrelazar el conocimiento con la creatividad, en vísperas del 37.º aniversario de actividad, el 6 de octubre.
-169|**Una noche fantástica • 8 de mayo de 2026, desde las 17:00** **Sede de la FTMB • Calea Șerban Vodă 213-217, Bucarest** **•** **Entrada libre**
+169|**Una noche fantástica • 8 de mayo de 2026, a partir de las 17:00** **Sede de la FTMB • Calea Șerban Vodă 213-217, Bucarest** **•** **Entrada libre**
 170|¿Qué es, al fin y al cabo, la **inteligencia**?
 171|La que nos habita. La que hemos empezado a construir. Y, quizá, la que aún no hemos encontrado.
 172|Una velada como un cosmos en miniatura:
@@ -175,7 +175,7 @@
 174|No preguntaremos *quién vence*. Preguntaremos **cuántas formas de inteligencia caben en el mundo** y cómo pueden escucharse unas a otras.
 175|*Un mapa, no una batalla.*
 176|**Los esperamos entre inteligencias.**
-177|💥🌎🎬🎤 El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (F.T.M.B.), apoyó, el 4 de octubre, en la sede de la F.T.M.B., el proyecto «ESPACIO – TIEMPO STRING 37», proyecto financiado también por la F.T.M.B., conforme al Calendario de proyectos propios y en asociación con la F.T.M.B. para el año 2024.
+177|💥🌎🎬🎤 El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (F.T.M.B.), presentó, el 4 de octubre, en la sede de la F.T.M.B., el proyecto «ESPACIO – TIEMPO STRING 37», proyecto financiado también por la F.T.M.B., conforme al Calendario de proyectos propios y en asociación con la F.T.M.B. para el año 2024.
 178|📖🖋🎂🎊🎁 En esta ocasión, los miembros del Centrul StrING presentaron el volumen conmemorativo «ESPACIO – TIEMPO STRING 37», que realiza una incursión en el espacio-tiempo y también en el pensamiento cuántico humano, subrayando así no solo la pasión por la ciencia, sino también la capacidad de entrelazar el conocimiento con la creatividad, en vísperas del 37.º aniversario de actividad, el 6 de octubre.
 179|![Más allá del tiempo](⟦1⟧)
 180|=
@@ -186,12 +186,12 @@
 185|=
 186|Estudiante de la Universidad Nacional de Ciencia y Tecnología «Politehnica» de Bucarest, en la Facultad de Ingeniería en Lenguas Extranjeras.⏎ Líder de la 4.ª generación del Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción CSPCF — Centrul STRING desde 2018.⏎ Miembro del consejo de la Fundación de la Juventud del Municipio de Bucarest desde 2020.⏎ Participante en el Campamento Atlantykron de 2014.⏎ Organizador en los eventos de la revista Știință & Tehnică desde 2019: Astrofest, Sci FI Fest, la Caravana de la Ciencia.⏎ Desde estos puestos participó en cursos de redacción de proyectos y de emprendimiento y en la conferencia del Consejo de la Juventud de Rumanía: «Conferencia para establecer las prioridades de cara a los futuros electos».⏎ Apasionado por la historia, la mitología, la tecnología, los OVNI, los astronautas antiguos, la ciencia ficción.
 187|***Asia***: El Emperador Amarillo, Dragones, Las piedras de Dropa, Vimana, Brahmastra, El templo de Kailasa, Arkaim, La escultura de Shigir, Anunnaki, El zigurat, Las tablillas Mul Apin, La batería de Bagdad, El Libro de Enoc, El Arca, El carro de Ezequiel ***África***: Las pirámides de Guiza, El papiro Tulli ***Europa***: La Atlántida, La historia de Talos ***Rumanía***: Zalmoxis, Kogaionon, Las Iele **Islas Británicas**: Stonehenge, Tuatha Dé Danann ***América***: Las cabezas olmecas, La pirámide de La Venta o la Gran Pirámide, Teotihuacán, El cohete maya, Las líneas de Nazca ***Exploradores***: Erich Anton Paul von Däniken, Zecharia Sitchin, Christopher Dunn, Giorgio A. Tsoukalos, Dan D. Farcaș, David Hatcher Childress
-188|El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul String, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), apoyó, el 3 de octubre, en la sede de la FTMB, el proyecto «ECOUL STRINGURILOR», proyecto financiado por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2025.
-189|En esta ocasión, los miembros del Centrul StrING presentaron los volúmenes «CUÁNTICO STRING 38» y «ECOUL STRINGURILOR», que realizan una fascinante incursión en la dimensión cuántica, combinando la ciencia con la creatividad y la ficción.
+188|El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul String, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), presentó, el 3 de octubre, en la sede de la FTMB, el proyecto «ECOUL STRINGURILOR», proyecto financiado por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2025.
+189|En esta ocasión, los miembros del Centrul StrING presentaron los volúmenes «CUANTIC STRING 38» y «ECOUL STRINGURILOR», que realizan una fascinante incursión en la dimensión cuántica, combinando la ciencia con la creatividad y la ficción.
 190|El evento marcó también el 38.º aniversario de actividad del Centrul StrING: ¡una historia de pasión, conocimiento e inspiración continua!
 191|Por parte de la FTMB participaron Ticu Plăcintă – Presidente de Honor, Andrei Alexandru – Presidente, Sofița Vasilache – Vicepresidenta y Adrian Vasilache – miembro del Consejo de Dirección de la FTMB.
 192|=
-193|El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), apoyó, el viernes 10 de mayo de 2024, en la sede de la FTMB, el proyecto «UNA NOCHE FANTÁSTICA PARA LOS EXPLORADORES», proyecto financiado también por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2024.
+193|El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), presentó, el viernes 10 de mayo de 2024, en la sede de la FTMB, el proyecto «UNA NOCHE FANTÁSTICA PARA LOS EXPLORADORES», proyecto financiado también por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2024.
 194|Los miembros de STRING presentaron el volumen «[MÁS ALLÁ DEL HORIZONTE](⟦1⟧)», que realiza una incursión en la antropología de la exploración humana.
 195|«Ser EXPLORADOR presupone tener espíritu de pionero, de explorador; es una pasión que, para realizarse, puede exigir al ser humano que deje de lado muchas de las demás cosas que componen la vida ordinaria. Pero también son innumerables los beneficios obtenidos de esta ocupación, desde el desarrollo propio, cognitivo y emocional, de cada individuo que accede al conocimiento, hasta la creación de una civilización que, partiendo (probablemente) un día de la boca de una cueva, ha llegado hoy a preparar su expansión a otros planetas.» (Eugen Dan CADARU, escritor).
 196|Una incursión en la antropología de la exploración humana
@@ -221,7 +221,7 @@
 220|***Una breve historia***: Biología ***La inteligencia de los animales — exploración mediante lo imaginario/ficción especulativa***: el estudio de la inteligencia de los animales ***Logros notables***: Los gimnosofistas, estudios dedicados a la inteligencia de los animales ***Perspectivas***: «¿Somos lo bastante inteligentes para comprender la inteligencia de los animales?» (Frans de Waal)
 221|=
 222|=
-223|Eleodor Bistriceanu es licenciado por la Facultad de Matemáticas de la Universidad de Bucarest, la Facultad de Electrónica y Telecomunicaciones de la Universidad «Politehnica» de Bucarest y la Facultad de Biología de la Universidad de Bucarest. Es doctor en matemáticas y tiene también un máster en biología. Tras terminar los estudios de matemáticas, recibió una doble asignación y, después de dos años de docencia, llegó a ser investigador en el Instituto de Técnica de Cálculo de Bucarest. Ha publicado 12 volúmenes como autor único y 3 en colaboración con el profesor Octavian Stănășilă. Es también colaborador en la redacción de la obra Enciclopedia Matematică, coordinada por Marius Iosifescu, Octavian Stănășilă y Dan Ștefănoiu (Editura AGIR, 2010, 1274 páginas). Siente una gran simpatía por los seres mudos, que se concretó en dos obras: Apicultură, vol. I y II, Editura Eledra, 2011, aprox. 1200 páginas, e Inteligența animalelor. O introducere prin experimente, Editura Școala Ardeleană, 2021, aprox. 400 páginas.
+223|Eleodor Bistriceanu es licenciado por la Facultad de Matemáticas de la Universidad de Bucarest, la Facultad de Electrónica y Telecomunicaciones de la Universidad «Politehnica» de Bucarest y la Facultad de Biología de la Universidad de Bucarest. Es doctor en matemáticas y tiene también un máster en biología. Tras terminar los estudios de matemáticas, recibió una doble asignación y, después de dos años de docencia, llegó a ser investigador en el Instituto de Técnica de Cálculo de Bucarest. Ha publicado 12 volúmenes como autor único y 3 en colaboración con el profesor Octavian Stănășilă. Es también colaborador en la redacción de la obra Enciclopedia Matematică, coordinada por Marius Iosifescu, Octavian Stănășilă y Dan Ștefănoiu (Editura AGIR, 2010, 1274 páginas). Siente una gran simpatía por los animales, que se concretó en dos obras: Apicultură, vol. I y II, Editura Eledra, 2011, aprox. 1200 páginas, e Inteligența animalelor. O introducere prin experimente, Editura Școala Ardeleană, 2021, aprox. 400 páginas.
 224|Los miembros de nuestro centro han sido apreciados por sus logros en los ámbitos literario, científico, artístico y cinematográfico, como lo demuestran los innumerables premios que han obtenido en los eventos nacionales o internacionales en los que han participado.
 225|Los trabajos premiados y publicados pertenecen a:
 226|Dra. [Ana-Maria Negrilă](⟦1⟧),
@@ -291,7 +291,7 @@
 290|CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – **CENTRUL STRING**
 291|**ANUNCIA** **EL CONCURSO LITERARIO****DE CF**
 292|con el tema: CUÁNTICO
-293|**Los trabajos «para casa», de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2025, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
+293|**Los trabajos «hechos en casa», de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2025, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
 294|****Los premiados recibirán diplomas, premios en dinero (I – 300, II – 200, III – 100 lei) con el apoyo de la FTMB y verán sus trabajos publicados en el volumen «CUÁNTICO, StrING 38», presentado el 3 de octubre de 2025, para ambos concursos.****
 295|«UNA POR DÍA»
 296|Primer día – 3 de agosto, tema: ****CONCIENCIA CUÁNTICA****, entrega del trabajo el 4 de agosto, a las 18:00
@@ -307,7 +307,7 @@
 306|traductora ***Cristina GHIDOVEANU***, escritora
 307|=
 308|con el tema: **ESPACIO – TIEMPO, TEORÍA DE CUERDAS**
-309|**Los trabajos «para casa»****, de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2024, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
+309|**Los trabajos «hechos en casa»****, de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2024, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
 310|**Los premiados recibirán diplomas y verán sus trabajos publicados en el volumen ESPACIO – TIEMPO,** **«StrING 37», presentado en octubre de 2024**
 311|Primer día – sábado, 3 de agosto, tema: **¿EL TIEMPO, una dimensión?**, entrega del trabajo el 4 de agosto, a las 18:00
 312|Segundo día – domingo, 4 de agosto, a las 10:00, se anuncia el tema \_\_\_\_\_\_\_\_\_\_\_\_, entrega el 5 de agosto, a las 18:00
@@ -317,7 +317,7 @@
 316|[Concurso de prosa de ciencia ficción Atlantykron](⟦1⟧)
 317|=
 318|=
-319|Nació el 31 de enero de 1978 en Bucarest. Ingeniero diplomado de la Universidad «Politehnica» de Bucarest, Departamento de Ciencias de la Ingeniería, Rama Francófona, División Eléctrica, especialización «Ingeniería eléctrica y computadores» (cursos en lengua francesa), estudios avanzados en el ámbito de la ingeniería eléctrica en la École Polytechnique Fédérale de Lausanne, en Suiza (cursos en lengua francesa e inglesa), especialización posuniversitaria en pedagogía en el Departamento de Formación del Personal Docente de la Universidad «Politehnica» de Bucarest. Doctor ingeniero con la calificación «muy bien» (magna cum laude) en el ámbito de la ingeniería eléctrica de la Universidad «Politehnica» de Bucarest, Facultad de Ingeniería Eléctrica. Docente universitario (ayudante, asistente, profesor adjunto) durante 21 años en la Facultad de Energética de la Universidad «Politehnica» de Bucarest y miembro de la Comisión para el Desarrollo de la Creatividad de la Academia de los Hombres de Ciencia de Rumanía (AOSR). Consejero del Ministerio de Educación, Centro Nacional de Reconocimiento y Equivalencia de Diplomas, desde 2007. Miembro de la Asociación General de los Ingenieros de Rumanía (AGIR), de la Asociación «Sociedad Científica ICPE» (SS ICPE), del Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción (Centrul StrING) y voluntario en el proyecto TROM.
+319|Nació el 31 de enero de 1978 en Bucarest. Ingeniero diplomado de la Universidad «Politehnica» de Bucarest, Departamento de Ciencias de la Ingeniería, Rama Francófona, División Eléctrica, especialización «Ingeniería eléctrica y computadores» (cursos en lengua francesa), estudios avanzados en el ámbito de la ingeniería eléctrica en la École Polytechnique Fédérale de Lausanne, en Suiza (cursos en lengua francesa e inglesa), especialización posuniversitaria en pedagogía en el Departamento de Formación del Personal Docente de la Universidad «Politehnica» de Bucarest. Doctor ingeniero con la calificación «muy bien» (magna cum laude) en el ámbito de la ingeniería eléctrica de la Universidad «Politehnica» de Bucarest, Facultad de Ingeniería Eléctrica. Docente universitario (ayudante, asistente, profesor adjunto) durante 21 años en la Facultad de Energética de la Universidad «Politehnica» de Bucarest y miembro de la Comisión para el Desarrollo de la Creatividad de la Academia de Científicos de Rumanía (AOSR). Consejero del Ministerio de Educación, Centro Nacional de Reconocimiento y Equivalencia de Diplomas, desde 2007. Miembro de la Asociación General de los Ingenieros de Rumanía (AGIR), de la Asociación «Sociedad Científica ICPE» (SS ICPE), del Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción (Centrul StrING) y voluntario en el proyecto TROM.
 320|Responsable de la gestión de las relaciones con las instituciones del Estado, la sociedad civil y las relaciones internas de la asociación.
 321|CENTRUL STRING – 1987
 322|CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN
@@ -327,7 +327,7 @@
 326|Los resultados de las investigaciones, la literatura creada… etc., se presentan con ocasión de eventos⏎organizados especialmente para darlos a conocer al público especializado.
 327|**Art. 2, ESTATUTOS**: *El C.S.P.C.F. tiene una duración de funcionamiento ilimitada y proporciona el marco legal organizativo necesario para los jóvenes y adultos interesados en ampliar y profundizar sus conocimientos en los ámbitos de: las ciencias de frontera y de la complejidad, la creación literaria y artística, el desarrollo y el estímulo de la creatividad, la imaginación y la inventiva en la esfera de la investigación y la innovación.*
 328|Ámbitos abordados: informática, literatura de CF, OVNI, Extrañezas, Teorías en debate – el espacio y el tiempo,⏎la cuerda y las dimensiones, las exploraciones (espaciales, terrestres, mentales, interdimensionales, etc.)
-329|Al estar en vísperas de elaborar proyectos importantes, deseamos recibir nuevos miembros de entre los⏎estudiantes vanguardistas y no solo…**Les esperamos en el móvil:⏎0722 303 529, Mihaela, 0744 954 444, Andrei**
+329|Al estar en vísperas de elaborar proyectos importantes, deseamos recibir nuevos miembros de entre los⏎estudiantes vanguardistas y no solo…**Esperamos tu llamada al móvil:⏎0722 303 529, Mihaela, 0744 954 444, Andrei**
 330|El primer cartel tras la Revolución
 331|**🗓 6 de agosto | 🕦 17:00 | Atlantykron – La Isla del Futuro.**
 332|**Conferencia de la Dra. Mihaela Muraru-Mândrea**
@@ -339,7 +339,7 @@
 338|*(Anfiteatro, 6.08.2026, 17:00)*
 339|*Coordinadora:***Dra. jr.** **Mihaela MURARU – MÂNDREA**
 340|*Participantes a bordo: miembros de StrING*
-341|ÍNDICE⏎Dra. Mihaela Muraru – Mândrea – Historia⏎George Anania & Romulus Bărbulescu – Alegato por la nueva ola⏎Adrian Bănuță / STRadaINGinerilor⏎Ionuț Bănuță – M – la constante cúbica del String / El pajarero⏎Nicu Cozma – El año no trae lo que trae «String» / Elementos de propaganda en el cine de ciencia ficción⏎Prof. Dr. Ing. Ion N. Chiuță, Dr. Ing. Prof. adj. Alexandru Chiuță, Ing. Daniel Botoagă – La urbanización y la modificación de los factores climáticos⏎Robert David – El Cenáculo literario String / Rutas alternativas⏎Dan Farcaș – Ion Hobana y los Fenómenos Aeroespaciales No Identificados⏎Cristina Ghidoveanu – El Cenáculo literario String / Una historia antigua⏎Ștefan Ghidoveanu – Una estrella partida a lo lejos⏎Mihail Grămescu – El velo de Isis / El paso de arriba⏎Cătălin Badea-Gheracostea – La poética de Mihail Grămescu⏎Costi Gurgu – STRING, el laboratorio de la generación de los ’90 / Recetas secretas⏎Costin Iftimescu / El String para mí⏎Valentin Ionescu – Cómo conocí a la gran familia del String⏎Monica Lenos – …⏎Mihai Manea (cROCo) – La vibración del recuerdo / Al principio / El escaparate⏎Dr. Aurel Manole – …⏎Alexandru Mironov – La sombra del tigre⏎Dr. Florin Munteanu – Pensamientos en memoria / Fotogramas⏎Dra. Mihaela Muraru – Mândrea – Retezat, encuentro del tercer tipo⏎Claudiu Murgan – El Cenáculo String, un vivero que brotó con dificultad / El intento Fibonacci⏎Ana-Maria Negrilă – Pensamientos sobre el String / La ciudad oculta⏎Liviu Radu – El polluelo de diamante / Temperamento de actriz / El teléfono / El suicidio de Giuseppe Balsamo⏎Mihai Răuță – Una cura larga / El caballo y nosotros / Los átomos de Tesla⏎Valentin Simion – El Club C.F. «String», inspiración y respiración científica⏎Mihai Sindile – CANTO PARA ATLANTYKRON
+341|ÍNDICE⏎Dra. Mihaela Muraru – Mândrea – Historia⏎George Anania & Romulus Bărbulescu – Alegato por la nueva ola⏎Adrian Bănuță / STRadaINGinerilor⏎Ionuț Bănuță – M – la constante cúbica del String / El pajarero⏎Nicu Cozma – El año no trae lo que trae «String» / Elementos de propaganda en el cine de ciencia ficción⏎Prof. Dr. Ing. Ion N. Chiuță, Dr. Ing. Prof. adj. Alexandru Chiuță, Ing. Daniel Botoagă – La urbanización y la modificación de los factores climáticos⏎Robert David – El Cenáculo literario String / Rutas alternativas⏎Dan Farcaș – Ion Hobana y los Fenómenos Aeroespaciales No Identificados⏎Cristina Ghidoveanu – El Cenáculo literario String / Una historia antigua⏎Ștefan Ghidoveanu – Una estrella que se fue a lo lejos⏎Mihail Grămescu – El velo de Isis / El paso de arriba⏎Cătălin Badea-Gheracostea – La poética de Mihail Grămescu⏎Costi Gurgu – STRING, el laboratorio de la generación de los ’90 / Recetas secretas⏎Costin Iftimescu / El String para mí⏎Valentin Ionescu – Cómo conocí a la gran familia del String⏎Monica Lenos – …⏎Mihai Manea (cROCo) – La vibración del recuerdo / Al principio / El escaparate⏎Dr. Aurel Manole – …⏎Alexandru Mironov – La sombra del tigre⏎Dr. Florin Munteanu – Pensamientos para el recuerdo / Fotogramas⏎Dra. Mihaela Muraru – Mândrea – Retezat, encuentro del tercer tipo⏎Claudiu Murgan – El Cenáculo String, un vivero que brotó con dificultad / El intento Fibonacci⏎Ana-Maria Negrilă – Pensamientos sobre el String / La ciudad oculta⏎Liviu Radu – El polluelo de diamante / Temperamento de actriz / El teléfono / El suicidio de Giuseppe Balsamo⏎Mihai Răuță – Una cura larga / El caballo y nosotros / Los átomos de Tesla⏎Valentin Simion – El Club CF «String», inspiración y respiración científica⏎Mihai Sindile – CANTO PARA ATLANTYKRON
 342|Actividades propias del cenáculo y de los clubes del centro:
 343|Organización del evento nacional de CF ROMCON’ 90.
 344|Publicación de fanzines propios STRING, SATELIT-STRING, QUADRANT, de la revista STRING, y participación en la realización de la revista Ouasar.

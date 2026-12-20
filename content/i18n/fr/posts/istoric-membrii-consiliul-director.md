@@ -1,6 +1,6 @@
 ---
 title: "Conseil d’administration"
-summary: "1. Président 2. Directeur général 3. Directeur adjoint 4. Directeur adjoint 5. Directeur adjoint 6. Secrétaire général Auteur - Centrul STRING Le Centre pour les sciences, la prospective, la créativité et la fiction…"
+summary: "1. Président 2. Directeur général 3. Directeur adjoint 4. Directeur adjoint 5. Directeur adjoint 6. Secrétaire général Auteur - Centrul STRING Le Centre pour les Sciences, la Prospective, la Créativité et la Fiction…"
 tm: seg-assemble
 ---
 1. [Président](/articol/istoric-membrii-consiliul-director-presedinte/)

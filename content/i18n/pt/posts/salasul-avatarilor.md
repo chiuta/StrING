@@ -19,17 +19,17 @@ tm: seg-assemble
 14. Encarnações
 15. Margem
 16. Recusa
-17. Fuso
+17. Fundido
 18. Desencarnação
 19. Nimbo
 20. Neoplasia
 21. Ovo em espiral
 22. O intervalo
-23. Implante
+23. Implantação
 24. Desconcretização
 25. Ponto de fuga
 26. O tornado
-27. Implante
+27. Implantação
 28. Rastos
 29. Inteiro
 30. Semiformas

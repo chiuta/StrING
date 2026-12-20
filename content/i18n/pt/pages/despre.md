@@ -14,10 +14,10 @@ As suas raízes estão no **Cenáculo STRING** (Cenaclul STRING), fundado inform
 - Cenáculo «STRING» — a redação da revista STRING
 - Cine’SF — videoclipes, filmes, documentários
 - Clube Música do STRING — composição, interpretação, dança
-- O Clube dos Astros — astronomia, cosmonáutica, ufologia, observatório astronómico
+- Clube dos Astros — astronomia, cosmonáutica, ufologia, observatório astronómico
 
 ## Este site
 
-O **string.fediverse.ro** reúne num só lugar o conteúdo dos antigos sites **centrulstring.ro** e **centrulstring.com** (artigos, volumes, revistas, textos, media) e a voz da comunidade das páginas e dos grupos de Facebook do Centro. É um site estático, sem cookies e sem rastreamento; os textos continuam a pertencer aos seus autores.
+O **string.fediverse.ro** reúne num só lugar o conteúdo dos antigos sites **centrulstring.ro** e **centrulstring.com** (artigos, volumes, revistas, textos, media) e a voz da comunidade das páginas e dos grupos de Facebook do Centro. É um site estático, sem cookies e sem rastreio; os textos continuam a pertencer aos seus autores.
 
 Contacto para o site: [alexio@trom.tf](mailto:alexio@trom.tf).

@@ -1,13 +1,13 @@
 ---
 title: "L’immortalità: sogno impossibile o prossima frontiera dell’umanità?"
-summary: "🗓 6 agosto | 🕦 17:00 | Atlantykron – L’Isola del Futuro. Conferenza della Dott.ssa Mihaela Muraru-Mândrea Dai miti delle antiche civiltà ai…"
+summary: "🗓 6 agosto | 🕦 17:00 | Atlantykron – L’Isola del Futuro. Conferenza tenuta dalla Dr.ssa Mihaela Muraru-Mândrea Dai miti delle antiche…"
 tm: seg-assemble
 ---
 **🗓 6 agosto | 🕦 17:00 | Atlantykron – L’Isola del Futuro.**
 
 —————————————————————
 
-**Conferenza della Dott.ssa Mihaela Muraru-Mândrea**
+**Conferenza tenuta dalla Dr.ssa Mihaela Muraru-Mândrea**
 
 ————————————————————–
 

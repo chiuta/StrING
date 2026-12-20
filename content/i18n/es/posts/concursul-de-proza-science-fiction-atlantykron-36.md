@@ -1,6 +1,6 @@
 ---
 title: "Concurso de prosa de ciencia ficción Atlantykron 36"
-summary: "CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – CENTRUL STRING 1987 – 2025 ANUNCIA EL CONCURSO LITERARIO DE CIENCIA FICCIÓN con el tema: CUÁNTICO 1. Trabajos «para casa»…"
+summary: "CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – CENTRUL STRING 1987 – 2025 ANUNCIA EL CONCURSO LITERARIO DE CIENCIA FICCIÓN con el tema: CUÁNTICO 1. Trabajos «hechos en casa»…"
 tm: seg-assemble
 ---
 CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – **CENTRUL STRING**
@@ -13,7 +13,7 @@ CENTRO PARA LA CIENCIA, LA PROSPECTIVA, LA CREATIVIDAD Y LA FICCIÓN – **CENTR
 
 con el tema: CUÁNTICO
 
-1. **Los trabajos «para casa», de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2025, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
+1. **Los trabajos «hechos en casa», de un máximo de 10 páginas, se entregan a uno de los miembros del jurado hasta el 6 de agosto de 2025, a las 18:00.** (los trabajos pueden ser: relatos de CF, artículos, ensayos)
 
 ****Los premiados recibirán diplomas, premios en dinero (I – 300, II – 200, III – 100 lei) con el apoyo de la FTMB y verán sus trabajos publicados en el volumen «CUÁNTICO, StrING 38», presentado el 3 de octubre de 2025, para ambos concursos.****
 

@@ -1,12 +1,12 @@
 ---
 title: Il Centrul StrING
-summary: Il Centro per la Scienza, la Prospettiva, la Creatività e la Finzione (CSPCF) — storia, scopo, reparti.
+summary: Il Centro per la Scienza, la Prospettiva, la Creatività e la Finzione (CSPCF) — storia, scopo, settori.
 ---
 Il **Centro per la Scienza, la Prospettiva, la Creatività e la Finzione (CSPCF)**, in breve **Centrul StrING**, è un’associazione senza scopo di lucro di ricercatori delle scienze tecniche e umanistiche, delle scienze prospettiche e della futurologia, della creatività, dell’invenzione e dell’innovazione, della creazione letteraria e artistica.
 
-Le sue radici sono nel **Cenacolo STRING** (Cenaclul STRING), fondato in modo informale nel 1987 presso la Facoltà di Energetica del Politehnica di Bucarest, e nella rivista **STRING** (primo numero nel 1990). La storia completa è nella sezione [Chi siamo](#/eticheta/despre).
+Le sue radici sono nel **Cenacolo STRING** (Cenaclul STRING), fondato in modo informale nel 1987 presso la Facoltà di Energetica del Politecnico di Bucarest, e nella rivista **STRING** (primo numero nel 1990). La storia completa è nella sezione [Chi siamo](#/eticheta/despre).
 
-## Reparti
+## Settori
 
 - Laboratorio di scienze prospettiche
 - Laboratorio informatico

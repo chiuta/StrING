@@ -1,5 +1,5 @@
 ---
-title: "Das Centrul StrING auf der Astrofest 2025"
+title: "Das Centrul StrING auf dem Astrofest 2025"
 summary: "Am Samstag, dem 24. Mai 2025, waren die StrING-Mitglieder beim ASTROFEST im Crângași-Park, einer Veranstaltung unter dem Taktstock von Adrian BĂNUȚĂ. Begeisterung und Leidenschaft für die Erkenntnis wurden bei Kälte und Regen auf die…"
 tm: seg-assemble
 ---

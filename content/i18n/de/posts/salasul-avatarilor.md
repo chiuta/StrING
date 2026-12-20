@@ -60,8 +60,8 @@ tm: seg-assemble
 55. Die Sammler der Rede
 56. Phantastisches Spiel (Flussgedicht)
 57. Fluide (Flussgedicht)
-58. Die Ungeborenen
+58. Das Ungeborene
 59. Unsere Söhne
-60. Euch widme ich meine Söhne
+60. Dir widme ich meine Söhne
 61. Flehen
 62. Bogen

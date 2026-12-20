@@ -9,13 +9,13 @@ ZENTRUM FÜR WISSENSCHAFT, PROSPEKTIVE, KREATIVITÄT UND FIKTION – **CENTRUL S
 
 **1987**– **2024**
 
-**KÜNDIGT** **DEN LITERARISCHEN****SF-WETTBEWERB AN**
+**KÜNDIGT** **DEN LITERARISCHEN** **SF-WETTBEWERB AN**
 
 zum Thema: **RAUM – ZEIT, STRINGTHEORIE**
 
-1. **„Take-home“-Arbeiten****, höchstens 10 Seiten, sind bis zum 6. August 2024, 18:00 Uhr, bei einem der Jurymitglieder abzugeben.** (Arbeiten können sein: SF-Erzählungen, Artikel, Essays)
+1. **Hausarbeiten****, höchstens 10 Seiten, sind bis zum 6. August 2024, 18:00 Uhr, bei einem der Jurymitglieder abzugeben.** (Arbeiten können sein: SF-Erzählungen, Artikel, Essays)
 
-**Die Gewinner erhalten Urkunden, und ihre Werke werden im Band RAUM – ZEIT,** **„StrING 37“ veröffentlicht, der im Oktober 2024 vorgestellt wird**
+**Die Preisträger erhalten Urkunden, und ihre Werke werden im Band RAUM – ZEIT,** **„StrING 37“ veröffentlicht, der im Oktober 2024 vorgestellt wird**
 
 2. „EINE PRO TAG“
 
@@ -43,7 +43,7 @@ Die Wettbewerbsjury:
 
 [**www.centrulstring.ro**](https://centrulstring.ro/)0722303529
 
-> [Atlantykron-Prosawettbewerb für Science-Fiction](https://atlantykron.org/2015/cursuri/concursul-de-proza-science-fiction/)
+> [Science-Fiction-Prosawettbewerb Atlantykron](https://atlantykron.org/2015/cursuri/concursul-de-proza-science-fiction/)
 
 [https://atlantykron.org/2015/cursuri/concursul-de-proza-science-fiction/embed/#?secret=ra3DqViQOC](https://atlantykron.org/2015/cursuri/concursul-de-proza-science-fiction/embed/#?secret=ra3DqViQOC)
 

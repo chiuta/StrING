@@ -1,11 +1,11 @@
 ---
 title: "Espace – Temps STRING 37"
-summary: "💥🌎🎬🎤 Le Centre pour les sciences, la prospective, la créativité et la fiction, en abrégé Centrul StrING, organisation membre de l’Assemblée générale de la Fondation de la jeunesse de la municipalité de…"
+summary: "💥🌎🎬🎤 Le Centre pour les Sciences, la Prospective, la Créativité et la Fiction, en abrégé Centrul StrING, organisation membre de l’Assemblée générale de la Fondation pour la jeunesse de la municipalité de…"
 tm: seg-assemble
 ---
-💥🌎🎬🎤 Le Centre pour les sciences, la prospective, la créativité et la fiction, en abrégé Centrul StrING, organisation membre de l’Assemblée générale de la Fondation de la jeunesse de la municipalité de Bucarest (F.T.M.B.), a soutenu, le 4 octobre, au siège de la F.T.M.B., le projet « ESPACE – TEMPS STRING 37 », projet également financé par la F.T.M.B., conformément au Calendrier des projets propres et en partenariat avec la F.T.M.B. pour 2024.
+💥🌎🎬🎤 Le Centre pour les Sciences, la Prospective, la Créativité et la Fiction, en abrégé Centrul StrING, organisation membre de l’Assemblée générale de la Fondation pour la jeunesse de la municipalité de Bucarest (F.T.M.B.), a soutenu, le 4 octobre, au siège de la F.T.M.B., le projet « ESPACE – TEMPS STRING 37 », projet également financé par la F.T.M.B., conformément au Calendrier des projets propres et en partenariat avec la F.T.M.B. pour 2024.
 
-📖🖋🎂🎊🎁 À cette occasion, les membres de Centrul StrING ont lancé le volume anniversaire « ESPACE – TEMPS STRING 37 », qui fait une incursion dans l’espace-temps et aussi dans la pensée quantique humaine, soulignant ainsi non seulement une passion pour la science, mais aussi la capacité de tisser la connaissance avec la créativité, à l’aube du 37e anniversaire d’activité, le 6 octobre.
+📖🖋🎂🎊🎁 À cette occasion, les membres du Centrul StrING ont lancé le volume anniversaire « ESPACE – TEMPS STRING 37 », qui fait une incursion dans l’espace-temps et aussi dans la pensée quantique humaine, soulignant ainsi non seulement une passion pour la science, mais aussi la capacité de tisser la connaissance avec la créativité, à l’aube du 37e anniversaire d’activité, le 6 octobre.
 
 ![Au-delà du temps](https://i.ytimg.com/vi/I86gee-d8_8/maxresdefault.jpg)
 

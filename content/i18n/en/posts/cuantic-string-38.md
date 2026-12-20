@@ -1,5 +1,5 @@
 ---
-title: "QUANTUM"
+title: "CUANTIC"
 tm: seg-assemble
 ---
 [📄 Open the PDF](/media/pdf/CUANTIC_StrING_38.pdf)

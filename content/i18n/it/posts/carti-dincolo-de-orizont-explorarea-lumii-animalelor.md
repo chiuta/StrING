@@ -1,9 +1,9 @@
 ---
 title: "Esplorare il mondo animale"
-summary: "Una breve storia: La Biologia L’intelligenza degli animali — esplorazione attraverso l’immaginario/finzione speculativa: lo studio dell’intelligenza degli animali Risultati notevoli: Gimn…"
+summary: "Una breve storia: La Biologia L’intelligenza degli animali — esplorazione attraverso l’immaginario/narrativa speculativa: lo studio dell’intelligenza degli animali Risultati notevoli…"
 tm: seg-assemble
 ---
-> ***Una breve storia***: Biologia ***L’intelligenza degli animali — esplorazione attraverso l’immaginario/finzione speculativa***: lo studio dell’intelligenza degli animali ***Risultati notevoli***: I gimnosofisti, studi dedicati all’intelligenza degli animali ***Prospettive***: «Siamo abbastanza intelligenti da comprendere l’intelligenza degli animali?» (Frans de Waal)
+> ***Una breve storia***: Biologia ***L’intelligenza degli animali — esplorazione attraverso l’immaginario/narrativa speculativa***: lo studio dell’intelligenza degli animali ***Risultati notevoli***: I gimnosofisti, studi dedicati all’intelligenza degli animali ***Prospettive***: «Siamo abbastanza intelligenti da comprendere l’intelligenza degli animali?» (Frans de Waal)
 
 ## Autore
 

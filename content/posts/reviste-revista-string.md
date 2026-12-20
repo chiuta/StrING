@@ -69,7 +69,7 @@ Astfel, în numărul 2, un articol intitulat *Inteligenţa artificială – înc
 
 Numărul 5 face o campanie specială *pro domo,* publicând materiale precum *Teoria string şi unificarea fizicii* (fragmente din *A Brief History of Time*) de Stephen Hawking, *Stringul şi urzeala cosmică* de Fritjaf Capra, *Teoria coardelor şi fizica viitorului* de Mihaela Muraru-Mândrea, *String şi posibilităţi SF* de Liviu Radu.
 
-![](https://centrul.exploratorilor.ro/wp-content/uploads/2023/10/Revista_String_nr._2_3_5_6_coperti.jpg)
+![](/media/2023/10/Revista_String_nr._2_3_5_6_coperti.jpg)
 
 După o întrerupere de doi ani, publicaţia îşi reia cursa cu numărul 7 (apărut în ultimul trimestru al anului 1997), sub egida Editurii Tornada, dar în colaborare cu Centrul de Ştiinţă Prospectivă şi Science-Fiction şi cu fonduri câştigate prin licitaţie la Direcţia Municipală pentru Tineret şi Sport Bucureşti. Pe lângă redactorul-şef, neschimbat, în componenţa redacţiei găsim acum doi redactori literari (Liviu Radu şi Ana-Maria Negrilă), alături de Robert David, care preia sectorul ştiinţific al revistei.
 

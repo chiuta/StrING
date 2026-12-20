@@ -1,6 +1,6 @@
 ---
 title: "Gruppo di esperti"
-summary: "I membri del nostro centro sono stati apprezzati per i loro risultati nei campi letterario, scientifico, artistico e cinematografico, come dimostrano gli innumerevoli premi da essi ottenuti nelle…"
+summary: "I membri del nostro centro sono stati apprezzati per i loro risultati nei campi letterario, scientifico, artistico e cinematografico, come dimostrano gli innumerevoli premi da essi ottenuti nelle manifestazioni…"
 tm: seg-assemble
 ---
 I membri del nostro centro sono stati apprezzati per i loro risultati nei campi letterario, scientifico, artistico e cinematografico, come dimostrano gli innumerevoli premi da essi ottenuti nelle manifestazioni nazionali o internazionali a cui hanno partecipato.

@@ -28,7 +28,7 @@ tm: seg-assemble
    
 **[11. Explorer par la créativité technique](/articol/carti-dincolo-de-orizont-explorarea-prin-creativitate-tehnica/) /** Dr ing. Alexandru-Ionuț CHIUȚĂ
   
-**[12. Explorer l’univers par l’Intelligence artificielle](/articol/carti-dincolo-de-orizont-explorarea-universului-prin-inteligenta-artificiala/)** / Dr ing. Mihai Alexandru BARBELIAN
+**[12. Explorer l’univers par l’intelligence artificielle](/articol/carti-dincolo-de-orizont-explorarea-universului-prin-inteligenta-artificiala/)** / Dr ing. Mihai Alexandru BARBELIAN
   
 **[13. Explorer l’univers par la mythologie](/articol/carti-dincolo-de-orizont-explorarea-universului-prin-mitologie/) /** Dr Adriana Mihaela MACSUT
   

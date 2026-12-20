@@ -1,17 +1,17 @@
 ---
 title: "Unsterblichkeit – der unmögliche Traum oder die nächste Grenze der Menschheit?"
-summary: "🗓 6. August | 🕦 17:00 Uhr | Atlantykron – Insel der Zukunft. Vortrag von Dr. Mihaela Muraru-Mândrea Von den Mythen der antiken Zivilisationen bis zu den…"
+summary: "🗓 6. August | 🕦 17:00 Uhr | Atlantykron – Insel der Zukunft. Vortrag von Frau Dr. Mihaela Muraru-Mândrea Von den Mythen der antiken Zivilisationen bis zu den…"
 tm: seg-assemble
 ---
 **🗓 6. August | 🕦 17:00 Uhr | Atlantykron – Insel der Zukunft.**
 
 —————————————————————
 
-**Vortrag von Dr. Mihaela Muraru-Mândrea**
+**Vortrag von Frau Dr. Mihaela Muraru-Mândrea**
 
 ————————————————————–
 
-Von den Mythen der antiken Zivilisationen bis zu den Biotechnologielabors, von den Alchemisten, die das Lebenselixier suchten, bis zu den Forschern, die heute Genetik, Zellregeneration, künstliche Intelligenz und Bewusstseinstransfer untersuchen, ist die Unsterblichkeit eines der beunruhigendsten Streben der Menschheit geblieben.
+Von den Mythen der antiken Zivilisationen bis zu den Biotechnologielabors, von den Alchemisten, die das Lebenselixier suchten, bis zu den Forschern, die heute Genetik, Zellregeneration, künstliche Intelligenz und Bewusstseinstransfer untersuchen, ist die Unsterblichkeit eine der beunruhigendsten Sehnsüchte des Menschen geblieben.
 
 Dieser Vortrag lädt die Teilnehmer der Atlantykron-Akademie 2026 zu einer faszinierenden Reise durch Wissenschaft, Philosophie, Literatur und Fantasie ein. Was bedeutet es eigentlich, ewig zu leben? Ist Unsterblichkeit eine biologische Verlängerung des Lebens, eine Form des Überlebens durch Erinnerung, Schöpfung und Kultur oder eine mögliche digitale Existenz in einer Zukunft der künstlichen Intelligenz?
 

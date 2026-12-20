@@ -13,7 +13,7 @@ CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO – **CENTRUL 
 
 com o tema: **ESPAÇO – TEMPO, TEORIA DAS CORDAS**
 
-1. **Os trabalhos «para casa»****, de no máximo 10 páginas, devem ser entregues a um dos membros do júri até 6 de agosto de 2024, às 18:00.** (os trabalhos podem ser: contos de FC, artigos, ensaios)
+1. **Os trabalhos «feitos em casa»****, com um máximo de 10 páginas, devem ser entregues a um dos membros do júri até 6 de agosto de 2024, às 18:00.** (os trabalhos podem ser: contos de FC, artigos, ensaios)
 
 **Os premiados receberão diplomas e verão as suas obras publicadas no volume ESPAÇO – TEMPO,** **«StrING 37», apresentado em outubro de 2024**
 

@@ -114,20 +114,22 @@ async function loadAll(dir, lang) {
   for (const f of (await readdir(join(ROOT, dir))).filter(f => f.endsWith('.md'))) {
     let { meta, body } = parseFront(await readFile(join(ROOT, dir, f), 'utf8'));
     const slug = meta.slug || f.replace(/\.md$/, '');
-    let rl = false;
+    let rl = false, rt = false, ru = false; // rt / ru: titlul / rezumatul au rămas în română (netradus) pe o pagină în altă limbă; interfața le marchează lang="ro" (WCAG 3.1.2)
     if (lang !== 'ro') {
       const tf = join(ROOT, 'content/i18n', lang, dir.split('/').pop(), slug + '.md');
       const L = I18N[lang];
       if (existsSync(tf)) {
         const t = parseFront(await readFile(tf, 'utf8'));
+        rt = !t.meta.title; ru = t.meta.summary == null && !!meta.summary;
         meta = { ...meta, title: t.meta.title || meta.title, summary: t.meta.summary ?? meta.summary }; body = t.body;
       } else {
         rl = true; // corpul rămâne în română; titlul se traduce din tabelul de titluri
         const tt = String(meta.title || ''), rv = tt.match(/^Revista STRING (\d+)$/);
+        rt = !rv && !L.titles[tt]; ru = !!meta.summary && !(L.sum && L.sum[meta.summary]);
         meta = { ...meta, title: rv ? (L.ui['Revista STRING {0}'] || tt).replace('{0}', rv[1]) : (L.titles[tt] || tt), summary: (L.sum && L.sum[meta.summary]) || meta.summary };
       }
     }
-    out.push({ meta, body, slug, rl });
+    out.push({ meta, body, slug, rl, rt, ru });
   }
   return out;
 }
@@ -135,6 +137,26 @@ const SITE_NAME = 'Centrul StrING';
 const e = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const URL_ = (site.singleUrl || site.url).replace(/\/$/, '');
+/* ---------- SEO: <title> (< 70 caractere) și meta description (50–160; caracterele CJK se numără dublu), unice și cu rezerve derivate din text ---------- */
+const WIDE = /[\u1100-\u115f\u2e80-\u303e\u3041-\ua4cf\uac00-\ud7a3\uf900-\ufaff\ufe30-\ufe6f\uff00-\uff60\uffe0-\uffe6]/;
+const cw = c => WIDE.test(c) || c.codePointAt(0) > 0xffff ? 2 : 1; // CJK și emoji (în afara BMP) ocupă două unități
+const dw = s => { let n = 0; for (const c of s) n += cw(c); return n; };
+const HENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+const plain = h => String(h || '').replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<span class="sr">[\s\S]*?<\/span>/g, ' ').replace(/<[^>]*>/g, ' ').replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, k) => k[0] === '#' ? String.fromCodePoint(+(/^#x/i.test(k) ? '0x' + k.slice(2) : k.slice(1))) : (HENT[k.toLowerCase()] ?? m)).replace(/\s+/g, ' ').trim();
+const clip = (s, max) => { // taie la cuvânt (sau la semnul CJK), cel mult `max` unități de lățime, cu „…” dacă textul continuă
+  s = String(s || '').replace(/\s+/g, ' ').trim(); if (dw(s) <= max) return s;
+  let out = '', w = 0;
+  for (const c of s) { const k = cw(c); if (w + k > max - 1) break; out += c; w += k; }
+  if (s[out.length] && !/\s/.test(s[out.length])) { const i = Math.max(out.lastIndexOf(' '), ...[...'。、，！？；：）」』'].map(c => out.lastIndexOf(c))); if (i > out.length * .5) out = out.slice(0, i + (out[i] === ' ' ? 0 : 1)); }
+  out = out.replace(/[\s,;:\-–—(\[«„“"‘]+$/u, '');
+  return /[.!?。！？]$/.test(out) ? out : out + '…';
+};
+const TSUF = ' · StrING', fitTitle = t => { t = String(t || '').replace(/\s+/g, ' ').trim(); return dw(t + TSUF) < 70 ? t + TSUF : clip(t, 69); };
+const homeTitle = (name, tagline) => { let t = name; for (const p of String(tagline || '').split(' — ')[0].split(' · ')) { const n = t + (t === name ? ' — ' : ' · ') + p; if (dw(n) >= 70) break; t = n; } return t; };
+const cleanSum = s => String(s || '').replace(/\*\*+|__+|`/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\\/g, ' ').replace(/(^|\s)(?:Autor|Author|Auteur|Autore|Autorin|Автор|Szerző|Autori|Aŭtoro|Autoro|Auctor|Yazar|Müellif|Аутор|מחבר|Συγγραφέας|Հեղինակ|作者|著者|저자)\s*[-–—]\s*Centrul STRING\b[\s\S]*$/i, '').replace(/\s*View all posts\s*$/i, '').replace(/\s+([,;])/g, '$1').replace(/\s+/g, ' ').trim().replace(/^[-–—•*·]\s+/, '');
+const junkSum = s => !s || /^<?https?:\/\//i.test(s) || plain(s.replace(/https?:\/\/\S+/g, '')).length < 12; // rezumate care sunt doar adrese (rămase din exportul WordPress)
+const paras = h => [...String(h || '').matchAll(/<(p|li|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(m => plain(m[2]));
+const OGLOC = { eo: 'eo_EO', la: 'la_VA' }; // Open Graph cere ll_CC
 const minCss = x => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replace(/\s{2,}/g, ' ').replace(/;}/g, '}').trim();
 const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/town/town.css'), 'utf8'));
 // Centrul StrING 3D: motor WebGL2 propriu, fără biblioteci externe; atlasul coperților și sigla se leagă aici (atlasul în sine e fișier separat, încărcat la cerere)
@@ -168,7 +190,7 @@ for (const lang of LANGS) {
   const MK = { ext: '{{ext}}', play: '{{play}}', playAria: '{{playAria}}' }; // markere în locul textelor traduse din interiorul corpului; se înlocuiesc în browser cu textele limbii interfeței
   const unmark = h => h.replace(/\{\{(ext|play|playAria)\}\}/g, (m, k) => MDS[k]);
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
-    .map(({ meta, body, slug, rl }) => {
+    .map(({ meta, body, slug, rl, rt, ru }) => {
       const h = addDims(md(body, lang, I && I.md)), cover = meta.cover || '';
       const full = norm([meta.title, meta.summary, (meta.tags || []).join(' '), body.replace(/[#*>`\[\]()!_]/g, ' ')].join(' ')).replace(/\s+/g, ' ').slice(0, 9000);
       const head = norm([meta.title, meta.summary, (meta.tags || []).join(' ')].join(' ')).replace(/\s+/g, ' '); // titlu + rezumat + etichete (în limba interfeței); restul textului e indexul de căutare încărcat la cerere
@@ -178,15 +200,31 @@ for (const lang of LANGS) {
       if (hm && unmark(hm) !== h) throw new Error(`Corp randat diferit după înlocuirea markerelor: ${lang}/${slug}`);
       return {
         s: slug, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
-        u: meta.summary || '', c: cover, h, m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
+        u: /^\s*<?https?:\/\//i.test(meta.summary || '') ? '' : meta.summary || '', c: cover, h, /* rezumat = doar o adresă (rămas din exportul WordPress): nu se afișează */ m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
         x: full, _xh: full.slice(0, k), _xb: full.slice(k), _hm: hm,
         ...(toc.length > 2 ? { o: toc } : {}), ...(cover && h.includes(cover) ? { nc: 1 } : {}), // cuprinsul și „imaginea de copertă e deja în text” se știu de la construire, ca pagina să se deseneze înainte să sosească corpul
-        src: meta.source || '', ...(rl ? { rl: 1 } : {})
+        src: meta.source || '', ...(rl ? { rl: 1 } : {}), ...(rt ? { rt: 1 } : {}), ...(ru && meta.summary ? { ru: 1 } : {})
       };
     }).sort((a, b) => new Date(b.d) - new Date(a.d));
   const ownBody = p => lang === 'ro' || !p.rl; // corpul tradus (sau cel românesc, în varianta ro) are fișier propriu; restul folosesc fișierul românesc comun
-  const slim = p => { const { _hm, _xb, _xh, ...r } = p; if (!LAZY) return r; const { h, x, ...q } = r; return { ...q, x: _xh }; };
-  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl }) => ({ s: slug, t: meta.title || slug, ...(meta.summary && !rl ? { u: meta.summary } : {}), h: addDims(md(body, lang, I && I.md)), ...(rl ? { rl: 1 } : {}) }));
+  const slim = p => { const { _hm, _xb, _xh, ...r } = p; const ex = { ...(dOf(p) !== p.u ? { ds: dOf(p) } : {}), ...(ttHint(p) ? { tt: ttHint(p) } : {}) }; if (!LAZY) return { ...r, ...ex }; const { h, x, ...q } = r; return { ...q, ...ex, x: _xh }; };
+  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug, rl, rt }) => ({ s: slug, t: meta.title || slug, ...(meta.summary && !rl ? { u: meta.summary } : {}), h: addDims(md(body, lang, I && I.md)), ...(rl ? { rl: 1 } : {}), ...(rt ? { rt: 1 } : {}) }));
+  /* meta description (ds) și <title> (tt) ale fiecărui articol/pagină; aceleași valori în paginile-ghid (HTML static) și în aplicație (la rulare):
+     rezumatul curățat; dacă lipsește, e doar o adresă sau un text repetat în ≥3 articole (casetele „Autor - …” de pe vechiul site), începutul textului; în ultimă instanță titlul + descrierea site-ului */
+  const siteDesc = clip(I ? I.description : site.description, 160);
+  const sKey = s => cleanSum(s).slice(0, 50).toLowerCase(), cS = new Map(), cP = new Map(), PC = new Map();
+  const parasOf = p => { const k = (p.rl ? 'ro' : lang) + ':' + p.s; if (!PC.has(k)) PC.set(k, paras(p.h)); return PC.get(k); };
+  for (const p of posts) { const k = sKey(p.u); if (k) cS.set(k, (cS.get(k) || 0) + 1); for (const t of new Set(parasOf(p).map(x => x.slice(0, 50)))) cP.set(t, (cP.get(t) || 0) + 1); }
+  const dMemo = new Map();
+  const dOf = (p, k = 'a') => {
+    const id = k + p.s; if (dMemo.has(id)) return dMemo.get(id);
+    let s = cleanSum(p.u); if (junkSum(s) || (cS.get(sKey(p.u)) || 0) > 2) s = '';
+    if (dw(s) < 50) { let b = ''; for (const t of k === 'a' ? parasOf(p) : paras(p.h)) { if (dw(t) < 40 || /^(https?:\/\/\S+\s*)+$/.test(t) || (cP.get(t.slice(0, 50)) || 0) > 2) continue; b += (b ? ' ' : '') + t; if (dw(b) >= 90) break; } s = [s, b.replace(/^[^\p{L}\p{N}]+/u, '')].filter(Boolean).join(' '); }
+    if (dw(s) < 50) s = `${p.t} — ${siteDesc}`;
+    const r = clip(s, 160); dMemo.set(id, r); return r;
+  };
+  const tcnt = new Map(); for (const x of [...posts.filter(p => !p.rl), ...pages.filter(p => !p.rl)]) tcnt.set(x.t, (tcnt.get(x.t) || 0) + 1);
+  const ttHint = x => { const room = 69 - dw(TSUF) - 3 - dw(x.t); return !x.rl && tcnt.get(x.t) > 1 && room >= 14 ? `${x.t} — ${clip(dOf(x), room)}` : ''; }; // titlu identic cu al altui articol din aceeași limbă (ex. trei „Director adjunct”): primește începutul descrierii
   const used = new Set();
   for (const p of [...posts, ...pages]) for (const m of (p.h + ' ' + (p.c || '')).matchAll(/\/media\/[A-Za-z0-9._\/-]+/g)) used.add(m[0]);
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
@@ -194,7 +232,7 @@ for (const lang of LANGS) {
   const evTag = 'eveniment'; // etichetele rămân în română (slug stabil); doar afișarea se traduce
   const data = {
     cfg: {
-      title: site.title, tagline: I ? I.tagline : site.tagline, description: I ? I.description : site.description, url: URL_, blog: 'https://centrulstring.ro',
+      title: site.title, tagline: I ? I.tagline : site.tagline, description: siteDesc, ht: homeTitle(SITE_NAME, I ? I.tagline : site.tagline), url: URL_, blog: 'https://centrulstring.ro',
       email: site.email, support: site.support, postsOnHome: site.postsOnHome,
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
@@ -207,7 +245,7 @@ for (const lang of LANGS) {
       ...(LDEF[lang].rtl ? { dir: 'rtl' } : {}), ...(I && I.months ? { months: I.months } : {}), ...(I && I.stub.datefmt === 'num' ? { num: 1 } : {}), sug: SUG
     },
     T: I ? I.ui : {},
-    posts: posts.map(slim), pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
+    posts: posts.map(slim), pages: pages.map(p => dOf(p, 'p') !== p.u ? { ...p, ds: dOf(p, 'p') } : p), IM: im, OG: posts.filter(ogOk).map(p => p.s)
   };
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
@@ -220,7 +258,7 @@ for (const lang of LANGS) {
 <link rel="canonical" href="${e(url)}">
 ${SITE_DIR && altPath !== null && altLangs.length > 1 ? alts(altPath, altLangs) + '\n' : ''}<link rel="alternate" type="application/rss+xml" title="${e(SITE_NAME)}" href="${URL_}${base}/rss.xml">
 <meta property="og:site_name" content="${e(SITE_NAME)}">
-<meta property="og:locale" content="${ST.locale}">
+<meta property="og:locale" content="${OGLOC[lang] || ST.locale}">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${e(title)}">
 <meta property="og:description" content="${e(desc)}">
@@ -236,7 +274,7 @@ ${SITE_DIR && altPath !== null && altLangs.length > 1 ? alts(altPath, altLangs) 
 <meta name="twitter:description" content="${e(desc)}">
 <meta name="twitter:image" content="${e(image)}">
 ${extra}`;
-  const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://centrulstring.ro">\n` : '') + `<link rel="icon" href="${up}icon-512.png" type="image/png">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
+  const indexMeta = (SITE_DIR ? `<link rel="preconnect" href="https://centrulstring.ro">\n` : '') + (SITE_DIR ? `<link rel="icon" href="${up}favicon.ico" sizes="48x48">\n` : '') + `<link rel="icon" href="${up}icon-512.png" type="image/png" sizes="512x512">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
     title: SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
     extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: 'Centrul StrING', url: 'https://centrulstring.ro' } })
   });
@@ -245,7 +283,8 @@ ${extra}`;
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="${SITE_DIR && p.rl ? '../' : ''}pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
   const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"${LDEF[lang].rtl ? ' dir="rtl"' : ''}`)
     .replace('/*@STYLE*/', () => css).replace(SITE_DIR ? '<script>/*@TOWN*/</script>\n' : '/*@TOWN*/', () => SITE_DIR ? '' : townInline).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
-    .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
+    .replace('<title>Centrul StrING</title>', () => `<title>${e(data.cfg.ht)}</title>`) // titlu propriu fiecărei limbi (nu 30 de pagini cu același titlu)
+    .replace('<!--@META-->', () => indexMeta.replace('<meta name="theme-color" content="#06060f">\n', '')).replace('<!--@NOSCRIPT-->', () => noscript); // theme-color există deja în șablon (și îl actualizează tema)
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), seal(html));
   console.log(`${outFile(lang)}: ${(html.length / 1e6).toFixed(2)} MB · ${posts.length} articole, ${pages.length} pagini, ${Object.keys(im).length} imagini externe`);
@@ -267,7 +306,7 @@ ${extra}`;
     .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${has(lang, 'pages', sl) ? base : ''}/pagina/${sl}/"` : m);
   const dateL = d => { const x = new Date(d), z = n => String(n).padStart(2, '0'); return I && I.months ? `${x.getUTCDate()} ${I.months[x.getUTCMonth()]} ${x.getUTCFullYear()}` : I && ST.datefmt === 'num' ? `${z(x.getUTCDate())}.${z(x.getUTCMonth() + 1)}.${x.getUTCFullYear()}` : x.toLocaleDateString(ST.date || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
   const root = lang === 'ro' ? '../../' : '../../../'; // spre rădăcina site-ului
-  function stub({ kind, slug, title, desc, image, date, tags, body }) {
+  function stub({ kind, slug, title, ttag, desc, image, date, tags, body }) {
     const path = `/${kind}/${slug}/`, url = URL_ + base + path;
     const article = kind === 'articol';
     const extra = (article ? [`<meta property="article:published_time" content="${date}">`, ...tags.map(t => `<meta property="article:tag" content="${e(t)}">`)].join('\n') : '') +
@@ -276,8 +315,8 @@ ${extra}`;
         : { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url, inLanguage: lang });
     return `<!doctype html>
 <html lang="${lang}"${LDEF[lang].rtl ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${e(title)} · StrING</title>
-<link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${root}manifest.webmanifest">
+<title>${e(ttag || fitTitle(title))}</title>
+<link rel="icon" href="${root}favicon.ico" sizes="48x48"><link rel="icon" href="${root}icon-512.png" type="image/png" sizes="512x512"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${root}manifest.webmanifest">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path, altLangs: availLangs(kind, slug) })}
 <script>addEventListener('error',function(v){var t=v.target;if(t&&(t.tagName==='IMG'||t.tagName==='AUDIO')&&t.dataset.fb&&!t.dataset.d){t.dataset.d=1;t.src=t.dataset.fb}},true);location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
@@ -289,18 +328,19 @@ ${fixHtml(body)}</article>
   }
   const cardOf = p => ogOk(p) ? `${process.env.OG_BASE || URL_ + '/og'}/${ogDir(lang)}${p.s}.jpg` : DEFAULT_IMG;
   const sp = posts.filter(p => !p.rl), sg = pages.filter(p => !p.rl); // corpul rămas în română nu se dublează sub /<limbă>/ (vezi canonicul spre varianta românească)
-  for (const p of sp) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
-  for (const p of sg) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: p.u || `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
+  const ttag = (x, art) => fitTitle((art && ttHint(x)) || x.t); // <title> al paginii-ghid (unic în limba paginii)
+  for (const p of sp) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, ttag: ttag(p, true), desc: dOf(p), image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
+  for (const p of sg) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, ttag: ttag(p, false), desc: dOf(p, 'p'), image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
   allUrls.push({ lang, path: '/' }, ...sg.map(p => ({ lang, path: `/pagina/${p.s}/`, kind: 'pagina', slug: p.s })), ...sp.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d, kind: 'articol', slug: p.s })));
-  await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${p.rl ? '' : base}/articol/${p.s}/</link><guid>${URL_}${p.rl ? '' : base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(p.u)}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
+  await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${p.rl ? '' : base}/articol/${p.s}/</link><guid>${URL_}${p.rl ? '' : base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(dOf(p))}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
   SUM.posts += sp.length; SUM.pages += sg.length;
 }
 if (!SITE_DIR) process.exit(0);
 
-const urlEl = u => `<url><loc>${e(URL_ + BASE[u.lang] + u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${(u.kind ? availLangs(u.kind, u.slug) : LANGS).map(c => `<xhtml:link rel="alternate" hreflang="${c}" href="${e(URL_ + BASE[c] + u.path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${e(URL_ + u.path)}"/></url>`;
+const urlEl = u => `<url><loc>${e(URL_ + BASE[u.lang] + u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${((u.kind ? availLangs(u.kind, u.slug) : LANGS).length > 1 ? (u.kind ? availLangs(u.kind, u.slug) : LANGS).map(c => `<xhtml:link rel="alternate" hreflang="${c}" href="${e(URL_ + BASE[c] + u.path)}"/>`).join('') + `<xhtml:link rel="alternate" hreflang="x-default" href="${e(URL_ + u.path)}"/>` : '')}</url>`; // fără alternate pentru paginile dintr-o singură limbă (la fel ca în <head>)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${allUrls.map(urlEl).join('\n')}\n</urlset>\n`);
 await put('robots.txt', `User-agent: *\nAllow: /\nDisallow: /corp/\nDisallow: /cautare/\nSitemap: ${URL_}/sitemap.xml\n`);
-await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pagina nu a fost găsită · StrING</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p><p lang="en">Page not found. <a href="/en/">Back to ${e(SITE_NAME)}</a>.</p><p lang="fr">Page introuvable. <a href="/fr/">Retour à ${e(SITE_NAME)}</a>.</p></main>`);
+await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192"><title>Pagina nu a fost găsită · StrING</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p><p lang="en">Page not found. <a href="/en/">Back to ${e(SITE_NAME)}</a>.</p><p lang="fr">Page introuvable. <a href="/fr/">Retour à ${e(SITE_NAME)}</a>.</p></main>`);
 await put('.nojekyll', '');
 await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
 for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
@@ -310,6 +350,7 @@ await cp(join(ROOT, 'assets/town/atlas.webp'), join(SITE_DIR, 'assets/town/atlas
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
 await cp(join(ROOT, 'single/icon-192.png'), join(SITE_DIR, 'icon-192.png'));
+try { await cp(join(ROOT, 'single/favicon.ico'), join(SITE_DIR, 'favicon.ico')); } catch { } // /favicon.ico (16/32/48 px): cerut implicit de unele programe de citit RSS și crawlere
 await put('manifest.webmanifest', JSON.stringify({ name: site.title, short_name: 'StrING', description: site.description, lang: 'ro', dir: 'ltr', start_url: '/', scope: '/', id: '/', display: 'browser', background_color: '#06060f', theme_color: '#06060f', icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }

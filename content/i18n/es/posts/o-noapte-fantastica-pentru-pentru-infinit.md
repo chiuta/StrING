@@ -1,5 +1,5 @@
 ---
-title: "Una noche fantástica para INFINIT"
+title: "Una noche fantástica para el INFINITO"
 summary: "El 9 de mayo de 2025, «UNA NOCHE FANTÁSTICA PARA EL INFINITO», el proyecto anual del CENTRUL STRING, desarrollado de forma constante durante 30 años. Los 12 miembros de StrING, doctores en diversas ciencias, y los invitados…"
 tm: seg-assemble
 ---

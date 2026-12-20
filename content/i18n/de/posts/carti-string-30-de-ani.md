@@ -8,9 +8,9 @@ INHALT
 Dr. Mihaela Muraru – Mândrea – Geschichte  
 George Anania & Romulus Bărbulescu – Ein Plädoyer für die Neue Welle  
 Adrian Bănuță / STRadaINGinerilor  
-Ionuț Bănuță – M – die kubische Konstante der String / Der Vogelfänger  
-Nicu Cozma – Das Jahr bringt nicht, was die „String“ bringt / Propagandaelemente im Science-Fiction-Film  
-Prof. Dr. Ing. Ion N. Chiuță, Dr. Ing. Doz. Alexandru Chiuță, Ing. Daniel Botoagă – Urbanisierung und Veränderung der klimatischen Faktoren  
+Ionuț Bănuță – M – die kubische Konstante des Strings / Der Vogelfänger  
+Nicu Cozma – Das Jahr bringt nicht, was der „String“ bringt / Propagandaelemente im Science-Fiction-Film  
+Prof. Dr.-Ing. Ion N. Chiuță, Dr.-Ing. Doz. Alexandru Chiuță, Ing. Daniel Botoagă – Urbanisierung und Veränderung der klimatischen Faktoren  
 Robert David – Der Literaturzirkel String / Alternative Routen  
 Dan Farcaș – Ion Hobana und nicht identifizierte Luft- und Raumfahrterscheinungen  
 Cristina Ghidoveanu – Der Literaturzirkel String / Eine alte Geschichte  
@@ -18,8 +18,8 @@ Cristina Ghidoveanu – Der Literaturzirkel String / Eine alte Geschichte
 Mihail Grămescu – Der Schleier der Isis / Der Schritt von oben  
 Cătălin Badea-Gheracostea – Die Poetik des Mihail Grămescu  
 Costi Gurgu – STRING, das Labor der Generation der 90er / Geheimrezepte  
-Costin Iftimescu / Die String für mich  
-Valentin Ionescu – Wie ich die große Familie der String kennenlernte  
+Costin Iftimescu / Der String für mich  
+Valentin Ionescu – Wie ich die große Familie des Strings kennenlernte  
 Monica Lenos – …  
 Mihai Manea (cROCo) – Die Schwingung der Erinnerung / Am Anfang / Das Schaufenster  
 Dr. Aurel Manole – …  
@@ -27,7 +27,7 @@ Alexandru Mironov – Der Schatten des Tigers
 Dr. Florin Munteanu – Gedanken zur Erinnerung / Filmstandbilder  
 Dr. Mihaela Muraru – Mândrea – Retezat, Begegnung der dritten Art  
 Claudiu Murgan – Der String-Zirkel, eine spät aufgegangene Baumschule / Der Fibonacci-Versuch  
-Ana-Maria Negrilă – Gedanken zur String / Die verborgene Stadt  
+Ana-Maria Negrilă – Gedanken zum String / Die verborgene Stadt  
 Liviu Radu – Das Diamantküken / Das Temperament einer Schauspielerin / Das Telefon / Der Selbstmord des Giuseppe Balsamo  
 Mihai Răuță – Eine lange Kur / Das Pferd und wir / Tesla-Atome  
 Valentin Simion – Der S.F.-Club „String“, Inspiration und wissenschaftlicher Atem  

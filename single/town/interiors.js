@@ -87,7 +87,8 @@ function Interiors(W) {
     },
     ecoul(I, X) {
       const { vb } = X, pm = M('#c084fc', .7, K.NEON), st = M('#3b3060', 0, K.MARBLE);
-      cyl(vb, 0, 0, 0, 1.3, 1.5, .4, 24, st); cyl(vb, 0, .4, 0, .1, .1, 4.4, 8, pm); cc(I, 0, 0, 1.6, 4.4);
+      cyl(vb, 0, 0, 0, 1.3, 1.5, .4, 24, st); cyl(vb, 0, .4, 0, .1, .1, 4.4, 8, pm);
+      I.portals = [{ x: 0, z: 0, r: 1.0, kind: 'dim', n: 0, how: 'home' }]; I.portalAt = (x, z) => Math.hypot(x, z) < 1.0 ? I.portals[0] : null; I.labels.push({ lk: 'dimsGate', col: '#c084fc', p: [0, 5.6, 0], big: 1 }); // inelele din mijloc sunt poarta spre dimensiunile din Ecoul Stringurilor
       I.dyn.push((t, v) => { for (let i = 0; i < 6; i++) { v.push(mat.trs(0, 1 + i * .7, 0, Math.sin(t * .6 + i) * .35, t * (.5 + i * .12) * (i % 2 ? -1 : 1), Math.cos(t * .5 + i) * .35)); ring(v, 0, 0, 0, .9 + i * .18, 1.04 + i * .18, 36, pm); v.pop(); } });
     },
     stiinta(I, X) {

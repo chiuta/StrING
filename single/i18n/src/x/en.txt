@@ -21,7 +21,7 @@
 122|=
 123|=
 124|Moreaugarin's Crusade
-125|QUANTUM
+125|=
 126|Tremor
 127|Beyond the Lighthouse at the End of the World
 128|The Midnight Gentleman
@@ -108,7 +108,7 @@
 209|Space Bathed in Time
 210|The Arduous Procurement of Food…
 211|The Twin Towers
-212|The Atlantykron Veterans
+212|Atlantykron Veterans
 @summaries
 0|Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit association of researchers from…
 1|Author - Alexandru-Ionuț Chiuță Born on 31 January 1978, in Bucharest. Graduate engineer of the “Politehnica” University of Bucharest, Department of Engineering Sciences…
@@ -123,7 +123,7 @@
 10|1. — What a dry summer! sighed the boy, looking at the red sky, clear as a glass dome. — Yes, the old man agreed. It is terribly hot. They stood at the edge of the cracked plain…
 11|Let us rejoice and celebrate EXPLORATION, the one that carries our civilisation forward. The mysteries of science give us a perspective on the vastness of the Universe and on the complexity of…
 12|What makes us human? History Notable achievements: The fossil story of the human species; The tree savannah; The shrub savannah; Human adaptations to obtaining food and…
-13|The appearance of life or prebiotic evolution: the geological eras, the appearance of life on Earth is staged, emerging from the waters and conquering the terrestrial environment was a major stage in evolution…
+13|The appearance of life or prebiotic evolution: the geological eras; life appeared on Earth in stages; emerging from the waters and conquering the terrestrial environment was a major stage in evolution…
 14|Paranormal activities: Parapsychology, Psychokinetic (PK) phenomena, Visions and apparitions Analysing inexplicable events: Repeating cosmic radio signals (FRB…
 15|Introduction: What is this world? How did it come about? What is it made of? How does it work? Will it ever end? If so, how? History: Mathematics, Ast…
 16|A concise history of the field of exploration, from the dawn of humankind to the present: Oceanography, Marine biology, Underwater geology, Underwater archaeology, Underwater mapping…
@@ -142,18 +142,18 @@
 29|A new Vision of the Universe is born: the science of Complexity, geocomplexity and biocomplexity, the GAIA model, the Noosphere, the astro-geophysical perspective, the biological…
 30|Infinite criteria for scientists Author: Dr. Eng. Alexandru-Ionuț Chiuță This chapter aims to offer a deep understanding of the concept of “infinite criteria” in…
 31|Humanity's conquest of infinity – evolution from abstract research to the concrete Abstract in Romanian: This article proposes a review of the evolution of the notion of infinity…
-32|Excursus on infinity and epistemology Dr. Adriana Mascsut Defining the theme Epistemology is the science, or the word, about knowledge (from gnosis – knowledge and logos – word…
+32|Excursus on infinity and epistemology Dr. Adriana Mascsut Defining the theme Gnoseology (epistemology) is the science, or the word, about knowledge (from gnosis – knowledge and logos – word…
 33|Does infinity exist? Dan D. Farcaș Motto: “Only two things are infinite: the Universe and human stupidity; though about the Universe I am not sure” (Albert Einstein) I think I have discovered…
 34|Quantum physics and a constructive mindset Daria Drăgotoiu A mindset is a person's system of beliefs about the nature of their abilities and capacit…
 35|Dr. Jr. Mihaela MURARU – MÂNDREA THE INFINITY OF CREATIVITY I shall consider here CREATION to be of a divine nature, and CREATIVITY a human activity in the sense of creation. Th…
-36|THE BIOLOGICAL INFINITESIMAL – ORGANIC DATABASES Dr. Eng. Chem. Ciprian-Gabriel CHISEGA-NEGRILĂ Motto: In the beginning there was simplicity. It is quite difficult to explain the begin…
+36|THE BIOLOGICAL INFINITESIMAL – ORGANIC DATABASES Dr. Chem. Eng. Ciprian-Gabriel CHISEGA-NEGRILĂ Motto: In the beginning there was simplicity. It is quite difficult to explain the begin…
 37|Infinity: the point where the Finite breathes the Transcendent Author: Florin Munteanu Open your Mind and develop your Knowledge if you want to use Artificial Intelligence…
-38|INFINITY BEYOND MATHEMATICS AND… WITHIN MATHEMATICS Sci. Res. Chem. Eng. Lucreția Euenia BREZEANU The word “infinite” is an adjective used to describe something that has no limi…
+38|INFINITY BEYOND MATHEMATICS AND… WITHIN MATHEMATICS Sci. Res. Chem. Eng. Lucreția Eugenia BREZEANU The word “infinite” is an adjective used to describe something that has no limi…
 39|Infinity in biology. Is life infinite? Amalia Gabriela Diaconeasa Infinity in biology seems a contradiction in terms. Because life seems, by its very nature, finite. From Antiq…
 40|Infinity in Eminescu's work “The god of genius sipped me out of the people as the sun sips a cloud of gold from the sea of bitterness.” Mihai Eminescu. We know from the biograph…
 41|Infinity through the course of humanity Sasha Răuță Infinity through the course of humanity The idea of infinity and its concept have aroused people's interest since antiquity, in…
 42|Infinity through the eyes of Hermeticism by Naomi Patricia Corciu Most likely you are reading this in your head right now. At this moment, who are you? What voice is reading in your place? Ask yourself…
-43|INFINITY – AN INTIMIDATING CONCEPT Valentin Simion Motto: “No other problem has shaken the human spirit so deeply” – David Hilbert Infinity has been a point of attrac…
+43|INFINITY – AN INTIMIDATING CONCEPT Valentin Simion Motto: “No other question has ever moved so profoundly the spirit of man” – David Hilbert Infinity has been a point of attrac…
 44|CREATED INFINITIES We all lack something. Even the Universe lacks an end… The human species is characterised by the instinct to explore, by the desire for knowledge.
 45|Introduction Towards infinity, a current that implies unlimited propagation, is an idea that pushes the capacity to perceive and understand past events to the limit, act…
 46|The man who played with infinity By Bogdan Mihăilescu “Do you see this hierarchy? God left it there. I only discovered it.” — Georg Cantor (adapted from a statement…
@@ -172,10 +172,10 @@
 59|37 years ago, the StrING Cenacle was founded at the Faculty of Power Engineering of the Bucharest Polytechnic. We have reached its fourth generation… Back then it never even crossed our minds…
 60|=
 61|=
-62|E-mail: Phone: +4031.4028657 Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit…
+62|Email: Phone: +4031.4028657 Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit…
 63|=
 64|=
-65|1. YouTube channels 2. Community and Facebook group 3. Instagram 4. X 5. Phone and e-mail Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called…
+65|1. YouTube channels 2. Community and Facebook group 3. Instagram 4. X 5. Phone and email Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called…
 66|Ibhib, the gunner from Longville, stirred me from my den. For a whole week he fidgeted through the catacombs of Beauburg. He asked about me left and right…
 67|Onesa laughed with all her heart while Uncle Sile told, laughing himself, how he had proposed to a Romani woman that he would read her fortune in shells, and she had unleashed a flood of insults…
 68|Fantastic worlds are not a creation of modern literature; on the contrary, they are among the first fabrications of humankind, when it began to acquire a taste for storytelling and for…
@@ -237,13 +237,13 @@
 124|Following the creation of the Node of the Freedom of Infinity, MaRa and CosTelor now lived in a reality vaster and more complex than ever. Realities, once constrained by the limits of the Node…
 125|MaRa and CosTelor floated through the vastness of a fractured space, every step they took reverberating through the nodes of the Multiverse. The Shadows of the Boundless haunted them not only…
 126|After the confrontation with the Shadow of Fractal Truth, MaRa and CosTelor watched over the Multiverse with a deep awareness of its fragility. The fractal nodes they were stabilising…
-127|Dear readers \ , listeners \ \ and viewers \ \ \ , Ecoul Stringurilor is a fascinating incursion into the vastness of the Multiverse, where time, space and destiny are woven…
+127|Dear readers \ , listeners \ \ and viewers \ \ \ , Ecoul Stringurilor is a fascinating foray into the vastness of the Multiverse, where time, space and destiny are woven…
 128|A man who has lived all his life in decay and ignorance, carried always like a leaf in the wind, will cling to any illusion, will make up all sorts of unrealistic scenarios that…
 129|Night… Night had haunted Andrei Iorga like a restless lover, ruined by jealousy, a mistress who drags you into her claws and would never want to let you go, strangling…
 130|Short SF films made by members of Centrul STRING at Atlantykron Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit association…
 131|CENTRUL STRING – 1987 THE CENTRE FOR SCIENCE, FORESIGHT, CREATIVITY AND FICTION was founded on 3 October 1987 at the POLITEHNICA UNIVERSITY OF BUCHAREST, at the Faculty of POWER ENGINEERING…
-132|I look at the rope and the small body falls, thuds terribly, I clasp it in my arms, we lie down both of us, rain falls on us, rain. Slowly, very slowly, the pattering grows weaker, the noise…
-133|Activities specific to the cenacle and the clubs within the centre: 1. Organising the national SF event ROMCON’ 90. 2. Publishing its own fanzines STRING, SATELIT-STRING…
+132|I look at the rope and the small body falls, thuds terribly, I clasp it in my arms, we both stay lying there, rain falls on us, rain. Slowly, very slowly, the pattering grows weaker, the noise…
+133|Activities specific to the cenacle and the clubs within the centre: 1. Organising the national SF event ROMCON ’90. 2. Publishing its own fanzines STRING, SATELIT-STRING…
 134|In charge of formal and non-formal education, courses and conferences, promotion of programmes and projects. Author - Eugen Dan Cadaru Bachelor of legal sciences (Faculty of…
 135|In charge of communication and public relations (PR), audio-visual arts, literature and journalism. Author - Mihai Manea View all posts
 136|In charge of scientific and technical matters, IT, interdisciplinarity, therapies, etc. Author - Costin-Marian Iftimescu View all posts
@@ -251,8 +251,8 @@
 138|Founding member in charge of representing the association in relations with state institutions and civil society. Author - Mihaela Muraru-Mândrea By profession a jurist and…
 139|In charge of managing relations with state institutions, civil society and the association's internal relations. Author - Alexandru-Ionuț Chiuță Born on 31 January…
 140|1. President 2. Director General 3. Deputy Director 4. Deputy Director 5. Deputy Director 6. Secretary General Author - Centrul STRING The Centre for Science, Foresight, Creativity…
-141|Literature department: the scientific-literary Cenacle “STRING”, the editorial board of STRING magazine. ART’SF department: theatre, fine art, design, clothing of the future, other forms…
-142|The members of our centre have been appreciated for their achievements in the fields of literature, science, art and film, proof being the countless awards they have won at…
+141|Literature department: the scientific-literary Cenacle “STRING”, the editorial board of STRING magazine. ART’SF department: theatre, visual arts, design, fashion of the future, other forms…
+142|The members of our centre have been recognised for their achievements in the fields of literature, science, art and film, as shown by the countless awards they have won at…
 143|1. Founding President 2. Honorary President 3. Founding member 4. Editor-in-chief of STRING Magazine 5. Founding member, President of COMPLEX STUDIES Author - Centrul STRING…
 144|Board of Directors Representation Group Group of Experts Coordinators' Team Author - Centrul STRING The Centre for Science, Foresight, Creativity and…
 145|The Centre for Science, Foresight and Science-Fiction was founded as a non-governmental organisation under Law 21 of 1924, in September 1990, having its roots and history in…
@@ -261,10 +261,10 @@
 148|🗓 6 August | 🕦 5:00 pm | Atlantykron – Island of the Future. Conference given by Dr. Mihaela Muraru-Mândrea From the myths of ancient civilisations to…
 149|Ecoul Stringurilor: 1. Time Unravelled – MaRa 2. The Swirling Space 3. The Shadows of the Multiverse 4. Imaginary Multiverses 5. The New Foundation – CosTelor 6. Generations in Resonance…
 150|The Centre for Science, Foresight, Creativity and Fiction, in short Centrul StrING, a member organisation within the General Assembly of the Youth Foundation of the Municipality of…
-151|9 May 2025, “A FANTASTIC NIGHT FOR INFINITY”, the annual project of CENTRUL STRING, run continuously for 30 years. The 12 StrING members, doctors in various sciences, and their guests…
+151|9 May 2025, “A FANTASTIC NIGHT FOR INFINIT”, the annual project of CENTRUL STRING, run continuously for 30 years. The 12 StrING members, doctors in various sciences, and their guests…
 152|PRIMORDIAL It flows from a gigantic eye, the tear of the beginning, the phantom Universe lies extinguished in transparency, the globular form falls through a space conceived by infernal thought…
 153|A fantastic night • 8 May 2026, from 5:00 pm FTMB headquarters • 213–217 Calea Șerban Vodă, Bucharest • Free admission What, after all, is intelligence ? The one that…
-154|Centrul STRING began its activity in the new creative year on 6 September 2024, with the subject SPACE – TIME STRING 37. The milestones of the association's anniversary were set, from…
+154|Centrul STRING began its activity in the new creative year on 6 September 2024, with the subject SPACE – TIME STRING 37. The milestones of the association's anniversary were set…
 155|! how much I hate the city how much I hate this city, jailed like a life-creature I leave it only stripped bare, jailed like a life-creature I leave it only stripped bare ! ! for us…
 156|Mircea Băduț LET US NOT LOSE OUR TIME (dystopia) Time travel – or temporal translation – proves to inspire daring ideas, perhaps also because the writer is often asked…
 157|THE FOG OF 14 NOVEMBER The sea people came to save us. They brought each of us a fireproof suit and a trident. Barulles said there would be no war and that the people…
@@ -274,67 +274,216 @@
 161|RELIGION AND S.F. – A BLASPHEMY? Discussing with a friend the intention of producing an issue of STRING magazine dedicated to religion and its relationship with S.F., I provoked a reaction…
 162|CULTURAL RELATIONS “Mr Ambassador, the ship is two minutes from orbit. The Commander awaits you on the bridge.” The officer withdraws politely and motions me toward the door. I go out, in a hurry…
 163|STRING Magazine Satelit-STRING String Fanzine Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit association…
-164|String was a science and science-fiction magazine published in Romania. The first two issues were published by Editura Baricada, the following ones by Editura Tornada in collaboration with…
+164|String was a science and science-fiction magazine published in Romania. The first two issues were published by Baricada Publishing House, the following ones by Tornada Publishing House in collaboration with…
 165|1. Primordial 2. The Avatars' Dwelling 3. The Avatar's Prayer 4. Sowing the Stone 5. Under Your Breath 6. Pilgrim 7. Earthlings 8. Y(Pythagoras) 9. Addition 10. Sunset 11. The Unwelcomed 12. Parents of the Body…
 166|💥🌎🎬🎤 The Centre for Science, Foresight, Creativity and Fiction, in short Centrul StrING, a member organisation within the General Assembly of the Youth Foundation of the Municipality of…
 167|SPATIUL-SCALDAT-IN-TIMP\ 2024\ Download Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit association…
 168|The StrING programme proposes an interdisciplinary path dedicated to creation, speculative fiction, literature, film, music, play and reflection on the future. The activities…
-169|is the most revolutionary idea to appear in physics since the theory of relativity and quantum theory. But is it actually true? Article by Prof. Eduard WITTEN (1987) From…
+169|is the most revolutionary idea to appear in physics since the theory of relativity and quantum theory. But is it actually true? Article by Prof. Edward WITTEN (1987) From…
 170|The riders had stopped on the ridge, watching the long worm of the caravan crawling heavily through the dust. Then one of the soldiers let out a sharp, piercing cry. Aydin turned his head…
 171|People like mystery. They like to enter games they do not understand. In unfoldings of events from which they can gain something or come out with the satisfaction that good triumphs…
 172|2008 Author - Centrul STRING The Centre for Science, Foresight, Creativity and Fiction, called Centrul STRING for short, is a non-profit association of researchers…
+
 @terms
-257|Science Town
-258|Everything StrING members do, starting with the books
-259|Leave the town
-260|Skip intro
-261|Guided tour
-262|Stop the tour
-263|Walk around
-264|Bird's-eye view
-265|Dimensions
-266|Turn the pyramid into 4D and beyond
-267|Dimension: {0}D
-268|Day and night
-269|Time of day
-270|Day–night cycle
-271|Pause animations
-272|List of districts
-273|Graphics quality: {0}
-274|automatic
-275|high
-276|low
-277|Help
-278|Drag to rotate, scroll or pinch to zoom, tap a district for details.
-279|Walking: arrow keys or WASD, Shift to run, tap the ground to walk there.
-280|Publications: {0}
-281|All articles
-282|Go here
-283|Previous district
-284|Next district
-285|The StrING Pyramid
-286|The plane of knowledge
-287|1/3 from the base
-288|2/3 from the apex
-289|Loading the town…
-290|3D graphics (WebGL2) is not available in this browser. You can browse the districts from the list below.
-291|Map
-292|District: {0}
-293|Graphics were lowered automatically for smoothness.
-294|Science Town is an interactive 3D simulation: a town with a district for everything StrING members do, starting with the books, around the pyramid from the logo.
-295|Enter the town
-296|The Centre's logo: the pyramid with the plane of knowledge (the red frame) at 1/3 from the base and 2/3 from the apex. The "strings" start here.
-297|The Books tower and its libraries: StrING volumes, anthologies and novels, with their covers revolving around the tower.
-298|The magazine press: drums that turn the pages and a carousel of covers from Revista STRING and from fanzines.
-299|Towers of prose and poetry: each stone spire is a text, and the lanterns light up as you read.
-300|The Echo of Strings: towers of rings that twist and turn back like an echo, around the debut novel.
-301|The Observatory of Ideas: essays, science and infinity — the atom, the DNA spiral and the lemniscate that never stops.
-302|The art gallery: painting and visual arts, with a sculpture in motion and framed covers floating.
-303|The cinema: films and recordings on the giant screen, with projectors, film reels and spotlights.
-304|The events stage: lasers, fireworks and a Ferris wheel for StrING gatherings and anniversaries.
-305|The Astra Club: the observatory with a rotating dome, the radio telescope, the armillary sphere and a flying saucer.
-306|The amphitheatre of history: the String Circle, the generations and the founding members, with milestones from 1987 to today.
-307|The broadcast tower: the Centre's news runs on the glowing ring while the antennas listen to the world.
-308|The community bubbles: the Facebook pages and groups, linked in a graph around a central node.
-309|The music hall: dancing equalizers, the harp with vibrating strings and the Centre's audio recordings.
-310|Atlantykron Island: the contest camp, with a campfire, a lighthouse, ancient ruins and a rocket taking off.
+257|Everything StrING members do, starting with books
+258|Skip intro
+259|Guided tour
+260|Stop tour
+261|Walk
+262|Bird's-eye view
+263|Dimensions
+264|Transform the pyramid into 4D and beyond
+265|Dimension: {0}D
+266|Day and night
+267|Time of day
+268|Day/night cycle
+269|Pause animations
+270|District list
+271|Graphics quality: {0}
+272|automatic
+273|high
+274|low
+275|Help
+276|Drag to rotate, scroll wheel or pinch to zoom, tap a district for details.
+277|Walk: arrow keys or WASD, Shift to run, tap the ground to go there.
+278|Publications: {0}
+279|The Centre's authors
+280|Previous author
+281|Next author
+282|All articles
+283|Go here
+284|Previous district
+285|Next district
+286|Dimensions
+287|Characters
+288|Part
+289|Enter the {0}D dimension
+290|Enter the dimensions of Ecoul Stringurilor
+291|Gate to the dimensions
+292|Go through the gates to change dimension; each station recounts a scene from the chapter; the characters gather around the monument at every event.
+293|The StrING Pyramid
+294|Plane of knowledge
+295|1/3 from the base
+296|2/3 from the top
+297|Loading the Centre…
+298|3D graphics (WebGL2) are not available in this browser. You can browse the districts in the list below.
+299|Map
+300|District: {0}
+301|Graphics quality was lowered automatically for smoother performance.
+302|Centrul StrING in 3D is an interactive simulation: each building is a district of the Centre — books, magazines, prose, science, arts, media, events, astronomy, history, news, Facebook, music — and you can go inside it. In the middle stands the logo's pyramid, with all the content of the site and of Facebook inside.
+303|Explore the Centre in 3D
+304|Go inside
+305|Go outside
+306|Inside: arrow keys or WASD to walk, drag to look around, tap an exhibit for details.
+307|Open the article
+308|Ground floor: site archive
+309|Plane of knowledge: Facebook
+310|Interior: {0}
+311|Inside: all the site's content on the ground floor and, on the plane of knowledge, everything that comes from Facebook.
+312|The Centre's logo: the pyramid with the plane of knowledge (the red frame) at 1/3 from the base and 2/3 from the top. This is where the “strings” begin.
+313|The Book Tower and the libraries: the StrING volumes, anthologies and novels, with their covers revolving around the tower.
+314|The magazine press: drums that turn the pages and a carousel of covers from STRING Magazine and from fanzines.
+315|Towers of prose and poetry: each stone peak is a text, and the lanterns light up as you read.
+316|Ecoul Stringurilor: towers of rings that twist and return like an echo, around the debut novel.
+317|The observatory of ideas: essays, science and infinity — the atom, the DNA spiral and the lemniscate that never stops.
+318|The art gallery: painting and visual arts, with a sculpture in motion and framed covers that float.
+319|The cinema: films and recordings on the giant screen, with projectors, film reels and spotlights.
+320|The events stage: lasers, fireworks and a Ferris wheel for StrING's meetings and anniversaries.
+321|The Astral Club: the observatory with a rotating dome, the radio telescope, the armillary sphere and a flying saucer.
+322|The history amphitheatre: the StrING Cenacle, the generations and the founding members, with stars marking milestones from 1987 to today.
+323|The broadcast tower: the Centre's news scrolls around the glowing ring, while the antennas listen to the world.
+324|The community bubbles: the Facebook pages and groups, linked in a graph around a central node.
+325|The music hall: dancing equalisers, the harp with vibrating strings and the Centre's audio recordings.
+326|Atlantykron Island: the contest camp, with a campfire, a lighthouse, ancient ruins and a rocket taking off.
+327|The String Weaver
+328|The Cartographer of Minds
+329|The Queen of Phenomena
+330|The Lady of Greenery
+331|The Synthetic
+332|The Knight of the Rose
+333|The Helical Being
+334|The Spirit of the Waters
+335|The Crystal Gnome
+336|The Poet of the Earth
+337|The Ancient One
+338|The Tree of Roots
+339|The Star Navigator
+340|The Oracle of Myth
+341|The Living Fractal
+342|Moreaugarin's Knight
+343|The Lighthouse Keeper
+344|The Wrath of the Gods
+345|The Anomaly
+346|The Archaeologist of the Artefact
+347|The Tempter
+348|The Singer of the Libelungs
+349|The Master of Animals
+350|The Dream Weaver
+351|The Conqueror of Infinity
+352|The Wave-Particle
+353|The Keeper of Time
+354|The Hermetic Alchemist
+355|The Immense Shadow
+356|The Player of Infinity
+357|The Rhombus
+358|The Tremor
+359|The Herald
+360|The Midnight Lady
+361|The One in the Mirror
+362|The Creature of the Night
+363|The Stardust Mage
+364|The Herald of Sound
+365|The Integrator
+366|The Language of Water
+367|The Twin Towers
+368|Zero-dimensional space
+369|Exit
+370|One-dimensional space
+371|Two-dimensional space
+372|Three-dimensional space
+373|Space-time
+374|Gravity
+375|The dimension of energy
+376|The dimension of information
+377|The dimension of consciousness / perception
+378|The dimension of multiple causality (branching causality)
+379|The dimension of quantum coherence
+380|The dimension of resonance
+381|The dimension of harmony / inverse entropy
+382|The dimension of archetypes
+383|The dimension of creation / emergence
+384|The dimension of unity
+385|The dimension of absolute observation
+386|The dimension of paradox
+387|The dimension of infinite potential
+388|The dimension of infinite reflection
+389|The dimension of total simultaneity
+390|The dimension of intention
+391|The dimension of cosmic memory
+392|The dimension of transcendence
+393|The dimension of resolved paradox
+394|The dimension of the pure source
+395|The dimension of cosmic harmonisation
+396|The dimension of meaning
+397|The dimension of structuring dynamic patterns
+398|The dimension of negotiation between realities
+399|The dimension of meta-creativity
+400|The dimension of cosmic legislation
+401|The dimension of value equivalence
+402|The dimension of intentional synchronisation
+403|The dimension of meta-historical configurations
+404|The dimension of dynamic balance
+405|The dimension of the plurality of the self
+406|The dimension of meta-perception
+407|The primordial relational dimension
+408|The dimension of temporal equivalence
+409|The dimension of meta-cohesion
+410|The dimension of universal dialectics
+411|The dimension of sensitive topology
+412|The dimension of meta-information
+413|The dimension of continuous updating
+414|The dimension of creative reciprocity
+415|The dimension of the architecture of sacred relationships
+416|The dimension of value invariance
+417|The dimension of meta-purpose
+418|The dimension of the infrastructure of possibilities
+419|The dimension of total convergence
+420|The dimension of fundamental rewriting
+421|The dimension of the convergence of identities
+422|The dimension of the eternal echo
+423|The dimension of absolute transparency
+424|The dimension of cosmic silence
+425|The dimension of self-sustenance
+426|The dimension of the absolute network
+427|The dimension of transfiguration
+428|The dimension of pure freedom
+429|The dimension of the return to the origin
+430|Beyond
+431|the survivor of the time-travel experiment
+432|a former colleague who seems more than human
+433|The Gods of the Node
+434|one of the Old Creators
+435|The Fallen One
+436|Guardian of the Multiverse
+437|The Architect of Synchronicity
+438|The First Converger
+439|The Shadow of Immortality
+440|The Apprentice of Nothingness
+441|The Barrier Breaker
+442|The Weaver of Dimensions
+443|The Keeper of the Balance
+444|The Weaver of the Inevitable
+445|The Final Reflector
+446|The Essence of Time
+447|The Opportune Moment
+448|The Circular Eternity
+449|The Disruptor of the Balance
+450|The Reflection of Contradiction
+451|the personification of the perfect balance among all the forces of existence
+452|the personification of disorder and unforeseen change
+453|The Weaver of the Impossible
+454|The Reflection of Opposites
+455|Alpha and Omega of Existence
+456|the personification of uncontrolled chaos
+457|the personification of infinity itself
+458|Centrul StrING in 3D is an interactive simulation: each building is a district of the Centre — books, magazines, prose, science, arts, media, events, astronomy, history, news, Facebook, music — and you can go inside it. In the middle stands the logo's pyramid, with all the content of the site and of Facebook inside.

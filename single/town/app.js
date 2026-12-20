@@ -11,7 +11,7 @@ const RO = {
   qual: 'Calitate grafică: {0}', qa: 'automată', qh: 'înaltă', ql: 'redusă', help: 'Ajutor',
   hintOrbit: 'Trage pentru a roti, rotița sau ciupirea pentru zoom, atinge un cartier pentru detalii.', hintWalk: 'Mers pe jos: săgețile sau WASD, Shift aleargă, atinge pământul ca să mergi acolo.',
   pubs: 'Publicații: {0}', auth: 'Autorii Centrului', authPrev: 'Autorul anterior', authNext: 'Autorul următor', all: 'Toate articolele', go: 'Mergi aici', prev: 'Cartierul anterior', next: 'Cartierul următor',
-  dims: 'Dimensiunile', chars: 'Personajele', part: 'Partea', exitW: 'Ieșire', enterDim: 'Intră în dimensiunea {0}D', worlds: 'Intră în dimensiunile din Ecoul Stringurilor', musicHint: 'Muzica fiecărei dimensiuni pornește din butonul de sunet.', hintW: 'Treci prin porți ca să schimbi dimensiunea; fiecare stație povestește o scenă din capitol; personajele se adună în jurul monumentului la fiecare eveniment.',
+  dims: 'Dimensiunile', chars: 'Personajele', part: 'Partea', enterDim: 'Intră în dimensiunea {0}D', worlds: 'Intră în dimensiunile din Ecoul Stringurilor', dimsGate: 'Poarta spre dimensiuni', hintW: 'Treci prin porți ca să schimbi dimensiunea; fiecare stație povestește o scenă din capitol; personajele se adună în jurul monumentului la fiecare eveniment.',
   pyr: 'Piramida StrING', plane: 'Planul cunoașterii', m13: '1/3 de la bază', m23: '2/3 de la vârf', load: 'Se încarcă Centrul…',
   nogl: 'Grafica 3D (WebGL2) nu este disponibilă în acest browser. Poți parcurge cartierele din lista de mai jos.', map: 'Hartă', here: 'Cartier: {0}', lowq: 'Grafica a fost redusă automat pentru fluiditate.',
   intro: 'Centrul StrING în 3D este o simulare interactivă: fiecare clădire e un cartier al Centrului — cărți, reviste, proză, știință, arte, media, evenimente, astronomie, istorie, știri, Facebook, muzică — și poți intra în ea. În mijloc e piramida din siglă, cu tot conținutul site-ului și al Facebook-ului în interior.', enter: 'Explorează Centrul în 3D',
@@ -154,7 +154,7 @@ function openTown(host) {
   function renderActor(a) {
     panel.style.setProperty('--tw-c', hexOf(a.rgb)); const ln = (a.d || '').trim();
     panel.innerHTML = `<div class="tw-ph"><h3 tabindex="-1">${esc(a.n)}</h3><button type="button" class="tw-b tw-pc" aria-label="${esc(L('close'))}">${svgI('exit')}</button></div>
-    ${a.e ? `<p class="tw-pd"><b lang="ro" dir="ltr">${esc(host.t(a.e))}</b></p>` : ''}${ln ? `<p class="tw-pd" lang="ro" dir="ltr">«${esc(ln.length > 300 ? ln.slice(0, 297) + '…' : ln)}»</p>` : ''}
+    ${a.e ? `<p class="tw-pd"><b${(host.lang || 'ro') !== 'ro' && host.t(a.e) === a.e ? ' lang="ro" dir="ltr"' : ''}>${esc(host.t(a.e))}</b></p>` : ''}${ln ? `<p class="tw-pd" lang="ro" dir="ltr">«${esc(ln.length > 300 ? ln.slice(0, 297) + '…' : ln)}»</p>` : ''}
     <div class="tw-pa">${a.ch ? `<a class="tw-b tw-open" href="${esc(host.postHref({ s: 'ecoul-stringurilor-' + a.ch }))}"><span class="tw-lt">${esc(L('open'))}</span>${svgI('next')}</a>` : ''}<button type="button" class="tw-b tw-apv" aria-label="${esc(L('authPrev'))}" title="${esc(L('authPrev'))}">${svgI('prev')}</button><button type="button" class="tw-b tw-anx" aria-label="${esc(L('authNext'))}" title="${esc(L('authNext'))}">${svgI('next')}</button></div>`;
     panel.hidden = false;
   }
@@ -213,7 +213,7 @@ function openTown(host) {
   const inLbls = [];
   function buildInLabels(I) {
     lblBox.querySelectorAll('.tw-in').forEach(n => n.remove()); inLbls.length = 0;
-    for (const lb of I.labels) { const b = doc.createElement('span'); b.className = 'tw-lb tw-in off'; const col = lb.txt ? lb.col : lb.fb ? '#6aa9ff' : lb.key === 'arhiva' ? '#ff3b3b' : (W.D[lb.key] ? W.D[lb.key].hex : '#fff'); b.style.setProperty('--tw-c', col); b.textContent = lb.txt ? lb.txt : lb.key === 'arhiva' ? L('lvl0') : lb.fb ? L('lvl1') : titleOf(W.D[lb.key]); if (lb.name) b.setAttribute('lang', host.lang || 'ro'); lblBox.appendChild(b); inLbls.push({ lb, b, on: false, p: [I.ox + lb.p[0], lb.p[1], I.oz + lb.p[2]] }); }
+    for (const lb of I.labels) { const b = doc.createElement('span'); b.className = 'tw-lb tw-in off'; const col = lb.txt || lb.lk ? lb.col : lb.fb ? '#6aa9ff' : lb.key === 'arhiva' ? '#ff3b3b' : (W.D[lb.key] ? W.D[lb.key].hex : '#fff'); b.style.setProperty('--tw-c', col); b.textContent = lb.txt ? lb.txt : lb.lk ? L(lb.lk) : lb.key === 'arhiva' ? L('lvl0') : lb.fb ? L('lvl1') : titleOf(W.D[lb.key]); if (lb.name) b.setAttribute('lang', host.lang || 'ro'); lblBox.appendChild(b); inLbls.push({ lb, b, on: false, p: [I.ox + lb.p[0], lb.p[1], I.oz + lb.p[2]] }); }
   }
   function placeIn() {
     const I = st.in; for (const l of inLbls) {
@@ -293,7 +293,7 @@ function openTown(host) {
       sayLive(inTitle(I)); ping(n % 14 + 1); if (host.onSelect) host.onSelect('dim/' + n); syncMusic(); cv.focus({ preventScroll: true });
     }, instant);
   }
-  function usePortal(q) { const I = st.in; if (!I || !I.world || st.fade) return; if (q.kind === 'home') leaveIn(); else enterWorld(q.n, q.n > I.n ? 'next' : 'prev'); }
+  function usePortal(q) { const I = st.in; if (!I || st.fade) return; if (q.kind === 'home') { if (I.world) leaveIn(); } else enterWorld(q.n, q.how || (q.n > I.n ? 'next' : 'prev')); }
   function leaveIn(instant = false) {
     const I = st.in; if (!I || st.fade) return;
     fadeTo(() => {

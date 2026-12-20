@@ -9,11 +9,11 @@ CENTRO PER LA SCIENZA, LA PROSPETTIVA, LA CREATIVITÀ E LA FINZIONE – **CENTRU
 
 **1987**– **2024**
 
-**ANNUNCIA** **IL CONCORSO LETTERARIO****DI FS**
+**ANNUNCIA** **IL CONCORSO LETTERARIO****DI SF**
 
 sul tema: **SPAZIO – TEMPO, TEORIA DELLE STRINGHE**
 
-1. **I lavori «da fare a casa»****, di massimo 10 pagine, vanno consegnati a uno dei membri della giuria entro il 6 agosto 2024, ore 18:00.** (i lavori possono essere: racconti di FS, articoli, saggi)
+1. **I lavori «da fare a casa»****, di massimo 10 pagine, vanno consegnati a uno dei membri della giuria entro il 6 agosto 2024, ore 18:00.** (i lavori possono essere: racconti di SF, articoli, saggi)
 
 **I premiati riceveranno diplomi e vedranno le loro opere pubblicate nel volume SPAZIO – TEMPO,** **«StrING 37», presentato nel mese di ottobre 2024**
 

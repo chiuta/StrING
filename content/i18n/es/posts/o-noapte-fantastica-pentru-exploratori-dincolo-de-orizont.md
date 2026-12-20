@@ -1,6 +1,6 @@
 ---
 title: "Una noche fantástica para los exploradores: «Más allá del horizonte»"
-summary: "El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), apoyó el…"
+summary: "El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), presentó el…"
 tm: seg-assemble
 ---
 ![💥](https://static.xx.fbcdn.net/images/emoji.php/v9/t40/1/16/1f4a5.png)
@@ -11,7 +11,7 @@ tm: seg-assemble
 
 ![🎤](https://static.xx.fbcdn.net/images/emoji.php/v9/t7e/1/16/1f3a4.png)
 
-El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), apoyó, el viernes 10 de mayo de 2024, en la sede de la FTMB, el proyecto «UNA NOCHE FANTÁSTICA PARA LOS EXPLORADORES», proyecto financiado también por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2024.
+El Centro para la Ciencia, la Prospectiva, la Creatividad y la Ficción, abreviado Centrul StrING, organización miembro de la Asamblea General de la Fundación de la Juventud del Municipio de Bucarest (FTMB), presentó, el viernes 10 de mayo de 2024, en la sede de la FTMB, el proyecto «UNA NOCHE FANTÁSTICA PARA LOS EXPLORADORES», proyecto financiado también por la FTMB, conforme al Calendario de proyectos propios y en asociación con la FTMB para el año 2024.
 
 ![](/media/2024/05/438171048_827983462696744_7035608766955309823_n.jpg)
 

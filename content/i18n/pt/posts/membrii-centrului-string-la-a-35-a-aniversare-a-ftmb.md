@@ -9,7 +9,7 @@ O CENTRO PARA A CIÊNCIA, A PROSPETIVA, A CRIATIVIDADE E A FICÇÃO deseja trans
 
  O primeiro projeto apoiado pela FTMB data de 1990, marcando o início de uma colaboração duradoura e rica em ideias inovadoras.
 
-Obrigado, FTMB, pela confiança concedida e por teres estado ao nosso lado na nossa missão de promover a educação através da imaginação e do conhecimento!
+Agradecemos à FTMB pela confiança concedida e por ter estado ao nosso lado na nossa missão de promover a educação através da imaginação e do conhecimento!
 
 ![💡](https://static.xx.fbcdn.net/images/emoji.php/v9/t3c/1/16/1f4a1.png)
 

@@ -135,6 +135,10 @@ MOTIF = {0: 'point', 1: 'line', 2: 'plane', 3: 'space', 4: 'clock', 5: 'warp', 6
          52: 'mosaic', 53: 'echo', 54: 'glass', 55: 'void', 56: 'seed', 57: 'network', 58: 'morph', 59: 'void', 60: 'origin'}
 
 ROMAN = {1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII'}
+# dimensiunile fără capitol propriu primesc o piesă din albumul AstroFest 2025 (muzica de pe site); «Dincolo» primește «Echoes»
+FALLBACK_AUDIO = {0: '/media/2026/02/AstroFest-2025-01-Astralis.mp3', 1: '/media/2026/02/AstroFest-2025-02-Celestial-Drift.mp3', 2: '/media/2026/02/AstroFest-2025-03-Cosmic.mp3', 3: '/media/2026/02/AstroFest-2025-04-Pulse.mp3',
+                  55: '/media/2026/02/AstroFest-2025-10-Reflections.mp3', 56: '/media/2026/02/AstroFest-2025-09-Pulse-1.mp3', 57: '/media/2026/02/AstroFest-2025-07-CelestiaX.mp3', 58: '/media/2026/02/AstroFest-2025-08-Lumina.mp3', 59: '/media/2026/02/AstroFest-2025-06-Celestial-Farewell.mp3'}
+BEYOND_AUDIO = '/media/2026/02/AstroFest-2025-12-Echoes-1.mp3'
 
 KNOWN = ['Ananke', 'Elysia', 'Zephar', 'Eon', 'Eternium', 'Karash', 'Shalar', 'Kael', 'Kronos', 'Kairos', 'Aion', 'Kaos', 'Nemesis', 'Lyra', 'Vortexia', 'Infinitus', 'Dualis']
 COLLECT = [('Gardianul', r'Gardi(?:an|en)\w*', 4, 'Gardian al Multiversului'),
@@ -202,7 +206,7 @@ def extract_cast(slug, body, allep):
         if any(c['n'] == nm for c in cast): continue
         cast.append(dict(n=nm, e=ep, ln=line_for(r'\b' + nm + r'\b')))
     # personificări: *Nume*, personificarea …
-    for m in re.finditer(r'\*{1,2}([A-ZĂÂÎȘȚ][a-zăâîșț]{3,14})\*{1,2},\s+(personificarea [^.,*]{3,50})', body):
+    for m in re.finditer(r'\*{1,2}([A-ZĂÂÎȘȚ][a-zăâîșț]{3,14})\*{1,2},\s+(personificarea [^.,*]{3,70})', body):
         nm = m.group(1)
         if not any(c['n'] == nm for c in cast):
             cast.append(dict(n=nm, e=m.group(2).strip(), ln=line_for(r'\b' + nm + r'\b')))
@@ -290,7 +294,7 @@ def main():
         chapters[slug] = (meta, body)
         for m in re.finditer(r'(?<![\*\w])\*{1,2}([A-ZĂÂÎȘȚ][A-Za-zăâîșțĂÂÎȘȚ]{2,16}),\s+([A-ZĂÂÎȘȚ][^*\n]{3,60}?)\*{1,2}(?![\*\w])', body):
             allep.setdefault(m.group(1), m.group(2).strip())
-        for m in re.finditer(r'\*{1,2}([A-ZĂÂÎȘȚ][a-zăâîșț]{3,14})\*{1,2},\s+(personificarea [^.,*]{3,50})', body):
+        for m in re.finditer(r'\*{1,2}([A-ZĂÂÎȘȚ][a-zăâîșț]{3,14})\*{1,2},\s+(personificarea [^.,*]{3,70})', body):
             allep.setdefault(m.group(1), m.group(2).strip())
     scs = {}
     for slug, (meta, body) in chapters.items():
@@ -323,7 +327,7 @@ def main():
             o['c'] = [dict(n=c['n'], e=c['e'], ln=c['ln']) for c in extract_cast(slug, body, allep)]
         else:
             pal, br = palette('', 'dim%d' % d)
-            o.update(s='', t='', dt='', a='', p=pal, br=br, w=0, th=[], c=[])
+            o.update(s='', t='', dt='', a=FALLBACK_AUDIO.get(d, ''), p=pal, br=br, w=0, th=[], c=[])
             bl = [b for b in x['bl'] if b]
             if d <= 3: q = [[str(i + 1), b[0].upper() + b[1:]] for i, b in enumerate(bl[:4])]
             else: q = [[str(i + 1), clip(b, 300)] for i, b in enumerate(bl[:4])]
@@ -332,7 +336,7 @@ def main():
             o['c'] = [dict(n='MaRa', e=MAIN_EP['MaRa'], ln='')] if d >= 4 else []
         out.append(o)
     # aceeași dimensiune în relație cu capitolele-gemene (4D–5D folosesc și covorul 3D al orașului: nu au nevoie de altceva)
-    js = '/* generat de make-chapters.py din conținutul site-ului — nu se editează manual */\nconst CH_DIMS = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\nconst CH_BEYOND = ' + json.dumps(beyond, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    js = '/* generat de make-chapters.py din conținutul site-ului — nu se editează manual */\nconst CH_DIMS = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\nconst CH_BEYOND = ' + json.dumps(beyond, ensure_ascii=False, separators=(',', ':')) + ';\nconst CH_BEYOND_A = ' + json.dumps(BEYOND_AUDIO) + ';\n'
     open(OUT, 'w', encoding='utf-8').write(js)
     print('%d dimensiuni, %d niveluri de dincolo → %d KB (chapters-data.js)' % (len(out), len(beyond), len(js.encode('utf-8')) // 1024))
     for o in out[:12] + out[-3:]:

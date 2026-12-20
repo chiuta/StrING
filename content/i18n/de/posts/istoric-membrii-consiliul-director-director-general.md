@@ -16,7 +16,7 @@ Zuständig für die Leitung des Vereins und für Tätigkeiten im Zusammenhang mi
   Mitglied des Vorstands der Jugendstiftung der Stadt Bukarest seit 2020.  
   Teilnehmer am Atlantykron-Camp 2014.  
   Organisator bei den Veranstaltungen der Zeitschrift Știință & Tehnică seit 2019: Astrofest, Sci FI Fest, die Wissenschaftskarawane.  
-  In diesen Funktionen nahm er an Kursen zu Projektschreiben und Unternehmertum teil sowie an der Konferenz des Nationalen Jugendrats Rumäniens: „Konferenz zur Festlegung der Prioritäten für die künftigen Gewählten“.  
+  In diesen Funktionen nahm er an Kursen zu Projektschreiben und Unternehmertum teil sowie an der Konferenz des Nationalen Jugendrats Rumäniens: „Konferenz zur Festlegung der Prioritäten für die künftigen Mandatsträger“.  
   Begeistert von Geschichte, Mythologie, Technologie, UFOs, antiken Astronauten, Science-Fiction.
 
   [Alle Beiträge anzeigen](https://centrulstring.ro/author/aa2/ "Alle Beiträge anzeigen")

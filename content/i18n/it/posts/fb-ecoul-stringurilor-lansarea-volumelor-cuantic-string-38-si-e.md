@@ -4,7 +4,7 @@ tm: seg-assemble
 ---
 Il Centro per la Scienza, la Prospettiva, la Creatività e la Finzione, abbreviato Centrul String, organizzazione membro dell’Assemblea Generale della Fondazione per la Gioventù del Municipio di Bucarest (FTMB), ha sostenuto, il 3 ottobre, presso la sede della FTMB, il progetto «ECOUL STRINGURILOR», progetto finanziato dalla FTMB, secondo il Calendario dei progetti propri e in partenariato con la FTMB per l’anno 2025.
 
-In questa occasione i membri del Centrul StrING hanno presentato i volumi «QUANTISTICO STRING 38» e «ECOUL STRINGURILOR», che compiono un’affascinante incursione nella dimensione quantistica, unendo la scienza alla creatività e alla finzione.
+In questa occasione i membri del Centrul StrING hanno presentato i volumi «CUANTIC STRING 38» e «ECOUL STRINGURILOR», che compiono un’affascinante incursione nella dimensione quantistica, unendo la scienza alla creatività e alla finzione.
 
 L’evento ha segnato anche il 38° anniversario di attività del Centrul StrING – una storia di passione, conoscenza e ispirazione continua!
 

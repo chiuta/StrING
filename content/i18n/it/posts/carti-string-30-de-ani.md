@@ -24,11 +24,11 @@ Monica Lenos – …
 Mihai Manea (cROCo) – La vibrazione del ricordo / All’inizio / La vetrina  
 Dr. Aurel Manole – …  
 Alexandru Mironov – L’ombra della tigre  
-Dr. Florin Munteanu – Pensieri in memoria / Fotogrammi  
+Dr. Florin Munteanu – Pensieri per ricordare / Fotogrammi  
 Dr.ssa Mihaela Muraru – Mândrea – Retezat, incontro ravvicinato del terzo tipo  
 Claudiu Murgan – Il Cenacolo String, un vivaio germogliato con fatica / Il tentativo Fibonacci  
 Ana-Maria Negrilă – Pensieri sullo String / La città nascosta  
 Liviu Radu – Il pulcino di diamante / Temperamento d’attrice / Il telefono / Il suicidio di Giuseppe Balsamo  
 Mihai Răuță – Una lunga cura / Il cavallo e Noi / Gli atomi di Tesla  
-Valentin Simion – Il Club F.S. «String», ispirazione e respiro scientifico  
+Valentin Simion – Il Club SF «String», ispirazione e respiro scientifico  
 Mihai Sindile – CANTO PER ATLANTYKRON

@@ -4,11 +4,11 @@ tm: seg-assemble
 ---
 [📄 Открыть PDF](/media/pdf/DINCOLO-DE-ORIZONT-2024.pdf)
 
-## Вылазка в антропологию человеческого исследования
+## Погружение в антропологию человеческого исследования
 
 **[1. Введение](/articol/carti-dincolo-de-orizont-introducere/)  /**Д-р Eugen Dan CADARU
   
-**[2. Исследование земного мира](/articol/carti-dincolo-de-orizont-explorarea-lumii-terestre/) /** Elena ARMENESCU, писательница
+**[2. Исследование наземного мира](/articol/carti-dincolo-de-orizont-explorarea-lumii-terestre/) /** Elena ARMENESCU, писательница
   
 **[3. Исследование водного мира](/articol/carti-dincolo-de-orizont-explorarea-lumii-acvatice/) /** PIERRY
   
@@ -18,7 +18,7 @@ tm: seg-assemble
   
 **[6. Исследование становления человека](/articol/carti-dincolo-de-orizont-explorarea-devenirii-umane/) /** Д-р Amalia Gabriela DIACONEASA
   
-**[7. Исследование животного мира](/articol/carti-dincolo-de-orizont-explorarea-lumii-animalelor/)****/** Д-р Eleodor BISTRICEANU
+**[7. Исследование мира животных](/articol/carti-dincolo-de-orizont-explorarea-lumii-animalelor/)****/** Д-р Eleodor BISTRICEANU
   
 **[8. Исследование растительных организмов](/articol/carti-dincolo-de-orizont-explorarea-organismelor-vegetale/)****/**Инж. Lucreția Eugenia BREZEANU
   
@@ -28,11 +28,11 @@ tm: seg-assemble
    
 **[11. Исследование через техническое творчество](/articol/carti-dincolo-de-orizont-explorarea-prin-creativitate-tehnica/) /** Д-р инж. Alexandru-Ionuț CHIUȚĂ
   
-**[12. Исследование Вселенной с помощью Искусственного Интеллекта](/articol/carti-dincolo-de-orizont-explorarea-universului-prin-inteligenta-artificiala/)** / Д-р инж. Mihai Alexandru BARBELIAN
+**[12. Исследование Вселенной с помощью искусственного интеллекта](/articol/carti-dincolo-de-orizont-explorarea-universului-prin-inteligenta-artificiala/)** / Д-р инж. Mihai Alexandru BARBELIAN
   
 **[13. Исследование Вселенной через мифологию](/articol/carti-dincolo-de-orizont-explorarea-universului-prin-mitologie/) /** Д-р Adriana Mihaela MACSUT
   
-**[14. Исследование мифологии древних инопланетян](/articol/carti-dincolo-de-orizont-explorarea-mitologiei-extraterestrilor-antici/) /** Andrei ALEXANDRU
+**[14. Исследование мифологии древних пришельцев](/articol/carti-dincolo-de-orizont-explorarea-mitologiei-extraterestrilor-antici/) /** Andrei ALEXANDRU
   
 **[15. Исследование необычных явлений](/articol/carti-dincolo-de-orizont-explorarea-fenomenelor-neobisnuite/) /**Д-р Mihaela MURARU-MÂNDREA
   

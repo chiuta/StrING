@@ -1,6 +1,6 @@
 ---
 title: "Livres"
-summary: "Centenarium StrING (2017) STRING a 30 ans (2017) STRING a 35 ans (2022) Au-delà de l’horizon (2024) Espace-Temps, STRING ’37 (2024) Auteur - Centrul STRING Le Centre pour les sciences, la prospective, la créativité et…"
+summary: "Centenarium StrING (2017) STRING a 30 ans (2017) STRING a 35 ans (2022) Au-delà de l’horizon (2024) Espace-Temps, STRING ’37 (2024) Auteur - Centrul STRING Le Centre pour les Sciences, la Prospective, la Créativité et…"
 tm: seg-assemble
 ---
 [Centenarium StrING](/articol/centenarium-string/) (2017)

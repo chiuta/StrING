@@ -9,11 +9,11 @@ CENTRO PER LA SCIENZA, LA PROSPETTIVA, LA CREATIVITÀ E LA FINZIONE – **CENTRU
 
 **1987** – **2025**
 
-**ANNUNCIA** **IL CONCORSO LETTERARIO****DI FS**
+**ANNUNCIA** **IL CONCORSO LETTERARIO****DI SF**
 
 sul tema: QUANTISTICO
 
-1. **I lavori «da fare a casa», di massimo 10 pagine, vanno consegnati a uno dei membri della giuria entro il 6 agosto 2025, ore 18:00.** (i lavori possono essere: racconti di FS, articoli, saggi)
+1. **I lavori «da fare a casa», di massimo 10 pagine, vanno consegnati a uno dei membri della giuria entro il 6 agosto 2025, ore 18:00.** (i lavori possono essere: racconti di SF, articoli, saggi)
 
 ****I premiati riceveranno diplomi, premi in denaro (I – 300, II – 200, III – 100 lei) con il sostegno della FTMB e vedranno le loro opere pubblicate nel volume «QUANTISTICO, StrING 38», presentato il 3 ottobre 2025, per entrambi i concorsi.****
 
