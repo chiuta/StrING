@@ -49,7 +49,7 @@ const hexa = (h, k = 1) => { const c = hex3(h); return [c[0] * k, c[1] * k, c[2]
 
 function World(R, groups, atlas) {
   const W = { R, groups, atlas, vb: new VB(1 << 17), tA: new VB(1 << 13), tB: new VB(1 << 13), lb: new LB(1 << 14), parts: [], ticks: [], cols: [], walks: [], D: {}, list: [], rise: new Float32Array(32).fill(1), shows: [], flashes: [] };
-  W.dynVB = new VB(1 << 15); W.dynTA = new VB(1 << 13); W.dynTB = new VB(1 << 14); W.dynLB = new LB(1 << 13); W.spr = new PB(1 << 12);
+  W.dynVB = new VB(1 << 17); W.dynTA = new VB(1 << 15); W.dynTB = new VB(1 << 14); W.dynLB = new LB(1 << 14); W.spr = new PB(1 << 12);
   /* ---- cartiere ---- */
   rseed(20261220);
   for (const [key, id, ring, deg, rad, col, tags] of DEF) {
@@ -67,7 +67,7 @@ function World(R, groups, atlas) {
   for (const D of W.list) {
     D.col = (lx, lz, r) => { const [x, z] = D.w(lx, lz); W.cols.push({ t: 'c', x, z, r }); };
     D.obb = (lx, lz, hx, hz, rot = 0) => { const [x, z] = D.w(lx, lz), a = D.ang + rot; W.cols.push({ t: 'b', x, z, hx, hz, c: Math.cos(a), s: Math.sin(a) }); };
-    D.walkL = (pts, n, closed = true) => W.walk(pts.map(p => D.w(p[0], p[1])), n, closed);
+    D.walkL = (pts, n, closed = true) => { W.walk(pts.map(p => D.w(p[0], p[1])), n, closed); W.walks[W.walks.length - 1].D = D; };
     D.ring = (cx, cz, r, k = 24) => Array.from({ length: k }, (_, i) => [cx + Math.cos(TAU * i / k) * r, cz + Math.sin(TAU * i / k) * r]);
   }
   W.tile = idx => { const A = W.atlas; if (!A || idx === undefined || idx === null) return null; const c = idx % A.cols, r = Math.floor(idx / A.cols), e = 1.4; return [(c * A.tw + e) / A.w, (r * A.th + e) / A.h, ((c + 1) * A.tw - e) / A.w, ((r + 1) * A.th - e) / A.h]; };
@@ -143,6 +143,7 @@ function World(R, groups, atlas) {
   for (const D of W.list) { if (D.key === 'despre') continue; lb.did = D.id; const a = [0, PY_Y + PY_H, 0], b = [D.x, D.anchorY + 4, D.z], mid = [(a[0] + b[0]) / 2, 78 + D.id * 1.5, (a[2] + b[2]) / 2], P = []; for (let i = 0; i <= 40; i++) { const t = i / 40, u = 1 - t; P.push([u * u * a[0] + 2 * u * t * mid[0] + t * t * b[0], u * u * a[1] + 2 * u * t * mid[1] + t * t * b[1], u * u * a[2] + 2 * u * t * mid[2] + t * t * b[2]]); } lb.poly(P, D.c3, .85, 34 + D.id * 2.4, false); } lb.did = 0;
   W.interior = Interiors(W);
   W.hyper = Hyper(W);
+  W.avatars = Avatars(W, groups);
   return W;
 }
 
@@ -250,7 +251,7 @@ function peopleDraw(W, t) {
   }
 }
 function worldFinalize(W) {
-  const R = W.R, M = W.meshes = { stat: R.mesh(W.vb), tA: R.mesh(W.tA), tB: R.mesh(W.tB), lines: R.lineMesh(W.lb), plane: R.lineMesh(W.planeLB), dyn: R.mesh(null, 1 << 15), dynA: R.mesh(null, 1 << 13), dynB: R.mesh(null, 1 << 14), dynL: R.lineMesh(null, 1 << 13), spr: R.ptsMesh(null, 1 << 12) };
+  const R = W.R, M = W.meshes = { stat: R.mesh(W.vb), tA: R.mesh(W.tA), tB: R.mesh(W.tB), lines: R.lineMesh(W.lb), plane: R.lineMesh(W.planeLB), dyn: R.mesh(null, 1 << 17), dynA: R.mesh(null, 1 << 15), dynB: R.mesh(null, 1 << 14), dynL: R.lineMesh(null, 1 << 14), spr: R.ptsMesh(null, 1 << 12) };
   W.planeItem = { mesh: M.plane };
   R.opaque.push({ mesh: M.stat }, { mesh: M.dyn }); R.transA.push({ mesh: M.tA }, { mesh: M.dynA }); R.transB.push({ mesh: M.tB }, { mesh: M.dynB }); R.lines.push({ mesh: M.lines }, W.planeItem, { mesh: M.dynL }); W.sprItem = { mesh: M.spr, m: 1, alpha: 1 }; R.pts.push(W.sprItem);
   W.stats = { verts: W.vb.n + W.tA.n + W.tB.n, lines: W.lb.n, parts: W.parts.length };

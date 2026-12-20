@@ -138,7 +138,7 @@ const URL_ = (site.singleUrl || site.url).replace(/\/$/, '');
 const minCss = x => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replace(/\s{2,}/g, ' ').replace(/;}/g, '}').trim();
 const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/town/town.css'), 'utf8'));
 // Centrul StrING 3D: motor WebGL2 propriu, fără biblioteci externe; atlasul coperților și sigla se leagă aici (atlasul în sine e fișier separat, încărcat la cerere)
-const TOWN_FILES = ['engine.js', 'city.js', 'districts1.js', 'districts2.js', 'hyper.js', 'interiors.js', 'app.js'];
+const TOWN_FILES = ['engine.js', 'city.js', 'districts1.js', 'districts2.js', 'hyper.js', 'interiors.js', 'authors.js', 'avatars.js', 'app.js'];
 const townLogo = 'data:image/png;base64,' + (await readFile(join(ROOT, 'assets/town/logo.png'))).toString('base64');
 const townAtlas = (await readFile(join(ROOT, 'assets/town/atlas.json'), 'utf8')).trim();
 const townSrc = (await Promise.all(TOWN_FILES.map(f => readFile(join(ROOT, 'single/town', f), 'utf8')))).join('\n')

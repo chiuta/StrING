@@ -10,7 +10,7 @@ const RO = {
   day: 'Zi și noapte', hour: 'Ora zilei', cycle: 'Ciclu zi și noapte', snd: 'Sunet ambiental', pause: 'Pauză animații', list: 'Lista cartierelor',
   qual: 'Calitate grafică: {0}', qa: 'automată', qh: 'înaltă', ql: 'redusă', help: 'Ajutor',
   hintOrbit: 'Trage pentru a roti, rotița sau ciupirea pentru zoom, atinge un cartier pentru detalii.', hintWalk: 'Mers pe jos: săgețile sau WASD, Shift aleargă, atinge pământul ca să mergi acolo.',
-  pubs: 'Publicații: {0}', all: 'Toate articolele', go: 'Mergi aici', prev: 'Cartierul anterior', next: 'Cartierul următor',
+  pubs: 'Publicații: {0}', auth: 'Autorii Centrului', authPrev: 'Autorul anterior', authNext: 'Autorul următor', all: 'Toate articolele', go: 'Mergi aici', prev: 'Cartierul anterior', next: 'Cartierul următor',
   pyr: 'Piramida StrING', plane: 'Planul cunoașterii', m13: '1/3 de la bază', m23: '2/3 de la vârf', load: 'Se încarcă Centrul…',
   nogl: 'Grafica 3D (WebGL2) nu este disponibilă în acest browser. Poți parcurge cartierele din lista de mai jos.', map: 'Hartă', here: 'Cartier: {0}', lowq: 'Grafica a fost redusă automat pentru fluiditate.',
   intro: 'Centrul StrING în 3D este o simulare interactivă: fiecare clădire e un cartier al Centrului — cărți, reviste, proză, știință, arte, media, evenimente, astronomie, istorie, știri, Facebook, muzică — și poți intra în ea. În mijloc e piramida din siglă, cu tot conținutul site-ului și al Facebook-ului în interior.', enter: 'Explorează Centrul în 3D',
@@ -38,6 +38,7 @@ const IC = { // pictograme 24×24 (contur)
   pause: '<path d="M8 5v14M16 5v14"/>', play: '<path d="M8 5v14l11-7z"/>', list: '<path d="M5 7h14M5 12h14M5 17h14"/>', qual: '<path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/>',
   help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/>', exit: '<path d="M6 6l12 12M18 6L6 18"/>', prev: '<path d="M15 5l-7 7 7 7"/>', next: '<path d="M9 5l7 7-7 7"/>'
 };
+const hexOf = c => '#' + c.map(v => Math.round(clamp(v, 0, 1) * 255).toString(16).padStart(2, '0')).join('');
 const svgI = k => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${IC[k]}</svg>`;
 const QT = [{ k: 'low', ms: 0, bloom: false, res: .75 }, { k: 'mid', ms: 0, bloom: true, res: 1 }, { k: 'high', ms: 4, bloom: true, res: 1.5 }];
 const INTRO = { asm: [.2, 2.8], hold: 5.4, morph: [5.4, 9.4], end: 16.5, wide: 108 };
@@ -82,7 +83,7 @@ function openTown(host) {
   }
   { const m = new Map(); for (const e of host.tags.values()) for (const p of e.p) if (!m.has(p.s)) m.set(p.s, p); groups.__all = [...m.values()].sort((a, b) => (new Date(b.d) - new Date(a.d)) || 0); }
   /* ---------- starea ---------- */
-  const S = { night: 0, fft: null };
+  const S = { night: 0, fft: null, eye: null, inI: null };
   const st = { hour: 18.3, cycle: false, paused: false, simT: 0, t: 0, mode: 'intro', qMode: 'auto', tier: coarse ? 1 : 2, snd: false, sel: null, hov: null, tour: null, idle: 0, introT: 0, introOn: false, nextAuto: 1e9, W: 0, H: 0, dpr: 1, ema: 16, qTimer: 0, frames: 0, in: null, exSel: null, fade: false, back: null };
   const cam = { tgt: [0, 20, 0], yaw: .6, pitch: .5, dist: 460, fov: .9, eye: [0, 0, 0], vp: null, ivp: null, ivpSky: null, wx: 0, wz: 70, wy: 0, wp: 0, goto: null, shx: 0, shy: 0, gyc: 0, face: null };
   let fl = null, atlasOK = false, atlasUrl = host.atlasUrl || '', logoPts = null, hy = null, ptsItem = null, audio = null;
@@ -131,18 +132,39 @@ function openTown(host) {
   }
   panel.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.classList.contains('tw-pc')) { if (st.in) closeEx(); else deselect(); cv.focus({ preventScroll: true }); }
+    if (b.classList.contains('tw-pc')) { if (st.selA) deselectA(); else if (st.in) closeEx(); else deselect(); cv.focus({ preventScroll: true }); }
+    else if (b.classList.contains('tw-apv')) selectAuthor(nextA(-1)); else if (b.classList.contains('tw-anx')) selectAuthor(nextA(1));
     else if (b.classList.contains('tw-pi')) { if (st.sel) enterIn(st.sel); }
     else if (b.classList.contains('tw-pv')) { stopTour(); select(nextD(-1)); } else if (b.classList.contains('tw-nx')) { stopTour(); select(nextD(1)); }
     else if (b.classList.contains('tw-p4')) { toggleHyper(); b.setAttribute('aria-pressed', hy.running ? 'true' : 'false'); }
   });
   function select(D, o = {}) {
-    st.sel = D; renderPanel(D); st.idle = 0; if (st.mode === 'walk') setMode('orbit');
+    st.selA = null; if (W.avatars) W.avatars.sel = null; st.sel = D; renderPanel(D); st.idle = 0; if (st.mode === 'walk') setMode('orbit');
     if (!o.noFly) flyTo(focusFor(D), o.dur || 2.6);
     sayLive(L('here', titleOf(D)) + '. ' + L('d_' + D.key)); if (host.onSelect) host.onSelect(D.key);
     for (const b of places.children) b.firstChild.setAttribute('aria-current', b.dataset.k === D.key ? 'true' : 'false'); ping(D.id);
   }
-  function deselect() { st.sel = null; panel.hidden = true; if (host.onSelect) host.onSelect(''); for (const b of places.children) b.firstChild.removeAttribute('aria-current'); }
+  function deselect() { st.sel = null; st.selA = null; if (W && W.avatars) W.avatars.sel = null; panel.hidden = true; if (host.onSelect) host.onSelect(''); for (const b of places.children) b.firstChild.removeAttribute('aria-current'); }
+  /* ---------- autorii ca personaje fantastice ---------- */
+  const nextA = k => { const ls = W.avatars.list.filter(a => !st.in || a.rooms.has(st.in.key)), i = Math.max(0, ls.indexOf(st.selA)); return ls[(i + k + ls.length) % ls.length]; };
+  function renderAuthor(a) {
+    const ps = a.ps.slice(0, 8); panel.style.setProperty('--tw-c', hexOf(a.rgb));
+    panel.innerHTML = `<div class="tw-ph"><h3 tabindex="-1">${esc(a.n)}</h3><button type="button" class="tw-b tw-pc" aria-label="${esc(L('close'))}">${svgI('exit')}</button></div>
+    <p class="tw-pd"><b>${esc(host.t(a.e))}</b></p><p class="tw-pn">${esc(L('pubs', a.c))}</p>
+    ${ps.length ? `<ul class="tw-pp">${ps.map(p => `<li><a href="${esc(host.postHref(p))}">${thumb(p)}<span>${esc(p.t)}</span></a></li>`).join('')}</ul>` : ''}
+    <div class="tw-pa"><button type="button" class="tw-b tw-apv" aria-label="${esc(L('authPrev'))}" title="${esc(L('authPrev'))}">${svgI('prev')}</button><button type="button" class="tw-b tw-anx" aria-label="${esc(L('authNext'))}" title="${esc(L('authNext'))}">${svgI('next')}</button></div>`;
+    panel.hidden = false;
+  }
+  function selectAuthor(a) {
+    if (!a || !W.avatars) return; stopTour(); if (st.sel) deselect(); st.exSel = null; cam.face = null; st.selA = a; W.avatars.sel = a; renderAuthor(a); st.idle = 0;
+    if (st.mode === 'orbit') flyTo({ tgt: [a.x, a.y + 1.2 * a.s, a.z], yaw: cam.yaw, pitch: .3, dist: clamp(8 * a.s + 4, 9, 18) }, 1.8); else cam.face = { c: [a.x, a.y + 1.3 * a.s, a.z] };
+    sayLive(a.n + '. ' + host.t(a.e)); ping(a.i % 14 + 1);
+  }
+  function deselectA() { st.selA = null; if (W && W.avatars) W.avatars.sel = null; panel.hidden = true; if (st.mode === 'walk') cam.face = null; }
+  const addAuthorList = () => {
+    const A = W.avatars; if (!A) return; const h = doc.createElement('li'); h.className = 'tw-lh'; h.innerHTML = `<span>${esc(L('auth'))} (${A.list.length})</span>`; places.appendChild(h);
+    for (const a of A.list) { const li = doc.createElement('li'); li.dataset.a = a.k; li.innerHTML = `<button type="button" style="--tw-c:${hexOf(a.rgb)}"><span>${esc(a.n)}</span><b>${a.c}</b></button>`; li.firstChild.addEventListener('click', () => { selectAuthor(a); places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); cv.focus({ preventScroll: true }); }); places.appendChild(li); }
+  };
   const lbls = [];
   function buildLabels() {
     lblBox.innerHTML = ''; places.innerHTML = ''; lbls.length = 0;
@@ -150,6 +172,7 @@ function openTown(host) {
       const D = W.D[key], b = doc.createElement('button'); b.type = 'button'; b.className = 'tw-lb off'; b.tabIndex = -1; b.style.setProperty('--tw-c', D.hex); b.textContent = titleOf(D); b.addEventListener('click', () => { stopTour(); select(D); }); lblBox.appendChild(b); lbls.push({ D, b, w: 0 });
       const li = doc.createElement('li'); li.dataset.k = key; li.innerHTML = `<button type="button" style="--tw-c:${D.hex}"><span>${esc(titleOf(D))}</span><b>${D.G.n}</b></button>`; li.firstChild.addEventListener('click', () => { stopTour(); select(D); places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); cv.focus({ preventScroll: true }); }); places.appendChild(li);
     }
+    addAuthorList();
     for (const m of ['m13', 'm23']) { const s = doc.createElement('span'); s.className = 'tw-mk off ' + m; s.textContent = L(m); lblBox.appendChild(s); lbls.push({ mk: m === 'm13' ? 0 : 1, b: s, w: 0 }); }
     measureLabels();
   }
@@ -191,6 +214,7 @@ function openTown(host) {
   function restorePlaces() {
     places.innerHTML = ''; places.setAttribute('aria-label', L('list'));
     for (const key of ORDER) { const D = W.D[key], li = doc.createElement('li'); li.dataset.k = key; li.innerHTML = `<button type="button" style="--tw-c:${D.hex}"><span>${esc(titleOf(D))}</span><b>${D.G.n}</b></button>`; li.firstChild.addEventListener('click', () => { stopTour(); select(D); places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); cv.focus({ preventScroll: true }); }); places.appendChild(li); }
+    addAuthorList();
   }
   function inPlaces(I) {
     places.innerHTML = ''; places.setAttribute('aria-label', L('inN', inTitle(I)));
@@ -211,7 +235,7 @@ function openTown(host) {
   }
   function closeEx() { st.exSel = null; cam.face = null; panel.hidden = true; }
   function selectEx(e) {
-    const I = st.in; if (!I) return; showEx(e); let lx = 0, lz = 0, okp = false; for (const f of [4.8, 3.8, 2.8, 1.8]) { const h = Math.hypot(e.n[0], e.n[2]) || 1; lx = e.c[0] + e.n[0] / h * f - I.ox; lz = e.c[2] + e.n[2] / h * f - I.oz; if (I.ok(lx, lz)) { okp = true; break; } } if (!okp) { lx = cam.wx - I.ox; lz = cam.wz - I.oz; }
+    const I = st.in; if (!I) return; if (st.selA) { st.selA = null; if (W.avatars) W.avatars.sel = null; } showEx(e); let lx = 0, lz = 0, okp = false; for (const f of [4.8, 3.8, 2.8, 1.8]) { const h = Math.hypot(e.n[0], e.n[2]) || 1; lx = e.c[0] + e.n[0] / h * f - I.ox; lz = e.c[2] + e.n[2] / h * f - I.oz; if (I.ok(lx, lz)) { okp = true; break; } } if (!okp) { lx = cam.wx - I.ox; lz = cam.wz - I.oz; }
     cam.goto = [I.ox + lx, I.oz + lz]; cam.face = e;
   }
   function syncLv() { const I = st.in; if (!I || !I.pyr) return; for (const n of [0, 1]) B('lv' + n).setAttribute('aria-pressed', I.level === n ? 'true' : 'false'); }
@@ -319,7 +343,9 @@ function openTown(host) {
   });
   cv.addEventListener('pointermove', e => {
     const p = ptrs.get(e.pointerId);
-    if (!p) { if (st.in && e.pointerType === 'mouse' && W) { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, ry = rayAt(x, y), h = W.interior.pick(ry.o, ry.d), ex = h ? h.e : null; if (ex !== W.interior.hover) { W.interior.hover = ex; cv.style.cursor = ex ? 'pointer' : ''; tip.hidden = !ex; if (ex) tip.textContent = ex.p.t; } if (ex) { tip.style.left = clamp(x, 80, st.W - 80) + 'px'; tip.style.top = y + 'px'; } return; }
+    if (!p) {
+      if (e.pointerType === 'mouse' && W && W.avatars && st.mode !== 'intro') { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, av = W.avatars.pick(rayAt(x, y)); if (av !== st.hovA) { st.hovA = av; cv.style.cursor = av ? 'pointer' : ''; tip.hidden = !av; if (av) tip.textContent = av.n + ' · ' + host.t(av.e); else if (W.interior) W.interior.hover = null; } if (av) { tip.style.left = clamp(x, 80, st.W - 80) + 'px'; tip.style.top = y + 'px'; return; } }
+      if (st.in && e.pointerType === 'mouse' && W) { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, ry = rayAt(x, y), h = W.interior.pick(ry.o, ry.d), ex = h ? h.e : null; if (ex !== W.interior.hover) { W.interior.hover = ex; cv.style.cursor = ex ? 'pointer' : ''; tip.hidden = !ex; if (ex) tip.textContent = ex.p.t; } if (ex) { tip.style.left = clamp(x, 80, st.W - 80) + 'px'; tip.style.top = y + 'px'; } return; }
       if (e.pointerType === 'mouse' && W && st.mode !== 'intro') { const r = cv.getBoundingClientRect(), D = pickD(e.clientX - r.left, e.clientY - r.top); if (D !== st.hov) { st.hov = D; cv.style.cursor = D ? 'pointer' : ''; } } return; }
     const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY; touchIdle();
     if (ptrs.size >= 2) { const [a, b] = [...ptrs.values()], d = Math.hypot(a.x - b.x, a.y - b.y); if (pinch0 > 0 && st.mode === 'orbit') { cam.dist = clamp(cam.dist * pinch0 / d, 14, 900); } pinch0 = d; if (st.mode === 'orbit') pan(dx * .5, dy * .5); return; }
@@ -335,6 +361,7 @@ function openTown(host) {
   cv.addEventListener('contextmenu', e => e.preventDefault());
   cv.addEventListener('wheel', e => { e.preventDefault(); if (!canDrive()) return; touchIdle(); stopFly(); if (st.mode === 'walk') return; cam.dist = clamp(cam.dist * Math.exp(Math.sign(e.deltaY) * Math.min(Math.abs(e.deltaY), 120) * .0012), 14, 900); }, { passive: false });
   function tapAt(x, y) {
+    if (W && W.avatars && st.mode !== 'intro') { const av = W.avatars.pick(rayAt(x, y)); if (av) { selectAuthor(av); return; } if (st.selA) deselectA(); }
     if (st.in) { const r = rayAt(x, y), h = W.interior.pick(r.o, r.d); if (h) { selectEx(h.e); return; } if (st.exSel) closeEx(); const g = groundAt(x, y); if (g && st.in.ok(g[0] - st.in.ox, g[1] - st.in.oz)) cam.goto = g; return; }
     if (st.mode === 'walk') { const g = groundAt(x, y); if (g && walkOK(g[0], g[1])) cam.goto = g; return; }
     const D = pickD(x, y); if (D) select(D); else if (st.sel) deselect();
@@ -343,7 +370,7 @@ function openTown(host) {
   function onKeyUp(e) { keys.delete(e.key.toLowerCase()); }
   function onKey(e) {
     if (closed || e.altKey || e.ctrlKey || e.metaKey) return; const k = e.key.toLowerCase(), tgtEl = e.target;
-    if (k === 'escape') { e.preventDefault(); e.stopPropagation(); if (closePops()) return; if (st.mode === 'intro') endIntro(); else if (places.classList.contains('open')) { places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); } else if (st.in) { if (st.exSel) closeEx(); else leaveIn(); } else if (st.tour) stopTour(); else if (st.sel) deselect(); else if (st.mode === 'walk') setMode('orbit'); else exit(); return; }
+    if (k === 'escape') { e.preventDefault(); e.stopPropagation(); if (closePops()) return; if (st.mode === 'intro') endIntro(); else if (places.classList.contains('open')) { places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); } else if (st.selA) deselectA(); else if (st.in) { if (st.exSel) closeEx(); else leaveIn(); } else if (st.tour) stopTour(); else if (st.sel) deselect(); else if (st.mode === 'walk') setMode('orbit'); else exit(); return; }
     if (st.mode === 'intro') { if (k === ' ' || k === 'enter') { if (tgtEl === cv || tgtEl === doc.body) { e.preventDefault(); endIntro(); } } return; }
     if (tgtEl && /^(INPUT|SELECT|TEXTAREA)$/.test(tgtEl.tagName)) return;
     if (k === 'x') { if (!st.in) toggleHyper(); return; }
@@ -407,6 +434,7 @@ function openTown(host) {
       if (st.tour && !fl) { st.tour.t += dt; if (st.tour.t > st.tour.dwell) { st.tour.i++; if (st.tour.i >= ORDER.length) { stopTour(); deselect(); flyTo(OV(), 3); } else tourGo(); } }
       if (!reduced && hy && !hy.running && !st.sel && !st.tour && st.mode === 'orbit' && st.simT > st.nextAuto && !st.paused) { startHyper(); st.nextAuto = st.simT + 170; }
     }
+    if (st.selA && st.mode === 'orbit' && !fl) { const a = st.selA, k = 1 - Math.exp(-dt * 3); cam.tgt = [lerp(cam.tgt[0], a.x, k), lerp(cam.tgt[1], a.y + 1.2 * a.s, k), lerp(cam.tgt[2], a.z, k)]; }
     if (hy) { if (!hy.running && B('dim').getAttribute('aria-pressed') === 'true') { B('dim').setAttribute('aria-pressed', 'false'); dimBox.hidden = true; const bb = panel.querySelector('.tw-p4'); if (bb) bb.setAttribute('aria-pressed', 'false'); } else if (hy.running) { dimBox.hidden = false; const f = hy.dimF; dimBox.lastChild.style.setProperty('--p', (hy.tau / hy.total).toFixed(3)); } }
     // cameră → matrice
     let eye, tgt; if (st.mode === 'walk') { const gy = (st.in ? cam.gyc : gY(cam.wx, cam.wz)) + 1.7; eye = [cam.wx, gy, cam.wz]; tgt = [eye[0] - Math.sin(cam.wy) * Math.cos(cam.wp), eye[1] + Math.sin(cam.wp), eye[2] - Math.cos(cam.wy) * Math.cos(cam.wp)]; }
@@ -417,9 +445,22 @@ function openTown(host) {
     S.night = st.env ? st.env.night : 0; if (audio && st.snd) { audio.an.getByteFrequencyData(audio.buf); S.fft = audio.buf; }
     // ecranul cinematografului: coperți în succesiune
     const sc = W.screenTiles; if (sc && sc.length) { const i = Math.floor(st.t / 4) % sc.length, j = (i + 1) % sc.length, a = sc[i], b = sc[j]; R.scr.a = [a[0], a[1], 26, 14.6]; R.scr.b = [b[0], b[1], a[2] - a[0], a[3] - a[1]]; R.scr.mix = sstep(.78, 1, (st.t / 4) % 1); }
+    S.eye = eye; S.inI = st.in;
     worldFrame(W, st.t, st.paused ? 0 : dt, S);
   }
-  function placeLabels() {
+  function placeLabels() { placeLabels0(); placeTags(); }
+  const tagEls = [];
+  function placeTags() {
+    const A = W.avatars, list = []; if (A && st.mode !== 'intro') for (const a of A.vis) { if (a.d2 > (st.in ? 34 * 34 : 44 * 44)) break; list.push(a); if (list.length >= 6) break; }
+    while (tagEls.length < list.length) { const b = doc.createElement('div'); b.className = 'tw-nt off'; lblBox.appendChild(b); tagEls.push({ b, a: null, on: false }); }
+    tagEls.forEach((t, i) => {
+      const a = list[i], sp = a ? toScr([a.x, a.y + (AV_HIP[a.l.legs] + 1.15) * a.s + (a.l.legs === 'hover' ? .2 : 0), a.z]) : null;
+      if (!a || !sp || sp[0] < 0 || sp[0] > st.W || sp[1] < 30 || sp[1] > st.H) { if (t.on) { t.on = false; t.a = null; t.b.classList.add('off'); } return; }
+      if (t.a !== a) { t.a = a; t.b.textContent = a.n; t.b.style.setProperty('--tw-c', hexOf(a.rgb)); } if (!t.on) { t.on = true; t.b.classList.remove('off'); }
+      t.b.classList.toggle('hot', a === st.selA || a === st.hovA); t.b.style.transform = `translate3d(${sp[0].toFixed(1)}px,${sp[1].toFixed(1)}px,0) translate(-50%,-100%)`;
+    });
+  }
+  function placeLabels0() {
     if (st.in) { for (const l of lbls) if (l.on) { l.on = false; l.b.classList.add('off'); } placeIn(); return; }
     const near = st.mode === 'walk' ? 160 : 1e9, boxes = []; let k = 0, cx = cam.eye[0], cz = cam.eye[2];
     const order = lbls.map(l => { let p = null; if (l.D) p = [l.D.x, l.D.anchorY * clamp(W.rise[l.D.id], 0, 1.15), l.D.z]; else if (hy && hy.active) p = null; else p = W.D.despre.marks[l.mk].p; return { l, p, d: p ? Math.hypot(p[0] - cx, p[1] - cam.eye[1], p[2] - cz) : 1e9 }; }).sort((a, b) => a.d - b.d);
@@ -433,10 +474,10 @@ function openTown(host) {
       if (on) { l.b.style.transform = `translate3d(${sp[0].toFixed(1)}px,${sp[1].toFixed(1)}px,0) translate(-50%,-100%)`; const hot = l.D && (l.D === st.hov || l.D === st.sel); if (hot !== l.hot) { l.hot = hot; l.b.classList.toggle('hot', !!hot); } }
     }
   }
-  const hlId = () => st.hov ? st.hov.id : st.sel ? st.sel.id : -1;
+  const hlId = () => st.hovA ? st.hovA.id : st.selA ? st.selA.id : st.in ? -1 : st.hov ? st.hov.id : st.sel ? st.sel.id : -1;
   function draw() {
     if (!R || !W) return; const env = st.env = st.in && INENV ? INENV : envAt(st.hour); if (!st.in) env.fogD *= st.mode === 'walk' ? .8 : .42;
-    R.render({ cam, env, time: st.t, hl: st.in ? -1 : hlId(), bloomK: st.in ? .8 : 1, rise: W.rise, fade: st.mode === 'intro' ? clamp(st.introT / 1.2, 0, 1) : 1, vig: .55 });
+    R.render({ cam, env, time: st.t, hl: hlId(), bloomK: st.in ? .8 : 1, rise: W.rise, fade: st.mode === 'intro' ? clamp(st.introT / 1.2, 0, 1) : 1, vig: .55 });
   }
   let last = 0;
   function frame(now) {
@@ -474,6 +515,7 @@ function openTown(host) {
   inst.step = (sec, h = 1 / 30) => { let n = Math.ceil(sec / h); for (let i = 0; i < n; i++) update(Math.min(h, sec - i * h)); };
   inst.draw = () => { draw(); placeLabels(); drawMap(); };
   inst.enterIn = (k, lv = 0) => enterIn(W.D[k], lv, true); inst.leaveIn = () => leaveIn(true); inst.setLevel = setLevel; inst.selectEx = i => { if (st.in) selectEx(st.in.ex[i]); };
+  inst.selectAuthor = k => { if (W && W.avatars && W.avatars.by[k]) selectAuthor(W.avatars.by[k]); }; inst.tapAt = tapAt; inst.rayAt = rayAt;
   inst.st = st; inst.cam = cam; inst.select = select; inst.setMode = setMode; inst.startHyper = startHyper; inst.startTour = startTour; inst.endIntro = endIntro; inst.flyTo = flyTo;
   function exit(silent) { if (host.onExit) host.onExit(silent === true); else close(); }
   function close() {

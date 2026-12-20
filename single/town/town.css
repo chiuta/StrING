@@ -116,3 +116,8 @@ html.tw-open, html.tw-open body { overflow: hidden !important }
 #town .tw-open { text-decoration: none; color: inherit }
 #town .tw-open:focus-visible { outline: 3px solid #fff; outline-offset: 2px }
 @media (max-width: 759px) { #town.tw-in-on .tw-hint { inset-inline-start: 12px; max-width: calc(100% - 24px) } }
+/* ---- autori ca personaje: etichete cu nume deasupra capului și antetul din lista accesibilă ---- */
+#town .tw-nt { position: absolute; left: 0; top: 0; max-width: 220px; padding: 2px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--tw-c, #fff) 70%, #fff); background: rgba(6, 10, 24, .7); color: #fff; font: 600 12px/1.25 system-ui, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transform: translate3d(-999px, -999px, 0); will-change: transform, opacity; transition: opacity .25s; pointer-events: none; box-shadow: 0 0 10px color-mix(in srgb, var(--tw-c, #fff) 55%, transparent) }
+#town .tw-nt.hot { background: #fff; color: #0a0f1e; z-index: 2 }
+#town .tw-places .tw-lh { padding: 10px 12px 4px; font: 700 12px/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #aebbe8; border-top: 1px solid rgba(255, 255, 255, .2); margin-top: 6px }
+@media (forced-colors: active) { #town .tw-nt { border: 1px solid ButtonText; background: Canvas; color: CanvasText } }
