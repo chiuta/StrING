@@ -97,6 +97,17 @@ LOOK = {
               L(h=2.3, w=1.3, legs='stub', torso='armor', head='twin', aura='sparks', pal=dict(skin='#8a96a8', cloth='#586178', trim='#7ad7ff', glow='#9fd8ff'))),
 }
 TAGMAP = {t: d for d, ts in DIST.items() for t in ts}
+GRUPURI = {'pierry'}  # nu sunt persoane: numele rămâne întreg
+
+
+def short(name):
+    """La persoane: doar prenumele (toate prenumele) + inițiala numelui de familie, de ex. «Alexandru-Ionuț C.»."""
+    t = name.split()
+    if len(t) < 2 or name.startswith('Grupul '):
+        return name
+    return ' '.join(t[:-1]) + ' ' + t[-1][0] + '.'
+
+
 def slugify(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 def main():
     auth = collections.OrderedDict()
@@ -122,7 +133,7 @@ def main():
         ep, desc, home, look = LOOK[key]
         # cartierul de origine: cel din tabel, cu excepția autorilor cu multe articole (cartierul etichetelor dominante)
         hm = home
-        out.append(dict(k=key, n=a['n'], e=ep, d=desc, h=hm, dc=[d for d, _ in a['dc'].most_common(3)], c=len(a['p']), p=a['p'][:60], l=look))
+        out.append(dict(k=key, n=short(a['n']), e=ep, d=desc, h=hm, dc=[d for d, _ in a['dc'].most_common(3)], c=len(a['p']), p=a['p'][:60], l=look))
     missing = [k for k in LOOK if k not in auth]
     if missing: print('în tabel dar fără articole:', missing)
     # authors.js face parte din pachetul 3D (concatenat în același scope); fără fotografii: doar date despre avatarele fantastice
