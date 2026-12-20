@@ -10,7 +10,7 @@ html.tw-open, html.tw-open body { overflow: hidden !important }
 #town .tw-b { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 44px; min-width: 44px; padding: 0 12px; margin: 0; border: 1px solid rgba(255, 255, 255, .34); border-radius: 999px; background: rgba(8, 12, 28, .66); color: #fff; text-decoration: none; cursor: pointer; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: 0 2px 10px rgba(0, 0, 0, .35); line-height: 1.1; transition: background .15s, color .15s }
 #town .tw-b:hover { background: rgba(40, 56, 110, .86) }
 #town .tw-b[aria-pressed="true"], #town .tw-b[aria-expanded="true"] { background: #fff; color: #0a0f1e; border-color: #fff }
-#town .tw-b:focus-visible, #town .tw-lb:focus-visible, #town .tw-places button:focus-visible, #town .tw-pp a:focus-visible, #town .tw-chips a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #000 }
+#town .tw-b:focus-visible, #town .tw-lb:focus-visible, #town .tw-places button:focus-visible, #town .tw-places a:focus-visible, #town .tw-pp a:focus-visible, #town .tw-chips a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #000 }
 #town .tw-b svg { flex: none }
 #town .tw-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap }
 @media (min-width: 760px) { #town #tw-tour .tw-t, #town #tw-walk .tw-t, #town #tw-dim .tw-t, #town .tw-exit .tw-t, #town .tw-all .tw-t, #town .tw-p4 .tw-t { position: static; width: auto; height: auto; overflow: visible; clip: auto; clip-path: none; white-space: normal } }
@@ -121,3 +121,16 @@ html.tw-open, html.tw-open body { overflow: hidden !important }
 #town .tw-nt.hot { background: #fff; color: #0a0f1e; z-index: 2 }
 #town .tw-places .tw-lh { padding: 10px 12px 4px; font: 700 12px/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #aebbe8; border-top: 1px solid rgba(255, 255, 255, .2); margin-top: 6px }
 @media (forced-colors: active) { #town .tw-nt { border: 1px solid ButtonText; background: Canvas; color: CanvasText } }
+
+/* ---------- dimensiunile din Ecoul Stringurilor: subtitrarea scenei + butonul de intrare ---------- */
+#town .tw-cap { position: absolute; left: 50%; bottom: 128px; transform: translate(-50%, 14px); width: min(680px, calc(100% - 28px)); padding: 12px 16px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--tw-c, #fff) 60%, #fff); background: rgba(6, 10, 24, .86); color: #fff; opacity: 0; transition: opacity .6s, transform .6s; pointer-events: none; z-index: 2; box-shadow: 0 8px 40px rgba(0, 0, 0, .5) }
+#town .tw-cap.on { opacity: 1; transform: translate(-50%, 0) }
+#town .tw-cap b { display: block; font: 700 14px/1.3 system-ui, sans-serif; margin-bottom: 4px; color: #ffe27a }
+#town .tw-cap p { margin: 0; font: 400 13.5px/1.5 system-ui, sans-serif; max-height: 7.5em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical }
+#town .tw-dgo { margin-top: 8px; pointer-events: auto }
+#town .tw-pw { margin-top: 8px }
+@media (max-width: 760px) { #town .tw-cap { top: 112px; bottom: auto; padding: 9px 12px; transform: translate(-50%, -10px) } #town .tw-cap.on { transform: translate(-50%, 0) } #town .tw-cap p { font-size: 12.5px; -webkit-line-clamp: 4 } }
+@media (prefers-reduced-motion: reduce) { #town .tw-cap { transition: none } }
+#town .tw-places a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 12px; border-radius: 10px; color: #fff; text-decoration: none }
+#town .tw-places a::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--tw-c, #9db4ff); flex: none }
+#town .tw-places a:hover { background: rgba(255, 255, 255, .14) }

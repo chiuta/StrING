@@ -144,6 +144,7 @@ function World(R, groups, atlas) {
   W.interior = Interiors(W);
   W.hyper = Hyper(W);
   W.avatars = Avatars(W, groups);
+  W.chapters = typeof Chapters === 'function' && typeof CH_DIMS !== 'undefined' ? Chapters(W, W.interior, W.avatars) : null;
   return W;
 }
 

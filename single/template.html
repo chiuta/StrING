@@ -590,14 +590,14 @@ const loadTown = () => townP || (townP = new Promise((res, rej) => {
   const s = document.createElement('script'); s.src = cfg.town; s.async = true; s.onload = () => window.StrINGTown ? res(window.StrINGTown) : rej(new Error('town')); s.onerror = () => rej(new Error('town')); document.head.appendChild(s);
 })).catch(e => { townP = null; throw e; });
 function open3d(b, tok) {
-  const [key = '', mode = ''] = b.split('/'), msg = $('#t3d-msg'), go = $('#t3d-go');
+  const [key = '', mode = ''] = b.split('/'), isDim = key === 'dim', msg = $('#t3d-msg'), go = $('#t3d-go');
   const fail = () => { if (msg) msg.textContent = _('Grafica 3D (WebGL2) nu este disponibilă în acest browser. Poți parcurge cartierele din lista de mai jos.'); };
   const run = () => loadTown().then(T => {
     if (tok !== routeTok) return;
     if (!T.supported()) return fail();
     const inst = T.open({
       lang: cfg.lang || 'ro', dir: cfg.dir || 'ltr', t: (s, ...a) => _(s, ...a), tg: TG, esc, tags, postHref: p => '#/articol/' + p.s, tagHref: sl => '#/eticheta/' + sl, atlasUrl: cfg.atlas,
-      reduced: matchMedia('(prefers-reduced-motion: reduce)').matches, startKey: key, startIn: mode === 'in', skipIntro: !!key,
+      reduced: matchMedia('(prefers-reduced-motion: reduce)').matches, startKey: isDim ? '' : key, startIn: !isDim && mode === 'in', startDim: isDim && /^\d{1,2}$/.test(mode) ? +mode : null, skipIntro: !!key, media: orig, mediaFb: alt0,
       onSelect: k => { const h = '#/3d' + (k ? '/' + k : ''); if (location.hash !== h) history.replaceState(null, '', h); },
       onExit: () => { location.hash = '#/'; }, onFail: fail
     });

@@ -61,6 +61,22 @@ function Avatars(W, groups) {
     if (a.v === 0 && S.eye) faceTo(a, S.eye[0], S.eye[2], Math.min(1, dt * 2.4));
     a.x = I.ox + s.x; a.z = I.oz + s.z; a.y = W.interior.floorY(I, I.level);
   };
+  const actStep = (a, I, t, dt, S) => { // pe platforma unei dimensiuni: plimbare liberă; în timpul «evenimentului» personajele se adună în jurul monumentului
+    let s = a.inn[I.key]; if (!s) { const q = a.i * 2.399963, r = 9 + 15 * avRnd(a.i, 9); s = a.inn[I.key] = { x: Math.cos(q) * r, z: Math.sin(q) * r, tx: 0, tz: 0, tt: 0 }; s.tx = s.x; s.tz = s.z; }
+    const stay = A.sel === a, ev = I.ev > 0 && !stay; s.tt -= dt;
+    if (ev) { const n = I.actors.length, k = I.actors.indexOf(a), q = k / n * TAU + t * .12, r = 7; s.tx = Math.cos(q) * r; s.tz = Math.sin(q) * r; s.tt = .4; }
+    else if (!stay && (s.tt < 0 || Math.hypot(s.tx - s.x, s.tz - s.z) < .4)) { for (let k = 0; k < 14; k++) { const q = Math.random() * TAU, r = 6 + Math.random() * (I.R - 12), x = Math.cos(q) * r, z = Math.sin(q) * r; if (I.ok(x, z)) { const p = I.solve(x, z, .6); if (Math.hypot(p[0] - x, p[1] - z) < .05) { s.tx = x; s.tz = z; break; } } } s.tt = 6 + Math.random() * 8; if (Math.random() < .4) { a.idle = 2.5 + Math.random() * 3; a.gest = a.idle; } }
+    if (stay || (a.idle > 0 && !ev)) { a.idle = Math.max(0, a.idle - dt); a.v = 0; } else {
+      const dx = s.tx - s.x, dz = s.tz - s.z, d = Math.hypot(dx, dz) || 1, sp = a.wsp * dt * (ev ? 1.7 : 1);
+      if (d > .35) { const nx = s.x + dx / d * sp, nz = s.z + dz / d * sp, q = I.ok(nx, nz) ? I.solve(nx, nz, .55) : [s.x, s.z]; if (I.ok(q[0], q[1])) { s.x = q[0]; s.z = q[1]; a.v = a.wsp * (ev ? 1.7 : 1); a.hd += (((Math.atan2(dx, dz) - a.hd + PI) % TAU + TAU) % TAU - PI) * Math.min(1, dt * 6); } else { a.v = 0; s.tt = 0; } } else a.v = 0;
+    }
+    if (a.v === 0) { if (ev) faceTo(a, I.ox, I.oz, Math.min(1, dt * 3)); else if (S.eye) faceTo(a, S.eye[0], S.eye[2], Math.min(1, dt * 2.4)); }
+    a.x = I.ox + s.x; a.z = I.oz + s.z; a.y = 0;
+  };
+  A.addActor = (spec, I, idx) => { // personaj dintr-un capitol; spec = {k, n, e, d, l (înfățișare), ch}
+    const l = spec.l, a = { i: 300 + idx, k: spec.k, n: spec.n, e: spec.e, d: spec.d || '', c: 0, l, h: '', dc: [], id: AV_ID0 + 50 + (idx % 40), k0: avRnd(idx + 7, 1) * 6.283, s: l.h / hgt(l), x: 0, y: 0, z: 0, hd: 0, ph: avRnd(idx, 3) * 6.283, v: 0, idle: 0, nextIdle: 3, gest: 0, wk: null, ws: 0, wsp: .6 + .35 * avRnd(idx, 2), lat: 0, rooms: new Set([I.key]), lv: 0, ps: [], rgb: hex3(l.pal.glow), inn: {}, d2: 0, actor: true, ln: spec.ln || '', ch: spec.ch || '' };
+    a.m = mk(a); I.actors.push(a); return a;
+  };
   /* ---------- desen: corp în coordonate locale (înălțime nominală ≈ 1,8 m), orientat spre +z ---------- */
   const drawFull = (a, t, S) => {
     const V = W.dynVB, T = W.dynTA, TB = W.dynTB, Ln = W.dynLB, l = a.l, m = a.m, w = l.w || 1, hip = AV_HIP[l.legs], mv = a.v > 0, g = Math.sin(a.ph), glide = l.legs === 'hover' || l.legs === 'tail';
@@ -199,8 +215,9 @@ function Avatars(W, groups) {
   /* ---------- pas pe cadru ---------- */
   A.tick = (t, dt, S) => {
     const eye = S.eye || [0, 40, 0], I = S.inI || null, vis = A.vis; vis.length = 0;
+    if (I && I.world) for (const a of I.actors) { actStep(a, I, t, dt, S); a.ph += a.v * dt * 3.3; const dx = a.x - eye[0], dy = a.y + 1 - eye[1], dz = a.z - eye[2]; a.d2 = dx * dx + dy * dy + dz * dz; vis.push(a); }
     for (const a of A.list) {
-      if (I) { if (!a.rooms.has(I.key) || (I.pyr && a.lv !== I.level)) continue; inStep(a, I, t, dt, S); } else outStep(a, t, dt, S);
+      if (I) { if (!a.rooms.has(I.key) || (I.pyr && a.lv !== I.level)) continue; (I.world ? actStep : inStep)(a, I, t, dt, S); } else outStep(a, t, dt, S);
       a.ph += a.v * dt * 3.3; const dx = a.x - eye[0], dy = a.y + 1 - eye[1], dz = a.z - eye[2]; a.d2 = dx * dx + dy * dy + dz * dz; vis.push(a);
     }
     vis.sort((p, q) => p.d2 - q.d2); let near = 0;

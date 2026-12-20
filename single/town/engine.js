@@ -518,6 +518,7 @@ function Renderer(canvas) {
     U(P.comp, 'u_bi', bl ? R.bi * (F.bloomK === undefined ? 1 : F.bloomK) : 0); U(P.comp, 'u_time', F.time); U(P.comp, 'u_vig', F.vig === undefined ? .55 : F.vig); U(P.comp, 'u_fade', F.fade === undefined ? 1 : F.fade); U(P.comp, 'u_exp', R.exp * (F.exposure || 1)); U(P.comp, 'u_ca', R.ms || R.w < 700 ? .004 : .01); U(P.comp, 'u_grade', env.grade || [1, 1, 1]);
     fsq(); gl.activeTexture(gl.TEXTURE0);
   };
+  R.free = it => { const m = it && it.mesh; if (!m) return; for (const l of [R.opaque, R.transA, R.transB, R.lines]) { const i = l.indexOf(it); if (i >= 0) l.splice(i, 1); } try { gl.deleteBuffer(m.vbo); gl.deleteVertexArray(m.vao); } catch { } m.n = 0; };
   R.dispose = () => { try { freeT(); const e = gl.getExtension('WEBGL_lose_context'); if (e) e.loseContext(); } catch { } };
   return R;
 }

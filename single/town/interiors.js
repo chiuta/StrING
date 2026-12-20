@@ -198,7 +198,7 @@ function Interiors(W) {
   };
   for (const D of W.list) if (D.key === 'despre') buildPyramid(D); else buildHall(D);
   /* ---------- acces din aplicație ---------- */
-  for (const I of IN.list) {
+  const access = I => {
     I.ok = (x, z) => { // permis în sala curentă? (coordonate locale)
       if (I.pyr) { const r = I.level ? I.b.r1 : I.b.r0; return Math.abs(x) <= r && z >= -r && z <= r + (Math.abs(x) < I.b.door && !I.level ? .9 : 0); }
       const b = I.b; if (x < b.x0 || x > b.x1 || z < b.z0) return false; if (z <= b.z1) return true; return Math.abs(x) < b.gap && z <= b.zd;
@@ -211,7 +211,8 @@ function Interiors(W) {
         else { const px = ox - o.x, pz = oz - o.z, A = dx * dx + dz * dz, B = px * dx + pz * dz, C = px * px + pz * pz - o.r * o.r; if (A < 1e-9) { if (C > 0) continue; } else { const q = B * B - A * C; if (q < 0) continue; const sq = Math.sqrt(q); s0 = Math.max(s0, (-B - sq) / A); s1 = Math.min(s1, (-B + sq) / A); } }
         if (s0 <= s1 && s0 < t) { const y = oy + dy * s0; if (y >= 0 && y <= o.h) return true; } }
       return false; };
-  }
+  };
+  for (const I of IN.list) access(I);
   IN.floorY = (I, lv) => I.pyr && lv ? PYI.pl + .1 : 0;
   IN.enter = (key, lv = 0) => { const I = IN.by[key]; if (!I) return null; if (IN.active && IN.active !== I) IN.active.show(false); IN.active = I; I.level = lv; I.show(true); IN.hover = null; return I; };
   IN.leave = () => { if (IN.active) IN.active.show(false); IN.active = null; IN.hover = null; };
@@ -222,5 +223,12 @@ function Interiors(W) {
     const h = IN.hover; if (h && h.I === I) { const v = W.dynVB, fm = hlM, P = (a, b, k = .12) => [h.c[0] + h.r[0] * a + h.u[0] * b + h.n[0] * k, h.c[1] + h.r[1] * a + h.u[1] * b + h.n[1] * k, h.c[2] + h.r[2] * a + h.u[2] * b + h.n[2] * k], w = h.hw + .22, q = h.hh + .22, e = .07 + Math.sin(t * 6) * .015;
       for (const [x0, y0, x1, y1] of [[-w, -q, w, -q + e * 2], [-w, q - e * 2, w, q], [-w, -q, -w + e * 2, q], [w - e * 2, -q, w, q]]) v.q(P(x0, y0), P(x1, y0), P(x1, y1), P(x0, y1), h.n, fm, 0, 0, 1, 1); }
   });
+  /* ---------- lumi suplimentare (dimensiunile din «Ecoul Stringurilor»): aceleași mecanisme, alt tip de încăpere ---------- */
+  const newW = (key, ox, oz) => { // buffere mai mari; celule dincolo de planul îndepărtat al orașului
+    const I = { key, idx: -1, ox, oz, vb: new VB(1 << 16), tA: new VB(1 << 14), tB: new VB(1 << 13), lb: new LB(1 << 13), ex: [], labels: [], cols: [], dyn: [], parts: [], items: [], level: 0, levels: 1, spawn: { x: 0, z: 0, yaw: 0, y: 0 }, world: true, actors: [] };
+    I.xf = mat.trs(ox, 0, oz); for (const b of [I.vb, I.tA, I.tB, I.lb]) b.push(I.xf); return I;
+  };
+  IN.drop = I => { if (IN.active === I) return; for (const it of I.items) R.free(it); delete IN.by[I.key]; const i = IN.list.indexOf(I); if (i >= 0) IN.list.splice(i, 1); I.items = []; };
+  IN.h = { M, mixc, cc, cb, addEx, newW, finish, access };
   return IN;
 }

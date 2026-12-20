@@ -11,6 +11,7 @@ const RO = {
   qual: 'Calitate grafică: {0}', qa: 'automată', qh: 'înaltă', ql: 'redusă', help: 'Ajutor',
   hintOrbit: 'Trage pentru a roti, rotița sau ciupirea pentru zoom, atinge un cartier pentru detalii.', hintWalk: 'Mers pe jos: săgețile sau WASD, Shift aleargă, atinge pământul ca să mergi acolo.',
   pubs: 'Publicații: {0}', auth: 'Autorii Centrului', authPrev: 'Autorul anterior', authNext: 'Autorul următor', all: 'Toate articolele', go: 'Mergi aici', prev: 'Cartierul anterior', next: 'Cartierul următor',
+  dims: 'Dimensiunile', chars: 'Personajele', part: 'Partea', exitW: 'Ieșire', enterDim: 'Intră în dimensiunea {0}D', worlds: 'Intră în dimensiunile din Ecoul Stringurilor', musicHint: 'Muzica fiecărei dimensiuni pornește din butonul de sunet.', hintW: 'Treci prin porți ca să schimbi dimensiunea; fiecare stație povestește o scenă din capitol; personajele se adună în jurul monumentului la fiecare eveniment.',
   pyr: 'Piramida StrING', plane: 'Planul cunoașterii', m13: '1/3 de la bază', m23: '2/3 de la vârf', load: 'Se încarcă Centrul…',
   nogl: 'Grafica 3D (WebGL2) nu este disponibilă în acest browser. Poți parcurge cartierele din lista de mai jos.', map: 'Hartă', here: 'Cartier: {0}', lowq: 'Grafica a fost redusă automat pentru fluiditate.',
   intro: 'Centrul StrING în 3D este o simulare interactivă: fiecare clădire e un cartier al Centrului — cărți, reviste, proză, știință, arte, media, evenimente, astronomie, istorie, știri, Facebook, muzică — și poți intra în ea. În mijloc e piramida din siglă, cu tot conținutul site-ului și al Facebook-ului în interior.', enter: 'Explorează Centrul în 3D',
@@ -58,17 +59,18 @@ function openTown(host) {
   <div class="tw-tools" role="toolbar" aria-label="${esc(L('title'))}">${btn('tour', 'tour', 'tour', ' aria-pressed="false"')}${btn('walk', 'walk', 'walk', ' aria-pressed="false"')}${btn('dim', 'dim', 'dim', ` aria-pressed="false" title="${esc(L('dimTip'))}"`)}${btn('time', 'time', 'day', ' aria-expanded="false"')}${btn('snd', 'snd', 'snd', ' aria-pressed="false"')}${btn('pause', 'pause', 'pause', ' aria-pressed="false"')}${btn('list', 'list', 'list', ' aria-expanded="false"')}${btn('q', 'qual', 'qual', '')}${btn('help', 'help', 'help', ' aria-expanded="false"')}</div>
   <div class="tw-pop tw-timep" hidden><label>${esc(L('hour'))} <output id="tw-hv"></output><input type="range" id="tw-hr" min="0" max="23.9" step="0.1" value="18.3"></label><label class="tw-ck"><input type="checkbox" id="tw-cy"> ${esc(L('cycle'))}</label></div>
   <p class="tw-pop tw-helpp" hidden></p>
-  <div class="tw-dim" hidden><b></b><i></i></div>
+  <div class="tw-dim" hidden><b></b><i></i><button type="button" class="tw-b tw-dgo" hidden></button></div>
   <aside class="tw-panel" hidden></aside>
   <div class="tw-lv" role="group" aria-label="${esc(L('pyr'))}" hidden><button type="button" class="tw-b" id="tw-lv0" aria-pressed="true"><span class="tw-lt">${esc(L('lvl0'))}</span></button><button type="button" class="tw-b" id="tw-lv1" aria-pressed="false"><span class="tw-lt">${esc(L('lvl1'))}</span></button></div>
   <div class="tw-tip" hidden></div><div class="tw-fade" aria-hidden="true"></div>
   <div class="tw-map"><canvas width="144" height="144" role="img" aria-label="${esc(L('map'))}"></canvas></div>
   <p class="tw-hint" aria-hidden="true"></p>
+  <div class="tw-cap" hidden aria-hidden="true"><b></b><p></p></div>
   <div class="tw-intro" hidden><h3>${esc(L('title'))}</h3><p>${esc(L('sub'))}</p></div><button type="button" class="tw-b" id="tw-skip" hidden>${esc(L('skip'))}</button>
   <div class="tw-load" role="status"><span>${esc(L('load'))}</span><i class="tw-bar"><b></b></i></div>
   <ul class="tw-places" aria-label="${esc(L('list'))}"></ul>
   <div class="tw-sr" aria-live="polite" id="tw-live"></div><div class="tw-toast" role="status" hidden></div>`;
-  const $ = s => el.querySelector(s), cv = $('.tw-cv'), lblBox = $('.tw-lbls'), panel = $('.tw-panel'), mapC = $('.tw-map canvas'), hint = $('.tw-hint'), live = $('#tw-live'), toast = $('.tw-toast'), places = $('.tw-places'), dimBox = $('.tw-dim'), introBox = $('.tw-intro'), loadBox = $('.tw-load'), tip = $('.tw-tip'), fadeEl = $('.tw-fade'), lvBox = $('.tw-lv');
+  const $ = s => el.querySelector(s), cv = $('.tw-cv'), lblBox = $('.tw-lbls'), panel = $('.tw-panel'), mapC = $('.tw-map canvas'), hint = $('.tw-hint'), cap = $('.tw-cap'), live = $('#tw-live'), toast = $('.tw-toast'), places = $('.tw-places'), dimBox = $('.tw-dim'), introBox = $('.tw-intro'), loadBox = $('.tw-load'), tip = $('.tw-tip'), fadeEl = $('.tw-fade'), lvBox = $('.tw-lv');
   const B = id => $('#tw-' + id);
   body.appendChild(el); doc.documentElement.classList.add('tw-open');
   const inert = []; for (const c of [...body.children]) { if (c === el || /^(SCRIPT|STYLE|LINK)$/.test(c.tagName) || c.id === 'live') continue; if (!c.inert) { c.inert = true; inert.push(c); } }
@@ -123,6 +125,7 @@ function openTown(host) {
     panel.innerHTML = `<div class="tw-ph"><h3 tabindex="-1">${esc(titleOf(D))}</h3><button type="button" class="tw-b tw-pc" aria-label="${esc(L('close'))}">${svgI('exit')}</button></div>
     <p class="tw-pd">${esc(L('d_' + D.key))}</p>${D.key === 'despre' ? `<p class="tw-pd">${esc(L('d_despre2'))}</p>` : ''}
     <button type="button" class="tw-b tw-pi">${svgI('walk')}<span class="tw-lt">${esc(L('inside'))}</span></button>
+    ${D.key === 'ecoul' && W.chapters ? `<button type="button" class="tw-b tw-pw">${svgI('dim')}<span class="tw-lt">${esc(L('worlds'))}</span></button>` : ''}
     ${D.key === 'despre' ? `<p class="tw-pl"><b>${esc(L('plane'))}</b> · ${esc(L('m13'))} · ${esc(L('m23'))}</p><button type="button" class="tw-b tw-p4" aria-pressed="${hy && hy.running ? 'true' : 'false'}">${svgI('dim')}<span class="tw-t">${esc(L('dimTip'))}</span></button>` : ''}
     <p class="tw-pn">${esc(L('pubs', D.G.n))}</p>
     ${ps.length ? `<ul class="tw-pp">${ps.map(p => `<li><a href="${esc(host.postHref(p))}">${thumb(p)}<span>${esc(p.t)}</span></a></li>`).join('')}</ul>` : ''}
@@ -136,6 +139,7 @@ function openTown(host) {
     else if (b.classList.contains('tw-apv')) selectAuthor(nextA(-1)); else if (b.classList.contains('tw-anx')) selectAuthor(nextA(1));
     else if (b.classList.contains('tw-pi')) { if (st.sel) enterIn(st.sel); }
     else if (b.classList.contains('tw-pv')) { stopTour(); select(nextD(-1)); } else if (b.classList.contains('tw-nx')) { stopTour(); select(nextD(1)); }
+    else if (b.classList.contains('tw-pw')) { enterWorld(0, 'home'); }
     else if (b.classList.contains('tw-p4')) { toggleHyper(); b.setAttribute('aria-pressed', hy.running ? 'true' : 'false'); }
   });
   function select(D, o = {}) {
@@ -146,7 +150,14 @@ function openTown(host) {
   }
   function deselect() { st.sel = null; st.selA = null; if (W && W.avatars) W.avatars.sel = null; panel.hidden = true; if (host.onSelect) host.onSelect(''); for (const b of places.children) b.firstChild.removeAttribute('aria-current'); }
   /* ---------- autorii ca personaje fantastice ---------- */
-  const nextA = k => { const ls = W.avatars.list.filter(a => !st.in || a.rooms.has(st.in.key)), i = Math.max(0, ls.indexOf(st.selA)); return ls[(i + k + ls.length) % ls.length]; };
+  const nextA = k => { const ls = (st.in && st.in.world ? st.in.actors.slice() : []).concat(W.avatars.list.filter(a => !st.in || a.rooms.has(st.in.key))), i = Math.max(0, ls.indexOf(st.selA)); return ls[(i + k + ls.length) % ls.length]; };
+  function renderActor(a) {
+    panel.style.setProperty('--tw-c', hexOf(a.rgb)); const ln = (a.d || '').trim();
+    panel.innerHTML = `<div class="tw-ph"><h3 tabindex="-1">${esc(a.n)}</h3><button type="button" class="tw-b tw-pc" aria-label="${esc(L('close'))}">${svgI('exit')}</button></div>
+    ${a.e ? `<p class="tw-pd"><b lang="ro" dir="ltr">${esc(host.t(a.e))}</b></p>` : ''}${ln ? `<p class="tw-pd" lang="ro" dir="ltr">«${esc(ln.length > 300 ? ln.slice(0, 297) + '…' : ln)}»</p>` : ''}
+    <div class="tw-pa">${a.ch ? `<a class="tw-b tw-open" href="${esc(host.postHref({ s: 'ecoul-stringurilor-' + a.ch }))}"><span class="tw-lt">${esc(L('open'))}</span>${svgI('next')}</a>` : ''}<button type="button" class="tw-b tw-apv" aria-label="${esc(L('authPrev'))}" title="${esc(L('authPrev'))}">${svgI('prev')}</button><button type="button" class="tw-b tw-anx" aria-label="${esc(L('authNext'))}" title="${esc(L('authNext'))}">${svgI('next')}</button></div>`;
+    panel.hidden = false;
+  }
   function renderAuthor(a) {
     const ps = a.ps.slice(0, 8); panel.style.setProperty('--tw-c', hexOf(a.rgb));
     panel.innerHTML = `<div class="tw-ph"><h3 tabindex="-1">${esc(a.n)}</h3><button type="button" class="tw-b tw-pc" aria-label="${esc(L('close'))}">${svgI('exit')}</button></div>
@@ -156,9 +167,9 @@ function openTown(host) {
     panel.hidden = false;
   }
   function selectAuthor(a) {
-    if (!a || !W.avatars) return; stopTour(); if (st.sel) deselect(); st.exSel = null; cam.face = null; st.selA = a; W.avatars.sel = a; renderAuthor(a); st.idle = 0;
+    if (!a || !W.avatars) return; stopTour(); if (st.sel) deselect(); st.exSel = null; cam.face = null; st.selA = a; W.avatars.sel = a; (a.actor ? renderActor : renderAuthor)(a); st.idle = 0;
     if (st.mode === 'orbit') flyTo({ tgt: [a.x, a.y + 1.2 * a.s, a.z], yaw: cam.yaw, pitch: .3, dist: clamp(8 * a.s + 4, 9, 18) }, 1.8); else cam.face = { c: [a.x, a.y + 1.3 * a.s, a.z] };
-    sayLive(a.n + '. ' + host.t(a.e)); ping(a.i % 14 + 1);
+    sayLive(a.n + '. ' + (a.e ? host.t(a.e) : '')); ping(a.i % 14 + 1);
   }
   function deselectA() { st.selA = null; if (W && W.avatars) W.avatars.sel = null; panel.hidden = true; if (st.mode === 'walk') cam.face = null; }
   const addAuthorList = () => {
@@ -198,16 +209,16 @@ function openTown(host) {
   /* ---------- interioare: clădirile se vizitează; piramida are două niveluri ---------- */
   const INENV = (() => { try { const e = envAt(13); e.night = .3; e.ambI = 1.0; e.fogD = .0009; e.fog = [.05, .05, .09]; e.sky = [.75, .78, .92]; e.gnd = [.55, .54, .62]; e.lCol = [.6, .58, .56]; e.sunDir = e.lDir = [.3, .9, .25]; e.aur = 0; e.bth = .9; return e; } catch { return null; } })();
   const fadeTo = (fn, instant) => { if (reduced || instant) { fn(); return; } st.fade = true; fadeEl.classList.add('on'); setTimeout(() => { if (closed) return; fn(); requestAnimationFrame(() => { fadeEl.classList.remove('on'); st.fade = false; }); }, 380); };
-  const inTitle = I => I.pyr ? L('pyr') : titleOf(W.D[I.key]);
+  const inTitle = I => I.world ? I.titleF() : I.pyr ? L('pyr') : titleOf(W.D[I.key]);
   const inLbls = [];
   function buildInLabels(I) {
     lblBox.querySelectorAll('.tw-in').forEach(n => n.remove()); inLbls.length = 0;
-    for (const lb of I.labels) { const b = doc.createElement('span'); b.className = 'tw-lb tw-in off'; const col = lb.fb ? '#6aa9ff' : lb.key === 'arhiva' ? '#ff3b3b' : (W.D[lb.key] ? W.D[lb.key].hex : '#fff'); b.style.setProperty('--tw-c', col); b.textContent = lb.key === 'arhiva' ? L('lvl0') : lb.fb ? L('lvl1') : titleOf(W.D[lb.key]); lblBox.appendChild(b); inLbls.push({ lb, b, on: false, p: [I.ox + lb.p[0], lb.p[1], I.oz + lb.p[2]] }); }
+    for (const lb of I.labels) { const b = doc.createElement('span'); b.className = 'tw-lb tw-in off'; const col = lb.txt ? lb.col : lb.fb ? '#6aa9ff' : lb.key === 'arhiva' ? '#ff3b3b' : (W.D[lb.key] ? W.D[lb.key].hex : '#fff'); b.style.setProperty('--tw-c', col); b.textContent = lb.txt ? lb.txt : lb.key === 'arhiva' ? L('lvl0') : lb.fb ? L('lvl1') : titleOf(W.D[lb.key]); if (lb.name) b.setAttribute('lang', host.lang || 'ro'); lblBox.appendChild(b); inLbls.push({ lb, b, on: false, p: [I.ox + lb.p[0], lb.p[1], I.oz + lb.p[2]] }); }
   }
   function placeIn() {
     const I = st.in; for (const l of inLbls) {
       let on = !(I.pyr && l.lb.lv !== I.level), sp = on ? toScr(l.p) : null; if (!sp || sp[0] < -60 || sp[0] > st.W + 60 || sp[1] < 40 || sp[1] > st.H + 20) on = false;
-      if (on) { const d = Math.hypot(l.p[0] - cam.eye[0], l.p[1] - cam.eye[1], l.p[2] - cam.eye[2]); if (d > (l.lb.big ? 70 : 46)) on = false; }
+      if (on) { const d = Math.hypot(l.p[0] - cam.eye[0], l.p[1] - cam.eye[1], l.p[2] - cam.eye[2]); if (d > (l.lb.name ? 150 : l.lb.big ? 70 : 46)) on = false; }
       if (on !== l.on) { l.on = on; l.b.classList.toggle('off', !on); } if (on) l.b.style.transform = `translate3d(${sp[0].toFixed(1)}px,${sp[1].toFixed(1)}px,0) translate(-50%,-100%)`;
     }
   }
@@ -220,6 +231,12 @@ function openTown(host) {
     places.innerHTML = ''; places.setAttribute('aria-label', L('inN', inTitle(I)));
     const o = doc.createElement('li'); o.innerHTML = `<button type="button" style="--tw-c:${I.col}"><span>${esc(L('out'))}</span></button>`; o.firstChild.addEventListener('click', () => { places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); leaveIn(); }); places.appendChild(o);
     for (const e of I.ex) { const li = doc.createElement('li'); li.innerHTML = `<a href="${esc(host.postHref(e.p))}"><span>${esc(e.p.t)}</span></a>`; places.appendChild(li); }
+    if (I.world && W.chapters) {
+      const hd = t => { const h = doc.createElement('li'); h.className = 'tw-lh'; h.innerHTML = `<span>${esc(t)}</span>`; places.appendChild(h); }, go = () => { places.classList.remove('open'); B('list').setAttribute('aria-expanded', 'false'); cv.focus({ preventScroll: true }); };
+      if (I.actors.length) { hd(L('chars') + ' (' + I.actors.length + ')'); for (const a of I.actors) { const li = doc.createElement('li'); li.innerHTML = `<button type="button" style="--tw-c:${hexOf(a.rgb)}"><span>${esc(a.n)}</span></button>`; li.firstChild.addEventListener('click', () => { selectAuthor(a); go(); }); places.appendChild(li); } }
+      hd(L('dims') + ' (' + W.chapters.N + ')');
+      for (let n = 0; n < W.chapters.N; n++) { const li = doc.createElement('li'); li.innerHTML = `<button type="button" style="--tw-c:${W.chapters.hex(n)}"><span>${esc(W.chapters.title(n))}</span></button>`; if (n === I.n) li.firstChild.setAttribute('aria-current', 'true'); li.firstChild.addEventListener('click', () => { go(); enterWorld(n, 'home'); }); places.appendChild(li); }
+    }
   }
   const fmtDate = d => { try { return new Date(d).toLocaleDateString(host.lang || 'ro', { year: 'numeric', month: 'long', day: 'numeric' }); } catch { return String(d || ''); } };
   const nameSlug = new Map(); for (const [sl, e] of host.tags) nameSlug.set(e.n, sl);
@@ -227,8 +244,8 @@ function openTown(host) {
   function showEx(e) {
     const p = e.p, tg = (p.g || []).slice(0, 5).map(n => [n, nameSlug.get(n)]).filter(x => x[1]); panel.style.setProperty('--tw-c', e.col || '#fff'); st.exSel = e;
     panel.innerHTML = `<div class="tw-ph"><h3 tabindex="-1">${esc(p.t)}</h3><button type="button" class="tw-b tw-pc" aria-label="${esc(L('close'))}">${svgI('exit')}</button></div>
-    <div class="tw-ex">${thumbBig(p)}<p class="tw-pn">${esc(fmtDate(p.d))}</p></div>
-    ${p.u ? `<p class="tw-pd">${esc(p.u.length > 330 ? p.u.slice(0, 327) + '…' : p.u)}</p>` : ''}
+    <div class="tw-ex">${thumbBig(p)}${p.d ? `<p class="tw-pn">${esc(fmtDate(p.d))}</p>` : ''}</div>
+    ${p.u ? `<p class="tw-pd"${p.ro ? ' lang="ro" dir="ltr"' : ''}>${esc(p.u.length > 330 ? p.u.slice(0, 327) + '…' : p.u)}</p>` : ''}
     ${tg.length ? `<ul class="tw-chips">${tg.map(([n, sl]) => `<li><a href="${esc(host.tagHref(sl))}">${esc(n)}</a></li>`).join('')}</ul>` : ''}
     <div class="tw-pa"><a class="tw-b tw-open" href="${esc(host.postHref(p))}"><span class="tw-lt">${esc(L('open'))}</span>${svgI('next')}</a></div>`;
     panel.hidden = false; sayLive(p.t);
@@ -253,10 +270,34 @@ function openTown(host) {
       sayLive(L('inN', inTitle(I)) + '. ' + L('pubs', I.count)); ping(D.id); if (host.onSelect) host.onSelect(D.key + '/in'); cv.focus({ preventScroll: true });
     }, instant);
   }
+  /* ---------- dimensiunile din «Ecoul Stringurilor»: lumi vizitabile (cu porți între ele) ---------- */
+  let capT = 0, mus = null, musPath = '', musTry = 0;
+  function showCap(l, t, secs = 15) { cap.firstChild.textContent = l; cap.lastChild.textContent = t; cap.lastChild.setAttribute('lang', 'ro'); cap.lastChild.setAttribute('dir', 'ltr'); cap.hidden = false; requestAnimationFrame(() => cap.classList.add('on')); clearTimeout(capT); capT = setTimeout(hideCap, secs * 1000); }
+  function hideCap() { clearTimeout(capT); cap.classList.remove('on'); capT = setTimeout(() => { if (!closed) cap.hidden = true; }, 700); }
+  function syncMusic() { // muzica capitolului (mp3 de pe centrulstring.com) cât timp ești într-o lume și sunetul este pornit; un singur element audio, refolosit
+    const I = st.in, path = I && I.world && I.music && st.snd && !closed ? I.music : '';
+    if (!path) { if (mus) mus.pause(); musPath = ''; if (audio && st.snd) { audio.out.gain.cancelScheduledValues(audio.ctx.currentTime); audio.out.gain.linearRampToValueAtTime(.75, audio.ctx.currentTime + 1.2); } return; }
+    if (!mus) { mus = new Audio(); mus.loop = true; mus.volume = .55; mus.preload = 'auto'; mus.addEventListener('error', () => { if (musTry++ === 0 && host.mediaFb && musPath) { mus.src = host.mediaFb(musPath); mus.play().catch(() => { }); } }); }
+    if (musPath === path) { if (mus.paused) mus.play().catch(() => { }); } else { musPath = path; musTry = 0; mus.src = host.media ? host.media(path) : path; mus.play().catch(() => { }); }
+    if (audio) { audio.out.gain.cancelScheduledValues(audio.ctx.currentTime); audio.out.gain.linearRampToValueAtTime(.18, audio.ctx.currentTime + 1.2); }
+  }
+  function enterWorld(n, how = 'home', instant = false) {
+    const Ch = W && W.chapters; if (!Ch || !W.interior || st.fade || st.mode === 'intro') return; n = clamp(n | 0, 0, Ch.N - 1); const swap = !!(st.in && st.in.world); if (swap && st.in.n === n) return;
+    fadeTo(() => {
+      if (!swap) { stopTour(); if (hy && hy.running) hy.stop(); closePops(); if (!st.in) { st.back = { D: st.sel || W.D.ecoul, tgt: cam.tgt.slice(), yaw: cam.yaw, pitch: cam.pitch, dist: cam.dist }; deselect(); fl = null; } }
+      const I = Ch.open(n); W.interior.enter(I.key, 0); st.in = I; I.col = I.hex; st.mode = 'walk'; el.classList.add('tw-in-on'); B('walk').setAttribute('aria-pressed', 'false');
+      const sp = how === 'next' || how === 'prev' ? I.spawnFrom(how) : I.spawn; I.level = 0; cam.wx = I.ox + sp.x; cam.wz = I.oz + sp.z; cam.wy = sp.yaw; cam.wp = -.03; cam.goto = null; cam.face = null; cam.gyc = 0;
+      st.exSel = null; st.selA = null; if (W.avatars) W.avatars.sel = null; panel.hidden = true; tip.hidden = true; W.interior.hover = null;
+      $('.tw-title').textContent = inTitle(I); lvBox.hidden = true; B('out').hidden = false; buildInLabels(I); inPlaces(I); hint.textContent = L('hintW'); showHint(9);
+      I.evSeen = I.evN; hideCap(); if (I.intro) showCap(Ch.tag(n) + ' · ' + host.t(Ch.name(n)), I.intro, 12);
+      sayLive(inTitle(I)); ping(n % 14 + 1); if (host.onSelect) host.onSelect('dim/' + n); syncMusic(); cv.focus({ preventScroll: true });
+    }, instant);
+  }
+  function usePortal(q) { const I = st.in; if (!I || !I.world || st.fade) return; if (q.kind === 'home') leaveIn(); else enterWorld(q.n, q.n > I.n ? 'next' : 'prev'); }
   function leaveIn(instant = false) {
     const I = st.in; if (!I || st.fade) return;
     fadeTo(() => {
-      W.interior.leave(); const bk = st.back || {}, D = bk.D || W.D[I.key]; st.in = null; st.exSel = null; el.classList.remove('tw-in-on'); panel.hidden = true; tip.hidden = true; lvBox.hidden = true; B('out').hidden = true;
+      W.interior.leave(); const bk = st.back || {}, D = bk.D || W.D[I.key] || W.D.ecoul; st.in = null; hideCap(); syncMusic(); st.exSel = null; el.classList.remove('tw-in-on'); panel.hidden = true; tip.hidden = true; lvBox.hidden = true; B('out').hidden = true;
       st.mode = 'orbit'; fl = null; cam.face = null; cam.goto = null; B('walk').setAttribute('aria-pressed', 'false'); B('walk').querySelector('.tw-t').textContent = L('walk'); B('walk').querySelector('svg').innerHTML = IC.walk;
       $('.tw-title').textContent = L('title'); lblBox.querySelectorAll('.tw-in').forEach(n => n.remove()); inLbls.length = 0; restorePlaces();
       if (bk.tgt) { cam.tgt = bk.tgt.slice(); cam.yaw = bk.yaw; cam.pitch = bk.pitch; cam.dist = bk.dist; } hint.textContent = L('hintOrbit'); showHint(4); select(D, { noFly: true }); sayLive(L('here', titleOf(D)));
@@ -288,7 +329,8 @@ function openTown(host) {
   /* ---------- hiper-piramida ---------- */
   function startHyper() { if (!hy || hy.running) return; hy.start(); B('dim').setAttribute('aria-pressed', 'true'); updDim(3); }
   function toggleHyper() { if (!hy) return; if (hy.running) { hy.stop(); } else { startHyper(); if (st.mode === 'orbit' && !st.sel && cam.dist > 230) flyTo({ tgt: [0, 28, 0], yaw: cam.yaw, pitch: .3, dist: 130 }, 2.6); } B('dim').setAttribute('aria-pressed', hy.running ? 'true' : 'false'); }
-  function updDim(n) { dimBox.hidden = !(hy && hy.running); dimBox.firstChild.textContent = L('dimNow', n); }
+  function updDim(n) { dimBox.hidden = !(hy && hy.running); dimBox.firstChild.textContent = L('dimNow', n); const g = dimBox.querySelector('.tw-dgo'); if (g) { const ok = !!W.chapters && n >= 4 && n <= 6; g.hidden = !ok; if (ok) { g.dataset.n = n; g.textContent = L('enterDim', n); } } }
+  dimBox.addEventListener('click', e => { const g = e.target.closest('.tw-dgo'); if (g && !g.hidden) enterWorld(+g.dataset.n, 'home'); });
   /* ---------- intro: sigla StrING → particule → piramida 3D ---------- */
   function sampleLogo(img) { // eșantionare regulată (litere clare): ~1/2 din pixelii textului, ~1/3 din ai piramidei
     const c = doc.createElement('canvas'), w = c.width = img.naturalWidth, h = c.height = img.naturalHeight, g = c.getContext('2d'); g.drawImage(img, 0, 0); const d = g.getImageData(0, 0, w, h).data, out = []; rseed(7771);
@@ -390,7 +432,7 @@ function openTown(host) {
     const fw = ((kd('w') ? 1 : 0) - (kd('s') ? 1 : 0)) * cam.dist * .6 * dt, sd = ((kd('d') ? 1 : 0) - (kd('a') ? 1 : 0)) * cam.dist * .6 * dt; if (fw || sd) { const c = Math.cos(cam.yaw), s = Math.sin(cam.yaw); cam.tgt[0] += -s * fw + c * sd; cam.tgt[2] += -c * fw - s * sd; }
   }
   function moveWalk(nx, nz) {
-    if (st.in) { const I = st.in; let lx = nx - I.ox, lz = nz - I.oz; if (!I.ok(lx, lz)) { if (I.ok(lx, cam.wz - I.oz)) lz = cam.wz - I.oz; else if (I.ok(cam.wx - I.ox, lz)) lx = cam.wx - I.ox; else return; } const s = I.solve(lx, lz, .5); if (I.ok(s[0], s[1])) { cam.wx = I.ox + s[0]; cam.wz = I.oz + s[1]; } if (I.exitAt(cam.wx - I.ox, cam.wz - I.oz)) leaveIn(); return; }
+    if (st.in) { const I = st.in; let lx = nx - I.ox, lz = nz - I.oz; if (!I.ok(lx, lz)) { if (I.ok(lx, cam.wz - I.oz)) lz = cam.wz - I.oz; else if (I.ok(cam.wx - I.ox, lz)) lx = cam.wx - I.ox; else return; } const s = I.solve(lx, lz, .5); if (I.ok(s[0], s[1])) { cam.wx = I.ox + s[0]; cam.wz = I.oz + s[1]; } if (I.exitAt(cam.wx - I.ox, cam.wz - I.oz)) leaveIn(); else if (I.portalAt) { const q = I.portalAt(cam.wx - I.ox, cam.wz - I.oz); if (q) usePortal(q); } return; }
     if (!walkOK(nx, nz)) { if (walkOK(nx, cam.wz)) nz = cam.wz; else if (walkOK(cam.wx, nz)) nx = cam.wx; else return; } const s = solve(nx, nz, .55); if (walkOK(s[0], s[1])) { cam.wx = s[0]; cam.wz = s[1]; } }
   /* ---------- bara de unelte ---------- */
   const closePops = () => { let any = false; for (const [b, p] of [['time', '.tw-timep'], ['help', '.tw-helpp']]) { const pp = $(p); if (!pp.hidden) { pp.hidden = true; B(b).setAttribute('aria-expanded', 'false'); any = true; } } return any; };
@@ -404,7 +446,7 @@ function openTown(host) {
   B('help').addEventListener('click', () => togglePop('help', '.tw-helpp'));
   B('list').addEventListener('click', () => { const o = !places.classList.contains('open'); places.classList.toggle('open', o); B('list').setAttribute('aria-expanded', o ? 'true' : 'false'); if (o) places.querySelector('button').focus(); });
   B('pause').addEventListener('click', () => { st.paused = !st.paused; B('pause').setAttribute('aria-pressed', st.paused ? 'true' : 'false'); B('pause').querySelector('svg').innerHTML = IC[st.paused ? 'play' : 'pause']; });
-  B('snd').addEventListener('click', () => { st.snd = !st.snd; B('snd').setAttribute('aria-pressed', st.snd ? 'true' : 'false'); if (st.snd) { soundOn(); if (audio) { audio.ctx.resume(); audio.out.gain.cancelScheduledValues(audio.ctx.currentTime); audio.out.gain.linearRampToValueAtTime(.75, audio.ctx.currentTime + 1.5); } } else soundOff(); });
+  B('snd').addEventListener('click', () => { st.snd = !st.snd; B('snd').setAttribute('aria-pressed', st.snd ? 'true' : 'false'); if (st.snd) { soundOn(); if (audio) { audio.ctx.resume(); audio.out.gain.cancelScheduledValues(audio.ctx.currentTime); audio.out.gain.linearRampToValueAtTime(.75, audio.ctx.currentTime + 1.5); } } else soundOff(); syncMusic(); });
   B('q').addEventListener('click', () => { st.qMode = st.qMode === 'auto' ? 'high' : st.qMode === 'high' ? 'low' : 'auto'; if (st.qMode === 'high') st.tier = 2; else if (st.qMode === 'low') st.tier = 0; else st.tier = coarse ? 1 : 2; st.ema = 16; applyQuality(); });
   B('hr').addEventListener('input', () => { st.hour = +B('hr').value; B('hv').textContent = hh(st.hour); }); B('cy').addEventListener('change', () => { st.cycle = B('cy').checked; });
   const hh = h => String(Math.floor(h)).padStart(2, '0') + ':' + String(Math.floor((h % 1) * 60)).padStart(2, '0');
@@ -447,6 +489,7 @@ function openTown(host) {
     const sc = W.screenTiles; if (sc && sc.length) { const i = Math.floor(st.t / 4) % sc.length, j = (i + 1) % sc.length, a = sc[i], b = sc[j]; R.scr.a = [a[0], a[1], 26, 14.6]; R.scr.b = [b[0], b[1], a[2] - a[0], a[3] - a[1]]; R.scr.mix = sstep(.78, 1, (st.t / 4) % 1); }
     S.eye = eye; S.inI = st.in;
     worldFrame(W, st.t, st.paused ? 0 : dt, S);
+    if (st.in && st.in.world && st.in.evN !== st.in.evSeen) { const I = st.in; I.evSeen = I.evN; const sc = I.scene(I.evN - 1); if (sc) { showCap(L('part') + ' ' + sc.l, sc.t); sayLive(L('part') + ' ' + sc.l); } }
   }
   function placeLabels() { placeLabels0(); placeTags(); }
   const tagEls = [];
@@ -476,7 +519,7 @@ function openTown(host) {
   }
   const hlId = () => st.hovA ? st.hovA.id : st.selA ? st.selA.id : st.in ? -1 : st.hov ? st.hov.id : st.sel ? st.sel.id : -1;
   function draw() {
-    if (!R || !W) return; const env = st.env = st.in && INENV ? INENV : envAt(st.hour); if (!st.in) env.fogD *= st.mode === 'walk' ? .8 : .42;
+    if (!R || !W) return; const env = st.env = st.in && st.in.env ? st.in.env : st.in && INENV ? INENV : envAt(st.hour); if (!st.in) env.fogD *= st.mode === 'walk' ? .8 : .42;
     R.render({ cam, env, time: st.t, hl: hlId(), bloomK: st.in ? .8 : 1, rise: W.rise, fade: st.mode === 'intro' ? clamp(st.introT / 1.2, 0, 1) : 1, vig: .55 });
   }
   let last = 0;
@@ -500,13 +543,13 @@ function openTown(host) {
     let logoImg = null, lu = host.logoUri || LOGO_URI; if (lu) { logoImg = new Image(); logoImg.src = lu; imgs.push(logoImg.decode().catch(() => { logoImg = null; })); }
     bar.style.width = '30%'; try { W = World(R, groups, man || { tw: 96, th: 128, cols: 1, rows: 1, w: 96, h: 128, t: {} }); worldFinalize(W); } catch (e) { if (window.console) console.error(e); fail(); return; }
     bar.style.width = '70%'; await Promise.all(imgs); bar.style.width = '100%';
-    inst.W = W; hy = W.hyper; hy.onDim = n => { updDim(n); sayLive(L('dimNow', n)); };
+    inst.W = W; if (W.chapters) W.chapters.T = (x, ...a) => host.t(x, ...a); hy = W.hyper; hy.onDim = n => { updDim(n); sayLive(L('dimNow', n)); };
     if (logoImg && logoImg.naturalWidth) { try { logoPts = sampleLogo(logoImg); const pb = buildLogoParticles(logoPts); ptsItem = { mesh: R.ptsMesh(pb), m: 0, asm: 0, scat: 150, amp: 26, alpha: 1, hide: true }; R.pts.push(ptsItem); } catch (e) { if (window.console) console.error(e); ptsItem = null; } }
     buildLabels(); loadBox.hidden = true; ready = true; hint.textContent = L('hintOrbit'); { const o = OV(); cam.tgt = o.tgt; cam.yaw = o.yaw; cam.pitch = o.pitch; cam.dist = o.dist; }
-    const start = host.startKey && W.D[host.startKey];
-    if (reduced || host.skipIntro || start || !ptsItem) { st.mode = 'orbit'; el.classList.remove('tw-intro-on'); W.rise.fill(1); st.nextAuto = st.simT + 16; showHint(9); if (start) select(start, { dur: .01 }); }
+    const start = host.startKey && W.D[host.startKey], dimStart = W.chapters && host.startDim !== undefined && host.startDim !== null && host.startDim !== '' && isFinite(+host.startDim) ? +host.startDim : -1;
+    if (reduced || host.skipIntro || start || dimStart >= 0 || !ptsItem) { st.mode = 'orbit'; el.classList.remove('tw-intro-on'); W.rise.fill(1); st.nextAuto = st.simT + 16; showHint(9); if (start) select(start, { dur: .01 }); }
     else beginIntro();
-    if (start && host.startIn && W.interior) enterIn(start, 0, true);
+    if (start && host.startIn && W.interior) enterIn(start, 0, true); else if (dimStart >= 0) enterWorld(dimStart, 'home', true);
     update(1 / 60); draw(); placeLabels(); drawMap(); cv.focus({ preventScroll: true });
     if (!manual) raf = requestAnimationFrame(frame);
     if (host.onReady) host.onReady(inst);
@@ -514,12 +557,12 @@ function openTown(host) {
   function fail() { loadBox.hidden = true; if (host.onFail) host.onFail(); close(); }
   inst.step = (sec, h = 1 / 30) => { let n = Math.ceil(sec / h); for (let i = 0; i < n; i++) update(Math.min(h, sec - i * h)); };
   inst.draw = () => { draw(); placeLabels(); drawMap(); };
-  inst.enterIn = (k, lv = 0) => enterIn(W.D[k], lv, true); inst.leaveIn = () => leaveIn(true); inst.setLevel = setLevel; inst.selectEx = i => { if (st.in) selectEx(st.in.ex[i]); };
-  inst.selectAuthor = k => { if (W && W.avatars && W.avatars.by[k]) selectAuthor(W.avatars.by[k]); }; inst.tapAt = tapAt; inst.rayAt = rayAt;
+  inst.enterWorld = (n, how) => enterWorld(n, how || 'home', true); inst.usePortal = usePortal; inst.enterIn = (k, lv = 0) => enterIn(W.D[k], lv, true); inst.leaveIn = () => leaveIn(true); inst.setLevel = setLevel; inst.selectEx = i => { if (st.in) selectEx(st.in.ex[i]); };
+  inst.selectActor = i => { if (st.in && st.in.actors[i]) selectAuthor(st.in.actors[i]); }; inst.moveWalk = moveWalk; inst.cap = cap; inst.syncMusic = syncMusic; inst.showCap = showCap; inst.inPlaces = inPlaces; inst.selectAuthor = k => { if (W && W.avatars && W.avatars.by[k]) selectAuthor(W.avatars.by[k]); }; inst.tapAt = tapAt; inst.rayAt = rayAt;
   inst.st = st; inst.cam = cam; inst.select = select; inst.setMode = setMode; inst.startHyper = startHyper; inst.startTour = startTour; inst.endIntro = endIntro; inst.flyTo = flyTo;
   function exit(silent) { if (host.onExit) host.onExit(silent === true); else close(); }
   function close() {
-    if (closed) return; closed = true; cancelAnimationFrame(raf); removeEventListener('keydown', onKey); removeEventListener('keyup', onKeyUp); removeEventListener('resize', onResize);
+    if (closed) return; closed = true; try { if (mus) { mus.pause(); mus.removeAttribute('src'); mus.load(); mus = null; } } catch { } clearTimeout(capT); cancelAnimationFrame(raf); removeEventListener('keydown', onKey); removeEventListener('keyup', onKeyUp); removeEventListener('resize', onResize);
     try { if (audio) { audio.ctx.close(); } } catch { } try { if (R) R.dispose(); } catch { } el.remove(); doc.documentElement.classList.remove('tw-open'); for (const c of inert) c.inert = false;
   }
   boot();
