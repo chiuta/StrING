@@ -270,7 +270,7 @@ Murariu, M., Drochioiu, G. – Biostructural theory of the living systems – Bi
 
 ## Autor
 
-- ![Ciprian-Gabriel Chisega-Negrilă](/media/2024/07/cipriangabrielchiseganegrila.jpg)
+- 
 
   [Ciprian-Gabriel Chisega-Negrilă](https://centrulstring.ro/author/cipchisega/ "Ciprian-Gabriel Chisega-Negrilă")
 

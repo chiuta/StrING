@@ -3,7 +3,7 @@ title: Membrii Centrului StrING la a 35-a aniversare a FTMB
 date: 2025-05-31
 tags: Știri, Ftmb
 summary: CENTRUL PENTRU ȘTIINȚE, PROSPECTIVĂ, CREATIVITATE ȘI FICȚIUNE dorește să transmită un mesaj cald și sincer de recunoștință către Fundația pentru Tineret a Municipiului București (F
-cover: /media/2025/06/502565836_1010609811282199_5415765264655352760_n.jpg
+cover: /media/2023/10/string-logo.png
 source: https://centrulstring.ro/membrii-centrului-string-la-a-35-a-aniversare-a-ftmb/
 draft: false
 ---
@@ -22,9 +22,5 @@ Mulțumim FTMB pentru încrederea acordată și pentru că ne-ați fost alături
 ![La mulți ani FTMB!](https://i.ytimg.com/vi/hwsbpMzFvT4/maxresdefault.jpg)
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
-
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
 
 **La mulți ani FTMB!**

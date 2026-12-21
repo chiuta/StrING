@@ -3,7 +3,7 @@ title: Explorarea lumii terestre
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Introducere : ANTROPOLOGIA și EXPLORAREA Marile descoperiri geografice : Epoca vikingilor, Perioada Marilor călătorii, America precolumbiană, Extremul Orient, Cine a des
-cover: /media/2024/07/elenaarmenescu.jpg
+cover: /media/2024/07/explorarea-lumii-terestre.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-lumii-terestre/
 draft: false
 ---
@@ -25,7 +25,7 @@ draft: false
 
 ## Autor
 
-- ![Elena Armenescu](/media/2024/07/elenaarmenescu.jpg)
+- 
 
   [Elena Armenescu](https://centrulstring.ro/author/elena/ "Elena Armenescu")
 

@@ -3,7 +3,7 @@ title: Infinituri create
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: INFINITURI CREATE Tuturor ne lipsește ceva. Chiar si Universului ii lipsește sfârșitul… Specia umană este caracterizata de instinctul de explorare, de dorința de cunoaștere.
-cover: /media/2024/07/adrianurzica.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/infinituri-create/
 draft: false
 ---
@@ -281,7 +281,7 @@ Infinitul ne „înconjoară” din toate părțile si se vad peste tot provocă
 
 ## Autor
 
-- ![Adrian Urzică](/media/2024/07/adrianurzica.jpg)
+- 
 
   [Adrian Urzică](https://centrulstring.ro/author/adrianu/ "Adrian Urzică")
 

@@ -334,7 +334,7 @@ md.playAria=Odtwórz wideo z YouTube (ładuje się po kliknięciu)
 55|Słowo wstępne
 56|Określanie dodatkowych wymiarów
 57|35 lat od założenia Centrul String
-58|Walne zgromadzenie koła literackiego StrING
+58|Walne zgromadzenie Centrul StrING
 59|Walne zgromadzenie i posiedzenie koła 9 grudnia 2022 roku
 60|Minęło 39 lat od założenia Centrul StrING
 61|Autorzy tomu INFINIT

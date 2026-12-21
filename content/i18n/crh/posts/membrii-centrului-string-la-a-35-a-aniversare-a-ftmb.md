@@ -19,8 +19,4 @@ Körsetilgen itimat içün ve hayal ile bilgi vastasınen maarifni ilerletüv mi
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Nice yıllarğa FTMB!**

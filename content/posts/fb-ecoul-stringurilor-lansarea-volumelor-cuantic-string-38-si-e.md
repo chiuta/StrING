@@ -3,7 +3,7 @@ title: „ECOUL STRINGURILOR”: lansarea volumelor CUANTIC STRING 38 și ECOUL 
 date: 2025-10-04
 tags: Facebook, Știri
 summary: 
-cover: /media/2025/08/01-img_20250706_082944-scaled.jpg
+cover: /media/2025/10/Coperta-Cuantic-StrING-38.jpeg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

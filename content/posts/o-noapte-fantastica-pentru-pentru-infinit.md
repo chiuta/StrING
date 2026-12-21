@@ -3,7 +3,7 @@ title: O noapte fantastică pentru INFINIT
 date: 2025-05-10
 tags: Știri, Cărți, Știință, Infinit, Eveniment, Literatura
 summary: 9 mai 2025, „O NOAPTE FANTASTICĂ PENTRU INFINIT”, proiectul anual al CENTRULUI STRING, derulat constant de 30 de ani. Cei 12 membri StrING, doctori în diferite științe, și invitați
-cover: /media/2025/06/496302304_987218046943421_5540028898270467618_n.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/o-noapte-fantastica-pentru-pentru-infinit/
 draft: false
 ---

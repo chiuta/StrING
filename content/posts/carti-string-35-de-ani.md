@@ -3,7 +3,7 @@ title: STRING 35 de ani
 date: 2026-10-25
 tags: Literatura, Cărți, STRING 35 de ani, Volume
 summary: 
-cover: /media/2024/07/introducere.jpg
+cover: /media/covers/string-1990-nr2.jpg
 source: https://centrulstring.ro/carti/string-35-de-ani/
 draft: false
 ---

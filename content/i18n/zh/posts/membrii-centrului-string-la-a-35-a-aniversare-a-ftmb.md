@@ -19,8 +19,4 @@ tm: seg-assemble
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **祝 FTMB 周年快乐！**

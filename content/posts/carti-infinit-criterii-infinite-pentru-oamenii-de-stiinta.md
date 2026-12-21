@@ -3,7 +3,7 @@ title: Criterii infinite pentru oamenii de știință
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Criterii infinite pentru oamenii de știință Autor: dr.ing. Alexandru-Ionuț Chiuță Acest capitol urmărește să ofere o înțelegere profundă a conceptului de „criterii infinite” în
-cover: /media/2024/07/alexandruionutchiuta.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/criterii-infinite-pentru-oamenii-de-stiinta/
 draft: false
 ---
@@ -904,7 +904,7 @@ Nu este o călătorie ușoară, dar este o călătorie care merită făcută.
 
 ## Autor
 
-- ![Alexandru-Ionuț Chiuță](/media/2024/07/alexandruionutchiuta.jpg)
+- 
 
   [Alexandru-Ionuț Chiuță](https://centrulstring.ro/author/alexio/ "Alexandru-Ionuț Chiuță")
 

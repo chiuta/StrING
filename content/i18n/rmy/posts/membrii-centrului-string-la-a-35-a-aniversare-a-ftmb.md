@@ -19,8 +19,4 @@ Najis e FTMB-eske vaš o pačaipe so dija amenge thaj vaš so san amenca ande am
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **But baxtale berš, FTMB!**

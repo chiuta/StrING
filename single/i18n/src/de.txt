@@ -337,7 +337,7 @@ md.playAria=YouTube-Video abspielen (wird beim Klick geladen)
 55|Vorwort
 56|Die zusätzlichen Dimensionen definieren
 57|35 Jahre seit der Gründung des Centrul String
-58|Generalversammlung des StrING-Zirkels
+58|Generalversammlung von Centrul StrING
 59|Generalversammlung und Zirkel vom 9. Dezember 2022
 60|39 Jahre seit der Gründung des Centrul StrING sind vergangen
 61|Die Autoren des Bandes INFINIT

@@ -115,7 +115,7 @@ draft: false
 
 ## Autor
 
-- ![Alexandru-Ionuț Chiuță](/media/2024/07/alexandruionutchiuta.jpg)
+- 
 
   [Alexandru-Ionuț Chiuță](https://centrulstring.ro/author/alexio/ "Alexandru-Ionuț Chiuță")
 

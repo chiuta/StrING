@@ -19,8 +19,4 @@ Ni dankas FTMB pro la fido donita kaj pro tio, ke vi estis ĉe ni en nia misio a
 
 #NiDankasFTMB #Kreemo #SciencoKajFikcio #DaŭraPartnereco
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Feliĉan datrevenon, FTMB!**

@@ -62,17 +62,11 @@ Antologia cuprinde și o secțiune dedicată tinerilor scriitori, atât celor ca
 
 ![](/media/2023/10/soul.jpg)
 
-![](/media/2023/10/star-dust-magic.jpg)
-
 ![](/media/2023/10/girl-metro.jpg)
 
 ![](/media/2023/10/after_earthquake.jpg)
 
-![](/media/2023/10/2014-09-21-14.50.42.jpg)
-
 ![](/media/2023/10/robot-scaled-1.jpg)
-
-![](/media/2023/10/cel-din-oglinda.jpg)
 
 ![](/media/2023/10/devil.jpg)
 

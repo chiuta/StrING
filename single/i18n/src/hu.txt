@@ -334,7 +334,7 @@ md.playAria=A YouTube-videó lejátszása (kattintásra töltődik be)
 55|Előszó
 56|A többletdimenziók meghatározása
 57|35 éve alakult a Centrul String
-58|A StrING irodalmi kör közgyűlése
+58|A Centrul StrING közgyűlése
 59|Közgyűlés és irodalmi kör, 2022. december 9.
 60|39 éve alakult a Centrul StrING
 61|Az INFINIT kötet szerzői

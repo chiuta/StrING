@@ -3,7 +3,7 @@ title: Infinitul în opera lui Eminescu
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Infinitul în opera lui Eminescu „Dumnezeul geniului m-a sorbit din popor cum soarele soarbe un nour de aur din marea de amar .” Mihai Eminescu . Cunoaștem din biograf
-cover: /media/2024/07/elenaarmenescu.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/infinitul-in-opera-lui-eminescu/
 draft: false
 ---
@@ -304,7 +304,7 @@ M Eminescu – wikipedia
 
 ## Autor
 
-- ![Elena Armenescu](/media/2024/07/elenaarmenescu.jpg)
+- 
 
   [Elena Armenescu](https://centrulstring.ro/author/elena/ "Elena Armenescu")
 

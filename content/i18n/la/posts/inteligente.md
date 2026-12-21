@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Auctor
 
-- ![Alexandru-Ionuț Chiuță](/media/2024/07/alexandruionutchiuta.jpg)
+- 
 
   [Alexandru-Ionuț Chiuță](https://centrulstring.com/author/alexio/ "Alexandru-Ionuț Chiuță")
 

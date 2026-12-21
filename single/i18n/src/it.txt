@@ -337,7 +337,7 @@ md.playAria=Riproduci il video di YouTube (si carica al clic)
 55|Premessa
 56|Definire le dimensioni aggiuntive
 57|35 anni dalla fondazione del Centrul String
-58|Assemblea Generale del Cenacolo StrING
+58|Assemblea Generale di Centrul StrING
 59|Assemblea Generale e Cenacolo del 9 dicembre 2022
 60|Sono passati 39 anni dalla fondazione del Centrul StrING
 61|Gli autori del volume INFINIT

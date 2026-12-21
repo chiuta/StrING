@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Аутор
 
-- ![Александру-Јонуц Кјуца](/media/2024/07/alexandruionutchiuta.jpg)
+- 
 
   [Александру-Јонуц Кјуца](https://centrulstring.com/author/alexio/ "Александру-Јонуц Кјуца")
 

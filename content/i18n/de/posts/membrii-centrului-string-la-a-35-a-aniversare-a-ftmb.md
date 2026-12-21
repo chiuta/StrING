@@ -19,8 +19,4 @@ Danke, FTMB, für Ihr Vertrauen und dafür, dass Sie uns in unserer Mission, Bil
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Alles Gute zum Jubiläum, FTMB!**

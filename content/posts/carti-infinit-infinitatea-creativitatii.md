@@ -3,7 +3,7 @@ title: Infinitatea creativității
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Dr.jr. Mihaela MURARU – MÂNDREA INFINITATEA CREATIVITĂȚII Voi considera aici, CREAȚIA ca fiind de natură divină, iar CREATIVITATEA o activitate umană în sensul creației. Ast
-cover: /media/2024/07/mihaelamurarumandrea.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/infinitatea-creativitatii/
 draft: false
 ---
@@ -127,7 +127,7 @@ Cu siguranță că un set de definiții, pe scurt, ar trebui arătate aici:
 
 ## Autor
 
-- ![Mihaela Muraru-Mândrea](/media/2024/07/mihaelamurarumandrea.jpg)
+- 
 
   [Mihaela Muraru-Mândrea](https://centrulstring.ro/author/mihaela/ "Mihaela Muraru-Mândrea")
 

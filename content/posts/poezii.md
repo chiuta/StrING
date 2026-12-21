@@ -3,7 +3,7 @@ title: Poezii
 date: 2023-10-24
 tags: Știri, Generația STRING, Antologie, Literatura, Poezie, Cărți
 summary: PRIMORDIALĂ Curge dintr-un ochi gigantic, lacrima de început, Universul fantomatic zace stins în transparență, cade forma globulară printr-un spațiu conceput de gândirea infernal
-cover: /media/2023/10/2014-09-21-14.50.42.jpg
+cover: /media/2023/10/string-logo.png
 source: https://centrulstring.ro/poezii/
 draft: false
 ---
@@ -271,7 +271,7 @@ După revoluție, am publicat o carte de poezie în limba engleză, Căderea în
 
 ## Autor
 
-- ![Mihaela Muraru-Mândrea](/media/2024/07/mihaelamurarumandrea.jpg)
+- 
 
   [Mihaela Muraru-Mândrea](https://centrulstring.ro/author/mihaela/ "Mihaela Muraru-Mândrea")
 

@@ -334,7 +334,7 @@ md.playAria=Prehrať video z YouTube (načíta sa po kliknutí)
 55|Úvodné slovo
 56|Určenie dodatočných rozmerov
 57|35 rokov od založenia Centrul String
-58|Valné zhromaždenie literárneho krúžku StrING
+58|Valné zhromaždenie Centrul StrING
 59|Valné zhromaždenie a stretnutie krúžku 9. decembra 2022
 60|Uplynulo 39 rokov od založenia Centrul StrING
 61|Autori zväzku INFINIT

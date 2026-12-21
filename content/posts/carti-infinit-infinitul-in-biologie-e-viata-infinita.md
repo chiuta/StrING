@@ -3,7 +3,7 @@ title: Infinitul în Biologie. E viața infinită?
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Infinitul în biologie. E viața infinită? Amalia Gabriela Diaconeasa Infinitul în biologie pare o contradicție în termeni. Pentru că viața pare, prin natura ei, finită. Din Antich
-cover: /media/2024/07/amaliagabrieladiaconeasa.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/infinitul-in-biologie-e-viata-infinita/
 draft: false
 ---
@@ -62,7 +62,7 @@ Kropotkin, Peter, Mutual Aid: A Factor of Evolution, Dover Publication Inc, 2006
 
 ## Autor
 
-- ![Amalia Gabriela Diaconeasa](/media/2024/07/amaliagabrieladiaconeasa.jpg)
+- 
 
   [Amalia Gabriela Diaconeasa](https://centrulstring.ro/author/amalia/ "Amalia Gabriela Diaconeasa")
 

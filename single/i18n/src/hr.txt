@@ -334,7 +334,7 @@ md.playAria=Pokreni videozapis s YouTubea (učitava se nakon klika)
 55|Uvodna riječ
 56|Određivanje dodatnih dimenzija
 57|35 godina od osnivanja Centrul String
-58|Glavna skupština književnog kluba StrING
+58|Glavna skupština Centrul StrING
 59|Glavna skupština i sastanak kluba 9. prosinca 2022.
 60|Prošlo je 39 godina od osnivanja Centrul StrING
 61|Autori sveska INFINIT

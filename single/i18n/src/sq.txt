@@ -335,7 +335,7 @@ months=janar|shkurt|mars|prill|maj|qershor|korrik|gusht|shtator|tetor|nëntor|dh
 55|Fjalë hyrëse
 56|Përcaktimi i dimensioneve shtesë
 57|35 vjet nga themelimi i Centrul String
-58|Asambleja e përgjithshme e rrethit letrar StrING
+58|Asambleja e përgjithshme e Centrul StrING
 59|Asambleja e përgjithshme dhe mbledhja e rrethit më 9 dhjetor 2022
 60|Kanë kaluar 39 vjet nga themelimi i Centrul StrING
 61|Autorët e vëllimit INFINIT

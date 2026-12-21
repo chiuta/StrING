@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## 著者
 
-- ![アンドレイ・アレクサンドル](/media/2024/07/andreialexandru.jpg)
+- 
 
   [アンドレイ・アレクサンドル](https://centrulstring.ro/author/aa2/ "アンドレイ・アレクサンドル")
 

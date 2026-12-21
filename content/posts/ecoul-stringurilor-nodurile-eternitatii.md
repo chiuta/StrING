@@ -3,7 +3,7 @@ title: Melodii pentru Nodurile Eternității
 date: 2025-10-02
 tags: Literatura, Proză, Ecoul Stringurilor, Texte
 summary: - 01-1 - Rewind - Time Unraveled Part I - 01-2 - Timewaltz - Time Unraveled Part II - 01-3 - Resonance - Time Unraveled Part III - 01-4 - Pulse - Time Unraveled Part IV - 01-5 - Si
-cover: /media/2024/07/alexandruionutchiuta.jpg
+cover: /media/2024/10/1eed67e0-d6e9-448b-94ed-78d4327dd482.jpg
 source: https://centrulstring.ro/ecoul-stringurilor/nodurile-eternitatii/
 draft: false
 ---
@@ -80,7 +80,7 @@ Sursa:
 
 ## Autor
 
-- ![Alexandru-Ionuț Chiuță](/media/2024/07/alexandruionutchiuta.jpg)
+- 
 
   [Alexandru-Ionuț Chiuță](https://centrulstring.ro/author/alexio/ "Alexandru-Ionuț Chiuță")
 

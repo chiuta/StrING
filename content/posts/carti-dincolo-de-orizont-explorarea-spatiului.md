@@ -3,7 +3,7 @@ title: Explorarea spațiului
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Scurtă introducere : Spațiul cosmic, Univers, Isaac Newton, Mecanica cuantică, Particule subatomice, Soare, Luna, Cer planetar, Stea (corp cosmic), Constelație, Astrologie, Astro
-cover: /media/2024/07/cipriangabrielchiseganegrila.jpg
+cover: /media/2024/07/explorarea-spatiului.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-spatiului/
 draft: false
 ---
@@ -25,7 +25,7 @@ draft: false
 
 ## Autor
 
-- ![Ciprian-Gabriel Chisega-Negrilă](/media/2024/07/cipriangabrielchiseganegrila.jpg)
+- 
 
   [Ciprian-Gabriel Chisega-Negrilă](https://centrulstring.ro/author/cipchisega/ "Ciprian-Gabriel Chisega-Negrilă")
 

@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Аутор
 
-- ![Дан Д. Фаркаш](/media/2024/07/dandfarcas.jpg)
+- 
 
   [Дан Д. Фаркаш](https://centrulstring.ro/author/ddf/ "Дан Д. Фаркаш")
 

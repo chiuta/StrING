@@ -334,7 +334,7 @@ md.playAria=YouTube videosunu oynat (tıklayınca yüklenir)
 55|Önsöz
 56|Ek boyutların belirlenmesi
 57|Centrul String’in kuruluşunun 35. yılı
-58|StrING edebiyat çevresinin genel kurulu
+58|Centrul StrING genel kurulu
 59|9 Aralık 2022’de çevrenin genel kurulu ve toplantısı
 60|Centrul StrING’in kuruluşundan bu yana 39 yıl geçti
 61|INFINIT cildinin yazarları

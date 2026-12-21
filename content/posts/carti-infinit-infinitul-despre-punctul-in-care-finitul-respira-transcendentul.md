@@ -3,7 +3,7 @@ title: Infinitul: despre punctul în care Finitul respiră Transcendentul
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Infinitul despre punctul în care Finitul respiră Transcendentul Autor: Florin Munteanu Deschide Mintea şi dezvoltă Cunoaşterea dacă vrei să utilizezi Inteligența Artificia
-cover: /media/2024/07/florinmunteanu.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/infinitul-despre-punctul-in-care-finitul-respira-transcendentul/
 draft: false
 ---
@@ -157,7 +157,7 @@ Deci? Omul este puntea în care se leagă două lumi: o lume subtilă, nevaztă 
 
 ## Autor
 
-- ![Florin Munteanu](/media/2024/07/florinmunteanu.jpg)
+- 
 
   [Florin Munteanu](https://centrulstring.ro/author/florin/ "Florin Munteanu")
 

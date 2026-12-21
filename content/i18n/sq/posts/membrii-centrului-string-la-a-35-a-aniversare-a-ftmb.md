@@ -19,8 +19,4 @@ Faleminderit FTMB për besimin e dhënë dhe për faktin se na keni qëndruar pr
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Gëzuar përvjetorin FTMB!**

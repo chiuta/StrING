@@ -19,8 +19,4 @@ Köszönjük az FTMB-nek a belénk vetett bizalmat, és hogy mellettünk álltak
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Boldog születésnapot, FTMB!**

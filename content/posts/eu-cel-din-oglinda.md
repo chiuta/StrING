@@ -3,7 +3,7 @@ title: Eu, cel din oglindă
 date: 2023-10-24
 tags: Știri, Generația următoare, Antologie, Fantastic, Cărți
 summary: Un om care a trăit toată viața în decădere și ignoranță, purtat mereu ca o frunză în bătaia vântului, se va agăța de orice iluzie, își va face tot felul de scenarii nerealiste că v
-cover: /media/2023/10/cel-din-oglinda.jpg
+cover: /media/2023/10/string-logo.png
 source: https://centrulstring.ro/eu-cel-din-oglinda/
 draft: false
 ---
@@ -279,7 +279,7 @@ Râsul lui malefic îmi răsună în urechi, în timp ce oglinda se aburește ș
 
 ## Autor
 
-- ![Allex Trușcă](/media/2024/07/allex-trusca.png)
+- 
 
   [Allex Trușcă](https://centrulstring.ro/author/allex/ "Allex Trușcă")
 

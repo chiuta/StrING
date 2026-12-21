@@ -5,10 +5,4 @@ tm: seg-assemble
 ---
 37년 전 부쿠레슈티 Politehnica 대학교 에너지공학부에서 StrING 문학 모임이 창립되었습니다. 우리는 이 모임과 함께 4세대에 이르렀습니다… 그때는 고도로 발전한 나라들과 관계를 쌓을 수 있는 때가 오리라고는 꿈에도 생각하지 못했습니다. 7월 20일, Centrul StrING의 사무총장과 프로젝트 책임자는 대한민국의 한 문화 관련 국가 기관과 접촉했습니다.
 
-![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28.jpeg)
-
 ![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28-1.jpeg)
-
-![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28-3.jpeg)
-
-![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28-2.jpeg)

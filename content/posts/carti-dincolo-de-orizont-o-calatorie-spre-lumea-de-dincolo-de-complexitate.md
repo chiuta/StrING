@@ -3,7 +3,7 @@ title: O călătorie spre lumea de dincolo de Complexitate
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Se naște o nouă Viziune asupra Universului : știința Complexității, geocomplexitatea și biocomplexitatea, modelul GAIA, Noosfera, perspectiva astro‑geofizică, perspectiva biologi
-cover: /media/2024/07/florinmunteanu.jpg
+cover: /media/2024/07/o-calatorie-spre-lumea-de-dincolo-de-complexitate.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/o-calatorie-spre-lumea-de-dincolo-de-complexitate/
 draft: false
 ---
@@ -23,7 +23,7 @@ draft: false
 
 ## Autor
 
-- ![Florin Munteanu](/media/2024/07/florinmunteanu.jpg)
+- 
 
   [Florin Munteanu](https://centrulstring.ro/author/florin/ "Florin Munteanu")
 

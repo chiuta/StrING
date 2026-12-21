@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Аутор
 
-- ![Елеодор Бистричану](/media/2024/07/eleodorbistriceanu.jpg)
+- 
 
   [Елеодор Бистричану](https://centrulstring.ro/author/eleodor/ "Елеодор Бистричану")
 

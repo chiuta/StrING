@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## 저자
 
-- ![Dan D. Farcaș](/media/2024/07/dandfarcas.jpg)
+- 
 
   [Dan D. Farcaș](https://centrulstring.ro/author/ddf/ "Dan D. Farcaș")
 

@@ -335,7 +335,7 @@ md.playAria=YouTube videosını oyna (basqanda yüklenir)
 55|Kirişüv sözü
 56|Qoşma ölçülerniñ tayin etilmesi
 57|Centrul String qurulğanına 35 yıl
-58|StrING edebiy halqasınıñ umumiy toplaşuvı
+58|Centrul StrING umumiy toplaşuvı
 59|Halqanıñ umumiy toplaşuvı ve oturışı, 9 dekabr 2022
 60|Centrul StrING qurulğanına 39 yıl keçti
 61|INFINIT cildiniñ müellifleri

@@ -3,7 +3,7 @@ title: Reflexia infinitului: legătura dintre Artă, Drept și Spiritualitate
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Infinitul: Legătura dintre Artă, Drept și Spiritualitate Autori : Pierry Abstract în limba română: Lucrarea „Reflexia Infinitului: Legătura dintre Artă, Drept și Spiri
-cover: /media/2024/07/pierry.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/reflexia-infinitului-legatura-dintre-arta-drept-si-spiritualitate/
 draft: false
 ---
@@ -585,7 +585,7 @@ Astfel, **imaginația și inspirația sunt forțele  prin care atingem infinitu
 
 ## Autor
 
-- ![Grupul Pierry](/media/2024/07/pierry.jpg)
+- 
 
   [Grupul Pierry](https://centrulstring.ro/author/pierry/ "Grupul Pierry")
 

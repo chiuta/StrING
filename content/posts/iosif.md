@@ -3,7 +3,7 @@ title: IOSIF
 date: 2023-10-24
 tags: Știri, Generația STRING, Antologie, Fantastic, Literatura, Cărți
 summary: Privesc frânghia şi trupul mic cade, bufneşte înfiorător, o strâng în braţe, rămânem culcaţi amândoi, plouă peste noi, plouă. Încet, foarte încet, răpăitul devine mai slab, zgomotu
-cover: /media/2023/10/star-dust-magic.jpg
+cover: /media/2023/10/string-logo.png
 source: https://centrulstring.ro/iosif/
 draft: false
 ---
@@ -427,7 +427,7 @@ Vom pleca împreună…
 
 ## Autor
 
-- ![Adrian Preda](/media/2024/07/adrian-preda.png)
+- 
 
   [Adrian Preda](https://centrulstring.ro/author/adrian/ "Adrian Preda")
 

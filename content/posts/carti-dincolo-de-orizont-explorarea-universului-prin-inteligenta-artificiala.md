@@ -3,7 +3,7 @@ title: Explorarea universului prin Inteligența Artificială
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Istoric : automate inteligente (Talos), ființe artificiale (Galatea și Pandora), Ars Magna, un calcul universal al raționamentului (alfabetul gândirii umane), conceptul de „utili
-cover: /media/2024/07/mihaialexandrubarbelian.jpg
+cover: /media/2024/07/explorarea-universului-prin-inteligenta-artificiala.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-universului-prin-inteligenta-artificiala/
 draft: false
 ---
@@ -23,7 +23,7 @@ draft: false
 
 ## Autor
 
-- ![Mihai Alexandru Barbelian](/media/2024/07/mihaialexandrubarbelian.jpg)
+- 
 
   [Mihai Alexandru Barbelian](https://centrulstring.ro/author/mishyuno/ "Mihai Alexandru Barbelian")
 

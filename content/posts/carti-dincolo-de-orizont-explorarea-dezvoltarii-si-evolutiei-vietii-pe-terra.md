@@ -3,7 +3,7 @@ title: Explorarea dezvoltării și evoluției vieții pe Terra
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Apariția vieții sau evoluția prebiotică : erele geologice, apariția vieții pe Pământ este etapizată, ieșirea din ape și cucerirea mediului terestru a fost o etapă majoră în evolu
-cover: /media/2024/07/lucretiaeugeniabrezeanu.jpg
+cover: /media/2024/07/explorarea-dezvoltarii-si-evolutiei-vietii-pe-terra.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-dezvoltarii-si-evolutiei-vietii-pe-terra/
 draft: false
 ---
@@ -25,7 +25,7 @@ draft: false
 
 ## Autor
 
-- ![Lucreția Eugenia Brezeanu](/media/2024/07/lucretiaeugeniabrezeanu.jpg)
+- 
 
   [Lucreția Eugenia Brezeanu](https://centrulstring.ro/author/kety/ "Lucreția Eugenia Brezeanu")
 

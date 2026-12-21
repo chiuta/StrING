@@ -3,7 +3,7 @@ title: Prefaţă
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Ființa umană, încă din cele mai îndepărtate timpuri, a căutat metode de a-și ancora existența perenă în posteritate, de a atinge cumva, într-o formă sau alta, eternitatea. Formele 
-cover: /media/2024/07/mihaialexandrubarbelian.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/prefata/
 draft: false
 ---
@@ -25,7 +25,7 @@ Mihai Alexandru Barbelian
 
 ## Autor
 
-- ![Mihai Alexandru Barbelian](/media/2024/07/mihaialexandrubarbelian.jpg)
+- 
 
   [Mihai Alexandru Barbelian](https://centrulstring.ro/author/mishyuno/ "Mihai Alexandru Barbelian")
 

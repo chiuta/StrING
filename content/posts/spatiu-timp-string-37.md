@@ -3,7 +3,7 @@ title: Spațiu – Timp STRING 37
 date: 2024-10-06
 tags: Știri
 summary: 💥🌎🎬🎤 Centrul pentru Științe, Prospectivă, Creativitate și Ficțiune, pe scurt Centrul StrING, organizație membră în cadrul Adunării Generale a Fundației pentru Tineret a Municipiulu
-cover: /media/2024/10/whatsapp-image-2024-10-06-at-20.27.21.jpeg
+cover: /media/2024/11/Spatiu-Timp_STRING_37.jpg
 source: https://centrulstring.ro/spatiu-timp-string-37/
 draft: false
 ---

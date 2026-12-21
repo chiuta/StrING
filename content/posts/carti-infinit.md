@@ -3,7 +3,7 @@ title: INFINIT
 date: 2026-10-25
 tags: Literatura, Cărți, INFINIT, Volume, Știință, Eseuri
 summary: 
-cover: /media/2024/07/alexandruionutchiuta.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/
 draft: false
 ---

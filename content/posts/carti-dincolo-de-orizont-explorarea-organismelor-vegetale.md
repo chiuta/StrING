@@ -3,7 +3,7 @@ title: Explorarea organismelor vegetale
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Plante, botanică, agronomie, istoric : regnul plantelor, studiul plantelor, floră, botanica, agronomia, scopuri economice și utilitare, plantele exotice Adaptarea primară 
-cover: /media/2024/07/lucretiaeugeniabrezeanu.jpg
+cover: /media/2024/07/explorarea-organismelor-vegetale.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-organismelor-vegetale/
 draft: false
 ---
@@ -37,7 +37,7 @@ draft: false
 
 ## Autor
 
-- ![Lucreția Eugenia Brezeanu](/media/2024/07/lucretiaeugeniabrezeanu.jpg)
+- 
 
   [Lucreția Eugenia Brezeanu](https://centrulstring.ro/author/kety/ "Lucreția Eugenia Brezeanu")
 

@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Аутор
 
-- ![Андреј Александру](/media/2024/07/andreialexandru.jpg)
+- 
 
   [Андреј Александру](https://centrulstring.ro/author/aa2/ "Андреј Александру")
 

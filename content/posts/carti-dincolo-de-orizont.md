@@ -3,7 +3,7 @@ title: Dincolo de orizont
 date: 2026-10-25
 tags: Literatura, Cărți, Dincolo de orizont, Volume, Știință, Eseuri
 summary: 
-cover: /media/2024/07/introducere.jpg
+cover: /media/2024/07/dincolo-de-orizont.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/
 draft: false
 ---

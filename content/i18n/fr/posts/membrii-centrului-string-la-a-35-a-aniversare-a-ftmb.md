@@ -19,8 +19,4 @@ Merci, FTMB, pour votre confiance et pour avoir été à nos côtés dans notre 
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Joyeux anniversaire, FTMB !**

@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## 著者
 
-- ![アレクサンドル＝ヨヌツ・キウツァ](/media/2024/07/alexandruionutchiuta.jpg)
+- 
 
   [アレクサンドル＝ヨヌツ・キウツァ](https://centrulstring.com/author/alexio/ "アレクサンドル＝ヨヌツ・キウツァ")
 

@@ -3,7 +3,7 @@ title: Inteligența Artificială spre infinit
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Introducere Spre infinit, un curent ce presupune o propagare nelimitată, este o idee care ne împinge spre limită capacitatea de percepție și înțelegere a evenimentelor trecute, act
-cover: /media/2024/07/mihaialexandrubarbelian.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/inteligenta-artificiala-spre-infinit/
 draft: false
 ---
@@ -117,7 +117,7 @@ Lumea generată de entități care folosesc inteligența artificială la momentu
 
 ## Autor
 
-- ![Mihai Alexandru Barbelian](/media/2024/07/mihaialexandrubarbelian.jpg)
+- 
 
   [Mihai Alexandru Barbelian](https://centrulstring.ro/author/mishyuno/ "Mihai Alexandru Barbelian")
 

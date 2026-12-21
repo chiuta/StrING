@@ -3,7 +3,7 @@ title: Povestea infinitului: o succintă perspectivă de ansamblu
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: POVESTEA INFINITULUI O SUCCINTĂ PERSPECTIVĂ DE ANSAMBLU dr. Eugen Dan Cadaru „Ce urmărește cultura ? Să facă infinitul inteligibil.” Umberto Eco De ce ne fascinează i
-cover: /media/2024/07/eugendancadaru.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/povestea-infinitului-o-succinta-perspectiva-de-ansamblu/
 draft: false
 ---
@@ -427,7 +427,7 @@ Alte resurse online
 
 ## Autor
 
-- ![Eugen Dan Cadaru](/media/2024/07/eugendancadaru.jpg)
+- 
 
   [Eugen Dan Cadaru](https://centrulstring.ro/author/eugenc/ "Eugen Dan Cadaru")
 

@@ -19,8 +19,4 @@ Thank you, FTMB, for your trust and for being at our side in our mission to prom
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Happy anniversary, FTMB!**

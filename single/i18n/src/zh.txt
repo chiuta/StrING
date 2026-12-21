@@ -337,7 +337,7 @@ md.playAria=播放 YouTube 视频（点击后加载）
 55|前言
 56|定义额外维度
 57|Centrul String 成立 35 周年
-58|StrING 文学社全体大会
+58|Centrul StrING 全体大会
 59|2022 年 12 月 9 日的全体大会与文学社聚会
 60|Centrul StrING 成立已 39 年
 61|《INFINIT》文集作者

@@ -3,7 +3,7 @@ title: Există infinitul?
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Există infinitul? Dan D. Farcaș Motto: „Doar două lucruri sunt infinite: Universul și prostia omenească; însă de Univers nu sunt sigur” (Albert Einstein) Cred că am descoperit no
-cover: /media/2024/07/dandfarcas.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/exista-infinitul/
 draft: false
 ---
@@ -75,7 +75,7 @@ O a treia înțelepciune elementară, pe care aș mai dori s-o reamintesc citito
 
 ## Autor
 
-- ![Dan D. Farcaș](/media/2024/07/dandfarcas.jpg)
+- 
 
   [Dan D. Farcaș](https://centrulstring.ro/author/ddf/ "Dan D. Farcaș")
 

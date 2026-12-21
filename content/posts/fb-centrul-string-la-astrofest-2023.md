@@ -3,7 +3,7 @@ title: Centrul StrING la ASTROFEST 2023
 date: 2023-05-21
 tags: Facebook, Știri
 summary: 
-cover: /media/2025/06/500751741_997631245902101_515333075444164186_n.jpg
+cover: /media/2024/07/10659237_10152701358287860_4094604302558762347_n.jpg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

@@ -337,7 +337,7 @@ md.playAria=YouTube 동영상 재생(클릭하면 로드됩니다)
 55|머리말
 56|추가 차원의 정의
 57|Centrul String 창립 35주년
-58|StrING 문학 모임 총회
+58|Centrul StrING 총회
 59|2022년 12월 9일 총회와 문학 모임
 60|Centrul StrING 창립 후 39년이 흘렀습니다
 61|『INFINIT』 필자들

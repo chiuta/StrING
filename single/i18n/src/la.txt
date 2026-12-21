@@ -338,7 +338,7 @@ months=Ianuarii|Februarii|Martii|Aprilis|Maii|Iunii|Iulii|Augusti|Septembris|Oct
 55|Praefatio
 56|Definitio dimensionum additarum
 57|XXXV anni a condito Centrul String
-58|Conventus generalis Cenaculi StrING
+58|Conventus generalis Centrul StrING
 59|Conventus generalis et Cenaculum die 9 Decembris 2022
 60|XXXIX anni a condito Centrul StrING praeterierunt
 61|Auctores voluminis INFINIT

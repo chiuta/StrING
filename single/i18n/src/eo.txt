@@ -338,7 +338,7 @@ months=de januaro|de februaro|de marto|de aprilo|de majo|de junio|de julio|de a�
 55|Antaŭvorto
 56|Difini la aldonajn dimensiojn
 57|35 jaroj de la fondiĝo de Centrul String
-58|Ĝenerala Asembleo de la Cenaklo StrING
+58|Ĝenerala Asembleo de Centrul StrING
 59|Ĝenerala Asembleo kaj Cenaklo de la 9-a de decembro 2022
 60|Pasis 39 jaroj de la fondiĝo de Centrul StrING
 61|La aŭtoroj de la volumo INFINIT

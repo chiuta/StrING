@@ -19,8 +19,4 @@ FTMB’ye, bize duyduğu güven için ve hayal gücü ile bilgi yoluyla eğitimi
 
 #TeşekkürlerFTMB #Yaratıcılık #BilimVeKurgu #KalıcıOrtaklık
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Nice yıllara, FTMB!**

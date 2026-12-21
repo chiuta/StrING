@@ -3,7 +3,7 @@ title: 35 de ani de la înființarea Centrului String
 date: 2022-10-10
 tags: Facebook, Știri
 summary: 
-cover: /media/covers/fb-35-de-ani-de-la-infiintarea-centrului-string.svg
+cover: /media/covers/string-1990-nr2.jpg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

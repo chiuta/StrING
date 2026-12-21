@@ -3,7 +3,7 @@ title: AstroFest 2025
 date: 2026-05-30
 tags: Clubul Astrelor, Astronomie
 summary: - AstroFest 2025 01 Astralis - AstroFest 2025 02 Celestial Drift - AstroFest 2025 03 Cosmic - AstroFest 2025 04 Pulse - AstroFest 2025 05 Celestial Paradox - AstroFest 2025 06 Cele
-cover: /media/2025/06/500751741_997631245902101_515333075444164186_n.jpg
+cover: /media/2024/07/10659237_10152701358287860_4094604302558762347_n.jpg
 source: https://centrulstring.com/astrofest-2025/
 draft: false
 ---

@@ -19,8 +19,4 @@ Gratias agimus FTMB pro fiducia nobis data et quod nobiscum fuistis in missione 
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Ad multos annos, FTMB!**

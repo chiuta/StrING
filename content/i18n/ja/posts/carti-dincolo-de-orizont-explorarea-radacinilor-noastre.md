@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## 著者
 
-- ![ダン・D・ファルカシュ](/media/2024/07/dandfarcas.jpg)
+- 
 
   [ダン・D・ファルカシュ](https://centrulstring.ro/author/ddf/ "ダン・D・ファルカシュ")
 

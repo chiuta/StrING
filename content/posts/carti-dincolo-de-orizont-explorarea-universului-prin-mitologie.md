@@ -3,7 +3,7 @@ title: Explorarea universului prin mitologie
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Introducere : metoda de studiu este științifică, dar Mitul și Mitologia nu sunt teorii științifice Tema în mișcare . Istoric, definire și clasificare : Miturile rit
-cover: /media/2024/07/adrianamihaelamacsut.jpg
+cover: /media/2024/07/explorarea-universului-prin-mitologie.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-universului-prin-mitologie/
 draft: false
 ---
@@ -21,7 +21,7 @@ draft: false
 
 ## Autor
 
-- ![Adriana Mihaela Macsut](/media/2024/07/adrianamihaelamacsut.jpg)
+- 
 
   [Adriana Mihaela Macsut](https://centrulstring.ro/author/ariadna/ "Adriana Mihaela Macsut")
 

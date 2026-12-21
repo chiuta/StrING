@@ -3,7 +3,7 @@ title: Introducere
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Fie că aveți apetit pentru mituri și pentru minuni, fie că vă doriți să vedeți știința din laborator revărsată în cultura accesibilă tuturor, sperăm ca această carte să vă ofere o 
-cover: /media/2024/07/eugendancadaru.jpg
+cover: /media/2024/07/introducere.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/introducere/
 draft: false
 ---
@@ -11,7 +11,7 @@ draft: false
 
 ## Autor
 
-- ![Eugen Dan Cadaru](/media/2024/07/eugendancadaru.jpg)
+- 
 
   [Eugen Dan Cadaru](https://centrulstring.ro/author/eugenc/ "Eugen Dan Cadaru")
 

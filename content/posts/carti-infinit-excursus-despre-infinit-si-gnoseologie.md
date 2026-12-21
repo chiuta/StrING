@@ -3,7 +3,7 @@ title: Excursus despre infinit și gnoseologie
 date: 2025-10-30
 tags: Literatura, Cărți, INFINIT
 summary: Excursus despre infinit și gnoseologie Dr. Adriana Mascsut Definirea temei Gnoseologia este știința sau cuvântul despre cunoaștere (de la gnosis-cunoaștere și logos- cuvant
-cover: /media/2024/07/adrianamihaelamacsut.jpg
+cover: /media/covers/infinit-fata.jpg
 source: https://centrulstring.ro/carti/infinit/excursus-despre-infinit-si-gnoseologie/
 draft: false
 ---
@@ -203,7 +203,7 @@ Augustin, De Magistro, ediţie bilingvă, traducere de Mihai Radulescu şi Const
 
 ## Autor
 
-- ![Adriana Mihaela Macsut](/media/2024/07/adrianamihaelamacsut.jpg)
+- 
 
   [Adriana Mihaela Macsut](https://centrulstring.ro/author/ariadna/ "Adriana Mihaela Macsut")
 

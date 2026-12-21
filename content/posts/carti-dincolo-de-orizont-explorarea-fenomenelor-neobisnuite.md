@@ -3,7 +3,7 @@ title: Explorarea fenomenelor neobișnuite
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Activitățile paranormale : Parapsihologia, Fenomene psiho‑kinetice (PK), Viziuni și apariții Analizarea evenimentelor inexplicabile : Semnale radio cosmice repetate (FRB
-cover: /media/2024/07/mihaelamurarumandrea.jpg
+cover: /media/2024/07/explorarea-fenomenelor-neobisnuite.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-fenomenelor-neobisnuite/
 draft: false
 ---
@@ -15,7 +15,7 @@ draft: false
 
 ## Autor
 
-- ![Mihaela Muraru-Mândrea](/media/2024/07/mihaelamurarumandrea.jpg)
+- 
 
   [Mihaela Muraru-Mândrea](https://centrulstring.ro/author/mihaela/ "Mihaela Muraru-Mândrea")
 

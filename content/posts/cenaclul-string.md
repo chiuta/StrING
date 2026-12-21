@@ -7,6 +7,8 @@ cover: /media/covers/cenaclul-string.svg
 source: https://centrulstring.ro/cenaclul-string/
 draft: false
 ---
+Cenaclul StrING reprezintă activitatea literară și științifică „în vorbe” a CSPCF – Centrul StrING. Nu are adunare generală proprie: Adunarea Generală aparține Centrului.
+
 Înregistrari din anul 1990 cu membrii Cenaclului StrING
 
 ![Cenaclul StrING](https://i.ytimg.com/vi/fPI1OpjMp6c/maxresdefault.jpg)

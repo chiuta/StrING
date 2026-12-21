@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Müellif
 
-- ![Andrei Alexandru](/media/2024/07/andreialexandru.jpg)
+- 
 
   [Andrei Alexandru](https://centrulstring.ro/author/aa2/ "Andrei Alexandru")
 

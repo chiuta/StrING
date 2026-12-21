@@ -3,7 +3,7 @@ title: Concluzii
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Să ne bucurăm și să celebrăm EXPLORAREA, cea care duce civilizația noastră înainte. Misterele științei ne oferă o perspectivă asupra vastității Universului și a complexității natur
-cover: /media/2024/07/eugendancadaru.jpg
+cover: /media/2024/07/concluzii.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/concluzii/
 draft: false
 ---
@@ -11,7 +11,7 @@ draft: false
 
 ## Autor
 
-- ![Eugen Dan Cadaru](/media/2024/07/eugendancadaru.jpg)
+- 
 
   [Eugen Dan Cadaru](https://centrulstring.ro/author/eugenc/ "Eugen Dan Cadaru")
 

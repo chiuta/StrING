@@ -3,7 +3,7 @@ title: Au trecut 39 de ani de la înființarea Centrului StrING
 date: 2026-10-06
 tags: Facebook, Știri
 summary: 
-cover: /media/2026/07/despre-nemurire.webp
+cover: /media/covers/nemurirea-string-39.jpg
 source: https://www.facebook.com/centrulstring
 draft: false
 ---

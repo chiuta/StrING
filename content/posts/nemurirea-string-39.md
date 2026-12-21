@@ -3,7 +3,7 @@ title: NEMURIREA
 date: 2026-10-25
 tags: Literatura, Cărți, NEMURIREA – STRING 39, Volume
 summary: 
-cover: /media/2024/07/introducere.jpg
+cover: /media/covers/nemurirea-string-39.jpg
 source: https://centrulstring.ro/nemurirea-string-39/
 draft: false
 ---

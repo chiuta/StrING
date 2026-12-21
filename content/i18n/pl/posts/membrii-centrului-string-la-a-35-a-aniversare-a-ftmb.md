@@ -19,8 +19,4 @@ Dziękujemy FTMB za okazane zaufanie i za to, że byli Państwo z nami w naszej 
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Sto lat, FTMB!**

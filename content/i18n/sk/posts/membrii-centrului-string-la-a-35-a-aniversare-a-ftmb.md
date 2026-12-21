@@ -19,8 +19,4 @@ CENTRUM VEDY, PROGNOSTIKY, TVORBY A FIKCIE chce odovzdať vrúcne a úprimné po
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Všetko najlepšie k výročiu, FTMB!**

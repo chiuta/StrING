@@ -186,7 +186,7 @@ stub.date=en-GB
 55|Foreword
 56|Defining the extra dimensions
 57|35 years since the founding of Centrul String
-58|General Assembly of the StrING Cenacle
+58|General Assembly of Centrul StrING
 59|General Assembly and Cenacle of 9 December 2022
 60|39 years have passed since the founding of Centrul StrING
 61|The authors of the INFINIT volume

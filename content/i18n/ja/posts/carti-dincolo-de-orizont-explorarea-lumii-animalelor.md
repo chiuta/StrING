@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## 著者
 
-- ![エレオドル・ビストリチャヌ](/media/2024/07/eleodorbistriceanu.jpg)
+- 
 
   [エレオドル・ビストリチャヌ](https://centrulstring.ro/author/eleodor/ "エレオドル・ビストリチャヌ")
 

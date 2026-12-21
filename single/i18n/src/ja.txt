@@ -337,7 +337,7 @@ md.playAria=YouTube 動画を再生（クリックで読み込まれます）
 55|はしがき
 56|余剰次元の定義
 57|Centrul String創立35周年
-58|StrINGサークル総会
+58|Centrul StrING総会
 59|2022年12月9日の総会とサークル
 60|Centrul StrING創立から39年
 61|『INFINIT』の執筆者たち

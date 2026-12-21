@@ -3,7 +3,7 @@ title: Explorarea legilor naturii
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Introducere : Ce este această lume? Cum a apărut ea? Din ce anume este alcătuită? Cum funcționează? Se va termina vreodată? Dacă da, în ce fel? Istoric : Matematică, Ast
-cover: /media/2024/07/eugendancadaru.jpg
+cover: /media/2024/07/explorarea-legilor-naturii.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-legilor-naturii/
 draft: false
 ---
@@ -27,7 +27,7 @@ draft: false
 
 ## Autor
 
-- ![Eugen Dan Cadaru](/media/2024/07/eugendancadaru.jpg)
+- 
 
   [Eugen Dan Cadaru](https://centrulstring.ro/author/eugenc/ "Eugen Dan Cadaru")
 

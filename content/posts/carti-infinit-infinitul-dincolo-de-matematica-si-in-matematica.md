@@ -175,7 +175,7 @@ RECOMANDARE: The Art of the infinite: Our Lost Language of Numbers, ROBERT KAPLA
 
 ## Autor
 
-- ![Lucreția Eugenia Brezeanu](/media/2024/07/lucretiaeugeniabrezeanu.jpg)
+- 
 
   [Lucreția Eugenia Brezeanu](https://centrulstring.ro/author/kety/ "Lucreția Eugenia Brezeanu")
 

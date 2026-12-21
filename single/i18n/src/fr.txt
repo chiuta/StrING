@@ -186,7 +186,7 @@ stub.date=fr-FR
 55|Avant-propos
 56|Définir les dimensions supplémentaires
 57|35 ans depuis la fondation du Centrul String
-58|Assemblée générale du Cénacle StrING
+58|Assemblée générale de Centrul StrING
 59|Assemblée générale et Cénacle du 9 décembre 2022
 60|39 ans se sont écoulés depuis la fondation du Centrul StrING
 61|Les auteurs du volume INFINIT

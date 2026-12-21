@@ -3,7 +3,7 @@ title: CUANTIC
 date: 2026-10-25
 tags: Literatura, Cărți, CUANTIC – STRING 38, Volume
 summary: 
-cover: /media/2024/07/introducere.jpg
+cover: /media/2025/10/Coperta-Cuantic-StrING-38.jpeg
 source: https://centrulstring.ro/cuantic-string-38/
 draft: false
 ---

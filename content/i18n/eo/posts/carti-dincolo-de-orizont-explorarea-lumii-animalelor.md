@@ -7,7 +7,7 @@ tm: seg-assemble
 
 ## Aŭtoro
 
-- ![Eleodor Bistriceanu](/media/2024/07/eleodorbistriceanu.jpg)
+- 
 
   [Eleodor Bistriceanu](https://centrulstring.ro/author/eleodor/ "Eleodor Bistriceanu")
 

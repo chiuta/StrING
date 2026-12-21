@@ -19,8 +19,4 @@ Děkujeme FTMB za projevenou důvěru a za to, že jste nám byli nablízku v na
 
 #MulțumimFTMB #Creativitate #ȘtiințăȘiFicțiune #ParteneriatDeDurată
 
-![](/media/2025/06/ftmb35_p1.jpg)
-
-![](/media/2025/06/ftmb35_p2.jpg)
-
 **Všechno nejlepší, FTMB!**

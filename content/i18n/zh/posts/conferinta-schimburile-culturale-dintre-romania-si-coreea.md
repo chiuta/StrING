@@ -5,10 +5,4 @@ tm: seg-assemble
 ---
 37 年前，StrING 文学社在布加勒斯特理工大学能源工程学院成立。如今我们已传到第四代……当时，我们根本想不到，有朝一日我们能够与超发达国家发展关系。7 月 20 日，Centrul StrING 的秘书长和项目主任与韩国的一个国家级文化机构建立了联系。
 
-![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28.jpeg)
-
 ![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28-1.jpeg)
-
-![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28-3.jpeg)
-
-![](/media/2024/07/whatsapp-image-2024-07-23-at-20.25.28-2.jpeg)

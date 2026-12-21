@@ -3,7 +3,7 @@ title: Explorarea devenirii umane
 date: 2024-07-25
 tags: Literatura, Cărți, Dincolo de orizont, Știință, Eseuri
 summary: Ce ne face oameni? Istoric Realizări notabile : Povestea fosilă a speciei umane; Savana cu arbori; Savana cu tufișuri; Adaptări ale omului la procurarea hranei și vi
-cover: /media/2024/07/amaliagabrieladiaconeasa.jpg
+cover: /media/2024/07/explorarea-devenirii-umane.jpg
 source: https://centrulstring.ro/carti/dincolo-de-orizont/explorarea-devenirii-umane/
 draft: false
 ---
@@ -23,7 +23,7 @@ draft: false
 
 ## Autor
 
-- ![Amalia Gabriela Diaconeasa](/media/2024/07/amaliagabrieladiaconeasa.jpg)
+- 
 
   [Amalia Gabriela Diaconeasa](https://centrulstring.ro/author/amalia/ "Amalia Gabriela Diaconeasa")
 
